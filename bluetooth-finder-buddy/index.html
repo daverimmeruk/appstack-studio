@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Manual &amp; Screenshots — Bluetooth Finder Buddy</title>
+    <meta name="description" content="Bluetooth Finder Buddy helps you find lost earbuds, a watch, a speaker or a tracker by its Bluetooth signal: a live list of nearby devices, a warmer / colder meter with a 60-second graph, and when this phone last heard your own devices. No distances made up, no ads, no account. One payment for Pro, no subscription.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #A5B4FC; }
+        h2 { color: #C7D2FE; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #A5B4FC; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #C7D2FE; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #A5B4FC; border: 1px solid #A5B4FC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #A5B4FC; color: #0A192F; }
+    </style>
+</head>
+<body>
+    <h1>📡 Bluetooth Finder Buddy — User Manual</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 International version</p>
+    <img src="bluetooth-finder-buddy-feature-banner.png" alt="Bluetooth Finder Buddy: find earbuds, watches and trackers" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Back to AppStack Studio Hub</a></p>
+    <div>
+        <a href="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/privacy.html" class="btn">🔒 Privacy Policy</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/support.html" class="btn">🛟 App Support</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Terms of Service</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Bluetooth Finder Buddy Manual</h2>
+        <p>Everything below is the same text as the Manual in the app (📖 Manual tab).</p>
+        <h3>👋 What Bluetooth Finder Buddy does</h3>
+        <p>It lists the Bluetooth devices your phone can hear right now, with how strong each signal is, and helps you walk towards a lost one: a stronger signal usually means you're closer.</p>
+        <p>Every signal in the app is one your phone measured. Bluetooth can't measure distance, so the app never shows metres or feet: it shows the signal in dBm and a level (Hot, Warm, Cool or Cold).</p>
+
+        <h3>✅ Before you start</h3>
+        <ul>
+            <li>Bluetooth must be on. If it's off, the app says so and opens Bluetooth settings for you.</li>
+            <li>Android asks once for Nearby devices. Bluetooth Finder Buddy uses it only to hear devices near you, never to find where you are. On Android 11 and older, Android calls this Location instead, and Location must be switched on for scanning to work.</li>
+            <li>The lost device must be switched on, have some battery left and be within Bluetooth range (often 10 to 30 m indoors, less through walls).</li>
+        </ul>
+
+        <h3>📡 Nearby</h3>
+        <p>The app opens without scanning. Tap ▶️ Start and the devices your phone hears appear, strongest first, each with its name, its signal in dBm, its level and when it was last heard. Tap ⏹ Stop when you're done; leaving the app stops it too, and so do 10 minutes without a tap (to save battery). The screen stays on while it scans.</p>
+        <p>Many devices don't send a name. They show as Unnamed device, or Unnamed Apple device (or Samsung, Google and others) when the device sends its maker's Bluetooth code. Hide unnamed devices hides them; Show unnamed devices brings them back.</p>
+        <p>A device that hasn't been heard for 10 seconds is shown greyed out, with how long ago it was heard: no old number is shown as if it were current.</p>
+        <p>Paired with this phone lists the devices you've paired in Android's Bluetooth settings. A device that is connected to your phone often stops advertising, so it may not appear in the scan until you disconnect it.</p>
+
+        <h3>🎯 Find: warmer or colder</h3>
+        <p>Tap a device on 📡 Nearby (or 🎯 Find on a remembered device) to follow its signal.</p>
+        <ul>
+            <li>The big number is the middle value of the readings from the last 4 seconds, so one odd reading doesn't move it.</li>
+            <li>The level: 🔥 Hot (-60 dBm or stronger), 🟠 Warm (-61 to -72), 🔵 Cool (-73 to -85), 🧊 Cold (weaker than -85).</li>
+            <li>The arrow compares the last 3 seconds with the 3 seconds before: ↑ Warmer or ↓ Colder for a change of 4 dB or more, otherwise About the same.</li>
+            <li>The graph shows the last 60 seconds: each faint dot is a reading, and the line is their middle value over 2 seconds. Gaps mean the phone heard nothing then.</li>
+        </ul>
+        <p>How to search: hold the phone in front of you and walk slowly. Turn round slowly too: your body blocks some of the signal. When it says Hot, look low and high (under cushions, in bags, behind furniture). Walls, bodies and metal make the signal weaker, so a Cool reading can still be in the next room.</p>
+
+        <h3>🔊 Sound guide (Pro)</h3>
+        <p>Switch on 🔊 Sound guide on 🎯 Find and the phone beeps faster as the signal gets stronger, so you can search without looking at the screen. It's silent when the device isn't heard. It uses the phone's media volume.</p>
+
+        <h3>🕘 Seen: remember your devices</h3>
+        <p>Tap ⭐ Remember on a device to keep it on 🕘 Seen. Whenever the app is scanning and hears it, it saves when and how strong, so you can see when this phone last heard your earbuds, for example "Last heard 2 h ago, -71 dBm".</p>
+        <p>The free version remembers 2 devices; Pro remembers as many as you like and keeps a history of when each one was heard (at most once a minute, for 90 days), which you can share as a spreadsheet (CSV).</p>
+        <p>Nothing is recorded in the background: only while the app is open and scanning. Rename changes the name shown; Forget removes the device and its history.</p>
+
+        <h3>💡 Tips for earbuds, watches and trackers</h3>
+        <ul>
+            <li>Earbuds: many stop sending a signal inside a closed case. Open the case, or take one earbud out, and try again.</li>
+            <li>A device connected to another phone or tablet may stay quiet: switch Bluetooth off on that one.</li>
+            <li>Some devices change their Bluetooth address from time to time for privacy. A remembered device can then appear as a new one; its name (if it sends one) stays the same.</li>
+            <li>Trackers made for another company's finding network (such as AirTag or SmartTag) are best found with their own app. They may show here as Unnamed Apple or Samsung device.</li>
+        </ul>
+
+        <h3>⚠️ What it can't do</h3>
+        <ul>
+            <li>It can't find a device that is switched off, flat or out of range, or show where it is on a map.</li>
+            <li>It can't measure distance: a signal level is a guide, not a distance.</li>
+            <li>It can't make a device ring. Use the device maker's own app for that if it has one.</li>
+            <li>It only hears Bluetooth Low Energy devices (most earbuds, watches, trackers, speakers and fitness bands made in recent years).</li>
+        </ul>
+
+        <h3>⭐ Pro</h3>
+        <p>Pro is one payment for life. No subscription.</p>
+        <ul>
+            <li>🔊 Sound guide on 🎯 Find</li>
+            <li>Remember as many devices as you like (free: 2)</li>
+            <li>Seen history for 90 days, shared as a spreadsheet (CSV)</li>
+        </ul>
+        <p>Tap GO PRO at the top. Already bought it, or on a new phone with the same Google account? Tap Restore purchase.</p>
+
+        <h3>🔒 Your privacy</h3>
+        <p>No account and no sign-in. The devices you remember and their history are stored on this phone only: they are not backed up and the app never sends them anywhere. Nearby devices is used only to hear Bluetooth devices near you, never for your location. Nothing leaves your phone unless you share the spreadsheet or the manual yourself.</p>
+
+        <h3>About</h3>
+        <p>Bluetooth Finder Buddy v1.0 (Build 1)</p>
+        <p>Publisher: AppStack Studio</p>
+
+        <h3>📡 WHY BLUETOOTH FINDER BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>Question</th><th>Many Bluetooth finder apps</th><th>Bluetooth Finder Buddy</th></tr>
+            <tr><td>Distance</td><td>A distance in metres or feet, worked out from a guess</td><td><strong>The signal your phone measured (dBm) and a level: Hot, Warm, Cool or Cold. No made-up distances</strong></td></tr>
+            <tr><td>Warmer or colder?</td><td>A jumpy number</td><td><strong>The middle value of the last 4 seconds, an arrow for a change of 4 dB or more, and a 60-second graph</strong></td></tr>
+            <tr><td>Permissions</td><td>Location, often in the background</td><td><strong>Nearby devices only (never used for location), and only while you scan</strong></td></tr>
+            <tr><td>Ads and account</td><td>Often full-screen ads</td><td><strong>No ads, no account: everything stays on your phone</strong></td></tr>
+            <tr><td>Price</td><td>Subscriptions</td><td><strong>Free to use; Pro is one payment for life (no subscription)</strong></td></tr>
+        </table>
+
+        <h3>⚠️ GOOD TO KNOW</h3>
+        <ul>
+            <li>The lost device must be switched on, have some battery left and be within Bluetooth range.</li>
+            <li>Bluetooth can't measure distance: a stronger signal usually means closer, but walls and bodies weaken it.</li>
+            <li>Earbuds in a closed case, and devices connected to another phone, often stay quiet.</li>
+        </ul>
+    </div>
+
+    <h2>App Screenshots Gallery</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="bluetooth-finder-buddy-nearby.jpg" alt="Bluetooth devices near you"><p><strong>1. Nearby</strong><br>The devices your phone hears, strongest first.</p></div>
+        <div class="screenshot-card"><img src="bluetooth-finder-buddy-find.jpg" alt="Warmer or colder"><p><strong>2. Find</strong><br>Hot, Warm, Cool or Cold, warmer or colder, and a 60-second graph.</p></div>
+        <div class="screenshot-card"><img src="bluetooth-finder-buddy-seen.jpg" alt="Your devices"><p><strong>3. Seen</strong><br>When this phone last heard your own devices.</p></div>
+        <div class="screenshot-card"><img src="bluetooth-finder-buddy-manual.jpg" alt="The manual"><p><strong>4. The manual</strong><br>Everything explained, in the app and as a PDF.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Screenshots: Bluetooth Finder Buddy 1.0 on Samsung Galaxy phones, with real Bluetooth devices they heard.</p>
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>
