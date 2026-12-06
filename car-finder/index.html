@@ -47,7 +47,7 @@
             <li><strong>1. Startup State:</strong> The compass needle stays frozen straight ahead at 0° with '📍 Ready to Mark Location' until you mark your spot.</li>
             <li><strong>2. Mark Location:</strong> Tap '📍 Mark Parked Car Here' and hold phone steady during the 5-second satellite countdown to lock your spot. Extra taps during the countdown are ignored. If a car is already saved and you are well away from it, the app asks before replacing it, so an accidental tap can't lose your car.</li>
             <li><strong>3. The 10 m (about 33 ft) Walk Away Rule:</strong> While within 10 m (about 33 ft) of your vehicle, the needle stays frozen and shows '🚶 Walk away to begin live tracking' (no turn instructions). This keeps the screen calm until you leave.</li>
-            <li><strong>4. Live Tracking:</strong> Once you walk past 10 m (about 33 ft), the 360° AR compass needle wakes up and actively guides you with live distance (e.g. 🚗 35 m; in the US it shows feet and miles, e.g. 🚗 115 ft) and turn directions. Hold your phone flat or tilted towards you, with the top pointing the way you walk.</li>
+            <li><strong>4. Live Tracking:</strong> Once you walk past 10 m (about 33 ft), the 360° AR compass needle wakes up and actively guides you with live distance (e.g. 🚗 35 m; in the US, Liberia and Myanmar it shows feet and miles, e.g. 🚗 115 ft) and turn directions. Hold your phone flat or tilted towards you, with the top pointing the way you walk.</li>
             <li><strong>5. Self-Correcting Compass:</strong> Cars, electricity pylons and other metal can throw a phone's compass off. If this happens you will see an amber '⚠️ Compass disturbed by metal' message - just keep walking at a normal pace and the arrow corrects itself within a few seconds using your GPS direction of travel.</li>
             <li><strong>6. AR Line-of-Sight &amp; Location Found:</strong> Rotate your phone until the needle and crosshairs turn Neon Green ('🟢 Pointing at your car' and '🎯 Car is straight ahead: walk forward'). When returning to within 3 m (about 10 ft), it displays '😊 Car's location found!'.</li>
             <li><strong>7. Finished / Reset:</strong> Tap '🔄 Reset Car's Location' to clear both Map and Underground Radar states back to clean standby. The app asks first, so an accidental tap can't lose your car.</li>
@@ -55,7 +55,7 @@
 
         <h3>⚙️ How Outside Map &amp; AR Feature Works</h3>
         <ul>
-            <li><strong>OpenStreetMap (OSM) Engine:</strong> Renders crisp, vector-based street maps worldwide without proprietary mapping API dependencies.</li>
+            <li><strong>OpenStreetMap (OSM) Engine:</strong> Renders crisp street maps worldwide without proprietary mapping API dependencies.</li>
             <li><strong>GPS Coordinate Locking:</strong> Captures latitude and longitude via device hardware GPS and network triangulation.</li>
             <li><strong>Bearing &amp; Vector Calculation:</strong> Continuously computes the geodesic distance and directional bearing between your live GPS position and parked coordinates.</li>
             <li><strong>Sensor Fusion &amp; Azimuth Tracking:</strong> Uses device rotation vectors and low-pass filtering to calculate your phone's exact heading relative to True North, ensuring smooth, jitter-free compass arrow rotation and AR line-of-sight alignment.</li>
@@ -68,7 +68,7 @@
         <ul>
             <li><strong>1. Mark Bay:</strong> When you park, open this tab and tap '📍 Mark Parked Car Here'. Type your level and bay number if you like (e.g. Level B2, bay 47).</li>
             <li><strong>2. What gets saved:</strong> the Wi-Fi networks your phone can see at the bay, the air pressure (if your phone has a barometer) and your note, plus a GPS position if one is available.</li>
-            <li><strong>3. Upon Returning:</strong> Tap 'Start Radar Scan'. The app compares fresh readings with the saved ones and tells you whether you are higher or lower than your car (in metres, or feet in the US, and approximate levels) and how closely the Wi-Fi matches your bay.</li>
+            <li><strong>3. Upon Returning:</strong> Tap 'Start Radar Scan'. The app compares fresh readings with the saved ones and tells you whether you are higher or lower than your car (in metres, or in feet in the US, Liberia and Myanmar, plus approximate levels) and how closely the Wi-Fi matches your bay.</li>
             <li>4. The compass arrow and distance use GPS, which is unreliable underground: trust the level and Wi-Fi match more when indoors.</li>
             <li><strong>5. Finished:</strong> tap '🔄 Reset Car's Location' when you are back at your car.</li>
         </ul>
@@ -76,7 +76,7 @@
         <h3>⚙️ How Underground / Multi-Storey Feature Works</h3>
         <ul>
             <li><strong>Wi-Fi fingerprint:</strong> at your bay the app records the nearby Wi-Fi access points (BSSIDs) and their signal levels (dBm). On return it counts how many are still heard and how their levels changed. A close match means you are probably near your bay; no match usually means a different level or area.</li>
-            <li><strong>Barometer height:</strong> air pressure drops about 0.12 hPa per metre (about 0.04 hPa per foot) of height. Comparing the pressure now with the pressure at your bay gives the height difference, shown in metres (feet in the US) and approximate levels (about 3 m or 10 ft each). Weather slowly changes air pressure, so readings taken many hours apart are approximate.</li>
+            <li><strong>Barometer height:</strong> air pressure drops about 0.12 hPa per metre (about 0.04 hPa per foot) of height. Comparing the pressure now with the pressure at your bay gives the height difference, shown in metres (feet in the US, Liberia and Myanmar) and approximate levels (about 3 m or 10 ft each). Weather slowly changes air pressure, so readings taken many hours apart are approximate.</li>
             <li><strong>Your note:</strong> the level and bay you typed are shown back to you.</li>
             <li>If the car park has no Wi-Fi or your phone has no barometer, the app says so rather than guessing.</li>
         </ul>
@@ -122,12 +122,12 @@
             <li>If you subscribed before, you can manage or cancel it in Google Play › Payments &amp; subscriptions.</li>
         </ul>
 
-        <h3>ℹ️ PART 4: ABOUT &amp; APP INFO (VERSION 2.12)</h3>
+        <h3>ℹ️ PART 4: ABOUT &amp; APP INFO (VERSION 2.13)</h3>
         <ul>
             <li><strong>App Name:</strong> Car Finder</li>
-            <li><strong>Version:</strong> 2.12 (Build 24)</li>
+            <li><strong>Version:</strong> 2.13 (Build 25)</li>
             <li><strong>Target SDK:</strong> Android 36 (Edge-to-Edge Optimized)</li>
-            <li><strong>Core Modules:</strong> Outside Map &amp; AR Compass, Underground Parking Radar (Wi-Fi fingerprint + barometer level check), Sensor-Fusion Azimuth Tracking, GPS Course-Corrected Compass, Magnetic Disturbance Warning, 5s Garmin-Style Weighted GPS Centroid Locking, 10 m (33 ft) Calm Walk Away Rule, and In-App Field Guide.</li>
+            <li><strong>Core Modules:</strong> Outside Map &amp; AR Compass, Underground Parking Radar (Wi-Fi fingerprint + barometer level check), Sensor-Fusion Azimuth Tracking, GPS Course-Corrected Compass, Magnetic Disturbance Warning, 5s Weighted GPS Centroid Locking, 10 m (33 ft) Calm Walk Away Rule, and In-App Field Guide.</li>
             <li><strong>Publisher:</strong> AppStack Studio</li>
             <li><strong>Support:</strong> appstack1966@gmail.com</li>
         </ul>
@@ -138,7 +138,7 @@
         <ul>
             <li>Premium phones usually have better GPS chips and antennas, and some use two GPS frequencies. Budget phones can be several metres less accurate, especially between tall buildings or under trees.</li>
             <li>Indoors and underground, GPS is weak or missing. That is why the Underground Radar uses Wi-Fi and air pressure instead.</li>
-            <li>The '±' figure shown when you mark your car (metres, or feet in the US) is the accuracy your phone reported for that spot.</li>
+            <li>The '±' figure shown when you mark your car (metres, or feet in the US, Liberia and Myanmar) is the accuracy your phone reported for that spot.</li>
         </ul>
         <p><strong>2. Compass and Direction (The Sensor Factor)</strong></p>
         <ul>
