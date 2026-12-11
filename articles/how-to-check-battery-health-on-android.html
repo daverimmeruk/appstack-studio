@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Check Your Phone&#x27;s Battery Health on Android (and What the Number Means) — AppStack Studio</title>
+    <meta name="description" content="Android doesn&#x27;t show most people a battery health percentage. Here is how an app can estimate it from the phone&#x27;s own readings, why a new battery can show over 100%, and what Android keeps for its own system apps only.">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-battery-health-on-android.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to Check Your Phone&#x27;s Battery Health on Android (and What the Number Means)">
+    <meta property="og:description" content="Android doesn&#x27;t show most people a battery health percentage. Here is how an app can estimate it from the phone&#x27;s own readings, why a new battery can show over 100%, and what Android keeps for its own system apps only.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-battery-health-on-android.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Check Your Phone's Battery Health on Android (and What the Number Means)",
+  "description": "Android doesn't show most people a battery health percentage. Here is how an app can estimate it from the phone's own readings, why a new battery can show over 100%, and what Android keeps for its own system apps only.",
+  "datePublished": "2026-12-09",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-battery-health-on-android.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Charger Check Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>How to Check Your Phone&#x27;s Battery Health on Android (and What the Number Means)</h1>
+        <p>Android doesn&#x27;t show most people a battery health percentage. Here is how an app can estimate it from the phone&#x27;s own readings, why a new battery can show over 100%, and what Android keeps for its own system apps only.</p>
+    </header>
+    <nav>
+        <a href="../index.html">🏠 Studio Home</a>
+        <a href="../charger-check-buddy/index.html">Charger Check Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>Does my battery need replacing?</h2>
+<p>Batteries hold less charge as they age. If your phone no longer lasts the day, the first question is how much charge the battery still holds compared with when it was new. Many Android phones don't show this figure to you, but the parts needed to estimate it are there.</p>
+<h2>How the estimate works</h2>
+<p>Charger Check Buddy's Battery tab divides the phone's charge counter (the charge in the battery now, in mAh) by the battery %. That gives the charge the battery holds when full. It then compares that with the battery's rated capacity, which comes from the phone's own power profile: the figure the maker gives Android.</p>
+<p>The estimate needs 50% battery or more and is most exact at 95% or more, so charge to 100% and look again for the best figure.</p>
+<h2>Why a new battery can show over 100%</h2>
+<p>The rated capacity is usually the maker's minimum. A new battery often holds a little more than that, so a reading slightly over 100% is normal.</p>
+<h2>What the grades mean</h2>
+<ul>
+<li>🌟 Like new: 90% or more</li>
+<li>🟢 Good: 80% or more</li>
+<li>🟡 Worn: 70% or more</li>
+<li>🔴 Very worn: under 70%</li>
+</ul>
+<h2>Everything else the phone tells apps</h2>
+<p>The same tab lists the battery details Android gives apps: the charge in the battery now, level, Android's health status, voltage, temperature, technology, charge cycles (only where the phone reports them) and the power source. Phone details are there too: model, Android version and security update, chip, processor cores, memory and storage. 📋 Copy puts it all on the clipboard, ready to paste into a message, for example when you ask a repair shop for a price.</p>
+<h2>What no app can show</h2>
+<p>Android keeps the battery's serial number, its manufacture date, the date it was first used and Android's own health percentage for its system apps only. No app from Google Play can show them, so be wary of an app that claims to.</p>
+<h2>Is it the battery or an app?</h2>
+<p>If the battery health is good but the phone still drains fast, an app may be running in the background. The Drain tab lists the apps that kept a background service running in the last 24 hours, from Android's own usage record, and a tap opens the app's settings to limit it.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy">Get Charger Check Buddy on Google Play</a></p>
+        <div class="cta">
+            <p><strong>Charger Check Buddy</strong> is on Google Play.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Get it on Google Play</a>
+        </div>
+        <p><a href="../charger-check-buddy/index.html">Read the full Charger Check Buddy field guide</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="../index.html">Studio Home</a> · <a href="../charger-check-buddy/index.html">Charger Check Buddy</a>
+    </footer>
+</body>
+</html>
