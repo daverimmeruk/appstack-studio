@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CellCoverage 5g — Manuale utente e schermate | AppStack Studio</title>
+    <style>
+        :root {
+            --bg-color: #0D1117;
+            --card-bg: #161B22;
+            --primary-color: #00E676;
+            --secondary-color: #29B6F6;
+            --text-color: #F0F6FC;
+            --text-muted: #8B949E;
+            --border-color: #30363D;
+            --gold-accent: #FFD700;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #010409;
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo h1 {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+        }
+
+        nav {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            background-color: #21262D;
+            border: 1px solid var(--border-color);
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        nav a:hover {
+            background-color: #30363D;
+            color: var(--primary-color);
+        }
+
+        .hero-banner {
+            max-width: 1200px;
+            margin: 1.5rem auto 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .hero-banner img {
+            width: 100%;
+            height: auto;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: #FFFFFF;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--primary-color);
+            display: inline-block;
+            padding-bottom: 4px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .screenshot-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .screenshot-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 0.8rem;
+        }
+
+        .screenshot-card h4 {
+            color: var(--primary-color);
+            margin-bottom: 0.3rem;
+        }
+
+        .screenshot-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .comparison-table-wrapper {
+            overflow-x: auto;
+            margin-bottom: 3rem;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.5rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: #010409;
+            color: var(--primary-color);
+        }
+
+        td.feature-name {
+            font-weight: 600;
+            color: #FFFFFF;
+        }
+
+        td.our-app {
+            background-color: rgba(0, 230, 118, 0.1);
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .manual-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .manual-card h3 {
+            color: var(--secondary-color);
+            margin-bottom: 0.8rem;
+        }
+
+        footer {
+            background-color: #010409;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/cellcoverage/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/cellcoverage/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/cellcoverage/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/cellcoverage/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/cellcoverage/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/cellcoverage/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/cellcoverage/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/cellcoverage/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/cellcoverage/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/cellcoverage/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/cellcoverage/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/cellcoverage/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/cellcoverage/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/it/cellcoverage/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Italiano ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../cellcoverage/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/cellcoverage/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/cellcoverage/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/cellcoverage/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/cellcoverage/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/cellcoverage/index.html" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li>
+                <li><a href="../../tr/cellcoverage/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/cellcoverage/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/cellcoverage/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/cellcoverage/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/cellcoverage/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/cellcoverage/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/cellcoverage/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "it";
+        var pages = {"en": "../../cellcoverage/index.html", "es": "../../es/cellcoverage/index.html", "pt": "../../pt/cellcoverage/index.html", "fr": "../../fr/cellcoverage/index.html", "de": "../../de/cellcoverage/index.html", "it": "../../it/cellcoverage/index.html", "tr": "../../tr/cellcoverage/index.html", "id": "../../id/cellcoverage/index.html", "ar": "../../ar/cellcoverage/index.html", "hi": "../../hi/cellcoverage/index.html", "ja": "../../ja/cellcoverage/index.html", "ko": "../../ko/cellcoverage/index.html", "zh": "../../zh/cellcoverage/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <!-- Header with Complete Navigation -->
+    <header>
+        <div class="logo">
+            <h1>📡 CellCoverage 5g</h1>
+            <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versione internazionale</p>
+    <p class="app-lang-note">L'app è in inglese. I nomi dei pulsanti e delle schede sono mostrati qui in inglese, come li vedrai nell'app.</p>
+        </div>
+        <nav>
+            <a href="https://daverimmeruk.github.io/appstack-studio/index.html">🏠 Studio Home</a>
+            <a href="https://play.google.com/store/apps/details?id=com.cellcoverage5g&amp;hl=it">▶️ Get it on Google Play</a>
+            <a href="cellcoverage-policy.html">🔒 Privacy Policy</a>
+            <a href="cellcoverage-support.html">🛡️ App Support</a>
+            <a href="https://daverimmeruk.github.io/appstack-studio/terms.html">📄 Terms of Service</a>
+        </nav>
+    </header>
+
+    <!-- Banner -->
+    <div class="hero-banner">
+        <img src="../../cellcoverage/wavescan_5g_banner.svg" alt="Banner di CellCoverage 5g">
+    </div>
+
+    <!-- Container -->
+    <main class="container">
+
+        <!-- Screenshots Grid -->
+        <h2 class="section-title">📱 Interfaccia dell'app e schermate</h2>
+        <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Scopri le 5 schermate di CellCoverage 5g. Ogni valore mostrato è misurato dal vivo dal tuo telefono:</p>
+
+        <div class="gallery-grid">
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-main.jpg" alt="Step 1: Cell">
+                <h4>1. Step 1: Cell (FREE)</h4>
+                <p>La tua connessione dal vivo: operatore, 4G / 5G (NSA o SA), banda, RSRP, RSRQ, SINR e RSSI, con obiettivi da raggiungere e qualità del segnale direttamente dalle barre del tuo telefono.</p>
+            </div>
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-map.jpg" alt="Coverage Map">
+                <h4>2. Coverage Map (FREE)</h4>
+                <p>OpenStreetMap che mostra le tue letture del segnale come anelli colorati dove hai camminato (tocca un anello per vedere quella lettura), più un interruttore 5G Heatmap.</p>
+            </div>
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-coverage.jpg" alt="Coverage">
+                <h4>3. 📶 Coverage (FREE)</h4>
+                <p>Prova la ricezione in ogni stanza dal tuo segnale Wi-Fi dal vivo e dal suo punteggio di Coverage, e vedi dove un extender Wi-Fi o un nodo mesh aiuterebbe.</p>
+            </div>
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-blueprint.jpg" alt="Blueprint">
+                <h4>4. 📐 Blueprint (PRO)</h4>
+                <p>Registra vere letture Wi-Fi stanza per stanza, poi Compare All Rooms per trovare la stanza migliore per il tuo router (le stanze entro 2 dB sono troppo vicine per decidere).</p>
+            </div>
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-manual.jpg" alt="Manuale utente">
+                <h4>5. User Manual</h4>
+                <p>Guida passo dopo passo a ogni schermata, ai valori del segnale 3GPP, al cambio di banda e al posizionamento di router / antenna.</p>
+            </div>
+        </div>
+
+        <!-- Free & Pro Feature Table -->
+        <h2 class="section-title">⚡ Cosa è incluso: Free e Pro</h2>
+        <div class="comparison-table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Funzione chiave</th>
+                        <th>CellCoverage 5g</th>
+                        <th>FREE</th>
+                        <th>PRO</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="feature-name">Live Signal (Step 1)</td>
+                        <td class="our-app">✅ Operatore, 4G / 5G, banda, RSRP, RSRQ, SINR, RSSI</td>
+                        <td>✅</td>
+                        <td>✅</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Coverage Map & 5G Heatmap</td>
+                        <td class="our-app">✅ Le tue letture su OpenStreetMap</td>
+                        <td>✅</td>
+                        <td>✅</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">📶 Room Coverage & Extender Guide</td>
+                        <td class="our-app">✅ Segnale Wi-Fi dal vivo</td>
+                        <td>✅</td>
+                        <td>✅</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">📐 Multi-Room Blueprint & Room Compare</td>
+                        <td class="our-app">✅ Stanze ordinate in base al segnale misurato</td>
+                        <td>❌</td>
+                        <td>✅</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Esportazione / condivisione del report PDF</td>
+                        <td class="our-app">✅ Email, WhatsApp e altro</td>
+                        <td>❌</td>
+                        <td>✅</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Operating Manual Instructions -->
+        <h2 class="section-title">📖 Istruzioni operative complete sul campo</h2>
+
+        <div class="manual-card">
+            <h3>📖 Manuale utente di CellCoverage 5g</h3>
+            <p style="color: var(--text-muted);">🌍 Versione internazionale</p>
+            <p style="color: var(--text-muted);">Guida completa al tuo segnale dal vivo, alle mappe di calore della copertura e all'ottimizzazione del segnale</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Parte 1: il tuo segnale mobile dal vivo (Step 1)</h3>
+            <p>1. Apri la schermata 'Step 1: Cell'. Mostra la tua connessione dal vivo come misurata dal telefono: operatore, rete (4G / 5G), banda, livello del segnale (RSRP), RSRQ, SINR e gli ID delle celle.<br>
+2. 'Signal Quality' è la valutazione del tuo telefono, direttamente dal telefono: le sue barre del segnale (le stesse dell'icona nella barra di stato), per es. 'Great (phone: 4/4 bars)'. VERDE = 4 barre (Great), BLU = 3 (Good), AMBRA = 2 (Moderate), ROSSO = 0-1 (Poor / None). Se il telefono non riporta le sue barre, viene usata la fascia RSRP della Parte 2 e la riga lo dice.<br>
+3. Cammina per casa con l'app aperta e guarda il livello del segnale: più è alto (vicino a 0 dBm), meglio è. Le finestre rivolte verso il tuo ripetitore di solito danno la lettura migliore.<br>
+4. Poi usa 📶 Coverage e 📐 Blueprint (Parti 3 e 4) per confrontare le stanze e trovare il posto migliore per il tuo router.</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Parte 2: mappa della copertura e mappe di calore del segnale (100% GRATIS)</h3>
+            <p>1. Apri la scheda 'Map'. La mappa si centra sulla tua posizione GPS attuale e mostra le tue letture del segnale come anelli di copertura colorati ovunque tu abbia camminato con l'app aperta (SPERIMENTALE: il GPS è preciso entro circa 5-15 m (15-50 ft)). Android non riporta dove si trovano le torri cellulari, quindi le torri non vengono disegnate. Tocca '5G Heatmap' in alto per vedere dove avevi il 5G: colorato in base alla forza del 5G quando il tuo telefono la riporta, viola = 5G ma questo telefono non riporta il livello 5G (per es. Samsung), grigio = niente 5G (solo 4G).<br>
+2. Legenda colori della mappa di calore del segnale:<br>
+&nbsp;&nbsp;&nbsp;• 🟢 Verde: 5G eccellente (RSRP &gt; -85 dBm)<br>
+&nbsp;&nbsp;&nbsp;• 🔵 Blu: 5G/4G buono (RSRP da -85 a -95 dBm)<br>
+&nbsp;&nbsp;&nbsp;• 🟡 Ambra: discreto (RSRP da -95 a -105 dBm)<br>
+&nbsp;&nbsp;&nbsp;• 🔴 Rosso: scarso (RSRP &lt; -105 dBm)<br>
+&nbsp;&nbsp;&nbsp;(Questi colori mostrano la forza del segnale. Se eri su 5G lo mostra l'interruttore '5G Heatmap'.)<br>
+3. Usa i pulsanti di zoom '+' e '-' per ingrandire fino al livello della strada (17,0x) o per ridurre e vedere un'area più ampia. Trascina la mappa per guardarti intorno; tocca un anello per vedere quella lettura (operatore, rete, livello del segnale e banda); il pulsante verde della posizione ti riporta dove sei. Finché il telefono non ha una posizione GPS la mappa mostra una vista del mondo e '🌍 Waiting for GPS…'.</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Parte 3: 📶 Copertura del segnale cellulare e mappa delle estensioni (GRATIS)</h3>
+            <p>1. Tocca '📶 Coverage'. Vai nella stanza o nello spazio più lontano dal tuo router principale.<br>
+2. Il diagramma e i colori seguono la tua lettura Wi-Fi dal vivo; la riga sotto il titolo la mostra, per es. 'From Wi-Fi -59 dBm (68%)'. Verde con un punteggio del 75% o più (-55 dBm o meglio), ambra dal 50% (fino a -70 dBm), rosso sotto. Al chiuso l'app usa solo il Wi-Fi: il segnale mobile è difficile da individuare stanza per stanza, mentre il Wi-Fi cambia chiaramente da un punto all'altro. Se il Wi-Fi è spento mostra 'WI-FI NOT CONNECTED'. Tocca '📶 Test Room Reception' per la diagnosi:<br>
+&nbsp;&nbsp;&nbsp;- Verde = segnale forte (punteggio 75-89%): '🟢 STRONG SIGNAL (No extension nodes needed)'; lo schermo mostra '🟢 GREEN — STRONG SIGNAL'.<br>
+&nbsp;&nbsp;&nbsp;- Verde lampeggiante = eccellente (90% o più, -46 dBm o meglio, di solito proprio accanto al router): '🔥 EXCELLENT SIGNAL (No extension nodes needed)'; lo schermo LAMPEGGIA di verde con lo sfondo che pulsa e mostra '🌟 FLASHING GREEN — EXCELLENT SIGNAL!'.<br>
+&nbsp;&nbsp;&nbsp;- Ambra: '⚡ GOOD RECEPTION (Move router 30 cm or about 1 ft closer to window)'.<br>
+&nbsp;&nbsp;&nbsp;- Rosso, fino a -80 dBm: '⚠️ WEAK SIGNAL. A WI-FI EXTENDER / MESH NODE MAY HELP HERE.'<br>
+&nbsp;&nbsp;&nbsp;- Rosso, più debole di -80 dBm: '⚠️ WEAK SIGNAL DEAD-ZONE! FITMENT OF A WI-FI EXTENDER / MESH NODE RECOMMENDED HERE.'<br>
+3. '🧪 Test Weak Signal' mostra come appare la schermata della zona morta (simulazione a -95 dBm, chiaramente indicata); poi torna al segnale dal vivo.<br>
+4. '📶 Extender Node Guide': metti il nodo di estensione circa a metà strada tra il router e la zona morta.<br>
+5. '📄 Export Extender Report' (PRO) condivide un report PDF delle letture.</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Parte 4: 📐 Selezione delle stanze e Blueprint Modeler (PRO)</h3>
+            <p>1. Tocca '📐 Blueprint'. Seleziona Room A, Room B o Room C in alto (tieni premuta una scheda per rinominarla o aggiungere stanze).<br>
+2. Vai in quella stanza. Tocca e trascina l'icona gialla del router (📡) dove ti trovi e lascia andare: viene registrata una vera lettura Wi-Fi per quella stanza (il Wi-Fi deve essere connesso). Fai almeno 3 letture per stanza.<br>
+3. L'intestazione mostra la valutazione della stanza con lo stesso punteggio di Coverage di 📶 Coverage, dalla sua lettura Wi-Fi mediana: 🟢 Excellent (75% o più), 🟡 Good (50% o più), 🔴 Weak (sotto il 50%, fino a -80 dBm) o 🔴 Avoid (più debole di -80 dBm). Con una sola stanza misurata non c'è ancora nulla da confrontare.<br>
+4. Tocca '🏆 Compare All Rooms' per vedere la classifica. Le stanze sono ordinate in base alla loro lettura Wi-Fi mediana e al relativo punteggio di Coverage; le stanze senza letture sono elencate come non misurate. Se le prime stanze sono entro 2 dB l'una dall'altra, dice che sono troppo vicine per decidere (le letture variano da sole di un paio di dB).<br>
+5. Physical Motion Warning: se cambi scheda stanza senza camminare (meno di 3 m o circa 10 ft di spostamento, dal GPS), un avviso ti ricorda di andare in quella stanza per una lettura precisa. Si basa sul GPS, che al chiuso può sbagliare di 5-15 m (15-50 ft) o più, quindi può non comparire sempre, e può comparire quando non volevi cambiare stanza.<br>
+6. '📄 Export Floorplan Report' condivide la classifica come report PDF.<br>
+7. '📄 Paper: A4 (change)' (PRO), sopra i pulsanti in 📶 Coverage e 📐 Blueprint: il formato carta dei report PDF, A4 o Letter. Viene impostato in base alla tua regione; toccalo per cambiarlo. Entrambi i report PDF usano il formato carta mostrato.</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Parte 5: capire la telemetria del segnale 3GPP</h3>
+            <p>• RSRP (potenza del segnale): obiettivo &gt; -85 dBm per una banda larga 5G ultraveloce. Qualsiasi valore sotto -105 dBm indica un segnale debole.<br>
+• RSRQ (qualità del segnale): obiettivo &gt; -10 dB. Misura la purezza del segnale.<br>
+• SINR (rapporto segnale/rumore): obiettivo &gt; 15 dB. Un SINR più alto dà velocità di download/upload maggiori.<br>
+• Banda n78 (3500 MHz): 5G C-Band ad alta velocità (richiede una linea di vista libera).<br>
+• Banda n28 / B20 (700-800 MHz): banda a lungo raggio per le zone rurali o per attraversare muri spessi.</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Parte 6: cambio della banda radio e selezione della rete</h3>
+            <p>1. Digita `*#*#4636#*#*` nel tastierino del telefono per aprire la schermata di test radio di Android (non disponibile su tutti i telefoni).<br>
+2. In 'Set Preferred Network Type':<br>
+&nbsp;&nbsp;&nbsp;- Scegli 'NR/LTE' per la banda larga 5G/4G.<br>
+&nbsp;&nbsp;&nbsp;- Scegli 'LTE Only' per costringere il telefono a lasciare le celle 5G congestionate e passare a torri 4G LTE alternative.<br>
+3. In 'Network Operators' nelle impostazioni di Android, disattiva 'Select Automatically' per cercare a mano e registrarti su torri cellulari di altri operatori!</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Parte 7: allineamento del gateway domestico 5G/LTE e dell'antenna Yagi</h3>
+            <p>1. Trova la finestra o il muro dove il tuo segnale è più alto (Step 1, 📶 Coverage o 📐 Blueprint).<br>
+2. Punta la tua antenna direzionale Yagi/MIMO 5G/LTE da esterno oppure metti il tuo router gateway domestico a quella finestra.<br>
+3. Accedi al pannello di amministrazione del router (per es. 192.168.1.1) e, se consente il blocco della banda, blocca la banda che ti dà i risultati migliori (Step 1 mostra la banda su cui sei ora).</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Parte 8: avviso importante — FAQ sulle differenze di segnale</h3>
+            <p>Anche se le onde radio in arrivo sono le stesse, l'hardware e il software del telefono cambiano il modo in cui quei dati vengono interpretati.<br>
+<br>
+1. Differenze nella qualità del segnale (il fattore hardware)<br>
+Esattamente la stessa torre cellulare può dare letture completamente diverse su due marche diverse una accanto all'altra, a causa dei componenti fisici all'interno:<br>
+• Il modem e l'antenna: le marche di fascia alta usano modem di alto livello abbinati a bande d'antenna progettate con precisione e integrate nel telaio del telefono. Le marche economiche spesso usano modem diversi e antenne interne meno efficienti. Questo significa che un telefono di fascia alta può mantenere una connessione pulita e forte, mentre un telefono economico vede un segnale degradato e disturbato dalla stessa identica torre.<br>
+• Lisciatura del segnale (software): ciò che vedi sullo schermo è molto elaborato dal software. Alcuni produttori applicano un filtraggio software aggressivo per attenuare i cali di segnale, così l'utente non vede le barre del segnale che saltano all'impazzata. Una marca può indicare un segnale stabile ma debole, un'altra come molto instabile.<br>
+<br>
+2. Dati di direzione e orientamento (angolo di arrivo)<br>
+Calcolare l'orientamento esatto (la direzione o l'angolo dal telefono alla torre cellulare) è complesso e varia in base alla marca e alla generazione di rete:<br>
+• Angle of Arrival (AoA): le moderne reti 5G e le reti 4G avanzate usano una tecnica chiamata Angle of Arrival. La torre cellulare usa i suoi array di antenne per misurare l'angolo esatto con cui il segnale del tuo telefono la raggiunge. Tuttavia, il telefono stesso non conosce per natura la direzione della torre; sa solo di ricevere un segnale.<br>
+• Come le marche calcolano l'orientamento: per stimare l'orientamento verso una torre cellulare dal lato del telefono, il dispositivo deve combinare i dati del segnale cellulare con la sua bussola interna (magnetometro) e il giroscopio.<br>
+• Il problema della calibrazione dei sensori: qui le marche differiscono molto. I telefoni di fascia alta calibrano di continuo le bussole interne usando i dati GPS in background. Altri dispositivi possono avere magnetometri non calibrati o di qualità diversa. Se la bussola interna del telefono è fuori allineamento, le app di telemetria che cercano di mappare l'orientamento del telefono rispetto alle torri vicine possono avere imprecisioni.<br>
+<br>
+Riepilogo di cosa cambia tra le marche:<br>
+• Marche di fascia alta: forniscono dati dei sensori interni più raffinati (bussola/giroscopio), quindi il software può mappare gli orientamenti verso le torri in modo più affidabile. I loro modem captano un segnale più pulito.<br>
+• Marche economiche: possono avere deriva dei sensori (la bussola perde facilmente il nord vero), rendendo meno precisa la telemetria direzionale. I loro modem possono essere più soggetti a interferenze del segnale, che influiscono sulla precisione della posizione.<br>
+<br>
+Usa le funzioni e le varie misure fornite da questa app solo come guida generale.</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Parte 9: informazioni sull'applicazione e versione</h3>
+            <p>• Nome dell'applicazione: CellCoverage 5g<br>
+• Versione: v1.14 (Build 15)<br>
+• ID del pacchetto: com.cellcoverage5g<br>
+• Pro: un solo pagamento tramite Google Play, per sempre, senza abbonamento. Gli acquisti vengono ripristinati automaticamente alla reinstallazione.<br>
+• Sviluppatore: AppStack Studio<br>
+• Assistenza clienti ufficiale: appstack1966@gmail.com<br>
+• Sito web ufficiale: https://daverimmeruk.github.io/appstack-studio/</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>📚 Articoli e guide</h3>
+            <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/two-phones-same-place-different-signal.html" style="color: inherit; font-weight: bold; text-decoration: none;">Due telefoni nello stesso posto mostrano un segnale diverso: perché?</a></p>
+            <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-really-on-5g.html" style="color: inherit; font-weight: bold; text-decoration: none;">Il mio telefono è davvero in 5G? Cosa significa l'icona 5G (NSA, SA e 5G+)</a></p>
+            <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/weak-wifi-in-one-room-best-room-for-router.html" style="color: inherit; font-weight: bold; text-decoration: none;">Wi-Fi debole in una stanza? Come trovare la stanza migliore per il router</a></p>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Appstack-Studio. Tutti i diritti riservati. | Assistenza: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">Home di Studio</a> | <a href="cellcoverage-policy.html">Informativa sulla privacy (inglese)</a> | <a href="cellcoverage-support.html">Assistenza clienti (inglese)</a></p>
+    </footer>
+
+</body>
+</html>

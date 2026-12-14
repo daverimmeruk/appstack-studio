@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ユーザーマニュアルとスクリーンショット — Split Bill Buddy</title>
+    <meta name="description" content="Split Bill Buddy は、グループの共同の費用を、1台のスマートフォンで管理します。旅行、シェアハウス、クラブ、外食などです。各支出を、誰が払ったか、どう分けるか（均等、割合、パーセンテージ、正確な金額）とともに追加すると、各人の収支と、全員を精算するための最少の支払いが表示されます。支出は何件でも、どの通貨でも追加できます。アカウントも広告もなく、すべてのデータはスマートフォン内に保存されます。Pro は一度のお支払いだけで、サブスクリプションはありません。">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #E5E7EB; }
+        h2 { color: #F3F4F6; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #E5E7EB; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #F3F4F6; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #E5E7EB; border: 1px solid #E5E7EB; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #E5E7EB; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/split-bill-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ja/split-bill-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 日本語 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../split-bill-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/split-bill-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/split-bill-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/split-bill-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/split-bill-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/split-bill-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/split-bill-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/split-bill-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/split-bill-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/split-bill-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/split-bill-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li>
+                <li><a href="../../ko/split-bill-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/split-bill-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ja";
+        var pages = {"en": "../../split-bill-buddy/index.html", "es": "../../es/split-bill-buddy/index.html", "pt": "../../pt/split-bill-buddy/index.html", "fr": "../../fr/split-bill-buddy/index.html", "de": "../../de/split-bill-buddy/index.html", "it": "../../it/split-bill-buddy/index.html", "tr": "../../tr/split-bill-buddy/index.html", "id": "../../id/split-bill-buddy/index.html", "ar": "../../ar/split-bill-buddy/index.html", "hi": "../../hi/split-bill-buddy/index.html", "ja": "../../ja/split-bill-buddy/index.html", "ko": "../../ko/split-bill-buddy/index.html", "zh": "../../zh/split-bill-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🧾 Split Bill Buddy — ユーザーマニュアル</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国際版</p>
+    <p class="app-lang-note">アプリは英語です。ボタン名とタブ名は、アプリで表示されるとおり英語のままで載せています。</p>
+    <img src="../../split-bill-buddy/split-bill-buddy-feature-banner.png" alt="Split Bill Buddy：共同の費用、誰が誰に払うか" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; AppStack Studio に戻る</a></p>
+    <div>
+        <a href="https://daverimmeruk.github.io/appstack-studio/split-bill-buddy/privacy.html" class="btn">🔒 プライバシーポリシー（英語）</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/split-bill-buddy/support.html" class="btn">🛟 アプリのサポート（英語）</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 利用規約（英語）</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Split Bill Buddy Manual</h2>
+        <p>以下は、アプリ内のマニュアル（📖 Manual タブ）と同じ内容を翻訳したものです。</p>
+        <h3>👋 Split Bill Buddy でできること</h3>
+        <p>グループ（旅行、シェアハウス、クラブ、外食）の共同の費用を、スマートフォンに保存します。各支出を、誰が払ったか、どう分けるかとともに追加すると、アプリが各人の収支と、全員を精算するための最少の支払いを算出します。1日に追加できる支出の数に制限はありません。</p>
+        <p>できないこと：スマートフォン間では同期しないので、ほかの人が自分の支出を追加することはできません。1人がグループを管理し、サマリーを共有します。アカウントはなく、お金の移動や、銀行や決済アプリへの連携もせず、為替レートの検索もしません。</p>
+
+        <h3>👥 グループ</h3>
+        <p>＋ Add a group をタップして、名前を付け、人の名前を1行に1人ずつ入力します。グループは2〜16人です。名前だけで、アプリが連絡先を読み取ることはありません。</p>
+        <p>👥 Group タブの ＋ Add a person で、あとから人を追加でき、人をタップすると、名前の変更や削除ができます。支出や支払いに含まれている人は、それらを変更または削除するまで削除できません。そのため、計算は常に正しく保たれます。</p>
+        <p>✏️ Change は、グループの名前を変更します。📝 Notes は、グループに関するメモを保存します。グループが複数ある場合は、🔁 Switch で、すべてのタブに表示するグループを選びます。🗑 Delete は、グループを、その支出、支払い、レシートの写真とともに削除します。</p>
+
+        <h3>🧾 支出を追加する</h3>
+        <p>🧾 Expenses タブで ➕ Add an expense をタップします。何のためのものかと金額を入力し、誰が払ったかを選び、どう分けるかを選びます。日付は今日で、タップすると変更できます。メモは任意です。</p>
+        <p>すべての支出が、新しい順に、金額、支払った人、分け方とともに一覧表示されます。タップすると、変更や削除ができます。グループの合計は、上部にあります。</p>
+
+        <h3>➗ 4つの分け方</h3>
+        <ul>
+            <li>Equally：その支出の対象となる人にチェックを付けます。チェックを付けた全員が同じ額を払います。</li>
+            <li>By shares：各人に割合の数を設定します。割合が2の人は、1の人の2倍を払います。含まれない人は空欄にします。例：90を、Alex は2、Sam は1で分けると、Alex は60、Sam は30です。</li>
+            <li>By percentage：各人のパーセンテージを入力します。合計が100になる必要があります。</li>
+            <li>By exact amounts：各人の金額を入力します。合計が支出と一致する必要があります。</li>
+        </ul>
+        <p>支払った人は、分担に含めても含めなくても構いません。Alex が Sam だけのチケットを払った場合は、Sam だけにチェックを付けます。</p>
+        <p>金額が割り切れない場合、アプリは通貨の最小単位まで分けるので、分担額の合計は常に支出と一致します。各人の分担額は切り捨てられ、余った単位は、端数の大きい人から1つずつ、グループ内で先の人が優先されます。例：100.00を3人で均等に分けると、33.34、33.33、33.33です。</p>
+
+        <h3>🤝 Settle up</h3>
+        <p>🤝 Settle up タブには、各人の収支が表示されます。受け取る、支払う、または精算済みです。<br>収支 = 立て替えた支出 - 支出の分担額 + 行った支払い - 受け取った支払い。</p>
+        <p>Who pays whom には、すべての収支をゼロにするための最少の支払いが一覧されます。アプリは、人を、収支が相殺される小さなグループに分けるあらゆる方法を調べ、各グループの中で、最も多く払う人が、最も多く受け取る人に支払います。例：Alex が30受け取り、Sam が20払い、Jo が10払う場合、2回の支払いで全員が精算されます。Sam が Alex に20、Jo が Alex に10を支払います。</p>
+        <p>支払いが済んだら、その横の ✅ Mark as paid をタップします。➕ Record a payment は、2人の間のそれ以外の支払い（たとえば一部の支払い）を保存します。行った支払いは、タブの末尾に一覧され、タップして削除できます。アプリは記録を残すだけで、支払いは当人たちが好きな方法で行います。</p>
+
+        <h3>💱 お金と通貨</h3>
+        <p>新しいグループは、スマートフォンの通貨で始まります。グループを追加するときに、別の通貨を選べます。通貨はグループとともに保存されるので、あとでスマートフォンの言語や地域が変わっても、金額は変わりません。グループに支出や支払いがない間は、✏️ Change でグループの通貨を変更できます。</p>
+        <p>金額は、小数点でも小数コンマでも入力でき、スマートフォンの数字の表記に従って表示されます。小さい単位のない通貨は、整数の単位で保存されます。</p>
+        <p>Pro では、支出を別の通貨にできます。支出の中の 💱 Currency をタップし、通貨を選び、得たレート（その通貨1単位がグループの通貨でいくらか）を入力します。アプリは金額にそのレートを掛け、グループの最小単位に丸め、元の金額とレートを支出に保存します。アプリはレートを検索しません。レシート、カードの明細、両替所のレートを使ってください。</p>
+
+        <h3>📷 レシートの写真</h3>
+        <p>Pro では、支出にレシートの写真を保存できます。支出の中の 📷 Add a receipt photo で、スマートフォンのカメラアプリで撮影するか、写真から選びます。このために、アプリはカメラやストレージの権限を必要としません。小さくした写真のコピーがアプリ内に保存され、支出の中でタップすると見られます。支出を削除すると、一緒に削除されます。</p>
+
+        <h3>📤 サマリーを共有する</h3>
+        <p>🧾 Expenses タブの 📤 Share as text は、サマリーをプレーンテキストで、グループチャットやメールなど、テキストを受け付けるどのアプリにも送ります。合計、各人の収支、誰が誰に払うか、行った支払い、支出が含まれます。無料です。</p>
+        <p>Pro では、📄 Summary PDF が、収支、誰が誰に払うか、行った支払い、各人の分担額つきのすべての支出を載せた PDF を作成し、📊 Spreadsheet (CSV) が、支出と支払いを、各人ごとの分担列とともに、スプレッドシート用に保存します。</p>
+
+        <h3>📄 PDF の用紙サイズ</h3>
+        <p>このタブの上部にある 📤 Share the manual は、このマニュアルを PDF にします。PDF は、スマートフォンの国に合わせて A4 または Letter の用紙サイズになります（米国、カナダ、メキシコなどでは Letter）。このタブの最後にある 📄 Paper for the PDFs で変更でき、選択は保存されます。</p>
+
+        <h3>⭐ Pro</h3>
+        <p>買い切り、サブスクリプションなし：</p>
+        <ul>
+            <li>👥 グループを何個でも（Free：1個）</li>
+            <li>💱 ほかの通貨での支出を、ご自身のレートで</li>
+            <li>📷 レシートの写真</li>
+            <li>📄 Summary PDF と 📊 スプレッドシート（CSV）</li>
+        </ul>
+        <p>Free には、最大16人のグループ1つ、何件でも追加できる支出、4つの分け方すべて、収支、誰が誰に払うか、支払い済みの印、テキストでのサマリーが常に含まれます。上部の GO PRO をタップします。Restore purchase で、同じ Google アカウントの新しいスマートフォンに Pro が戻ります。</p>
+
+        <h3>🔒 プライバシー</h3>
+        <p>アカウントも広告もありません。アプリは権限を求めません。連絡先、位置情報、カメラ、ストレージへのアクセスはなく、アプリ自体はインターネットを使いません（Pro に使う Google Play Billing は別です）。レシートの写真は、スマートフォン自体のカメラアプリで撮影するか、Android のフォトピッカーで選びます。</p>
+        <p>グループ、支出、支払い、レシートの写真は、このスマートフォン内にとどまり、サマリーを共有したときだけ外に出ます。スマートフォンのバックアップには含まれません。機種変更の前に、サマリーをご自分宛てに共有してください（Pro では PDF やスプレッドシート）。</p>
+
+        <h3>アプリについて</h3>
+        <p>Split Bill Buddy v1.1 (Build 2)</p>
+        <p>発行元：AppStack Studio</p>
+
+        <h3>🧾 なぜ SPLIT BILL BUDDY なのか</h3>
+        <table class="rival-table">
+            <tr><th>項目</th><th>一部の割り勘アプリ</th><th>Split Bill Buddy</th></tr>
+            <tr><td>費用は？</td><td>フル機能にはサブスクリプションが必要</td><td><strong>分けて精算するのに必要なものがそろった1つのグループ。Pro は一度の支払いでずっと使えます（サブスクリプションなし）</strong></td></tr>
+            <tr><td>1日の支出</td><td>お金を払わないと、新しい支出に1日の上限がある</td><td><strong>毎日、何件でも</strong></td></tr>
+            <tr><td>アカウント</td><td>全員がメールアドレスで登録する</td><td><strong>アカウント不要：1台のスマートフォンがグループを管理し、サマリーを共有します</strong></td></tr>
+            <tr><td>広告</td><td>お金を払わないと広告が出る</td><td><strong>広告なし</strong></td></tr>
+            <tr><td>あなたのデータ</td><td>先方のサーバーに保存される</td><td><strong>スマートフォン内に保存され、サマリーを共有したときだけ共有されます</strong></td></tr>
+            <tr><td>端数の金額</td><td>どう丸めるかが書かれていない</td><td><strong>通貨の最小単位まで分けるので、分担額の合計は常に一致します。方法は Manual に書かれています</strong></td></tr>
+        </table>
+
+        <h3>⚠️ 知っておきたいこと</h3>
+        <ul>
+            <li>グループを管理するのは1台のスマートフォンです。アプリはスマートフォン間で同期しないので、ほかの人が自分の支出を追加することはできません。グループを管理する人が、サマリーを共有します。</li>
+            <li>アプリはお金を動かさず、銀行や決済アプリへのリンクもありません。支払いは、人どうしが好きな方法で行い、あなたは支払い済みの印を付けます。</li>
+            <li>アプリは為替レートを検索しません。別の通貨での支出（Pro）では、得たレートを入力します。</li>
+            <li>グループは2〜16人です。</li>
+        </ul>
+    </div>
+
+    <h2>アプリのスクリーンショット ギャラリー</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../split-bill-buddy/split-bill-buddy-group.jpg" alt="Group"><p><strong>1. Group</strong><br>グループ、その人たち、それぞれが払った金額。</p></div>
+        <div class="screenshot-card"><img src="../../split-bill-buddy/split-bill-buddy-expenses.jpg" alt="Expenses"><p><strong>2. Expenses</strong><br>すべての支出を、誰が払ったか、どう分けたかとともに表示します。</p></div>
+        <div class="screenshot-card"><img src="../../split-bill-buddy/split-bill-buddy-settle.jpg" alt="Settle up"><p><strong>3. Settle up</strong><br>各人の収支と、全員を精算するための最少の支払い。</p></div>
+        <div class="screenshot-card"><img src="../../split-bill-buddy/split-bill-buddy-manual.jpg" alt="マニュアル"><p><strong>4. The manual</strong><br>すべてを説明。アプリ内でも PDF でも読めます。</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">スクリーンショット：Samsung Galaxy スマートフォンでの Split Bill Buddy 1.0。表示されているグループ、名前、支出はサンプルデータです。</p>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

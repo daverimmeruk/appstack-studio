@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benutzerhandbuch &amp; Screenshots — App-Cleaner Buddy</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #00B4D8; }
+        h2 { color: #48CAE4; margin-top: 30px; }
+        h3 { color: #90E0EF; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #00B4D8; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #48CAE4; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #00B4D8; border: 1px solid #00B4D8; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #00B4D8; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/app-cleaner-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/de/app-cleaner-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Deutsch ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../app-cleaner-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/app-cleaner-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/app-cleaner-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/app-cleaner-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/app-cleaner-buddy/index.html" hreflang="de" lang="de" data-lang="de" aria-current="true">Deutsch</a></li>
+                <li><a href="../../it/app-cleaner-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/app-cleaner-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/app-cleaner-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/app-cleaner-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/app-cleaner-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/app-cleaner-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/app-cleaner-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/app-cleaner-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "de";
+        var pages = {"en": "../../app-cleaner-buddy/index.html", "es": "../../es/app-cleaner-buddy/index.html", "pt": "../../pt/app-cleaner-buddy/index.html", "fr": "../../fr/app-cleaner-buddy/index.html", "de": "../../de/app-cleaner-buddy/index.html", "it": "../../it/app-cleaner-buddy/index.html", "tr": "../../tr/app-cleaner-buddy/index.html", "id": "../../id/app-cleaner-buddy/index.html", "ar": "../../ar/app-cleaner-buddy/index.html", "hi": "../../hi/app-cleaner-buddy/index.html", "ja": "../../ja/app-cleaner-buddy/index.html", "ko": "../../ko/app-cleaner-buddy/index.html", "zh": "../../zh/app-cleaner-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🧹 App-Cleaner Buddy — Benutzerhandbuch</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Internationale Version</p>
+    <p class="app-lang-note">Die App ist auf Englisch. Schaltflächen- und Tab-Namen stehen hier auf Englisch, so wie du sie in der App siehst.</p>
+    <img src="../../app-cleaner-buddy/app-cleaner-buddy-feature-banner.png" alt="App-Cleaner Buddy Feature Banner" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Zurück zu AppStack Studio</a></p>
+    <div class="btn-group">
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.appcleanerbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/app-cleaner-buddy/app-cleaner-buddy-privacy.html" class="btn">🔒 Datenschutzerklärung (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/app-cleaner-buddy/app-cleaner-buddy-support.html" class="btn">🛡️ App Support (Englisch)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Nutzungsbedingungen (English)</a>
+    </div>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h2>📖 App-Cleaner Buddy Manual</h2>
+        <p>So funktioniert App-Cleaner Buddy, Schritt für Schritt</p>
+
+        <h3>Was App-Cleaner Buddy macht</h3>
+        <p>App-Cleaner Buddy zeigt dir mit den eigenen Werten von Android, wohin der Speicher deines Handys geht, und hilft dir, die Apps zu finden, die du entfernen solltest: Apps, die du seit Monaten nicht geöffnet hast, Apps, die viel Platz brauchen, obwohl du sie kaum nutzt, und Apps, die immer größer werden.</p>
+        <p>Die App löscht nie selbst etwas. Uninstall, Archive und App info öffnen die eigenen Bildschirme von Android, und du bestätigst dort. Es gibt keine Werbung, keine Warn-Pop-ups und keine „Junk“- oder „Boost“-Buttons: Jede Zahl ist ein Messwert von Android.</p>
+        <p>Um dieses Handbuch aufzubewahren, tippe oben auf dem Tab Manual auf 📤 Share the manual: Daraus wird ein PDF zum Speichern, Mailen oder Drucken.</p>
+
+        <h3>Warum die App nach Usage access fragt</h3>
+        <p>Android sagt einer App nur dann, wie groß andere Apps sind, wann sie zuletzt benutzt wurden und wie lange, wenn du Usage access für sie einschaltest. Tippe oben auf der Karte auf Turn on, suche App-Cleaner Buddy in der Liste und schalte es ein.</p>
+        <ul>
+            <li>Usage access wird nur genutzt, um App-Größen und App-Nutzung auf diesem Handy zu lesen. Nichts wird irgendwohin gesendet.</li>
+            <li>Ohne diese Freigabe kann App-Cleaner Buddy nur den gesamten und den freien Speicher anzeigen. Die Demo funktioniert trotzdem.</li>
+        </ul>
+
+        <h3>Tab Overview</h3>
+        <ul>
+            <li>Belegter und freier Speicher und ein farbiger Balken mit Apps, Photos, Videos, Audio, System &amp; other und Free.</li>
+            <li>System &amp; other ist der belegte Speicher, der in den anderen Teilen nicht gezählt wird: Android selbst, Downloads und andere Dateien.</li>
+            <li>Eine Abkürzung zu deinen ungenutzten Apps, mit dem Platz, den sie brauchen.</li>
+            <li>🎯 I need space for… (Pro) und 🔮 Storage forecast (Pro), siehe unten.</li>
+            <li>✅ Wie viel du bisher freigegeben hast, siehe unten.</li>
+        </ul>
+        <p>Die Größen rechnen mit 1 GB = 1.000 MB. Manche Handys zählen 1 GB = 1.024 MB, sodass ein 128-GB-Handy hier als 137 GB erscheint; App-Cleaner Buddy weist unter dem freien Speicher darauf hin, wenn das der Fall ist.</p>
+
+        <h3>Tab Unused</h3>
+        <p>Apps, die du seit 30, 60 oder 90 Tagen nicht geöffnet hast (zum Auswählen tippen), die größten zuerst, mit dem Zeitpunkt, zu dem Android zuletzt deine Nutzung erfasst hat, und wie lange du jede App in den letzten 30 Tagen benutzt hast.</p>
+        <ul>
+            <li>„No use recorded by Android“ bedeutet, dass Android in dem Zeitraum, den es speichert (oft bis zu etwa 2 Jahre), keine Nutzung der App erfasst hat. Stattdessen wird das Installationsdatum angezeigt.</li>
+            <li>Apps, die mit dem Handy geliefert wurden, stehen hier nicht, weil man sie nicht deinstallieren kann.</li>
+            <li>🗑️ Uninstall öffnet den eigenen Bildschirm „Uninstall this app?“ von Android. Dort bestätigst du.</li>
+            <li>📦 Archive (Android 15 und neuer), siehe unten.</li>
+            <li>ℹ️ App info öffnet den Bildschirm App info von Android für diese App.</li>
+            <li>Hake Apps an und tippe auf 🧹 Remove, um mehrere auf einmal zu entfernen, siehe unten.</li>
+        </ul>
+
+        <h3>Tab Apps</h3>
+        <p>Jede App in deiner App-Übersicht. Sortiere nach Total, Barely used, Data oder Cache.</p>
+        <ul>
+            <li>Der Wert Apps auf dem Tab Overview ist größer: Er zählt auch die eigenen Apps und Dienste von Android mit, die nicht in der App-Übersicht stehen.</li>
+            <li>App = die App selbst. Data = alles, was sie gespeichert hat, einschließlich ihres Caches. Cache = Dateien, die sie erneut herunterladen oder erzeugen kann.</li>
+            <li>Barely used: Zuerst kommen die Apps, die in den letzten 30 Tagen am meisten Platz für die geringste Nutzung brauchen, mit der Zeit, die du jede benutzt hast. Apps, die mit dem Handy geliefert wurden, bleiben außen vor.</li>
+            <li>Um den Cache einer App zu leeren, tippe auf ℹ️ App info, dann auf Storage, dann auf Clear cache. Android erlaubt das nur dir selbst, App für App. 🧭 Guided cache clean (Pro) führt dich nacheinander durch deine größten Caches.</li>
+            <li>Apps, die mit dem Handy geliefert wurden, zeigen „came with the phone“ und haben keinen Uninstall-Button; über App info lassen sich manche davon deaktivieren.</li>
+            <li>Hake Apps an und tippe auf 🧹 Remove, um mehrere auf einmal zu entfernen, siehe unten.</li>
+        </ul>
+
+        <h3>📦 Archive (Android 15 und neuer)</h3>
+        <p>Archive entfernt die App selbst und ihren Cache, behält aber ihre Daten und Anmeldungen. Ihr Symbol bleibt auf deinem Startbildschirm: Tippe jederzeit darauf, und Android holt die App zurück, so wie sie war.</p>
+        <ul>
+            <li>Android zeigt seine eigene Bestätigung und führt das Archivieren selbst aus.</li>
+            <li>Nur Apps aus einem App-Store, der Archivieren unterstützt (z. B. Google Play), lassen sich archivieren. Wenn Android es nicht kann, sagt dir App-Cleaner Buddy das.</li>
+            <li>Unter Android 14 und älter gibt es keinen Archive-Button: Nutze Uninstall.</li>
+        </ul>
+
+        <h3>🧹 Mehrere Apps auf einmal entfernen</h3>
+        <p>Hake auf dem Tab Unused oder Apps die Apps an, die du entfernen möchtest (auf Unused hakt Select all jede App in der Liste an), und tippe dann auf 🧹 Remove. Android fragt dich nacheinander zu jeder App: Bestätige, um sie zu entfernen, oder tippe auf Cancel, um sie zu behalten.</p>
+        <ul>
+            <li>Ab Android 15 wählst du 📦 Archive (behält die Daten und Anmeldungen jeder App) oder 🗑️ Uninstall (entfernt alles).</li>
+            <li>Apps, die mit dem Handy geliefert wurden, lassen sich nicht anhaken.</li>
+            <li>Am Ende zeigt App-Cleaner Buddy, wie viele Apps entfernt wurden und wie viel Platz frei wurde, gemessen an der Größe jeder App vorher und nachher.</li>
+        </ul>
+
+        <h3>✅ Freed so far</h3>
+        <p>Nachdem du in App-Cleaner Buddy eine App deinstalliert, archiviert oder ihren Speicher geleert hast, misst die App deren Größe erneut, wenn du zurückkommst, und addiert den freigegebenen Platz zu einer laufenden Summe, die auf dem Tab Overview steht. Nur gemessener freier Platz wird gezählt.</p>
+
+        <h3>🎯 I need space for… (Pro)</h3>
+        <p>Tippe auf dem Tab Overview auf 🎯 I need space for… und wähle, wie viel Platz du freimachen willst (1, 2, 4, 8 oder 16 GB), zum Beispiel für ein Update oder Urlaubsvideos. App-Cleaner Buddy listet die wenigsten Apps auf, die du seit 14 Tagen nicht geöffnet hast und die zusammen so viel Platz freigeben; dabei kommen die Apps mit dem meisten Platz bei der geringsten Nutzung zuerst. Archiviere oder deinstalliere sie direkt aus der Liste, oder tippe auf 🧹 Remove all, um alle auf einmal zu entfernen.</p>
+
+        <h3>🧭 Guided cache clean (Pro)</h3>
+        <p>Tippe auf dem Tab Apps auf 🧭 Guided cache clean. App-Cleaner Buddy führt dich nacheinander durch die Apps mit dem meisten Cache (über 20 MB):</p>
+        <p>1. Tippe auf Open App info, dann auf Storage, dann auf Clear cache.</p>
+        <p>2. Komm mit dem Zurück-Button zurück. App-Cleaner Buddy misst den Cache erneut, zeigt, was frei wurde, und geht dann weiter.</p>
+        <p>Du kannst jede App mit Skip überspringen oder jederzeit mit Stop aufhören. Apps legen bei der Nutzung neuen Cache an, daher kommt ein Teil davon mit der Zeit zurück.</p>
+
+        <h3>📈 Tab Growth (Pro)</h3>
+        <p>App-Cleaner Buddy speichert auf diesem Handy einmal am Tag eine Speichermessung: den freien Speicher und die Größe jeder App. Aus diesen Messungen entsteht Folgendes:</p>
+        <ul>
+            <li>Growing fastest: die Apps, die seit der Messung vor etwa 30 Tagen am meisten gewachsen sind, zum Beispiel „Chat app +1.2 GB“.</li>
+            <li>🕵️ Growing in the background: Apps, die um mehr als 50 MB gewachsen sind, obwohl Android seitdem keine Nutzung von dir erfasst hat.</li>
+            <li>Free space over time: ein Diagramm des freien Speichers.</li>
+            <li>Der erste Vergleich erscheint, sobald es zwei Messungen gibt, die mindestens 24 Stunden auseinanderliegen.</li>
+        </ul>
+        <p>Android entscheidet selbst, wann genau die tägliche Messung läuft, daher können manche Tage fehlen.</p>
+
+        <h3>🔮 Storage forecast (Pro)</h3>
+        <p>Aus den täglichen Messungen der letzten 60 Tage berechnet App-Cleaner Buddy, wie schnell der freie Speicher abnimmt und wann das Handy bei diesem Tempo voll wäre. Dafür braucht es mindestens 4 Messungen über 7 Tage.</p>
+        <p>Wenn der freie Speicher nicht abnimmt, sagt die App das. Die Prognose ist ein grober Anhaltspunkt: Wenn du etwas Großes installierst oder löschst, ändert sie sich.</p>
+
+        <h3>🔔 Alerts, 📬 weekly summary und 📱 widget (Pro)</h3>
+        <ul>
+            <li>🔔 Low-storage alert: Wähle auf dem Tab Growth eine Schwelle (1, 2, 5 oder 10 GB). Wenn die tägliche Messung weniger freien Speicher findet, sendet App-Cleaner Buddy eine Benachrichtigung, höchstens einmal am Tag.</li>
+            <li>📬 Weekly summary: Schalte sie auf dem Tab Growth ein. Einmal pro Woche: wie sich dein freier Speicher verändert hat und welche App am meisten gewachsen ist. Die erste kommt, sobald die täglichen Messungen eine Woche abdecken.</li>
+            <li>📱 Widget: Halte deinen Startbildschirm gedrückt, tippe auf Widgets und füge App-Cleaner Buddy hinzu. Es zeigt den freien Speicher und die Prognose und aktualisiert sich mit der täglichen Messung und immer, wenn du die App öffnest.</li>
+        </ul>
+        <p>Ab Android 13 erlaubst du Benachrichtigungen, wenn du danach gefragt wirst.</p>
+
+        <h3>📄 CSV- und PDF-Bericht (Pro)</h3>
+        <ul>
+            <li>CSV: jede App mit ihren Größen, der Nutzung in den letzten 30 Tagen, der letzten Nutzung und dem Installationsdatum, danach die täglichen Messungen, für Excel oder Google Sheets. Apps, die mit dem Handy geliefert wurden, haben von Android oft kein echtes Installationsdatum: Die CSV zeigt dann „not recorded“.</li>
+            <li>PDF-Bericht: die Aufschlüsselung des Speichers, die Prognose, die größten ungenutzten Apps (bis zu 20), die größten Apps und die am schnellsten wachsenden Apps.</li>
+        </ul>
+        <p>Dateien werden nur geteilt, wenn du auf dem Share-Bildschirm von Android eine App auswählst.</p>
+        <p>📄 Paper: A4 oder Letter, am Ende des Tabs Growth und auf dem Tab Manual. Es wird nach deiner Region eingestellt; tippe darauf, um es zu ändern. Jedes PDF (der Bericht und dieses Handbuch) nutzt das Papier, das dort steht.</p>
+
+        <h3>🧪 Demo</h3>
+        <p>Tippe auf 🧪 Try the demo (die Karte oben oder der Tab Manual), um jeden Bildschirm mit Beispiel-Apps und 60 Tagen Beispielmessungen zu sehen. Ein gelber Streifen sagt DEMO: sample apps, not this phone, und in der Demo erstellte Exporte tragen ebenfalls DEMO. In der Demo kannst du Growth, die Prognose, I need space for…, CSV und den PDF-Bericht kostenlos ausprobieren. Tippe auf Exit demo, um zu deinem Handy zurückzukehren.</p>
+        <p>Sobald du Pro gekauft hast, wird 🧪 Try the demo auf der Karte oben und auf dem Tab Manual nicht mehr angezeigt.</p>
+
+        <h3>Was die App nicht kann</h3>
+        <ul>
+            <li>Fotos, Videos oder Dateien löschen: Google Play erlaubt nur Galerie- und Dateimanager-Apps, alle deine Fotos und Dateien zu lesen.</li>
+            <li>Den Cache anderer Apps von selbst leeren: Android erlaubt das nur in der App info jeder App.</li>
+            <li>Speicher oder Tempo „boosten“: Android verwaltet den Speicher selbst.</li>
+        </ul>
+        <p>Für Fotos und Downloads nutze die Galerie- oder die Dateien-App deines Handys.</p>
+
+        <h3>⭐ Pro</h3>
+        <p>Pro ist eine Einmalzahlung, für immer. Kein Abo.</p>
+        <ul>
+            <li>🎯 I need space for…</li>
+            <li>🧭 Guided cache clean</li>
+            <li>📈 App growth und 🕵️ growing in the background</li>
+            <li>🔮 Storage forecast</li>
+            <li>🔔 Low-storage alert und 📬 weekly summary</li>
+            <li>📱 Widget für den Startbildschirm</li>
+            <li>🕒 Diagramm des Verlaufs des freien Speichers</li>
+            <li>📄 CSV- und PDF-Bericht</li>
+        </ul>
+        <p>Immer kostenlos enthalten sind die Speicheraufschlüsselung, ungenutzte Apps, kaum genutzte Apps, 🧹 mehrere Apps auf einmal entfernen, Archive und die Summe des freigegebenen Platzes.</p>
+        <p>Tippe oben auf GO PRO. Hast du es schon gekauft oder bist du mit demselben Google-Konto auf einem neuen Handy? Tippe auf Restore purchase.</p>
+
+        <h3>Deine Privatsphäre</h3>
+        <ul>
+            <li>App-Größen, App-Nutzung und die täglichen Messungen bleiben nur auf diesem Handy. Sie werden nicht gesichert und nie irgendwohin gesendet.</li>
+            <li>Kein Konto und keine Werbung. Pro wird über Google Play gekauft.</li>
+            <li>Dateien verlassen dein Handy nur, wenn du selbst eine CSV oder ein PDF teilst.</li>
+        </ul>
+
+        <h3>About</h3>
+        <p>App-Cleaner Buddy v2.1 (Build 13)</p>
+        <p>Herausgeber: AppStack Studio</p>
+
+        <h3>⚡ WARUM APP-CLEANER BUDDY</h3>
+        <p>App-Cleaner Buddy zeigt dir mit den eigenen Werten von Android, wohin dein Speicher geht, und findet die Apps, die du entfernen solltest: die, die du nicht mehr öffnest, und die, die immer größer werden. Keine Werbung, keine Warn-Pop-ups und keine „Junk“- oder „Boost“-Buttons.</p>
+
+        <table class="rival-table">
+            <tr>
+                <th>Funktion</th>
+                <th>Typische „Cleaner“-Apps</th>
+                <th>App-Cleaner Buddy</th>
+            </tr>
+            <tr>
+                <td>Woher die Zahlen kommen</td>
+                <td>„Junk found“-Summen, die am nächsten Tag wiederkommen</td>
+                <td><strong>Die eigenen Messwerte von Android: App, Data und Cache für jede App</strong></td>
+            </tr>
+            <tr>
+                <td>Apps, die du nicht mehr nutzt</td>
+                <td>Oft nicht angezeigt</td>
+                <td><strong>Seit 30, 60 oder 90 Tagen nicht geöffnet, die größten zuerst, mit dem letzten von Android erfassten Datum</strong></td>
+            </tr>
+            <tr>
+                <td>Platz freigeben, aber die Daten der App behalten</td>
+                <td>Nur Uninstall</td>
+                <td><strong>📦 Archive (Android 15+): Die App wird entfernt, ihre Daten und Anmeldungen bleiben; ein Tipp holt sie zurück</strong></td>
+            </tr>
+            <tr>
+                <td>Platz im Verhältnis zur Nutzung</td>
+                <td>Nur die Größe</td>
+                <td><strong>Barely used: zuerst der meiste Platz bei der geringsten Nutzung in den letzten 30 Tagen</strong></td>
+            </tr>
+            <tr>
+                <td>„Ich brauche 4 GB für ein Update“</td>
+                <td>Du rechnest selbst</td>
+                <td><strong>⭐ Pro: die wenigsten Apps, die du entfernen musst, um so viel freizumachen</strong></td>
+            </tr>
+            <tr>
+                <td>Apps, die immer größer werden</td>
+                <td>Nicht angezeigt</td>
+                <td><strong>⭐ Pro: Wachstum seit etwa 30 Tagen, aus täglichen Messungen auf deinem Handy</strong></td>
+            </tr>
+            <tr>
+                <td>Wann ist mein Handy voll?</td>
+                <td>Nicht angezeigt</td>
+                <td><strong>⭐ Pro: Prognose aus deinen eigenen Messungen, plus ein Alarm bei wenig Speicher</strong></td>
+            </tr>
+            <tr>
+                <td>Werbung und Schreck-Pop-ups</td>
+                <td>Üblich</td>
+                <td><strong>Keine</strong></td>
+            </tr>
+        </table>
+
+        <h3>⚠️ WICHTIGER HINWEIS</h3>
+        <ul>
+            <li>App-Cleaner Buddy zeigt die Größen und Zeitpunkte der letzten Nutzung, die Android meldet. Manche Handys zählen 1 GB = 1.024 MB, daher können die Summen anders aussehen als in den Einstellungen des Handys.</li>
+            <li>„Last opened“ ist nur so vollständig wie die Nutzungsaufzeichnungen von Android, die nur begrenzt lange gespeichert werden (oft bis zu etwa 2 Jahre).</li>
+            <li>Die Prognose ist ein grober Anhaltspunkt auf Basis früherer Messungen; wenn du etwas Großes installierst oder löschst, ändert sie sich.</li>
+            <li>App-Cleaner Buddy löscht nie selbst etwas: Uninstall, Archive, 🧹 Remove und App info öffnen die eigenen Bildschirme von Android, auf denen du bestätigst. Angezeigte App-Namen und Symbole gehören ihren Inhabern.</li>
+        </ul>
+    </div>
+
+    <h2>App-Screenshots</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card">
+            <img src="../../app-cleaner-buddy/app-cleaner-buddy-overview.jpg" alt="Overview">
+            <p><strong>1. Overview</strong><br>Belegter und freier Speicher, wohin er geht, ungenutzte Apps und die Prognose.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../app-cleaner-buddy/app-cleaner-buddy-unused.jpg" alt="Unused apps">
+            <p><strong>2. Unused</strong><br>Apps, die seit 30, 60 oder 90 Tagen nicht geöffnet wurden, die größten zuerst.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../app-cleaner-buddy/app-cleaner-buddy-apps.jpg" alt="Apps">
+            <p><strong>3. Apps</strong><br>Größe, Data und Cache jeder App.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../app-cleaner-buddy/app-cleaner-buddy-barely.jpg" alt="Barely used">
+            <p><strong>4. Barely used</strong><br>Zuerst der meiste Platz bei der geringsten Nutzung, mit den in 30 Tagen genutzten Minuten.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../app-cleaner-buddy/app-cleaner-buddy-freeup.jpg" alt="I need space for (Pro)">
+            <p><strong>5. I need space for… (Pro)</strong><br>Die wenigsten Apps, die du entfernen musst, um den Platz freizumachen, den du brauchst.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../app-cleaner-buddy/app-cleaner-buddy-growth.jpg" alt="Growth (Pro)">
+            <p><strong>6. Growth (Pro)</strong><br>Die am schnellsten wachsenden Apps, Apps, die im Hintergrund wachsen, und der freie Speicher im Zeitverlauf.</p>
+        </div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Die Screenshots zeigen die eingebaute Demo der App (Beispiel-Apps, kein echtes Handy), mit eingeschaltetem Pro.</p>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 Articles &amp; Guides</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/archive-or-uninstall-apps-you-never-use.html" style="color: inherit; font-weight: bold; text-decoration: none;">Archivieren oder deinstallieren? Was du mit Apps machst, die du nie nutzt</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/phone-storage-full-which-apps-to-remove.html" style="color: inherit; font-weight: bold; text-decoration: none;">Handyspeicher voll? So findest du heraus, welche Apps den Platz belegen</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Pengguna &amp; Tangkapan Layar — Noise Diary Buddy: Noise Log &amp; dB Meter</title>
+    <meta name="description" content="Noise Diary Buddy membantu Anda membuat buku harian kebisingan untuk pemilik rumah atau pemerintah daerah: pengukur tingkat suara, catatan malam yang menyimpan setiap kebisingan dengan waktu, lama, tingkat, dan klip suara singkat, catatan Anda sendiri, dan laporan PDF (format dewan Inggris dan Lärmprotokoll Jerman di Pro). Tanpa iklan, semuanya tetap di ponsel Anda. Sekali bayar, tanpa langganan.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0F0A1F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #C4B5FD; }
+        h2 { color: #DDD6FE; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #1E1338; border: 1px solid #3B2A63; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #1E1338; border: 1px solid #3B2A63; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #3B2A63; padding-top: 20px; text-align: center; }
+        a { color: #C4B5FD; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0F0A1F; color: #DDD6FE; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #3B2A63; }
+        .btn { display: inline-block; background-color: #1E1338; color: #C4B5FD; border: 1px solid #C4B5FD; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #C4B5FD; color: #0F0A1F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/id/noise-diary-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Bahasa Indonesia ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../noise-diary-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/noise-diary-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/noise-diary-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/noise-diary-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/noise-diary-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/noise-diary-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/noise-diary-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/noise-diary-buddy/index.html" hreflang="id" lang="id" data-lang="id" aria-current="true">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/noise-diary-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/noise-diary-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/noise-diary-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/noise-diary-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/noise-diary-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "id";
+        var pages = {"en": "../../noise-diary-buddy/index.html", "es": "../../es/noise-diary-buddy/index.html", "pt": "../../pt/noise-diary-buddy/index.html", "fr": "../../fr/noise-diary-buddy/index.html", "de": "../../de/noise-diary-buddy/index.html", "it": "../../it/noise-diary-buddy/index.html", "tr": "../../tr/noise-diary-buddy/index.html", "id": "../../id/noise-diary-buddy/index.html", "ar": "../../ar/noise-diary-buddy/index.html", "hi": "../../hi/noise-diary-buddy/index.html", "ja": "../../ja/noise-diary-buddy/index.html", "ko": "../../ko/noise-diary-buddy/index.html", "zh": "../../zh/noise-diary-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>📒 Noise Diary Buddy — Panduan Pengguna</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versi internasional</p>
+    <p class="app-lang-note">Aplikasinya berbahasa Inggris. Nama tombol dan tab ditampilkan di sini dalam bahasa Inggris, sama seperti yang akan Anda lihat di aplikasi.</p>
+    <img src="../../noise-diary-buddy/noise-diary-buddy-feature-banner.png" alt="Noise Diary Buddy: pengukur tingkat suara, catatan malam, dan buku harian kebisingan" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Kembali ke AppStack Studio</a></p>
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.noisediarybuddy&amp;hl=id" class="btn">▶️ Dapatkan di Google Play</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/privacy.html" class="btn">🔒 Kebijakan Privasi (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/support.html" class="btn">🛟 Dukungan Aplikasi (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Ketentuan Layanan (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Manual Noise Diary Buddy</h2>
+        <p>Semua yang ada di bawah ini adalah teks yang sama dengan Manual di aplikasi (tab 📖 Manual), diterjemahkan.</p>
+
+
+        <h3>👋 Apa yang dilakukan Noise Diary Buddy</h3>
+        <p>Noise Diary Buddy membantu Anda membuat buku harian kebisingan: catatan bertanggal tentang kebisingan yang mengganggu Anda di rumah. Pemilik rumah, penyedia perumahan, pemerintah daerah, dan pengadilan sering memintanya sebelum mereka bisa bertindak.</p>
+        <p>Ponsel mengukur kebisingan untuk Anda di malam hari (waktu, lama, dan tingkat, dengan klip suara singkat), dan Anda menambahkan apa yang hanya Anda yang tahu: kebisingan apa itu, di ruangan mana Anda mendengarnya, bagaimana pengaruhnya pada Anda, dan siapa lagi yang mendengarnya. Lalu Anda membagikan buku harian itu sebagai PDF.</p>
+        <p>Tanpa masuk dan tanpa iklan. Semuanya tetap di ponsel ini sampai Anda sendiri membagikannya.</p>
+
+        <h3>🎚️ Meter</h3>
+        <p>Tab Meter menunjukkan seberapa keras suara sekarang dengan angka besar, bar berwarna, dan grafik 60 detik terakhir. Garis kuning adalah tingkat pemicu Anda.</p>
+        <p>Angkanya dalam dB perkiraan. Mikrofon ponsel bukan pengukur tingkat suara yang dikalibrasi, dan setiap ponsel mendengar sedikit berbeda, jadi anggap angkanya sebagai panduan. Yang paling penting dalam buku harian adalah ponsel yang sama mengukur setiap malam, sehingga malam-malam bisa dibandingkan.</p>
+        <p>Di bawah meter tertulis pengaturan mikrofon yang dipakai ponsel: "unfiltered" (terbaik: dentuman rendah dan bass tidak dihilangkan), "low filtering", atau "standard". Aplikasi memilih yang terbaik yang ditawarkan ponsel Anda.</p>
+        <p>Meter hanya mendengarkan saat tab Meter terbuka di layar, atau saat catatan malam berjalan.</p>
+
+        <h3>🌙 Catatan malam</h3>
+        <p>Ketuk 🌙 Start night log saat waktu tidur. Ponsel terus mendengarkan dengan layar mati dan menampilkan notifikasi dengan tombol ■ Stop.</p>
+        <p>Setiap kebisingan pada atau di atas tingkat pemicu Anda yang berlangsung setidaknya selama waktu yang ditetapkan (awalnya 1 detik) disimpan sebagai entri: waktu mulai dan selesai, lama, tingkat puncak (terkeras), dan tingkat rata-rata. Kebisingan berakhir setelah 5 detik di bawah tingkat pemicu. Kebisingan yang sangat panjang disimpan dalam bagian 30 menit.</p>
+        <p>Jika klip suara aktif, setiap entri juga mendapat klip suara singkat yang dimulai 2 detik sebelum kebisingan, sehingga Anda bisa mendengar apa itu.</p>
+        <p>Tips:</p>
+        <ul>
+            <li>Letakkan ponsel di tempat Anda mendengar kebisingan, misalnya di meja samping tempat tidur atau dekat dinding tetangga, tanpa ada yang menutupi mikrofon.</li>
+            <li>Biarkan terhubung ke pengisi daya: mendengarkan sepanjang malam memakai baterai.</li>
+            <li>Jangan memutar musik atau video di ponsel saat sedang mendengarkan.</li>
+            <li>Ketuk ■ Stop di pagi hari, di aplikasi atau di notifikasi.</li>
+        </ul>
+        <p>Buku harian juga menunjukkan kapan ponsel mendengarkan, jadi malam yang sunyi juga menjadi bagian dari catatan.</p>
+
+        <h3>🔔 Trigger level</h3>
+        <p>Trigger level menentukan seberapa keras suatu kebisingan agar disimpan (⚙️ Settings › 🔔 Trigger level). Awalnya 55 dB.</p>
+        <ul>
+            <li>Terlalu banyak entri (kulkas, lalu lintas, dengkuran Anda sendiri)? Naikkan.</li>
+            <li>Kebisingan yang Anda dengar tidak tersimpan? Turunkan.</li>
+        </ul>
+        <p>Untuk memilih tingkat, lihat Meter pada malam yang tenang dan saat kebisingan terjadi, lalu atur pemicu di antara keduanya.</p>
+        <p>⏱️ "Count noise lasting at least" mengabaikan bunyi klik dan benturan singkat (0,5, 1, 2, atau 5 detik).</p>
+
+        <h3>🎧 Klip suara</h3>
+        <p>Klip suara adalah rekaman WAV singkat dari setiap kejadian kebisingan (⚙️ Settings › 🎧 Sound clips: off, 5, 10, 15, atau 30 detik; awalnya 15). Setiap klip dimulai 2 detik sebelum kebisingan. Ketuk ▶ Play clip pada entri di Diary untuk mendengarkan.</p>
+        <p>Hanya kebisingan pada atau di atas tingkat pemicu yang direkam. Tidak ada yang direkam di waktu lain. Klip tetap di ponsel ini dan hanya dikirim jika Anda sendiri membagikannya.</p>
+        <p>Gunakan catatan malam untuk kebisingan yang sampai ke rumah Anda. Merekam percakapan orang lain mungkin tidak diizinkan di tempat Anda tinggal; jika itu menjadi kekhawatiran, matikan klip dan simpan hanya waktu dan tingkatnya.</p>
+
+        <h3>✏️ Menulis entri sendiri</h3>
+        <p>Ketuk ✏️ Add an entry untuk kebisingan apa pun, termasuk kebisingan sebelum Anda memiliki aplikasi. Pilih hari dan waktu mulai serta berhentinya, lalu:</p>
+        <ul>
+            <li>🔊 jenis kebisingan (musik / bass, gebrakan / dentuman, langkah kaki, anjing menggonggong, dan lainnya)</li>
+            <li>ruangan tempat Anda mendengarnya</li>
+            <li>😟 bagaimana pengaruhnya pada Anda (tidak bisa tidur, membangunkan saya, membangunkan anak saya, dan lainnya)</li>
+            <li>saksi: siapa pun yang juga mendengarnya</li>
+            <li>catatan: apa yang Anda dengar dan apa yang Anda lakukan</li>
+            <li>📷 foto, misalnya kerusakan atau catatan dari tetangga (dari pemilih foto Android)</li>
+        </ul>
+        <p>Ketuk ✏️ Change pada entri mana pun untuk menambahkan rincian ini. Pada entri yang ditemukan ponsel, waktu dan tingkatnya diukur dan tidak bisa diubah.</p>
+        <p>Tulis entri secepat mungkin, selagi Anda masih ingat rinciannya.</p>
+
+        <h3>📒 Buku harian</h3>
+        <p>Tab Diary mencantumkan setiap entri, yang terbaru dulu, per hari. Di bagian atas ditampilkan berapa hari yang dicakup buku harian Anda. Pemerintah daerah dan pemilik rumah sering meminta entri sekitar 2 minggu.</p>
+        <p>🎚️ Found by the phone = diukur oleh catatan malam. ✏️ Written by you = Anda yang memasukkannya.</p>
+        <p>Untuk menghapus entri, ketuk ✏️ Change, lalu Delete (klip suara dan fotonya juga ikut terhapus).</p>
+        <p>📊 Patterns (Pro) menunjukkan jam dan hari dalam seminggu ketika kebisingan paling sering terjadi.</p>
+
+        <h3>📄 Laporan</h3>
+        <p>Tab Report mengubah buku harian Anda menjadi tabel PDF untuk dikirim lewat email, dicetak, atau disimpan, dan CSV untuk spreadsheet.</p>
+        <ul>
+            <li>📋 Layout: Noise diary (negara mana pun); UK council noise diary atau German Lärmprotokoll (Pro). Format Inggris dan Jerman memakai kolom yang diminta pemerintah daerah dan pemilik rumah di sana, dan diakhiri dengan baris untuk tanda tangan dan tanggal.</li>
+            <li>📅 Period: 14, 30, atau 90 hari terakhir, atau semuanya.</li>
+            <li>👤 Rincian Anda (opsional): nama Anda, alamat tempat Anda mendengar kebisingan, dan dari mana asalnya.</li>
+            <li>📄 Paper: A4 atau Letter, untuk PDF buku harian dan PDF manual. Diatur dari wilayah Anda; ketuk untuk mengubahnya.</li>
+        </ul>
+        <p>Setiap baris menyebutkan apakah diukur ponsel atau Anda tulis, dan PDF mencantumkan kapan catatan malam mendengarkan. PDF menyebutkan bahwa tingkatnya perkiraan (mikrofon ponsel).</p>
+        <p>🎧 Share the sound clips and photos (Pro) memasukkannya ke dalam satu file ZIP untuk dikirim bersama PDF.</p>
+
+        <h3>🎯 Calibrate</h3>
+        <p>Jika Anda bisa meminjam pengukur tingkat suara sungguhan, letakkan di sebelah ponsel pada kebisingan yang stabil (misalnya musik atau kipas), lalu buka ⚙️ Settings › 🎯 Calibrate dan ketuk − 1 dB atau + 1 dB sampai Meter menunjukkan angka yang sama. Ketuk Save.</p>
+        <p>Koreksi ditambahkan ke setiap pembacaan baru (meter dan catatan malam). Pembacaan yang sudah tersimpan tidak berubah.</p>
+
+        <h3>⭐ Free dan Pro</h3>
+        <p>Gratis: meter, buku harian yang Anda tulis sendiri, 3 catatan malam dengan klip suara, serta PDF dan CSV buku harian kebisingan.</p>
+        <p>Pro (sekali bayar, seumur hidup, tanpa langganan):</p>
+        <ul>
+            <li>🌙 Catatan malam tanpa batas</li>
+            <li>📋 Format UK council noise diary dan German Lärmprotokoll</li>
+            <li>🎧 Bagikan klip suara dan foto (ZIP)</li>
+            <li>📊 Patterns</li>
+        </ul>
+        <p>Ketuk GO PRO di bagian atas. Pernah membeli Pro, atau di ponsel baru? Buka GO PRO dan ketuk Restore purchase (akun Google yang sama).</p>
+
+        <h3>🔒 Privasi dan penyimpanan</h3>
+        <p>Semuanya (entri, klip suara, foto, dan pengaturan) disimpan di penyimpanan aplikasi sendiri di ponsel ini. Tidak ada akun dan tidak ada yang diunggah. Pencadangan dimatikan, jadi buku harian tidak disalin ke Google.</p>
+        <p>Izin yang diminta:</p>
+        <ul>
+            <li>🎙️ Mikrofon: untuk mengukur kebisingan dan merekam klip.</li>
+            <li>🔔 Notifikasi: untuk menampilkan notifikasi catatan malam dengan tombol Stop.</li>
+        </ul>
+        <p>⚙️ Settings menunjukkan berapa banyak ruang yang dipakai klip dan foto. 🗑️ Delete everything menghapus semua entri, klip, foto, dan waktu catatan malam. Menghapus instalasi aplikasi juga menghapusnya, jadi bagikan laporan dulu jika Anda membutuhkannya.</p>
+
+        <h3>❓ Pertanyaan</h3>
+        <p>Apakah angka dB-nya tepat? Tidak. Angka itu diukur dengan mikrofon ponsel yang tidak dikalibrasi. Gunakan 🎯 Calibrate jika Anda punya pengukur tingkat suara.</p>
+        <p>Apakah pengadilan akan menerimanya? Itu terserah mereka. Buku harian dengan tanggal, waktu, lama, dampak, dan saksi adalah yang biasanya mereka minta; tingkat dan klip suara mendukungnya. Banyak pemerintah daerah juga meminjamkan peralatan perekam mereka sendiri.</p>
+        <p>Catatan malam berhenti sendiri? Beberapa ponsel menutup aplikasi untuk menghemat baterai. Biarkan ponsel terhubung ke pengisi daya, dan di Settings › Apps › Noise Diary Buddy › Battery pada ponsel, pilih Unrestricted.</p>
+        <p>Tidak ada tingkat langsung? Izinkan mikrofon di Settings › Apps › Noise Diary Buddy › Permissions pada ponsel. Aplikasi lain yang memakai mikrofon (panggilan atau perekam suara) dapat memblokirnya.</p>
+
+        <h3>Tentang</h3>
+        <p>Noise Diary Buddy v1.6 (Build 8)</p>
+        <p>Penerbit: AppStack Studio</p>
+
+
+        <h3>⚡ MENGAPA NOISE DIARY BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>Pertanyaan</th><th>Banyak aplikasi kebisingan dan desibel</th><th>Noise Diary Buddy</th></tr>
+            <tr><td>Iklan?</td><td>Banyak yang dibiayai iklan</td><td><strong>Tanpa iklan, selamanya</strong></td></tr>
+            <tr><td>Harga</td><td>Sering berlangganan</td><td><strong>Gratis untuk memulai; Pro sekali bayar seumur hidup (tanpa langganan)</strong></td></tr>
+            <tr><td>Di mana buku harian disimpan?</td><td>Beberapa membutuhkan akun atau mengunggah rekaman</td><td><strong>Hanya di ponsel Anda, tanpa akun</strong></td></tr>
+        </table>
+        <ul>
+            <li>🌙 Catatan malam mendengarkan dengan layar mati dan hanya menyimpan kebisingan di atas tingkat pemicu Anda, dengan waktu, lama, tingkat puncak dan rata-rata, serta klip suara singkat.</li>
+            <li>✏️ Entri Anda sendiri untuk apa yang hanya Anda yang tahu: jenis kebisingan, ruangan, pengaruhnya pada Anda, saksi, dan foto.</li>
+            <li>📄 Buku harian PDF dalam kolom yang diminta pemerintah daerah dan pemilik rumah, yang menunjukkan baris mana yang diukur ponsel dan mana yang Anda tulis.</li>
+            <li>⭐ Pro: format UK council noise diary dan German Lärmprotokoll, klip suara dan foto dalam satu ZIP, serta pola per jam dan hari.</li>
+        </ul>
+        <h3>⚠️ PERLU DIKETAHUI</h3>
+        <ul>
+            <li>Tingkatnya perkiraan: mikrofon ponsel bukan pengukur tingkat suara yang dikalibrasi. Gunakan 🎯 Calibrate jika Anda bisa meminjam satu.</li>
+            <li>Biarkan ponsel terhubung ke pengisi daya dan jangan memutar musik di ponsel saat catatan malam mendengarkan.</li>
+            <li>Gunakan catatan malam untuk kebisingan yang sampai ke rumah Anda. Merekam percakapan orang lain mungkin tidak diizinkan di tempat Anda tinggal; Anda bisa mematikan klip suara.</li>
+        </ul>
+    </div>
+    <h2>Galeri Tangkapan Layar Aplikasi</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../noise-diary-buddy/noise-diary-buddy-meter.jpg" alt="Meter"><p><strong>1. Meter</strong><br>Seberapa keras suara sekarang (dB perkiraan), dengan tingkat pemicu Anda dan 60 detik terakhir.</p></div>
+        <div class="screenshot-card"><img src="../../noise-diary-buddy/noise-diary-buddy-night-log.jpg" alt="Night log"><p><strong>2. Night log</strong><br>Mendengarkan dengan layar mati dan menyimpan setiap kebisingan di atas pemicu.</p></div>
+        <div class="screenshot-card"><img src="../../noise-diary-buddy/noise-diary-buddy-diary.jpg" alt="Diary"><p><strong>3. Diary</strong><br>Setiap entri dengan waktu dan lamanya, ditambah yang Anda tambahkan sendiri: ruangan, dampak, saksi, dan catatan.</p></div>
+        <div class="screenshot-card"><img src="../../noise-diary-buddy/noise-diary-buddy-entry.jpg" alt="Your details"><p><strong>4. Your details</strong><br>Jenis kebisingan, ruangan, pengaruhnya pada Anda, saksi, catatan, dan foto.</p></div>
+        <div class="screenshot-card"><img src="../../noise-diary-buddy/noise-diary-buddy-report.jpg" alt="Report"><p><strong>5. Report</strong><br>Pilih format dan periode, tambahkan rincian Anda, bagikan PDF atau CSV.</p></div>
+        <div class="screenshot-card"><img src="../../noise-diary-buddy/noise-diary-buddy-pdf.jpg" alt="PDF noise diary"><p><strong>6. PDF noise diary</strong><br>Setiap baris menyebutkan apakah diukur ponsel atau Anda tulis.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Tangkapan layar: Noise Diary Buddy 1.0 dan 1.6 di ponsel Samsung Galaxy S24 dan S20, dengan contoh rincian yang diketik.</p>
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 Artikel &amp; Panduan</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-keep-a-noise-diary-noisy-neighbours.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Membuat Buku Harian Kebisingan untuk Tetangga yang Berisik</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户手册 &amp; 截图 — Fridge Temp Log Buddy</title>
+    <meta name="description" content="Fridge Temp Log Buddy 保存你的冰箱、冷冻柜和保温设备的温度记录及检查人，在读数超出范围时提醒你并记下你采取的措施，并生成可用于食品卫生检查的记录表 PDF。没有广告，一次付费，无需订阅。">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #7DD3FC; }
+        h2 { color: #BAE6FD; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #7DD3FC; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #BAE6FD; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #7DD3FC; border: 1px solid #7DD3FC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #7DD3FC; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/fridge-temp-log-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/fridge-temp-log-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/fridge-temp-log-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/fridge-temp-log-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/fridge-temp-log-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/fridge-temp-log-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/fridge-temp-log-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/fridge-temp-log-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/fridge-temp-log-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/fridge-temp-log-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/fridge-temp-log-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/fridge-temp-log-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/zh/fridge-temp-log-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 中文（简体） ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../fridge-temp-log-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/fridge-temp-log-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/fridge-temp-log-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/fridge-temp-log-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/fridge-temp-log-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/fridge-temp-log-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/fridge-temp-log-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/fridge-temp-log-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/fridge-temp-log-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/fridge-temp-log-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/fridge-temp-log-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/fridge-temp-log-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/fridge-temp-log-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh" aria-current="true">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "zh";
+        var pages = {"en": "../../fridge-temp-log-buddy/index.html", "es": "../../es/fridge-temp-log-buddy/index.html", "pt": "../../pt/fridge-temp-log-buddy/index.html", "fr": "../../fr/fridge-temp-log-buddy/index.html", "de": "../../de/fridge-temp-log-buddy/index.html", "it": "../../it/fridge-temp-log-buddy/index.html", "tr": "../../tr/fridge-temp-log-buddy/index.html", "id": "../../id/fridge-temp-log-buddy/index.html", "ar": "../../ar/fridge-temp-log-buddy/index.html", "hi": "../../hi/fridge-temp-log-buddy/index.html", "ja": "../../ja/fridge-temp-log-buddy/index.html", "ko": "../../ko/fridge-temp-log-buddy/index.html", "zh": "../../zh/fridge-temp-log-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🌡️ Fridge Temp Log Buddy — 用户手册</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国际版</p>
+    <p class="app-lang-note">应用是英文的。按钮和标签页的名称在这里保持英文，与你在应用中看到的一样。</p>
+    <img src="../../fridge-temp-log-buddy/fridge-temp-log-buddy-feature-banner.png" alt="Fridge Temp Log Buddy：随时可出示的温度记录" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; 返回 AppStack Studio</a></p>
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.fridgetemplogbuddy&amp;hl=zh-CN" class="btn">▶️ 在 Google Play 上获取</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/privacy.html" class="btn">🔒 隐私政策（English）</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/support.html" class="btn">🛟 应用支持（English）</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 服务条款（English）</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Fridge Temp Log Buddy 手册</h2>
+        <p>以下内容是应用内手册（📖 Manual 标签页）的翻译，文字内容相同。</p>
+
+
+        <h3>👋 Fridge Temp Log Buddy 能做什么</h3>
+        <p>Fridge Temp Log Buddy 是你的冰箱、冷冻柜和保温设备温度的记录簿。你读取每台设备自带温度计的读数并输入温度，应用会保存一份带日期和检查人的记录，在读数超出范围时提醒你，并记下你为此采取的措施。记录表 PDF 可以打印或出示给检查员。</p>
+        <p>手机无法测量冰箱的温度：读数是你根据温度计输入的。</p>
+
+        <h3>🧊 设备</h3>
+        <p>每台设备添加一次（🌡️ Today › ＋ Add a unit）：一个名称（例如“Display fridge”）以及它是什么：</p>
+        <ul>
+            <li>🧊 Fridge</li>
+            <li>❄️ Freezer</li>
+            <li>🔥 Hot holding</li>
+        </ul>
+        <p>每个读数都会与你选择的温度标准进行核对（见 📏 Temperature levels）。</p>
+        <p>点一台设备的名称可以重命名它，或把它连同它的读数一起删除。</p>
+
+        <h3>📏 温度标准</h3>
+        <p>各国的食品安全规定不同，所以由你选择用来核对读数的标准（📄 Reports › 📏 Temperature levels）：</p>
+        <ul>
+            <li>通用指导（英国数字）：冰箱 5&nbsp;°C（41&nbsp;°F）或更冷，在英格兰、威尔士和北爱尔兰，法定最高为 8&nbsp;°C（46.4&nbsp;°F）；冷冻柜 -18&nbsp;°C（-0.4&nbsp;°F）或更冷；保温设备 63&nbsp;°C（145.4&nbsp;°F）或更热。</li>
+            <li>美国 FDA Food Code：冰箱 41&nbsp;°F（5&nbsp;°C）或更冷；保温设备 135&nbsp;°F（57.2&nbsp;°C）或更热；冷冻柜 0&nbsp;°F（约 -18&nbsp;°C）或更冷，这是通常的指导。</li>
+            <li>你自己的标准：用于你所在国家的规定或你自己的食品安全计划。</li>
+        </ul>
+        <p>在美国，应用一开始使用 FDA 标准，其他地方则使用通用指导。请查阅你当地食品安全部门的规定。记录表会印出它所使用的标准。</p>
+
+        <h3>🌡️ 记录一次读数</h3>
+        <p>在设备上点 ＋ Reading，输入温度计上的温度（例如 3.5，冷冻柜则是 -19）和你的姓名首字母。备注是可选的。时间取自手机。</p>
+        <p>温度以 °C 或 °F 输入和显示。应用一开始使用你手机所在地区使用的单位；可在 📄 Reports › 🌡️ Temperature 中更改。读数、记录表和电子表格也会显示另一种单位，例如 3.5&nbsp;°C（38.3&nbsp;°F），这样任何阅读的人都清楚。读数以 °C 保存，所以更改单位不会改变任何读数或状态。</p>
+        <p>每台设备会显示今天的检查：☀️ 上午（12:00 之前）和 🌙 晚上（12:00 或之后），完成后显示 ✅。</p>
+
+        <h3>⚠️ 读数超出范围时</h3>
+        <p>读数会按你选择的温度标准做标记。采用通用指导时：</p>
+        <ul>
+            <li>✅ OK：在标准范围内。</li>
+            <li>⚠️ Check：冰箱高于 5&nbsp;°C（41&nbsp;°F）（或低于 -1&nbsp;°C（30.2&nbsp;°F），食物可能结冰），或冷冻柜比 -18&nbsp;°C（-0.4&nbsp;°F）更暖。请检查门、密封条和设定，并尽快再检查一次。</li>
+            <li>❌ Act now：冰箱高于 8&nbsp;°C（46.4&nbsp;°F），冷冻柜比 -15&nbsp;°C（5&nbsp;°F）更暖，或保温设备低于 63&nbsp;°C（145.4&nbsp;°F）。</li>
+        </ul>
+        <p>对于 ⚠️ 和 ❌，应用会询问你做了什么（例如“moved food to the back fridge, rechecked at 11:30: 4&nbsp;°C”）。它会与读数一起保存并印在记录表上。如果你点了 Save, action later，之后可以补充：在 📋 Log › ✏️ Add what you did 中点这个读数。</p>
+
+        <h3>📋 Log</h3>
+        <p>📋 Log 标签页列出每个读数，最新的在最前，附带状态、检查人和任何措施。在顶部选择一台设备，只看它的读数。点一个读数可以添加或更改你做了什么（对于 ⚠️ 和 ❌ 读数），或删除一个错误。</p>
+
+        <h3>🔔 提醒</h3>
+        <p>在 📄 Reports 中，打开 ☀️ 上午提醒（免费）和 🌙 晚上提醒 (Pro)，并选择时间。上午提醒设在 12:00 之前，晚上提醒设在 12:00 起，与上午和晚上的检查对应。为了省电，Android 可能会让提醒晚到最多约 10 分钟。如果每台设备都已检查，就不会显示提醒。Android 可能会请你允许通知。</p>
+        <p>如果 Android 屏蔽了应用的通知，📄 Reports 会显示 🔕 Notifications are blocked：点它即可允许。</p>
+
+        <h3>📄 记录表</h3>
+        <p>📄 Reports › 📄 This week's record sheet 会生成一份 PDF 表格：每一天、每台设备的上午和晚上读数、检查人以及采取的任何措施（免费）。⭐ Pro 可以生成任意月份的记录表，在顶部加上你的企业名称，并生成电子表格 (CSV)。</p>
+        <p>请按你当地食品安全指导的要求，保存记录足够长的时间。</p>
+        <p>📄 Paper：A4 或 Letter，位于 📄 Reports 和 Manual 标签页。它根据你所在的地区设定；点一下即可更改。记录表和手册 PDF 都使用它所显示的纸张。</p>
+
+        <h3>⭐ Free 与 Pro</h3>
+        <p>免费版：2 台设备、带警告和措施的每个读数、上午提醒以及本周的记录表。没有广告。</p>
+        <p>Pro（一次付费，无需订阅）：设备数量不限、晚上提醒、带你企业名称的月度记录表，以及电子表格。</p>
+        <p>点按顶部的 GO PRO。Restore purchase 可以在新手机上用同一个 Google 账号找回 Pro。</p>
+
+        <h3>🔒 隐私</h3>
+        <p>无需账号，无需登录，没有广告。你的设备、读数和设置只保存在这部手机上应用自己的存储空间里。Fridge Temp Log Buddy 没有服务器。只有当你自己分享时，PDF 或电子表格才会离开手机。</p>
+        <p>Pro 的购买由 Google Play 处理。</p>
+
+        <h3>关于</h3>
+        <p>Fridge Temp Log Buddy v1.8 (Build 9)</p>
+        <p>发布者：AppStack Studio</p>
+
+        <h3>⚡ 为什么选择 FRIDGE TEMP LOG BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>问题</th><th>许多厨房记录应用</th><th>Fridge Temp Log Buddy</th></tr>
+            <tr><td>价格</td><td>为整套食品安全体系按月订阅</td><td><strong>2 台设备免费；Pro 一次付费，终身使用（无需订阅）</strong></td></tr>
+            <tr><td>注册</td><td>账号、登录、员工席位</td><td><strong>无需账号：打开就能记录读数</strong></td></tr>
+            <tr><td>有广告吗？</td><td>有些有广告</td><td><strong>永远没有广告</strong></td></tr>
+        </table>
+        <ul>
+            <li>每个读数都有 ✅ ⚠️ ❌，按你选择的温度标准核对：通用指导（英国数字：冰箱 5&nbsp;°C（41&nbsp;°F），在英格兰、威尔士和北爱尔兰，法定最高为 8&nbsp;°C（46.4&nbsp;°F）；冷冻柜 -18&nbsp;°C（-0.4&nbsp;°F）；保温设备 63&nbsp;°C（145.4&nbsp;°F））、美国 FDA Food Code，或你自己的标准，以 °C 或 °F 表示。</li>
+            <li>读数超出范围时，它会说明要检查什么，并记下你采取的措施，用于记录表。</li>
+            <li>☀️ 🌙 上午和晚上的提醒，只在有设备尚未检查时才会出现。</li>
+        </ul>
+        <h3>⚠️ 请注意</h3>
+        <ul>
+            <li>手机无法测量冰箱：你读取每台设备自带的温度计并输入。</li>
+            <li>Fridge Temp Log Buddy 是一本记录簿。它不能取代你的食品安全管理体系或当地主管部门的建议。</li>
+            <li>记录只保存在你的手机上：请定期生成记录表，并按你当地指导的要求保存。</li>
+        </ul>
+    </div>
+    <h2>应用截图展示</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../fridge-temp-log-buddy/fridge-temp-log-buddy-today.jpg" alt="Today：每台设备及其最近一次读数"><p><strong>1. Today</strong><br>每台设备的最近一次读数以及今天的上午和晚上检查。</p></div>
+        <div class="screenshot-card"><img src="../../fridge-temp-log-buddy/fridge-temp-log-buddy-action.jpg" alt="读数超出范围时会询问做了什么"><p><strong>2. 超出范围</strong><br>要检查什么，以及你做了什么，都会与读数一起保存。</p></div>
+        <div class="screenshot-card"><img src="../../fridge-temp-log-buddy/fridge-temp-log-buddy-log.jpg" alt="每个读数的记录"><p><strong>3. Log</strong><br>每个读数及其检查人和任何措施。</p></div>
+        <div class="screenshot-card"><img src="../../fridge-temp-log-buddy/fridge-temp-log-buddy-reports.jpg" alt="记录表和提醒"><p><strong>4. Reports</strong><br>记录表 PDF、电子表格和提醒。</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">截图：Samsung Galaxy 手机上的 Fridge Temp Log Buddy 1.5（Today、Out of range、Log）和 1.8（Reports）。</p>
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 文章 &amp; 指南</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-keep-a-fridge-temperature-log.html" style="color: inherit; font-weight: bold; text-decoration: none;">小厨房如何做冰箱温度记录</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

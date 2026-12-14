@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual do usuário e capturas de tela — QR Buddy</title>
+    <meta name="description" content="O QR Buddy lê QR codes e códigos de barras com o leitor do Google e mostra primeiro o que há neles: os links são verificados e só abrem quando você toca em Open. Crie QR codes para Wi-Fi, links e contatos. Sem anúncios, sem permissão de câmera, sem conta. Um único pagamento, sem assinatura.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #818CF8; }
+        h2 { color: #C7D2FE; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #818CF8; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #C7D2FE; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #818CF8; border: 1px solid #818CF8; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #818CF8; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/qr-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/qr-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/qr-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/qr-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/qr-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/qr-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/qr-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/qr-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/qr-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/qr-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/qr-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/qr-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/qr-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/qr-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/pt/qr-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Português ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../qr-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/qr-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/qr-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt" aria-current="true">Português</a></li>
+                <li><a href="../../fr/qr-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/qr-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/qr-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/qr-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/qr-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/qr-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/qr-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/qr-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/qr-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/qr-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "pt";
+        var pages = {"en": "../../qr-buddy/index.html", "es": "../../es/qr-buddy/index.html", "pt": "../../pt/qr-buddy/index.html", "fr": "../../fr/qr-buddy/index.html", "de": "../../de/qr-buddy/index.html", "it": "../../it/qr-buddy/index.html", "tr": "../../tr/qr-buddy/index.html", "id": "../../id/qr-buddy/index.html", "ar": "../../ar/qr-buddy/index.html", "hi": "../../hi/qr-buddy/index.html", "ja": "../../ja/qr-buddy/index.html", "ko": "../../ko/qr-buddy/index.html", "zh": "../../zh/qr-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🔳 QR Buddy — Manual do usuário</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versão internacional</p>
+    <p class="app-lang-note">O app está em inglês. Os nomes de botões e abas aparecem aqui em inglês, como você vai vê-los no app.</p>
+    <img src="../../qr-buddy/qr-buddy-feature-banner.png" alt="QR Buddy: leia, verifique e crie QR codes" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Voltar para o AppStack Studio</a></p>
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.qrbuddy&amp;hl=pt-BR" class="btn">▶️ Disponível no Google Play</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/qr-buddy/privacy.html" class="btn">🔒 Política de Privacidade (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/qr-buddy/support.html" class="btn">🛟 Suporte do app (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Termos de Serviço (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Manual do QR Buddy</h2>
+        <p>Tudo abaixo é o mesmo texto do Manual do app (aba 📖 Manual), traduzido.</p>
+
+        <h3>👋 O que o QR Buddy faz</h3>
+        <p>O QR Buddy lê QR codes e códigos de barras e mostra o que há neles: um link, uma rede Wi-Fi, um contato, um número de telefone, um e-mail, um texto, um local, um evento de calendário ou um número de produto. Ele também cria QR codes para você compartilhar ou imprimir.</p>
+        <p>A tela da câmera é o leitor de códigos do Google, integrado ao Android por meio do Google Play services. Ele funciona no próprio celular, então o app não precisa de permissão para usar a sua câmera.</p>
+
+        <h3>📷 Lendo um código</h3>
+        <p>Em 📷 Scan, toque em 📷 Scan with the camera e segure o celular com o código dentro da moldura. A leitura é automática.</p>
+        <p>Para ler um código em uma imagem que você já tem (uma captura de tela ou uma foto), toque em 🖼️ Scan a code in a photo e escolha a imagem. O seletor de fotos do Android entrega ao app apenas a imagem que você escolher. Se a imagem tiver mais de um código, você escolhe qual.</p>
+        <p>Na primeira vez, o Android pode levar um instante para preparar o leitor.</p>
+
+        <h3>🔗 Links e segurança</h3>
+        <p>Um link nunca abre sozinho. Primeiro você vê o nome do site em negrito e o endereço completo, e depois toca em 🌐 Open in the browser se quiser abrir.</p>
+        <p>O QR Buddy verifica o endereço em busca de sinais de alerta: um endereço que não é seguro (https), um link encurtado que esconde o endereço real, um número no lugar do nome do site, letras parecidas de outros alfabetos, um "@" antes do nome do site, nomes de site com muitas partes e nomes terminados em .zip ou .mov que parecem nomes de arquivo. Se houver um sinal de alerta, ele pergunta mais uma vez antes de abrir.</p>
+        <p>As verificações olham apenas o endereço (nada é consultado na internet), então a ausência de alertas não prova que um site é seguro. Abra apenas links de pessoas e lugares em que você confia e nunca digite senhas ou dados de cartão em um site que você acessou por um código que não esperava.</p>
+
+        <h3>📶 Wi-Fi, contatos e mais</h3>
+        <ul>
+            <li>📶 Wi-Fi: veja o nome da rede e a senha. No Android 11 e mais novo, 📶 Join this network abre a tela do próprio Android para salvar a rede (não vale para redes WEP antigas). Você também pode copiar a senha ou abrir os ajustes de Wi-Fi.</li>
+            <li>👤 Contato: adicione aos seus contatos (o app de contatos abre com os dados já preenchidos).</li>
+            <li>📞 Telefone, ✉️ E-mail, 💬 Mensagem de texto: abre o app de telefone, e-mail ou mensagens pronto para usar; nada é enviado até você enviar por lá.</li>
+            <li>📍 Local e 📅 Evento de calendário: abrem no seu app de mapas ou de calendário.</li>
+            <li>📦 Código de barras de produto: mostra o número; você pode pesquisá-lo na web.</li>
+        </ul>
+        <p>Todo resultado pode ser copiado ou compartilhado.</p>
+
+        <h3>🕘 History</h3>
+        <p>Cada leitura vai para 🕘 History, na aba 📷 Scan, da mais recente para a mais antiga. Toque em uma leitura para vê-la de novo, ou exclua. 🗑 Clear history apaga todas as leituras (os códigos salvos são mantidos).</p>
+        <p>O Free guarda as suas 20 leituras mais recentes; as mais antigas são removidas conforme chegam novas. O Pro guarda todas, permite 🔍 Find in history e oferece a 📊 planilha do histórico (CSV) para Excel ou Google Sheets. Com palavras em 🔍 Find, a planilha traz apenas as leituras encontradas.</p>
+
+        <h3>✏️ Criando um QR code</h3>
+        <p>Em ✏️ Make, escolha o que o código deve conter: 🔗 Link, 📶 Wi-Fi, 🔤 Text, 👤 Contact, 📞 Phone ou ✉️ Email. Preencha os dados e toque em Make.</p>
+        <p>O código aparece grande na tela, pronto para outro celular ler. 📤 Share as a picture salva ou envia o código como imagem PNG. 💾 Save guarda em ⭐ Saved codes.</p>
+        <p>Um código de Wi-Fi permite que seus convidados entrem na sua rede sem digitar a senha. Teste um código novo lendo-o com outro celular antes de imprimir.</p>
+
+        <h3>⭐ Free e Pro</h3>
+        <p>Free: leitura com a câmera e a partir de fotos, verificação de links, todas as ações, criação de todos os tipos de código, compartilhamento como imagem, as 20 leituras mais recentes e até 5 códigos salvos. Sem anúncios.</p>
+        <p>Pro (um único pagamento, sem assinatura): o histórico completo, 🔍 Find in history, a 📊 planilha do histórico, códigos salvos ilimitados e 🖨️ cartões QR para imprimir (PDF): o código grande em uma página A4 ou Letter com os detalhes escritos embaixo, por exemplo um cartão de Wi-Fi para convidados.</p>
+        <p>📄 Paper: A4 ou Letter, em ✏️ Make (com o Pro) e na aba Manual. É definido pela sua região; toque para mudar. Cada PDF usa o papel que aparece ali.</p>
+        <p>Toque em GO PRO no alto da tela. Restore purchase recupera o Pro em um celular novo com a mesma conta Google.</p>
+
+        <h3>🔒 Privacidade</h3>
+        <p>Sem conta, sem login e sem anúncios. Seu histórico e seus códigos salvos ficam apenas no armazenamento próprio do app neste celular. O QR Buddy não tem servidores: a leitura, a verificação de links e a criação de códigos acontecem no celular. Algo só sai do celular quando você compartilha, ou quando escolhe abrir um link, ligar, enviar um e-mail ou entrar em uma rede.</p>
+        <p>Desinstalar o app apaga o histórico e os códigos salvos. O Google Play cuida da compra do Pro.</p>
+
+        <h3>Sobre</h3>
+        <p>QR Buddy v1.3 (Build 4)</p>
+        <p>Editor: AppStack Studio</p>
+
+        <h3>⚡ POR QUE O QR BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>Pergunta</th><th>Muitos apps de QR</th><th>QR Buddy</th></tr>
+            <tr><td>Anúncios</td><td>Muitas vezes anúncios em tela cheia depois de cada leitura</td><td><strong>Sem anúncios, nunca</strong></td></tr>
+            <tr><td>Links</td><td>Muitas vezes abrem na hora</td><td><strong>Mostrados e verificados antes em busca de sinais de alerta; só abrem quando você toca em Open</strong></td></tr>
+            <tr><td>Permissões</td><td>Câmera e, às vezes, localização ou telefone</td><td><strong>Sem permissão de câmera, localização ou contatos: o leitor do Google entrega apenas o que o código diz</strong></td></tr>
+            <tr><td>Preço</td><td>Assinaturas semanais ou anuais</td><td><strong>Ler e criar é grátis; o Pro é um único pagamento para sempre (sem assinatura)</strong></td></tr>
+        </table>
+        <ul>
+            <li>🔗 Todo link é mostrado por inteiro, com o nome do site em negrito, antes de abrir.</li>
+            <li>📶 Códigos de Wi-Fi: entre pela tela do próprio Android ou copie a senha.</li>
+            <li>✏️ Crie códigos para links, Wi-Fi, contatos, números de telefone, e-mail e texto.</li>
+            <li>🖨️ O Pro imprime um cartão QR, por exemplo com o seu Wi-Fi para convidados.</li>
+        </ul>
+        <h3>⚠️ BOM SABER</h3>
+        <ul>
+            <li>A tela da câmera é o leitor de códigos do Google, parte do Google Play services no seu celular.</li>
+            <li>As verificações de links olham apenas o endereço: a ausência de alertas não prova que um site é seguro.</li>
+            <li>Seu histórico e seus códigos salvos ficam apenas no seu celular.</li>
+        </ul>
+    </div>
+    <h2>Galeria de capturas de tela do app</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../qr-buddy/qr-buddy-history.jpg" alt="Histórico de leituras"><p><strong>1. Scan</strong><br>Leia com a câmera ou a partir de uma foto; toda leitura vai para o histórico.</p></div>
+        <div class="screenshot-card"><img src="../../qr-buddy/qr-buddy-link.jpg" alt="Um link com sinais de alerta"><p><strong>2. Links verificados</strong><br>O endereço e seus sinais de alerta antes de abrir qualquer coisa.</p></div>
+        <div class="screenshot-card"><img src="../../qr-buddy/qr-buddy-wifi.jpg" alt="Um código de Wi-Fi lido"><p><strong>3. Wi-Fi</strong><br>Entre pela tela do próprio Android ou copie a senha.</p></div>
+        <div class="screenshot-card"><img src="../../qr-buddy/qr-buddy-make.jpg" alt="Um QR code de Wi-Fi criado no app"><p><strong>4. Make</strong><br>Um código de Wi-Fi para convidados, pronto para mostrar, compartilhar ou imprimir.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Capturas de tela: QR Buddy 1.0 em celulares Samsung Galaxy, com códigos de teste inventados.</p>
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

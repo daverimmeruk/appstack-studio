@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CellCoverage 5g — ユーザーマニュアルとスクリーンショット | AppStack Studio</title>
+    <style>
+        :root {
+            --bg-color: #0D1117;
+            --card-bg: #161B22;
+            --primary-color: #00E676;
+            --secondary-color: #29B6F6;
+            --text-color: #F0F6FC;
+            --text-muted: #8B949E;
+            --border-color: #30363D;
+            --gold-accent: #FFD700;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #010409;
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo h1 {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+        }
+
+        nav {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            background-color: #21262D;
+            border: 1px solid var(--border-color);
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        nav a:hover {
+            background-color: #30363D;
+            color: var(--primary-color);
+        }
+
+        .hero-banner {
+            max-width: 1200px;
+            margin: 1.5rem auto 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .hero-banner img {
+            width: 100%;
+            height: auto;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: #FFFFFF;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--primary-color);
+            display: inline-block;
+            padding-bottom: 4px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .screenshot-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .screenshot-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 0.8rem;
+        }
+
+        .screenshot-card h4 {
+            color: var(--primary-color);
+            margin-bottom: 0.3rem;
+        }
+
+        .screenshot-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .comparison-table-wrapper {
+            overflow-x: auto;
+            margin-bottom: 3rem;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.5rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: #010409;
+            color: var(--primary-color);
+        }
+
+        td.feature-name {
+            font-weight: 600;
+            color: #FFFFFF;
+        }
+
+        td.our-app {
+            background-color: rgba(0, 230, 118, 0.1);
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .manual-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .manual-card h3 {
+            color: var(--secondary-color);
+            margin-bottom: 0.8rem;
+        }
+
+        footer {
+            background-color: #010409;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/cellcoverage/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/cellcoverage/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/cellcoverage/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/cellcoverage/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/cellcoverage/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/cellcoverage/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/cellcoverage/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/cellcoverage/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/cellcoverage/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/cellcoverage/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/cellcoverage/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/cellcoverage/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/cellcoverage/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ja/cellcoverage/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 日本語 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../cellcoverage/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/cellcoverage/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/cellcoverage/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/cellcoverage/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/cellcoverage/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/cellcoverage/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/cellcoverage/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/cellcoverage/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/cellcoverage/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/cellcoverage/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/cellcoverage/index.html" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li>
+                <li><a href="../../ko/cellcoverage/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/cellcoverage/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ja";
+        var pages = {"en": "../../cellcoverage/index.html", "es": "../../es/cellcoverage/index.html", "pt": "../../pt/cellcoverage/index.html", "fr": "../../fr/cellcoverage/index.html", "de": "../../de/cellcoverage/index.html", "it": "../../it/cellcoverage/index.html", "tr": "../../tr/cellcoverage/index.html", "id": "../../id/cellcoverage/index.html", "ar": "../../ar/cellcoverage/index.html", "hi": "../../hi/cellcoverage/index.html", "ja": "../../ja/cellcoverage/index.html", "ko": "../../ko/cellcoverage/index.html", "zh": "../../zh/cellcoverage/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <!-- Header with Complete Navigation -->
+    <header>
+        <div class="logo">
+            <h1>📡 CellCoverage 5g</h1>
+            <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国際版</p>
+    <p class="app-lang-note">アプリは英語です。ボタン名とタブ名は、アプリで表示されるとおり英語のままで載せています。</p>
+        </div>
+        <nav>
+            <a href="https://daverimmeruk.github.io/appstack-studio/index.html">🏠 Studio Home</a>
+            <a href="https://play.google.com/store/apps/details?id=com.cellcoverage5g&amp;hl=ja">▶️ Get it on Google Play</a>
+            <a href="cellcoverage-policy.html">🔒 Privacy Policy</a>
+            <a href="cellcoverage-support.html">🛡️ App Support</a>
+            <a href="https://daverimmeruk.github.io/appstack-studio/terms.html">📄 Terms of Service</a>
+        </nav>
+    </header>
+
+    <!-- Banner -->
+    <div class="hero-banner">
+        <img src="../../cellcoverage/wavescan_5g_banner.svg" alt="CellCoverage 5g バナー">
+    </div>
+
+    <!-- Container -->
+    <main class="container">
+
+        <!-- Screenshots Grid -->
+        <h2 class="section-title">📱 アプリの画面とスクリーンショット</h2>
+        <p style="color: var(--text-muted); margin-bottom: 1.5rem;">CellCoverage 5g の 5 つの画面をご覧ください。表示される値はすべて、ご自身のスマートフォンがリアルタイムで測定したものです。</p>
+
+        <div class="gallery-grid">
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-main.jpg" alt="Step 1: Cell">
+                <h4>1. Step 1: Cell (FREE)</h4>
+                <p>リアルタイムの接続状況：通信事業者、4G / 5G（NSA または SA）、バンド、RSRP、RSRQ、SINR、RSSI。目標値と、スマートフォン自身の信号バーから取得した信号品質も表示します。</p>
+            </div>
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-map.jpg" alt="Coverage Map">
+                <h4>2. Coverage Map (FREE)</h4>
+                <p>OpenStreetMap 上に、歩いた場所でのご自身の信号の測定値が色つきのリングとして表示されます（リングをタップするとその測定値が見られます）。5G Heatmap のスイッチもあります。</p>
+            </div>
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-coverage.jpg" alt="Coverage">
+                <h4>3. 📶 Coverage (FREE)</h4>
+                <p>リアルタイムの Wi-Fi 信号とその Coverage スコアから、各部屋の受信状態をテストし、Wi-Fi 中継機やメッシュノードが役立つ場所を確認できます。</p>
+            </div>
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-blueprint.jpg" alt="Blueprint">
+                <h4>4. 📐 Blueprint (PRO)</h4>
+                <p>部屋ごとに実際の Wi-Fi の測定値を記録し、Compare All Rooms でルーターに最適な部屋を探します（差が 2 dB 以内の部屋は、差が小さすぎて判断できません）。</p>
+            </div>
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-manual.jpg" alt="ユーザーマニュアル">
+                <h4>5. User Manual</h4>
+                <p>すべての画面、3GPP の信号数値、バンドの切り替え、ルーターやアンテナの設置について、ステップバイステップで説明するガイドです。</p>
+            </div>
+        </div>
+
+        <!-- Free & Pro Feature Table -->
+        <h2 class="section-title">⚡ 含まれる機能：Free と Pro</h2>
+        <div class="comparison-table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>主な機能</th>
+                        <th>CellCoverage 5g</th>
+                        <th>FREE</th>
+                        <th>PRO</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="feature-name">Live Signal (Step 1)</td>
+                        <td class="our-app">✅ 通信事業者、4G / 5G、バンド、RSRP、RSRQ、SINR、RSSI</td>
+                        <td>✅</td>
+                        <td>✅</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Coverage Map & 5G Heatmap</td>
+                        <td class="our-app">✅ OpenStreetMap 上のご自身の測定値</td>
+                        <td>✅</td>
+                        <td>✅</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">📶 Room Coverage & Extender Guide</td>
+                        <td class="our-app">✅ リアルタイムの Wi-Fi 信号</td>
+                        <td>✅</td>
+                        <td>✅</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">📐 Multi-Room Blueprint & Room Compare</td>
+                        <td class="our-app">✅ 測定した信号で部屋を順位づけ</td>
+                        <td>❌</td>
+                        <td>✅</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">PDF Report Export / Share</td>
+                        <td class="our-app">✅ メール、WhatsApp など</td>
+                        <td>❌</td>
+                        <td>✅</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Operating Manual Instructions -->
+        <h2 class="section-title">📖 完全な操作手順</h2>
+
+        <div class="manual-card">
+            <h3>📖 CellCoverage 5g ユーザーマニュアル</h3>
+            <p style="color: var(--text-muted);">🌍 国際版</p>
+            <p style="color: var(--text-muted);">リアルタイムの信号、カバレッジのヒートマップ、信号の最適化についての完全なガイド</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Part 1: リアルタイムのモバイル信号 (Step 1)</h3>
+            <p>1. 'Step 1: Cell' 画面を開きます。スマートフォンが測定したリアルタイムの接続状況が表示されます。通信事業者、ネットワーク（4G / 5G）、バンド、信号レベル（RSRP）、RSRQ、SINR、セル ID です。<br>
+2. 'Signal Quality' は、スマートフォン自身の評価で、スマートフォンから直接取得した信号バー（ステータスバーのアイコンと同じ）です。例：'Great (phone: 4/4 bars)'。GREEN = 4 本（Great）、BLUE = 3 本（Good）、AMBER = 2 本（Moderate）、RED = 0〜1 本（Poor / None）です。スマートフォンが信号バーを報告しない場合は、Part 2 の RSRP の区分が使われ、その旨が行に表示されます。<br>
+3. アプリを開いたまま家の中を歩き回り、信号レベルを見てください。高い（0 dBm に近い）ほど、よい状態です。基地局のほうを向いた窓が、たいてい最もよい値になります。<br>
+4. そのあと、📶 Coverage と 📐 Blueprint（Part 3 と 4）を使って、部屋を比較し、ルーターに最適な場所を見つけてください。</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Part 2: Coverage Map &amp; 信号ヒートマップ (100% FREE)</h3>
+            <p>1. 'Map' タブを開きます。地図は現在の GPS の位置に合わせられ、アプリを開いて歩いた場所に、ご自身の信号の測定値が、色分けされたカバレッジのリングとして表示されます（EXPERIMENTAL：GPS の精度は約 5〜15 m（15〜50 ft））。Android は基地局の場所を報告しないため、基地局は描かれません。上部の '5G Heatmap' をタップすると、5G が使えた場所が表示されます。スマートフォンが 5G の強さを報告する場合は、その強さで色分けされ、紫 = 5G だが、このスマートフォンが 5G のレベルを報告しない（例：Samsung）、グレー = 5G なし（4G のみ）です。<br>
+2. 色分けされた信号ヒートマップの凡例：<br>
+&nbsp;&nbsp;&nbsp;• 🟢 Green：5G Excellent (RSRP &gt; -85 dBm)<br>
+&nbsp;&nbsp;&nbsp;• 🔵 Blue：5G/4G Good (RSRP -85〜-95 dBm)<br>
+&nbsp;&nbsp;&nbsp;• 🟡 Amber：Fair (RSRP -95〜-105 dBm)<br>
+&nbsp;&nbsp;&nbsp;• 🔴 Red：Poor (RSRP &lt; -105 dBm)<br>
+&nbsp;&nbsp;&nbsp;（これらの色は信号の強さを示します。5G だったかどうかは、'5G Heatmap' のスイッチで表示されます。）<br>
+3. '+' と '-' のズームボタンで、道路レベル（17.0x）までズームインしたり、ズームアウトして広い範囲を表示したりできます。地図をドラッグして見回し、リングをタップすると、その測定値（通信事業者、ネットワーク、信号レベル、バンド）が見られます。緑の現在地ボタンで、現在地に戻ります。スマートフォンが GPS の位置を取得するまでは、地図は世界全体を表示し、'🌍 Waiting for GPS…' と表示されます。</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Part 3: 📶 Cellular Signal Coverage &amp; Extension Map (FREE)</h3>
+            <p>1. '📶 Coverage' をタップします。メインのルーターから最も遠い部屋やスペースまで歩いてください。<br>
+2. 図と色は、リアルタイムの Wi-Fi の測定値に従います。見出しの下の行にそれが表示されます。例：'From Wi-Fi -59 dBm (68%)'。スコア 75% 以上（-55 dBm 以上）は緑、50% から（-70 dBm まで）は琥珀色、それ未満は赤です。屋内では、アプリは Wi-Fi だけを使います。モバイル信号は部屋ごとに特定するのが難しいのに対し、Wi-Fi は場所ごとにはっきり変わるためです。Wi-Fi がオフの場合は、'WI-FI NOT CONNECTED' と表示されます。'📶 Test Room Reception' をタップすると診断が表示されます。<br>
+&nbsp;&nbsp;&nbsp;- Green = Strong Signal（スコア 75〜89%）：'🟢 STRONG SIGNAL (No extension nodes needed)'。画面には '🟢 GREEN — STRONG SIGNAL' と表示されます。<br>
+&nbsp;&nbsp;&nbsp;- Flashing Green = Excellent（90% 以上、-46 dBm 以上、たいていルーターのすぐ隣）：'🔥 EXCELLENT SIGNAL (No extension nodes needed)'。画面は背景が脈打ちながら緑に FLASHES し、'🌟 FLASHING GREEN — EXCELLENT SIGNAL!' と表示されます。<br>
+&nbsp;&nbsp;&nbsp;- Amber：'⚡ GOOD RECEPTION (Move router 30 cm or about 1 ft closer to window)'。<br>
+&nbsp;&nbsp;&nbsp;- Red、-80 dBm まで：'⚠️ WEAK SIGNAL. A WI-FI EXTENDER / MESH NODE MAY HELP HERE.'<br>
+&nbsp;&nbsp;&nbsp;- Red、-80 dBm より弱い：'⚠️ WEAK SIGNAL DEAD-ZONE! FITMENT OF A WI-FI EXTENDER / MESH NODE RECOMMENDED HERE.'<br>
+3. '🧪 Test Weak Signal' は、電波の届かない場所の表示がどのように見えるかを示します（-95 dBm のシミュレーションで、そうはっきり表示されます）。そのあと、ライブ表示に戻してください。<br>
+4. '📶 Extender Node Guide'：中継ノードは、ルーターと電波の届かない場所のほぼ中間に置いてください。<br>
+5. '📄 Export Extender Report' (PRO) は、測定値の PDF レポートを共有します。</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Part 4: 📐 Room Selection &amp; Blueprint Modeler (PRO)</h3>
+            <p>1. '📐 Blueprint' をタップします。上部で Room A、Room B、Room C を選びます（タブを長押しすると、名前を変更したり、部屋を追加したりできます）。<br>
+2. その部屋まで歩きます。黄色のルーターアイコン (📡) をタッチしたまま、立っている場所までドラッグして離すと、その部屋の実際の Wi-Fi の測定値が記録されます（Wi-Fi に接続されている必要があります）。1 部屋につき少なくとも 3 回測定してください。<br>
+3. ヘッダーには、その部屋の評価が、📶 Coverage と同じ Coverage スコアで、Wi-Fi の測定値の中央値から表示されます。🟢 Excellent（75% 以上）、🟡 Good（50% 以上）、🔴 Weak（50% 未満、-80 dBm まで）、🔴 Avoid（-80 dBm より弱い）。測定した部屋が 1 つだけの場合は、まだ比べるものがありません。<br>
+4. '🏆 Compare All Rooms' をタップすると、ランキングが表示されます。部屋は、Wi-Fi の測定値の中央値とその Coverage スコアで順位づけされます。測定値のない部屋は「未測定」として表示されます。上位の部屋どうしの差が 2 dB 以内の場合は、「差が小さすぎて判断できない」と表示されます（測定値は、それだけでも数 dB 変動します）。<br>
+5. Physical Motion Warning：歩かずに部屋のタブを切り替えた場合（GPS で移動が 3 m または約 10 ft 未満）、正確な測定のためにその部屋まで歩くよう、警告で知らせます。これは GPS に頼っており、屋内では 5〜15 m（15〜50 ft）以上ずれることがあるため、常に表示されるとは限らず、部屋を切り替えるつもりがなくても表示されることがあります。<br>
+6. '📄 Export Floorplan Report' は、ランキングを PDF レポートとして共有します。<br>
+7. '📄 Paper: A4 (change)' (PRO)、📶 Coverage と 📐 Blueprint のボタンの上：PDF レポートの用紙サイズで、A4 または Letter です。お住まいの地域に合わせて設定されていて、タップすると変更できます。どちらの PDF レポートも、表示されている用紙サイズで作成されます。</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Part 5: 3GPP 信号テレメトリーを理解する</h3>
+            <p>• RSRP (Signal Power)：超高速の 5G ブロードバンドの目標は &gt; -85 dBm。-105 dBm 未満は、弱い信号を示します。<br>
+• RSRQ (Signal Quality)：目標は &gt; -10 dB。信号の純度を測ります。<br>
+• SINR (Signal-to-Noise Ratio)：目標は &gt; 15 dB。SINR が高いほど、ダウンロード/アップロードの速度が速くなります。<br>
+• Band n78 (3500 MHz)：高速の 5G C-Band（見通しが開けている必要があります）。<br>
+• Band n28 / B20 (700-800 MHz)：地方や厚い壁の通過に向いた、広範囲をカバーするバンド。</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Part 6: Radio Band Switch &amp; ネットワークの選択</h3>
+            <p>1. スマートフォンのダイヤラーで `*#*#4636#*#*` をダイヤルすると、Android の Radio Testing 画面が開きます（すべての機種で使えるわけではありません）。<br>
+2. 'Set Preferred Network Type' で：<br>
+&nbsp;&nbsp;&nbsp;- 5G/4G ブロードバンドには 'NR/LTE' を選びます。<br>
+&nbsp;&nbsp;&nbsp;- 混雑した 5G のセルから、別の 4G LTE の基地局に切り替えるには、'LTE Only' を選びます。<br>
+3. Android の設定の 'Network Operators' で、'Select Automatically' をオフにすると、手動で検索して、別の通信事業者の基地局に登録できます。</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Part 7: 5G/LTE ホームゲートウェイ &amp; 八木アンテナの向きの調整</h3>
+            <p>1. 信号が最も高く表示される窓や壁を見つけます（Step 1、📶 Coverage、または 📐 Blueprint）。<br>
+2. 5G/LTE の屋外用指向性八木/MIMO アンテナをそちらに向けるか、ホームゲートウェイルーターをその窓に置きます。<br>
+3. ルーターの管理画面にログインし（例：192.168.1.1）、バンド固定ができる場合は、最もよい結果が得られるバンドに固定します（Step 1 に、現在接続しているバンドが表示されます）。</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Part 8: 重要な免責事項 — 信号の差異に関する FAQ</h3>
+            <p>届く電波は同じでも、スマートフォンのハードウェアとソフトウェアによって、そのデータの解釈が変わります。<br>
+<br>
+1. 信号品質の違い（ハードウェアの要因）<br>
+まったく同じ基地局でも、内部の物理的な部品の違いにより、隣り合う 2 つの異なるブランドでは、まったく違って表示されることがあります。<br>
+• モデムとアンテナ：高級ブランドは、本体のフレームに組み込まれた、精密に設計されたアンテナバンドと組み合わせた高性能モデムを使います。低価格ブランドは、別のモデムと、効率の低い内部アンテナを使うことが多くあります。そのため、高級機はきれいで強い接続を保てるのに、低価格機は同じ基地局から、劣化したノイズの多い信号を受け取ることがあります。<br>
+• 信号のスムージング（ソフトウェア）：画面に表示されるものは、ソフトウェアによって大きく加工されています。一部のメーカーは、信号バーが激しく上下しないように、信号の落ち込みをならす強いソフトウェアフィルターをかけています。あるブランドは信号を「安定しているが弱い」と報告し、別のブランドは「非常に不安定」と報告することがあります。<br>
+<br>
+2. 方位と方向のデータ（到来角）<br>
+正確な方位（スマートフォンから基地局への方向または角度）の計算は複雑で、ブランドやネットワークの世代によって異なります。<br>
+• 到来角 (AoA)：最新の 5G や高度な 4G ネットワークは、到来角という技術を使います。基地局は、アンテナアレイを使って、スマートフォンの信号が届く正確な角度を測定します。しかし、スマートフォン自身は、基地局の方向を自然には知りません。信号を受信していることしかわかりません。<br>
+• ブランドが方位を計算する方法：スマートフォン側から基地局への方位を推定するには、端末が携帯電話の信号データを、内部のコンパス（磁力計）とジャイロスコープと組み合わせる必要があります。<br>
+• センサー校正の問題：ここがブランドによって大きく異なる点です。高級機は、バックグラウンドで GPS データを使って内部のコンパスを常に校正します。ほかの端末は、校正されていない、または品質の異なる磁力計を持っていることがあります。スマートフォン内部のコンパスがずれていると、スマートフォンの方位を近くの基地局と対応づけようとするテレメトリーアプリでは、不正確になることがあります。<br>
+<br>
+ブランドによる違いのまとめ：<br>
+• 高級ブランド：洗練された内部センサーデータ（コンパス/ジャイロ）を提供するため、ソフトウェアが方位を基地局とより確実に対応づけられます。モデムも、よりきれいな信号を取り込みます。<br>
+• 低価格ブランド：センサーのドリフト（コンパスが真北を見失いやすい）があることがあり、方向のテレメトリーの精度が落ちます。モデムは、信号干渉を受けやすい場合があり、位置の精度に影響します。<br>
+<br>
+このアプリが提供する機能とさまざまな数値は、全体を合わせた目安としてのみお使いください。</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Part 9: アプリ情報とバージョン</h3>
+            <p>• アプリ名：CellCoverage 5g<br>
+• バージョン：v1.14 (Build 15)<br>
+• パッケージ ID：com.cellcoverage5g<br>
+• Pro：Google Play を通じた買い切りで、サブスクリプションはありません。購入は、再インストールすると自動的に復元されます。<br>
+• 開発元：AppStack Studio<br>
+• 公式カスタマーサポート：appstack1966@gmail.com<br>
+• 公式ウェブサイト：https://daverimmeruk.github.io/appstack-studio/</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>📚 記事とガイド</h3>
+            <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/two-phones-same-place-different-signal.html" style="color: inherit; font-weight: bold; text-decoration: none;">同じ場所なのに、2 台のスマートフォンで信号が違うのはなぜ？</a></p>
+            <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-really-on-5g.html" style="color: inherit; font-weight: bold; text-decoration: none;">本当に 5G につながっている？ 5G アイコンの意味（NSA、SA、5G+）</a></p>
+            <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/weak-wifi-in-one-room-best-room-for-router.html" style="color: inherit; font-weight: bold; text-decoration: none;">1 つの部屋だけ Wi-Fi が弱い？ ルーターに最適な部屋の見つけ方</a></p>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Appstack-Studio. All rights reserved. | サポート：<a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">Studio ホームハブ</a> | <a href="cellcoverage-policy.html">プライバシーポリシー (English)</a> | <a href="cellcoverage-support.html">カスタマーサポート (English)</a></p>
+    </footer>
+
+</body>
+</html>

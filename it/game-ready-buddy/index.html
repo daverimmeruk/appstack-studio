@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuale utente e schermate — Game Ready Buddy: test di ping e lag</title>
+    <meta name="description" content="Game Ready Buddy misura ping, jitter, perdita di pacchetti e picchi di lag, la frequenza di campionamento del tocco, i fotogrammi al secondo dello schermo e quanto il telefono rallenta quando è caldo. Misurato sul tuo telefono, nessun booster, nessun overlay.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #A78BFA; }
+        h2 { color: #C4B5FD; margin-top: 30px; }
+        h3 { color: #86EFAC; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #A78BFA; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #C4B5FD; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #A78BFA; border: 1px solid #A78BFA; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #A78BFA; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/game-ready-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/game-ready-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/game-ready-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/game-ready-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/game-ready-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/game-ready-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/game-ready-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/game-ready-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/game-ready-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/game-ready-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/game-ready-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/game-ready-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/it/game-ready-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Italiano ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../game-ready-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/game-ready-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/game-ready-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/game-ready-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/game-ready-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/game-ready-buddy/index.html" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li>
+                <li><a href="../../tr/game-ready-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/game-ready-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/game-ready-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/game-ready-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/game-ready-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/game-ready-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/game-ready-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "it";
+        var pages = {"en": "../../game-ready-buddy/index.html", "es": "../../es/game-ready-buddy/index.html", "pt": "../../pt/game-ready-buddy/index.html", "fr": "../../fr/game-ready-buddy/index.html", "de": "../../de/game-ready-buddy/index.html", "it": "../../it/game-ready-buddy/index.html", "tr": "../../tr/game-ready-buddy/index.html", "id": "../../id/game-ready-buddy/index.html", "ar": "../../ar/game-ready-buddy/index.html", "hi": "../../hi/game-ready-buddy/index.html", "ja": "../../ja/game-ready-buddy/index.html", "ko": "../../ko/game-ready-buddy/index.html", "zh": "../../zh/game-ready-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🎮 Game Ready Buddy — Manuale utente</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versione internazionale</p>
+    <p class="app-lang-note">L'app è in inglese. I nomi dei pulsanti e delle schede sono mostrati qui in inglese, come li vedrai nell'app.</p>
+    <img src="../../game-ready-buddy/game-ready-buddy-feature-banner.png" alt="Game Ready Buddy: test di ping, lag, tocco, schermo e calore" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Torna a AppStack Studio</a></p>
+    <div class="btn-group">
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.gamereadybuddy&amp;hl=it" class="btn">▶️ Scaricalo su Google Play</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/privacy.html" class="btn">🔒 Informativa sulla privacy (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/support.html" class="btn">🛡️ Assistenza app (inglese)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Termini di servizio (English)</a>
+    </div>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h2>📖 Manuale di Game Ready Buddy</h2>
+        <p>Come funziona ogni test e cosa significano i voti</p>
+
+        <h3>Cosa fa Game Ready Buddy</h3>
+        <p>Game Ready Buddy misura le cose che rendono fluidi o lenti i giochi online: la tua connessione, il touch screen, la frequenza dei fotogrammi dello schermo e come il telefono gestisce il calore. Ogni numero è misurato da questo telefono mentre guardi.</p>
+        <p>Non cambia nessuna impostazione e non funziona in background. Non può rendere da solo più veloce il tuo telefono o la tua connessione: ti mostra dove sta il problema, così sai cosa cambiare.</p>
+        <p>Per conservare questo manuale, tocca 📤 Share the manual in alto nella scheda Manual: crea un PDF da salvare, inviare per email o stampare.</p>
+
+        <h3>Scheda Ping: test della connessione</h3>
+        <ul>
+            <li>Tocca ▶ 30-second test. Game Ready Buddy invia 10 piccoli pacchetti al secondo a un server pubblico e misura il tempo di ogni risposta, come fa un gioco che invia piccoli aggiornamenti molte volte al secondo.</li>
+            <li>Il primo secondo è un riscaldamento e non viene contato: sveglia la radio del telefono dal risparmio energetico, come fa un gioco in esecuzione che la tiene sveglia.</li>
+            <li>Il ping è il valore centrale di tutti i tempi di risposta (metà erano più veloci, metà più lenti).</li>
+            <li>Il jitter è quanto il tempo cambia da una risposta alla successiva. Un jitter alto dà la sensazione di movimenti a scatti.</li>
+            <li>La perdita di pacchetti conta i pacchetti senza risposta entro 1 secondo. I pacchetti persi danno la sensazione di giocatori che si teletrasportano.</li>
+            <li>I picchi di lag contano le risposte più lente di oltre 50&nbsp;ms rispetto al valore centrale.</li>
+            <li>Il grafico mostra ogni risposta; un segno rosso in alto è un pacchetto perso.</li>
+            <li>Scegli il server con i pulsanti: Cloudflare o Google. Entrambi rispondono dalla loro sede più vicina. I pacchetti sono richieste STUN: i piccoli pacchetti UDP «qual è il mio indirizzo» usati da giochi e videochiamate.</li>
+            <li>La scheda in alto mostra cosa sta usando il telefono ora: Wi-Fi con il suo segnale e la sua banda, oppure i dati mobili.</li>
+        </ul>
+        <p>Da sapere: questo misura solo il viaggio fino a quel server. Il server di un gioco è altrove, quindi il tuo ping dentro un gioco può essere più alto. Un test di 30 secondi usa circa 40&nbsp;KB di dati.</p>
+
+        <h3>Wi-Fi vs dati mobili (Pro)</h3>
+        <ul>
+            <li>Prova Wi-Fi e dati mobili nello stesso momento per 30 secondi, verso lo stesso server, e dice quale era meglio per i giochi in questo momento.</li>
+            <li>Mentre sei sul Wi-Fi, Android attiva i dati mobili accanto ad esso per la durata del test, poi li spegne di nuovo. I dati mobili devono essere attivi e il telefono deve avere una SIM.</li>
+            <li>Se uno dei due non è raggiungibile, il risultato lo dice e viene mostrato solo l'altro.</li>
+            <li>Alcune reti mobili all'inizio non riescono a raggiungere l'indirizzo IPv4 del server. Game Ready Buddy usa allora l'indirizzo IPv6 del server e il risultato dice «over IPv6».</li>
+            <li>Dati mobili usati: circa 40&nbsp;KB.</li>
+        </ul>
+
+        <h3>Scheda Touch</h3>
+        <ul>
+            <li>Tocca ▶ Start touch test. L'intero schermo diventa una griglia.</li>
+            <li>Fai scorrere le dita su ogni parte dello schermo, anche i bordi. Ogni quadrato si illumina di verde quando lo schermo sente un tocco lì. Un quadrato che non si illumina mai, per quante volte ci passi, può essere un punto morto.</li>
+            <li>Touch samples: quante volte al secondo lo schermo riporta la posizione di un dito in movimento. Tieni un dito in movimento per qualche secondo per misurarlo.</li>
+            <li>Most fingers at once: appoggia da 2 a 5 dita insieme per vedere quante ne segue lo schermo.</li>
+            <li>Tocca ✅ Done (o Indietro) per salvare il risultato. Start again cancella la griglia.</li>
+        </ul>
+        <p>Da sapere: alcuni telefoni usano una frequenza di tocco più alta solo dentro i giochi, per esempio tramite un game booster o la modalità gioco. Game Ready Buddy mostra la frequenza che il telefono dà a un'app normale.</p>
+
+        <h3>Scheda Screen</h3>
+        <ul>
+            <li>La scheda mostra le frequenze di aggiornamento che il tuo schermo offre nell'impostazione attuale (per esempio 60, 120&nbsp;Hz) e la frequenza a cui funziona ora.</li>
+            <li>Tocca ▶ Start screen test. Per 10 secondi un'immagine in movimento gira alla frequenza più alta consentita dall'impostazione, e viene registrato il tempo di ogni fotogramma.</li>
+            <li>Frames per second: quanti fotogrammi lo schermo ha mostrato davvero ogni secondo.</li>
+            <li>Frames on time: i fotogrammi che hanno impiegato più di una volta e mezza il tempo normale di un fotogramma sono contati come in ritardo. I fotogrammi in ritardo sono ciò che vedi come scatti.</li>
+            <li>Se è elencata una sola frequenza, lo schermo può essere impostato a una frequenza fissa: guarda in Settings › Display (Motion smoothness o Smooth display).</li>
+            <li>Il risparmio energetico spesso limita lo schermo a 60&nbsp;Hz: la scheda ti avvisa quando è attivo.</li>
+        </ul>
+        <p>Da sapere: l'immagine in movimento è leggera di proposito, quindi questo mostra la fluidità dello schermo stesso, non la potenza grafica per giochi pesanti.</p>
+
+        <h3>Scheda Heat</h3>
+        <ul>
+            <li>Tocca ▶ 5-minute test e poi Start. Ogni core del processore fa lo stesso pezzo di calcolo più e più volte, e Game Ready Buddy conta quanto lavoro viene fatto ogni 5 secondi.</li>
+            <li>La velocità iniziale viene misurata dal secondo 5 al secondo 30. Dopo, la velocità è mostrata come percentuale della velocità iniziale.</li>
+            <li>Quando un telefono si scalda, rallenta il processore per proteggersi. Il grafico mostra quando e di quanto (la linea tratteggiata è il 90%).</li>
+            <li>Il risultato mostra la velocità alla fine (media degli ultimi 30 secondi), la velocità più bassa, quando è scesa per la prima volta sotto il 90%, la temperatura della batteria all'inizio e alla fine e il livello di calore più alto riportato da Android.</li>
+            <li>Tieni aperto Game Ready Buddy: uscire dall'app ferma il test. I risultati sotto i 30 secondi non si possono salvare.</li>
+            <li>Per la sicurezza del tuo telefono il test si ferma da solo se la batteria raggiunge 46&nbsp;°C (115&nbsp;°F) o Android riporta che il telefono è molto caldo. Non parte sotto il 20% di batteria a meno che il telefono sia in carica.</li>
+            <li>La ricarica aggiunge calore: il risultato dice se il telefono era in carica.</li>
+            <li>Temperature: le temperature sono mostrate in °C o °F. L'app parte con l'unità usata nel paese in cui è impostato il tuo telefono; tocca 🌡️ Temperature per cambiarla. I risultati mostrano anche l'altra unità tra parentesi, per esempio 31.2&nbsp;°C (88.2&nbsp;°F), così un report condiviso è chiaro ovunque venga letto. I risultati salvati in precedenza mantengono l'unità con cui sono stati salvati.</li>
+        </ul>
+        <p>Da sapere: questo carica solo il processore. I giochi caricano anche il chip grafico, quindi un gioco può scaldare il telefono prima di quanto mostri questo test.</p>
+
+        <h3>Scheda Report e voti</h3>
+        <p>La scheda Report mostra il risultato più recente di ogni test con un voto e indica l'area più debole con alcuni consigli. I consigli sono indicazioni generali, non misurazioni.</p>
+        <p>I voti sono la guida di Game Ready Buddy per i giochi online veloci:</p>
+        <ul>
+            <li>Ping: 🌟 Excellent fino a 30&nbsp;ms · 🟢 Good fino a 60&nbsp;ms · 🟡 Fair fino a 100&nbsp;ms · 🔴 Poor oltre 100&nbsp;ms</li>
+            <li>Jitter: 🌟 fino a 5&nbsp;ms · 🟢 fino a 15&nbsp;ms · 🟡 fino a 30&nbsp;ms · 🔴 oltre 30&nbsp;ms</li>
+            <li>Perdita di pacchetti: 🌟 nessuna · 🟢 fino all'1% · 🟡 fino al 3% · 🔴 oltre il 3%</li>
+            <li>Picchi di lag: 🌟 nessuno · 🟢 fino all'1% delle risposte · 🟡 fino al 5% · 🔴 oltre il 5%</li>
+            <li>Il voto della connessione è il più basso di questi quattro.</li>
+            <li>Touch samples: 🌟 240 al secondo o più · 🟢 120 o più · 🟡 60 o più · 🔴 sotto 60</li>
+            <li>Frames per second: 🌟 110 o più · 🟢 85 o più · 🟡 55 o più · 🔴 sotto 55</li>
+            <li>Frames on time: 🌟 99% o più · 🟢 97% o più · 🟡 90% o più · 🔴 sotto 90%. Il voto dello schermo è il più basso dei due.</li>
+            <li>Heat (velocità alla fine): 🌟 90% o più · 🟢 75% o più · 🟡 60% o più · 🔴 sotto 60%. Se il test ha dovuto fermarsi per proteggere il telefono dal calore, il voto del calore è al massimo 🟡 Fair.</li>
+        </ul>
+
+        <h3>Formato carta del PDF: A4 o Letter</h3>
+        <p>Il PDF del manuale e il report PDF di Pro sono creati su carta A4 o Letter.</p>
+        <p>📄 Paper: A4 o Letter è il pulsante sotto questa sezione nella scheda Manual. Viene impostato in base alla tua regione; toccalo per cambiarlo. Entrambi i PDF usano il formato carta mostrato.</p>
+
+        <h3>Pro</h3>
+        <p>Pro è un unico pagamento per sempre, senza abbonamento. Aggiunge:</p>
+        <ul>
+            <li>⭐ Wi-Fi vs dati mobili, provati nello stesso momento</li>
+            <li>⭐ Test della connessione di 2 minuti (un test più lungo coglie più picchi di lag)</li>
+            <li>⭐ Test del calore di 15 minuti (come una lunga sessione di gioco)</li>
+            <li>⭐ History: ogni test che hai fatto, con il risultato completo; elimina uno o cancella tutto</li>
+            <li>⭐ Report PDF del risultato più recente di ogni test, da salvare, inviare per email o stampare</li>
+        </ul>
+        <p>Tutto il resto è gratis. Tocca GO PRO in alto per acquistare o per ripristinare un acquisto su un telefono nuovo.</p>
+
+        <h3>Privacy</h3>
+        <ul>
+            <li>Nessun account e nessun accesso.</li>
+            <li>I risultati dei test sono conservati solo su questo telefono. Non ne viene fatto il backup nel cloud e non vengono copiati su un telefono nuovo.</li>
+            <li>Il test della connessione invia piccole richieste STUN al server che hai scelto (stun.cloudflare.com di Cloudflare o stun.l.google.com di Google). Vedono il tuo indirizzo internet, come con qualsiasi connessione, e rispondono con quello. Nei pacchetti non c'è nulla su di te o sul tuo telefono.</li>
+            <li>Non servono posizione, contatti, file, overlay, VPN né usage access.</li>
+            <li>Un PDF lascia il telefono solo se lo condividi.</li>
+        </ul>
+
+        <h3>About</h3>
+        <p>Game Ready Buddy v1.9 (Build 11)</p>
+        <p>Editore: AppStack Studio</p>
+
+        <h3>⚡ PERCHÉ GAME READY BUDDY</h3>
+        <p>Game Ready Buddy mostra solo ciò che ha misurato sul tuo telefono, e dice chiaramente cosa ogni test può e non può dirti.</p>
+
+        <table class="rival-table">
+            <tr>
+                <th>Domanda</th>
+                <th>App tipiche di booster / ping</th>
+                <th>Game Ready Buddy</th>
+            </tr>
+            <tr>
+                <td>La mia connessione è lenta?</td>
+                <td>Un solo numero di ping, spesso un solo tentativo</td>
+                <td><strong>300 pacchetti in 30 secondi: ping, jitter, perdita di pacchetti e picchi di lag, con un grafico dal vivo</strong></td>
+            </tr>
+            <tr>
+                <td>Wi-Fi o dati mobili?</td>
+                <td>Non mostrate</td>
+                <td><strong>⭐ Pro: entrambi provati nello stesso momento, affiancati</strong></td>
+            </tr>
+            <tr>
+                <td>Il mio telefono rallenta quando è caldo?</td>
+                <td>Pulsanti «cooling» o «boost»</td>
+                <td><strong>Velocità misurata in 5 minuti, temperatura della batteria e livello di calore di Android</strong></td>
+            </tr>
+            <tr>
+                <td>Quanto è fluido il mio schermo?</td>
+                <td>Il numero nelle impostazioni</td>
+                <td><strong>Veri fotogrammi al secondo e fotogrammi in ritardo, misurati fotogramma per fotogramma</strong></td>
+            </tr>
+            <tr>
+                <td>Overlay, VPN o permessi extra</td>
+                <td>Spesso necessari</td>
+                <td><strong>Nessuno: nessun overlay, nessuna VPN, nessuna posizione, nessun usage access</strong></td>
+            </tr>
+            <tr>
+                <td>Prezzo</td>
+                <td>Spesso un abbonamento</td>
+                <td><strong>Gratis, Pro è un unico pagamento per sempre (nessun abbonamento)</strong></td>
+            </tr>
+        </table>
+
+        <h3>⚠️ AVVISO IMPORTANTE</h3>
+        <ul>
+            <li>Il test della connessione misura il viaggio di andata e ritorno verso il server di prova (Cloudflare o Google). Il server di un gioco è altrove, quindi il tuo ping dentro un gioco può essere più alto o più basso.</li>
+            <li>Il test del calore carica solo il processore. I giochi caricano anche il chip grafico, quindi un gioco può scaldare il telefono prima.</li>
+            <li>I voti sono la guida di Game Ready Buddy per i giochi online veloci, elencati per intero sopra. Game Ready Buddy non può rendere da solo più veloce il tuo telefono o la tua connessione.</li>
+            <li>Game Ready Buddy non è affiliato con nessun gioco, produttore di giochi, produttore di telefoni o fornitore di rete.</li>
+        </ul>
+    </div>
+
+    <h2>Galleria degli screenshot</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card">
+            <img src="../../game-ready-buddy/game-ready-buddy-ping.jpg" alt="Scheda Ping">
+            <p><strong>1. Ping</strong><br>Ping, jitter, perdita di pacchetti e picchi di lag, con ogni risposta sul grafico.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../game-ready-buddy/game-ready-buddy-touch.jpg" alt="Test Touch">
+            <p><strong>2. Touch</strong><br>L'intero schermo come griglia: ogni quadrato che risponde si illumina di verde.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../game-ready-buddy/game-ready-buddy-screen.jpg" alt="Scheda Screen">
+            <p><strong>3. Screen</strong><br>Le frequenze di aggiornamento che il tuo schermo offre; il test poi misura ogni fotogramma.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../game-ready-buddy/game-ready-buddy-heat.jpg" alt="Scheda Heat">
+            <p><strong>4. Heat</strong><br>Quanto il telefono rallenta mentre si scalda.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../game-ready-buddy/game-ready-buddy-report.jpg" alt="Scheda Report">
+            <p><strong>5. Report</strong><br>Il risultato più recente di ogni test, con un voto.</p>
+        </div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Schermate: misurazioni reali su un Samsung Galaxy S24.</p>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 Articoli e guide</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/why-does-my-game-lag-ping-jitter-packet-loss.html" style="color: inherit; font-weight: bold; text-decoration: none;">Perché il mio gioco va a scatti? Ping, jitter e perdita di pacchetti spiegati</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" style="color: inherit; font-weight: bold; text-decoration: none;">Il tuo telefono è pronto per i giochi online? Ping, tocco, schermo e calore spiegati</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

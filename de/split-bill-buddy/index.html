@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benutzerhandbuch &amp; Screenshots — Split Bill Buddy</title>
+    <meta name="description" content="Split Bill Buddy führt die gemeinsamen Kosten einer Gruppe auf einem Handy: Reisen, Wohngemeinschaften, Vereine und Essen gehen. Trage jede Ausgabe ein, mit wer gezahlt hat und wie sie aufgeteilt wird (gleichmäßig, nach Anteilen, nach Prozent oder nach genauen Beträgen), und sieh den Saldo jeder Person und die wenigsten Zahlungen, die alle ausgleichen. So viele Ausgaben, wie du willst, jede Währung. Kein Konto, keine Werbung; alles bleibt auf deinem Handy. Einmal zahlen für Pro, kein Abo.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #E5E7EB; }
+        h2 { color: #F3F4F6; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #E5E7EB; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #F3F4F6; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #E5E7EB; border: 1px solid #E5E7EB; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #E5E7EB; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/split-bill-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/split-bill-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/de/split-bill-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Deutsch ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../split-bill-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/split-bill-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/split-bill-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/split-bill-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/split-bill-buddy/index.html" hreflang="de" lang="de" data-lang="de" aria-current="true">Deutsch</a></li>
+                <li><a href="../../it/split-bill-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/split-bill-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/split-bill-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/split-bill-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/split-bill-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/split-bill-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/split-bill-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/split-bill-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "de";
+        var pages = {"en": "../../split-bill-buddy/index.html", "es": "../../es/split-bill-buddy/index.html", "pt": "../../pt/split-bill-buddy/index.html", "fr": "../../fr/split-bill-buddy/index.html", "de": "../../de/split-bill-buddy/index.html", "it": "../../it/split-bill-buddy/index.html", "tr": "../../tr/split-bill-buddy/index.html", "id": "../../id/split-bill-buddy/index.html", "ar": "../../ar/split-bill-buddy/index.html", "hi": "../../hi/split-bill-buddy/index.html", "ja": "../../ja/split-bill-buddy/index.html", "ko": "../../ko/split-bill-buddy/index.html", "zh": "../../zh/split-bill-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🧾 Split Bill Buddy — Benutzerhandbuch</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Internationale Version</p>
+    <p class="app-lang-note">Die App ist auf Englisch. Schaltflächen- und Tab-Namen stehen hier auf Englisch, so wie du sie in der App siehst.</p>
+    <img src="../../split-bill-buddy/split-bill-buddy-feature-banner.png" alt="Split Bill Buddy: gemeinsame Kosten, wer wem zahlt" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Zurück zu AppStack Studio</a></p>
+    <div>
+        <a href="https://daverimmeruk.github.io/appstack-studio/split-bill-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/split-bill-buddy/support.html" class="btn">🛟 App-Support (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Nutzungsbedingungen (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Split Bill Buddy Manual</h2>
+        <p>Alles unten ist der Text der Anleitung aus der App (Tab 📖 Manual), übersetzt.</p>
+        <h3>👋 Was Split Bill Buddy kann</h3>
+        <p>Es führt die gemeinsamen Kosten einer Gruppe (eine Reise, eine Wohngemeinschaft, ein Verein, ein Essen) auf deinem Handy. Du trägst jede Ausgabe ein, mit wer sie bezahlt hat und wie sie aufgeteilt wird, und die App berechnet den Saldo jeder Person und die wenigsten Zahlungen, die alle ausgleichen. Es gibt keine Grenze für die Ausgaben, die du an einem Tag hinzufügen kannst.</p>
+        <p>Was es nicht tut: Es synchronisiert nicht zwischen Handys, die anderen Leute können also nicht ihre eigenen Ausgaben eintragen; eine Person führt die Gruppe und teilt die Zusammenfassung. Es hat keine Konten, bewegt kein Geld, verknüpft sich nicht mit einer Bank oder einer Zahlungs-App und sucht keine Wechselkurse.</p>
+
+        <h3>👥 Deine Gruppe</h3>
+        <p>Tippe auf ＋ Add a group, gib einen Namen ein und tippe die Namen der Leute ein, ein Name pro Zeile. Eine Gruppe hat 2 bis 16 Personen. Nur Namen: Die App liest deine Kontakte nicht.</p>
+        <p>Im Tab 👥 Group fügt ＋ Add a person später jemanden hinzu, und ein Tipp auf eine Person ändert den Namen oder entfernt sie. Eine Person, die in einer Ausgabe oder Zahlung vorkommt, kann nicht entfernt werden, bis diese geändert oder gelöscht sind, damit die Rechnung immer stimmt.</p>
+        <p>✏️ Change benennt die Gruppe um. 📝 Notes speichert alles zur Gruppe. Bei mehr als einer Gruppe wählt 🔁 Switch die Gruppe, die auf jedem Tab angezeigt wird. 🗑 Delete entfernt die Gruppe mit ihren Ausgaben, Zahlungen und Belegfotos.</p>
+
+        <h3>🧾 Eine Ausgabe hinzufügen</h3>
+        <p>Tippe im Tab 🧾 Expenses auf ➕ Add an expense. Tippe ein, wofür sie war und den Betrag, wähle, wer gezahlt hat, und wähle, wie sie aufgeteilt wird. Das Datum ist heute; tippe darauf, um es zu ändern. Eine Notiz ist freiwillig.</p>
+        <p>Jede Ausgabe wird aufgelistet, die neueste zuerst, mit Betrag, wer gezahlt hat und wie sie aufgeteilt wurde. Tippe auf eine, um sie zu ändern oder zu löschen. Die Summe der Gruppe steht oben.</p>
+
+        <h3>➗ Die vier Arten der Aufteilung</h3>
+        <ul>
+            <li>Equally: Hake die Leute an, für die die Ausgabe ist. Alle, die angehakt sind, zahlen gleich viel.</li>
+            <li>By shares: Gib jeder Person eine Anzahl von Anteilen. Eine Person mit 2 Anteilen zahlt doppelt so viel wie eine Person mit 1. Lass das Feld leer bei jemandem, der nicht dabei ist. Beispiel: 90 mit 2 Anteilen für Alex und 1 für Sam sind 60 für Alex und 30 für Sam.</li>
+            <li>By percentage: Tippe den Prozentsatz jeder Person ein. Sie müssen zusammen 100 ergeben.</li>
+            <li>By exact amounts: Tippe den Betrag jeder Person ein. Sie müssen zusammen die Ausgabe ergeben.</li>
+        </ul>
+        <p>Die Person, die gezahlt hat, kann in der Aufteilung sein oder nicht: Wenn Alex für ein Ticket zahlt, das nur für Sam ist, hake nur Sam an.</p>
+        <p>Wenn ein Betrag nicht genau teilbar ist, teilt die App ihn bis zur kleinsten Einheit der Währung auf, sodass die Anteile immer die Ausgabe ergeben. Jede Person bekommt ihren abgerundeten Anteil, und die übrigen Einheiten gehen je eine an die Leute mit den größten Resten, frühere Personen in der Gruppe zuerst. Beispiel: 100,00 gleichmäßig auf 3 Personen sind 33,34, 33,33 und 33,33.</p>
+
+        <h3>🤝 Ausgleichen</h3>
+        <p>Der Tab 🤝 Settle up zeigt den Saldo jeder Person: bekommt zurück, schuldet oder ausgeglichen.<br>Saldo = für Ausgaben gezahlt - Anteil an den Ausgaben + geleistete Zahlungen - erhaltene Zahlungen.</p>
+        <p>Who pays whom listet die wenigsten Zahlungen auf, die jeden Saldo auf null bringen. Die App prüft jede Möglichkeit, die Leute in kleinere Gruppen zu teilen, deren Salden sich aufheben, und innerhalb jeder Gruppe zahlt die Person, die am meisten schuldet, an die Person, die am meisten zurückbekommt. Beispiel: Wenn Alex 30 zurückbekommt, Sam 20 schuldet und Jo 10 schuldet, gleichen zwei Zahlungen alle aus: Sam zahlt Alex 20 und Jo zahlt Alex 10.</p>
+        <p>Wenn eine Zahlung geleistet wurde, tippe daneben auf ✅ Mark as paid. ➕ Record a payment speichert jede andere Zahlung zwischen zwei Personen, zum Beispiel eine Teilzahlung. Geleistete Zahlungen stehen am Ende des Tabs; tippe auf eine, um sie zu löschen. Die App führt nur das Protokoll: Bezahlt wird von den Leuten selbst, wie sie wollen.</p>
+
+        <h3>💱 Geld und Währungen</h3>
+        <p>Eine neue Gruppe startet in der Währung deines Handys; du kannst beim Hinzufügen der Gruppe eine andere wählen. Die Währung wird mit der Gruppe gespeichert, damit sich die Beträge nicht ändern, wenn sich Sprache oder Region des Handys später ändern. ✏️ Change kann die Währung der Gruppe ändern, solange die Gruppe keine Ausgaben oder Zahlungen hat.</p>
+        <p>Beträge können mit Dezimalpunkt oder Dezimalkomma eingetippt werden und werden so angezeigt, wie dein Handy Zahlen schreibt. Währungen ohne kleinere Einheiten werden in ganzen Einheiten geführt.</p>
+        <p>Mit Pro kann eine Ausgabe in einer anderen Währung sein: Tippe in der Ausgabe auf 💱 Currency, wähle die Währung und tippe den Kurs ein, den du bekommen hast (wie viel der Währung der Gruppe eine Einheit der anderen Währung ist). Die App multipliziert den Betrag mit deinem Kurs, rundet auf die kleinste Einheit der Gruppe und speichert den ursprünglichen Betrag und den Kurs mit der Ausgabe. Die App sucht keine Kurse: Nimm den Kurs von deinem Beleg, deiner Kartenabrechnung oder der Wechselstube.</p>
+
+        <h3>📷 Belegfotos</h3>
+        <p>Mit Pro kann eine Ausgabe ein Foto ihres Belegs speichern: 📷 Add a receipt photo in der Ausgabe, dann mache ein Foto mit der Kamera-App des Handys oder wähle eines aus deinen Fotos. Die App braucht dafür keine Kamera- oder Speicherberechtigung. Eine verkleinerte Kopie des Fotos wird in der App gespeichert; tippe in der Ausgabe darauf, um es zu sehen. Es wird mit der Ausgabe gelöscht.</p>
+
+        <h3>📤 Die Zusammenfassung teilen</h3>
+        <p>📤 Share as text im Tab 🧾 Expenses sendet die Zusammenfassung als einfachen Text an jede App, die Text annimmt, etwa einen Gruppenchat oder eine E-Mail: die Summe, den Saldo jeder Person, wer wem zahlt, die geleisteten Zahlungen und die Ausgaben. Das ist gratis.</p>
+        <p>Mit Pro macht 📄 Summary PDF ein PDF mit den Salden, wer wem zahlt, den geleisteten Zahlungen und jeder Ausgabe mit dem Anteil jeder Person, und 📊 Spreadsheet (CSV) speichert die Ausgaben und Zahlungen für eine Tabellenkalkulation, mit einer Anteilsspalte für jede Person.</p>
+
+        <h3>📄 Paper für die PDFs</h3>
+        <p>📤 Share the manual oben auf diesem Tab macht dieses Handbuch zu einem PDF. Die PDFs sind auf A4- oder Letter-Papier, eingestellt nach dem Land deines Handys (Letter in den USA, Kanada, Mexiko und einigen anderen). 📄 Paper für die PDFs am Ende dieses Tabs ändert das, und deine Wahl bleibt erhalten.</p>
+
+        <h3>⭐ Pro</h3>
+        <p>Eine Einmalzahlung, für immer, kein Abo:</p>
+        <ul>
+            <li>👥 So viele Gruppen, wie du willst (Free: 1)</li>
+            <li>💱 Ausgaben in anderen Währungen, mit deinem Kurs</li>
+            <li>📷 Belegfotos</li>
+            <li>📄 Summary PDF und 📊 Tabelle (CSV)</li>
+        </ul>
+        <p>Free enthält immer eine Gruppe mit bis zu 16 Personen, so viele Ausgaben, wie du willst, alle vier Arten der Aufteilung, die Salden, wer wem zahlt, als bezahlt markierte Zahlungen und die Zusammenfassung als Text. Tippe oben auf GO PRO. Restore purchase bringt Pro auf einem neuen Handy mit demselben Google-Konto zurück.</p>
+
+        <h3>🔒 Datenschutz</h3>
+        <p>Kein Konto und keine Werbung. Die App fragt nach keinen Berechtigungen: kein Zugriff auf Kontakte, Standort, Kamera oder Speicher, und kein eigenes Internet (Google Play Billing, das für Pro genutzt wird, hat sein eigenes). Ein Belegfoto wird von der Kamera-App deines Handys aufgenommen oder in der Foto-Auswahl von Android gewählt.</p>
+        <p>Deine Gruppen, Ausgaben, Zahlungen und Belegfotos bleiben auf diesem Handy und verlassen es nur, wenn du eine Zusammenfassung teilst. Handy-Backups enthalten sie nicht: Teile vor einem Handywechsel die Zusammenfassung an dich selbst (das PDF oder die Tabelle mit Pro).</p>
+
+        <h3>About</h3>
+        <p>Split Bill Buddy v1.1 (Build 2)</p>
+        <p>Herausgeber: AppStack Studio</p>
+
+        <h3>🧾 WARUM SPLIT BILL BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>Frage</th><th>Manche Apps zum Rechnung teilen</th><th>Split Bill Buddy</th></tr>
+            <tr><td>Was kostet es?</td><td>Ein Abo für die volle App</td><td><strong>Eine Gruppe mit allem, was du zum Teilen und Ausgleichen brauchst; Pro ist einmal zahlen fürs Leben (kein Abo)</strong></td></tr>
+            <tr><td>Ausgaben an einem Tag</td><td>Eine Tagesgrenze für neue Ausgaben, außer du zahlst</td><td><strong>So viele, wie du willst, jeden Tag</strong></td></tr>
+            <tr><td>Konto</td><td>Alle melden sich mit einer E-Mail-Adresse an</td><td><strong>Kein Konto: Ein Handy führt die Gruppe und teilt die Zusammenfassung</strong></td></tr>
+            <tr><td>Werbung</td><td>Werbung, außer du zahlst</td><td><strong>Keine Werbung</strong></td></tr>
+            <tr><td>Deine Daten</td><td>Auf deren Servern gehalten</td><td><strong>Bleibt auf deinem Handy; nur geteilt, wenn du eine Zusammenfassung teilst</strong></td></tr>
+            <tr><td>Krumme Beträge</td><td>Es steht nicht da, wie gerundet wird</td><td><strong>Bis zur kleinsten Einheit der Währung aufgeteilt, sodass die Anteile immer aufgehen; das Manual sagt, wie</strong></td></tr>
+        </table>
+
+        <h3>⚠️ GUT ZU WISSEN</h3>
+        <ul>
+            <li>Ein Handy führt die Gruppe. Die App synchronisiert nicht zwischen Handys, die anderen Leute können also nicht ihre eigenen Ausgaben eintragen: Die Person, die die Gruppe führt, teilt die Zusammenfassung.</li>
+            <li>Die App bewegt kein Geld und hat keine Verknüpfungen zu Banken oder Zahlungs-Apps. Die Leute zahlen einander, wie sie wollen, und du markierst die Zahlung als bezahlt.</li>
+            <li>Die App sucht keine Wechselkurse. Bei einer Ausgabe in einer anderen Währung (Pro) tippst du den Kurs ein, den du bekommen hast.</li>
+            <li>Eine Gruppe hat 2 bis 16 Personen.</li>
+        </ul>
+    </div>
+
+    <h2>App-Screenshots</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../split-bill-buddy/split-bill-buddy-group.jpg" alt="Group"><p><strong>1. Group</strong><br>Die Gruppe, ihre Leute und was jeder bezahlt hat.</p></div>
+        <div class="screenshot-card"><img src="../../split-bill-buddy/split-bill-buddy-expenses.jpg" alt="Expenses"><p><strong>2. Expenses</strong><br>Jede Ausgabe mit wer gezahlt hat und wie sie aufgeteilt wurde.</p></div>
+        <div class="screenshot-card"><img src="../../split-bill-buddy/split-bill-buddy-settle.jpg" alt="Settle up"><p><strong>3. Settle up</strong><br>Jeder Saldo und die wenigsten Zahlungen, die alle ausgleichen.</p></div>
+        <div class="screenshot-card"><img src="../../split-bill-buddy/split-bill-buddy-manual.jpg" alt="Das Handbuch"><p><strong>4. Das Handbuch</strong><br>Alles erklärt, in der App und als PDF.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Screenshots: Split Bill Buddy 1.0 auf einem Samsung-Galaxy-Handy; die gezeigte Gruppe, Namen und Ausgaben sind Beispieldaten.</p>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

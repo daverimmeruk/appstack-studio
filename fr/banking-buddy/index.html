@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuel d'utilisation et captures d'écran — Banking Buddy</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0F172A; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #0EA5E9; }
+        h2 { color: #38BDF8; margin-top: 30px; }
+        h3 { color: #7DD3FC; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #1E293B; border: 1px solid #334155; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #1E293B; border: 1px solid #334155; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #334155; padding-top: 20px; text-align: center; }
+        a { color: #0EA5E9; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0F172A; color: #38BDF8; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #334155; }
+        .btn { display: inline-block; background-color: #1E293B; color: #0EA5E9; border: 1px solid #0EA5E9; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #0EA5E9; color: #0F172A; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/banking-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/banking-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/banking-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/banking-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/banking-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/banking-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/banking-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/banking-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/banking-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/banking-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/banking-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/banking-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/banking-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/banking-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/fr/banking-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Français ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../banking-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/banking-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/banking-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/banking-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a></li>
+                <li><a href="../../de/banking-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/banking-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/banking-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/banking-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/banking-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/banking-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/banking-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/banking-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/banking-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "fr";
+        var pages = {"en": "../../banking-buddy/index.html", "es": "../../es/banking-buddy/index.html", "pt": "../../pt/banking-buddy/index.html", "fr": "../../fr/banking-buddy/index.html", "de": "../../de/banking-buddy/index.html", "it": "../../it/banking-buddy/index.html", "tr": "../../tr/banking-buddy/index.html", "id": "../../id/banking-buddy/index.html", "ar": "../../ar/banking-buddy/index.html", "hi": "../../hi/banking-buddy/index.html", "ja": "../../ja/banking-buddy/index.html", "ko": "../../ko/banking-buddy/index.html", "zh": "../../zh/banking-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🏦 Banking Buddy — Manuel d'utilisation</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Version internationale</p>
+    <p class="app-lang-note">L'app est en anglais. Les noms des boutons et des onglets sont montrés ici en anglais, tels que vous les verrez dans l'app.</p>
+    <img src="../../banking-buddy/banking-buddy-feature-banner.png" alt="Bannière de présentation de Banking Buddy" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Retour à AppStack Studio</a></p>
+    <div class="btn-group">
+        <a href="https://play.google.com/store/apps/details?id=com.bankingbuddy.app&amp;hl=fr" class="btn">▶️ Disponible sur Google Play</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/banking-buddy/banking-buddy-privacy.html" class="btn">🔒 Politique de confidentialité (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/banking-buddy/banking-buddy-support.html" class="btn">🛡️ Assistance de l'application (anglais)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Conditions d'utilisation (English)</a>
+    </div>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h2>📖 Manuel de Banking Buddy</h2>
+        <p>Comment fonctionne Banking Buddy, étape par étape</p>
+
+        <h3>Ce que fait Banking Buddy</h3>
+        <p>Vos applications bancaires envoient des alertes quand de l'argent entre ou sort. Banking Buddy rassemble ces alertes de toutes les applications bancaires que vous avez choisies en un seul endroit, pour que vous n'ayez pas à ouvrir l'application de chaque banque.</p>
+        <p>Chaque alerte est marquée 💚 Money in, ❤️ Money out ou 🔔 Notice et enregistrée dans Logs, où vous pouvez ajouter une note et la partager. Les paiements refusés ou échoués et les rappels de paiements à venir sont marqués 🔔 Notice, car aucun argent n'a bougé.</p>
+
+        <h3>⚠️ Important : les alertes de votre banque doivent être activées</h3>
+        <p>Banking Buddy ne se connecte pas à votre banque et ne demande jamais d'identifiants ni de mots de passe bancaires. Il ne peut voir que les notifications que vos applications bancaires affichent déjà sur ce téléphone.</p>
+        <ul>
+            <li>Ouvrez chaque application bancaire et activez ses notifications (alertes de paiement, de transaction ou de dépenses). Chaque banque les nomme différemment.</li>
+            <li>Vérifiez aussi qu'Android autorise cette application bancaire à afficher des notifications (Settings &gt; Notifications).</li>
+            <li>Si votre banque n'envoie pas d'alerte pour quelque chose, Banking Buddy ne peut pas l'afficher.</li>
+            <li>Les alertes arrivées avant l'activation de Banking Buddy ne peuvent pas être ajoutées.</li>
+        </ul>
+
+        <h3>Pour commencer (3 étapes)</h3>
+        <p>1. Onglet Banks : touchez + Bank et choisissez vos applications bancaires. Les applications qui ressemblent à des applications bancaires sont listées en premier, avec leurs propres icônes.</p>
+        <p>2. Touchez Turn on en haut, lisez la courte explication et touchez Agree &amp; continue. Dans l'écran Notification access d'Android, trouvez Banking Buddy et activez-le, puis revenez. La carte du haut devient verte et indique « Banking Buddy is on ».</p>
+        <p>3. C'est tout. Désormais, chaque alerte envoyée par les applications bancaires choisies est enregistrée dans l'onglet Logs.</p>
+
+        <h3>🧪 Demo bank</h3>
+        <p>Banking Buddy est livré avec « Demo Bank » : des alertes d'exemple pour essayer chaque fonction avant que votre propre banque n'envoie quoi que ce soit. Ce n'est pas de l'argent réel, et Logs l'indique tant que la démo est affichée.</p>
+        <ul>
+            <li>Les alertes d'exemple sont datées de ce mois-ci et des deux mois précédents (elles se renouvellent au début d'un nouveau mois) : salaire, paiements par carte, un prêt auto, une facture d'électricité, un remboursement en euros, un paiement en dollars, un paiement refusé et un avis de relevé, avec une note, une alerte ⭐ Saved et deux paiements réguliers (Salary et Car loan). Leurs montants sont dans la devise de votre téléphone.</li>
+            <li>📨 Send a demo alert (onglet Banks) : ajoute une nouvelle alerte de démonstration de la même façon qu'une alerte de banque est enregistrée, avec la fenêtre d'information. Le commutateur Demo Bank et vos Filters s'y appliquent aussi.</li>
+            <li>La démo n'utilise aucune des places gratuites (2 applications bancaires, 2 paiements réguliers), et ses alertes sont toujours affichées.</li>
+            <li>Son argent d'exemple n'est jamais ajouté à votre argent réel : les totaux de All Banks (ligne Today, 📊 Summary et 📄 CSV) ne comptent que vos propres banques.</li>
+            <li>Version gratuite : avec Demo Bank sélectionnée dans Logs, vous pouvez essayer ⭐ CSV et ⭐ Summary sur les alertes d'exemple. Les alertes d'exemple du jour commencent aussi comme ⚠️ new, pour que vous voyiez comment les alertes non lues sont marquées.</li>
+            <li>🙈 Hide demo (ou la corbeille de Demo Bank) masque la démo. Vos propres banques et alertes ne sont pas touchées. 🧪 Show the demo bank la ramène avec de nouvelles alertes d'exemple.</li>
+        </ul>
+
+        <h3>Onglet Banks</h3>
+        <ul>
+            <li>+ Bank : choisissez une application bancaire de votre téléphone.</li>
+            <li>Commutateur : activé = ses alertes sont enregistrées, désactivé = ses alertes sont ignorées.</li>
+            <li>Corbeille : retire l'application de Banking Buddy (on vous demande d'abord). Les alertes déjà enregistrées restent dans Logs.</li>
+            <li>La version gratuite lit 2 applications bancaires. Pro en lit autant que vous voulez. Une banque qui affiche « Needs Pro - alerts not being read » dépasse la limite gratuite.</li>
+            <li>⚠️ 2 new · tap to read : les nouvelles alertes que vous n'avez pas encore regardées, même si vous avez balayé la fenêtre d'information. Touchez-le pour ouvrir cette banque dans Logs. ✓ Mark all alerts read supprime tous les ⚠️ d'un coup.</li>
+        </ul>
+
+        <h3>Onglet Filters</h3>
+        <p>Choisissez quelles alertes sont enregistrées :</p>
+        <ul>
+            <li>Money In, Money Out et General Bank Notices peuvent chacun être désactivés.</li>
+            <li>Must include : n'enregistre que les alertes qui contiennent l'un de ces mots. Mettez une virgule entre les mots, par exemple Salary, Rent.</li>
+            <li>Exclude : n'enregistre jamais les alertes qui contiennent ces mots (par exemple Offer, Marketing).</li>
+            <li>Désactiver Enable Filtering Rules enregistre tout.</li>
+        </ul>
+        <p>Touchez Save Filter Settings quand vous avez terminé ; les modifications sont aussi enregistrées quand vous quittez l'onglet Filters. Les filtres s'appliquent aux nouvelles alertes.</p>
+
+        <h3>Onglet Logs</h3>
+        <ul>
+            <li>Touchez le nom d'une banque en haut pour ne voir que cette banque, ou All Banks pour tout voir.</li>
+            <li>Sous le nom de la banque : l'argent entré et sorti aujourd'hui, additionné d'après les alertes du jour.</li>
+            <li>🔍 Search : saisissez un commerce, un bénéficiaire, un montant ou une note pour retrouver des alertes.</li>
+            <li>Chaque alerte affiche MONEY IN, MONEY OUT ou NOTICE, la banque, l'heure et le message de la banque.</li>
+            <li>Les nouvelles alertes affichent ⚠️ NEW avant le nom de la banque. Une fois que vous les avez vues dans Logs, elles comptent comme lues quand vous quittez Logs, passez à une autre banque ou fermez l'application, et le ⚠️ de l'onglet Banks disparaît.</li>
+        </ul>
+        <p>Boutons de chaque alerte :</p>
+        <ul>
+            <li>✏️ Note : ajoutez votre propre note. Touchez un bouton rapide (Salary, Rent, Bills, Shopping, Business, Transfer) ou saisissez la vôtre. Pour supprimer une note, touchez ✏️ Note, puis Delete note (l'alerte est conservée).</li>
+            <li>💾 Save : marque l'alerte ⭐ Saved. Les alertes Saved sont conservées quand vous touchez Clear.</li>
+            <li>🔁 Regular : donnez un nom à un paiement qui revient régulièrement, comme Salary ou Car loan (voir l'onglet Regular).</li>
+            <li>📤 Share : envoyez une alerte par WhatsApp, e-mail, SMS ou n'importe quelle application.</li>
+            <li>🗑️ : supprime une alerte (on vous demande d'abord).</li>
+        </ul>
+        <ul>
+            <li>📤 Share en haut : partage toutes les alertes affichées.</li>
+            <li>Clear : supprime les alertes de toutes les banques, pas seulement de la banque affichée, sauf celles marquées ⭐ Saved.</li>
+            <li>⭐ CSV et ⭐ Summary : voir ⭐ Pro plus bas.</li>
+        </ul>
+        <p>La version gratuite affiche les 30 derniers jours (plus les alertes ⭐ Saved). Les alertes plus anciennes restent sur votre téléphone et réapparaissent avec Pro. Banking Buddy garde jusqu'à 1 000 alertes ; quand c'est plein, les plus anciennes non enregistrées sont supprimées en premier.</p>
+
+        <h3>🔁 Onglet Regular</h3>
+        <p>Donnez un nom aux paiements réguliers, comme Salary (argent entrant) ou Car loan (argent sortant).</p>
+        <p>1. Dans Logs, touchez 🔁 Regular sur l'alerte.</p>
+        <p>2. Saisissez un nom ou touchez un bouton rapide (Salary, Car loan, Rent, Mortgage…).</p>
+        <p>3. Vérifiez les mots à rechercher. Banking Buddy suggère le payeur ou le bénéficiaire d'après l'alerte, par exemple « ACME LTD ». Touchez Save.</p>
+        <p>Les alertes enregistrées de la même application bancaire contenant ces mots reçoivent tout de suite le nom, et les nouvelles aussi. Les alertes nommées affichent 🔁 et le nom, et la fenêtre d'information dit, par exemple, « 💚 Salary · Your Bank ».</p>
+        <p>L'onglet Regular liste chacun avec son dernier montant et sa date, et :</p>
+        <ul>
+            <li>✅ Seen this month, ou</li>
+            <li>⏳ Not seen yet this month, plus le jour habituel une fois qu'il a été vu sur 2 mois ou plus.</li>
+        </ul>
+        <p>Cela est calculé uniquement à partir des alertes reçues par votre téléphone.</p>
+        <p>Touchez un paiement régulier pour le modifier ; la corbeille le supprime (les alertes elles-mêmes sont conservées). La version gratuite nomme 2 paiements réguliers ; Pro en nomme autant que vous voulez.</p>
+
+        <h3>Fenêtres d'information</h3>
+        <p>Quand une nouvelle alerte est enregistrée, Banking Buddy affiche une courte fenêtre d'information en bas de l'écran, par exemple « 💚 Money in · Your Bank » et le titre de la banque.</p>
+        <p>Sur Android 13 et versions ultérieures, ces fenêtres n'apparaissent pendant que Banking Buddy est fermé que si vous autorisez les notifications. Banking Buddy le demande une fois, après l'activation de l'accès aux notifications. Pour le changer plus tard : Settings &gt; Apps &gt; Banking Buddy &gt; Notifications. Les alertes sont enregistrées dans tous les cas.</p>
+        <p>Si une banque envoie la même alerte à nouveau dans les 2 minutes, elle n'est enregistrée et affichée qu'une seule fois.</p>
+
+        <h3>🌍 Toute devise, tout pays</h3>
+        <p>Banking Buddy trouve le montant dans les alertes de votre banque dans n'importe quelle devise : £, €, $, ¥, ₹, zł, kr, R$, CHF et les autres, ou un code de devise comme EUR ou JPY, avec le nombre écrit à la façon de votre pays (1,234.56 · 1.234,56 · 1 234,56). Les totaux sont séparés pour chaque devise et écrits comme votre téléphone écrit l'argent.</p>
+        <ul>
+            <li>Un signe $, ¥, kr ou Rs seul est lu comme la devise de votre téléphone quand c'en est une (par ex. des dollars australiens sur un téléphone australien) ; sinon $ veut dire dollars américains.</li>
+            <li>Banking Buddy connaît les mots que les banques emploient pour l'argent entrant et sortant en anglais, allemand, français, espagnol, italien, néerlandais, portugais et polonais. Les alertes dans d'autres langues sont quand même enregistrées ; quand il ne peut pas dire si l'argent est entré ou sorti, l'alerte est conservée comme 🔔 Notice et n'est pas ajoutée aux totaux.</li>
+        </ul>
+
+        <h3>⭐ Pro</h3>
+        <p>Pro est un paiement unique, à vie. Pas d'abonnement.</p>
+        <ul>
+            <li>Applications bancaires illimitées</li>
+            <li>Historique complet des alertes</li>
+            <li>Paiements réguliers illimités</li>
+            <li>📊 Summary : choisissez Week, Month ou Year. Pour chaque banque : l'argent entrant, l'argent sortant et la différence (entrant moins sortant), réparti par type : vos paiements réguliers nommés (Salary, Car loan…), puis Other money in et Other money out. Avec All Banks choisi dans Logs, il affiche aussi toutes les banques ensemble (vos propres banques ; les alertes d'exemple de Demo Bank sont exclues). Les devises différentes sont séparées. Les semaines commencent le premier jour de la semaine de votre téléphone ; le CSV utilise toujours du lundi au dimanche.</li>
+            <li>📄 CSV : choisissez d'abord All banks together ou une seule banque. Le fichier contient le Summary (chaque semaine, mois et année, par banque et par type, plus toutes les banques ensemble si choisi), puis chaque alerte avec la date, l'heure, la banque, le type, le nom du paiement régulier, le montant (l'argent sortant en négatif), le message et votre note, pour Excel, Google Sheets ou votre comptable.</li>
+            <li>Les totaux sont additionnés à partir des montants écrits dans les alertes. Les notices et les alertes sans montant ne sont pas comptées, donc les totaux peuvent différer de votre relevé bancaire.</li>
+        </ul>
+        <p>Touchez GO PRO en haut. Vous l'avez déjà acheté, ou vous avez un nouveau téléphone avec le même compte Google ? Touchez Restore purchase.</p>
+
+        <h3>Votre vie privée</h3>
+        <ul>
+            <li>Banking Buddy ne lit que les alertes des applications bancaires que vous ajoutez et activez. Les notifications de toutes les autres applications sont ignorées et jamais enregistrées.</li>
+            <li>Les alertes sont enregistrées sur ce téléphone uniquement. Elles ne sont pas sauvegardées et l'application ne les envoie jamais ailleurs. Elles ne quittent votre téléphone que lorsque vous touchez Share ou exportez un CSV.</li>
+            <li>Aucun identifiant bancaire, mot de passe ou compte n'est nécessaire.</li>
+            <li>Pour que Banking Buddy cesse de lire les alertes, touchez Settings sur la carte verte et désactivez Banking Buddy.</li>
+        </ul>
+
+        <h3>📄 Le manuel en PDF</h3>
+        <p>📤 Share the manual (PDF) dans l'onglet Manual transforme ce manuel en PDF à enregistrer, envoyer par e-mail ou imprimer.</p>
+        <p>📄 Paper : A4 ou Letter. Il est réglé d'après votre région ; touchez-le pour le changer.</p>
+
+        <h3>Vous ne voyez pas les alertes ?</h3>
+        <ul>
+            <li>La carte du haut est-elle verte (« Banking Buddy is on ») ? Sinon, touchez Turn on.</li>
+            <li>Le commutateur de la banque est-il activé dans l'onglet Banks ?</li>
+            <li>Les notifications sont-elles activées dans l'application bancaire elle-même ? Banking Buddy ne peut afficher que les alertes que votre banque envoie.</li>
+            <li>Vos Filters désactivent-ils ce type d'alerte ?</li>
+            <li>Version gratuite : seules 2 applications bancaires sont lues.</li>
+        </ul>
+
+        <h3>À propos</h3>
+        <p>Banking Buddy v1.14 (Build 16)</p>
+        <p>Éditeur : AppStack Studio</p>
+
+        <h3>⚡ POURQUOI BANKING BUDDY</h3>
+        <p>Banking Buddy garde les alertes d'argent entrant et sortant de toutes les applications bancaires que vous avez choisies dans une seule liste, sur votre téléphone.</p>
+        <p>🌍 <strong>Détecte et fonctionne dans toutes les devises :</strong> £, €, $, ¥, ₹, zł, kr, R$ et les autres, avec des totaux séparés pour chaque devise et écrits à la façon de votre pays. L'argent entrant et sortant est reconnu en anglais, allemand, français, espagnol, italien, néerlandais, portugais et polonais.</p>
+
+        <table class="rival-table">
+            <tr>
+                <th>Fonction</th>
+                <th>Ouvrir chaque application bancaire</th>
+                <th>Banking Buddy</th>
+            </tr>
+            <tr>
+                <td>Les alertes de toutes vos banques au même endroit</td>
+                <td>Une application à la fois</td>
+                <td><strong>Une seule liste, avec un filtre pour chaque banque</strong></td>
+            </tr>
+            <tr>
+                <td>Vos propres notes sur les paiements</td>
+                <td>Dépend de la banque</td>
+                <td><strong>✏️ Note sur n'importe quelle alerte</strong></td>
+            </tr>
+            <tr>
+                <td>Paiements réguliers nommés (par ex. Salary, Car loan)</td>
+                <td>Dépend de la banque</td>
+                <td><strong>🔁 Onglet Regular : dernier montant et « seen this month »</strong></td>
+            </tr>
+            <tr>
+                <td>Totaux par semaine, mois et année pour chaque banque et pour toutes les banques ensemble</td>
+                <td>Une banque à la fois</td>
+                <td><strong>📊 Summary (Pro) : argent entrant, argent sortant et différence, par type</strong></td>
+            </tr>
+            <tr>
+                <td>Nouvelles alertes que vous avez balayées</td>
+                <td>Disparues de la barre de notifications</td>
+                <td><strong>⚠️ New sur la carte de la banque jusqu'à ce que vous les ayez vues dans Logs</strong></td>
+            </tr>
+            <tr>
+                <td>Identifiants bancaires nécessaires</td>
+                <td>Oui, pour chaque application</td>
+                <td><strong>Aucun : il lit les alertes que vos applications bancaires affichent déjà</strong></td>
+            </tr>
+        </table>
+
+        <h3>⚠️ AVERTISSEMENT IMPORTANT</h3>
+        <ul>
+            <li>Banking Buddy n'est pas une banque et n'est connecté à aucune banque. Il affiche seulement les notifications que vos applications bancaires envoient à ce téléphone.</li>
+            <li>L'argent entrant et sortant, les montants et les totaux sont lus dans le texte de ces alertes, donc ils peuvent différer de votre relevé bancaire. Vérifiez toujours votre application bancaire ou votre relevé pour connaître votre vrai solde.</li>
+            <li>Banking Buddy n'est affilié à aucune banque. Les noms et icônes de banques affichés dans l'application appartiennent à leurs propriétaires et viennent des applications installées sur votre téléphone.</li>
+        </ul>
+    </div>
+
+    <h2>Galerie de captures d'écran de l'app</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card">
+            <img src="../../banking-buddy/banking-buddy-banks.jpg" alt="Banks">
+            <p><strong>1. Banks</strong><br>Vos applications bancaires choisies, avec leurs icônes, leurs commutateurs et les ⚠️ nouvelles alertes.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../banking-buddy/banking-buddy-logs.jpg" alt="Logs">
+            <p><strong>2. Logs</strong><br>Alertes d'argent entrant et sortant, totaux du jour, marques ⚠️ NEW, recherche, notes et partage.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../banking-buddy/banking-buddy-currencies.jpg" alt="Alertes dans toute devise">
+            <p><strong>3. Toute devise</strong><br>Des alertes en livres, en euros, en wons, en zlotys et plus : l'argent entrant et sortant du jour est séparé pour chaque devise.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../banking-buddy/banking-buddy-regular.jpg" alt="Paiements réguliers">
+            <p><strong>4. Regular</strong><br>Paiements réguliers nommés : dernier montant et « seen this month ».</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../banking-buddy/banking-buddy-manual.jpg" alt="Manuel d'utilisation">
+            <p><strong>5. Manual</strong><br>Le guide complet dans l'application, avec 🌍 Toute devise, tout pays.</p>
+        </div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Les captures d'écran montrent des alertes de test en plusieurs devises, venant d'un exemple d'application bancaire et de la Demo Bank intégrée (alertes d'exemple, pas de l'argent réel), dans la version gratuite.</p>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 Articles et guides</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/track-spending-without-giving-your-bank-login.html" style="color: inherit; font-weight: bold; text-decoration: none;">Suivre vos dépenses sans donner vos identifiants bancaires à aucune application</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/did-my-salary-arrive-check-regular-payments.html" style="color: inherit; font-weight: bold; text-decoration: none;">Mon salaire est-il arrivé ? Comment vérifier les paiements réguliers sans ouvrir chaque application bancaire</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/bank-alerts-in-several-currencies-one-list.html" style="color: inherit; font-weight: bold; text-decoration: none;">Des comptes en livres, en euros et en dollars ? Gardez toutes les alertes bancaires dans une seule liste</a></p>
+        <p class="older-articles" style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/archive.html#banking-buddy" style="color: inherit; text-decoration: underline;">📚 Anciens articles (1)</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

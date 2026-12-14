@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل المستخدم ولقطات الشاشة — Reading Log Buddy</title>
+    <meta name="description" content="Reading Log Buddy يحفظ كتبك على 4 رفوف، ويقيس وقت قراءتك، ويعرض سنتك. أضف كتابًا بكتابته أو بمسح ISBN الخاص به، وشغّل المؤقت عندما تقرأ، وشاهد الصفحات في اليوم لإنهائه بحلول تاريخ، وضع هدفًا سنويًا، وقيّم الكتب واحتفظ بالملاحظات والاقتباسات. بلا حساب وبلا إعلانات؛ كل شيء يبقى على هاتفك. دفعة واحدة لـ Pro، بلا اشتراك.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #9FBFB0; }
+        h2 { color: #D5E6DE; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #9FBFB0; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #D5E6DE; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #9FBFB0; border: 1px solid #9FBFB0; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #9FBFB0; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/reading-log-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/reading-log-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/reading-log-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/reading-log-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/reading-log-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/reading-log-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/reading-log-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/reading-log-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/reading-log-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/reading-log-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/reading-log-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/reading-log-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/reading-log-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/reading-log-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ar/reading-log-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 العربية ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../reading-log-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/reading-log-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/reading-log-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/reading-log-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/reading-log-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/reading-log-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/reading-log-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/reading-log-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/reading-log-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar" aria-current="true">العربية</a></li>
+                <li><a href="../../hi/reading-log-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/reading-log-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/reading-log-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/reading-log-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ar";
+        var pages = {"en": "../../reading-log-buddy/index.html", "es": "../../es/reading-log-buddy/index.html", "pt": "../../pt/reading-log-buddy/index.html", "fr": "../../fr/reading-log-buddy/index.html", "de": "../../de/reading-log-buddy/index.html", "it": "../../it/reading-log-buddy/index.html", "tr": "../../tr/reading-log-buddy/index.html", "id": "../../id/reading-log-buddy/index.html", "ar": "../../ar/reading-log-buddy/index.html", "hi": "../../hi/reading-log-buddy/index.html", "ja": "../../ja/reading-log-buddy/index.html", "ko": "../../ko/reading-log-buddy/index.html", "zh": "../../zh/reading-log-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>📚 Reading Log Buddy — دليل المستخدم</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 نسخة دولية</p>
+    <p class="app-lang-note">التطبيق باللغة الإنجليزية. تظهر أسماء الأزرار والتبويبات هنا بالإنجليزية كما سترونها في التطبيق.</p>
+    <img src="../../reading-log-buddy/reading-log-buddy-feature-banner.png" alt="Reading Log Buddy: الكتب والصفحات والوقت وسنتك" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; العودة إلى AppStack Studio</a></p>
+    <div>
+        <a href="https://daverimmeruk.github.io/appstack-studio/reading-log-buddy/privacy.html" class="btn">🔒 سياسة الخصوصية (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/reading-log-buddy/support.html" class="btn">🛟 دعم التطبيق (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 شروط الخدمة (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Reading Log Buddy Manual</h2>
+        <p>كل ما يلي هو نص الدليل نفسه من التطبيق (تبويب 📖 Manual)، مترجماً.</p>
+        <h3>👋 ما الذي يفعله Reading Log Buddy</h3>
+        <p>يحفظ كتبك على 4 رفوف (Reading وTo read وFinished وStopped)، ويقيس وقت قراءتك، ويحسب الصفحات التي قرأتها، ويعرض سنتك: الهدف والكتب التي أنهيتها والصفحات والوقت.</p>
+        <p>ما لا يفعله: لا يبحث عن الكتب في الإنترنت، لذا لا توجد أغلفة أو أوصاف. أنت تكتب العنوان والمؤلف؛ ويمكن كتابة ISBN أو مسحه. ليس فيه حسابات ولا مزامنة بين الهواتف.</p>
+
+        <h3>📚 إضافة كتاب</h3>
+        <p>في تبويبة 📚 Books اضغط ➕ Add a book واكتب العنوان. المؤلف وISBN وعدد الصفحات اختيارية؛ وعدد الصفحات يعطي التقدم والصفحات في اليوم. اختر الرف: To read أو Reading أو Finished.</p>
+        <p>📷 Scan the ISBN يفتح ماسح الرموز من Google: وجّهه إلى الباركود على الغلاف الخلفي. يبدأ باركود ISBN للكتاب بـ 978 أو 979. الماسح جزء من خدمات Google Play وله وصوله الخاص إلى الكاميرا، لذا لا يطلب هذا التطبيق إذن الكاميرا. في المرة الأولى قد يستغرق Android لحظة لتجهيز الماسح. يُفحص ISBN: 13 رقمًا، أو ISBN أقدم من 10 خانات، يُحوَّل إلى 13 رقمًا.</p>
+        <p>كتاب لديك بالفعل (ISBN نفسه، أو العنوان والمؤلف نفسهما) لا يُضاف مرتين. النسخة المجانية تحفظ حتى 10 كتب؛ وPro يحفظ ما تشاء.</p>
+
+        <h3>📖 الرفوف</h3>
+        <p>اضغط على كتاب لرؤيته ونقله. 📖 Start reading يضع كتابًا على رف Reading ويحفظ يوم بدأت. ✅ Finished يحفظ اليوم على أنه يوم أنهيته ويطلب تقييمًا. ⏸️ Stop reading it يضع كتابًا تخليت عنه على رف Stopped، عند الصفحة التي بلغتها؛ و📖 Start reading again يعيده.</p>
+        <p>Shelf في أعلى القائمة يعرض رفًا واحدًا، و🔍 Find يعرض الكتب التي فيها كلمات في العنوان أو المؤلف، أو ISBN. ✏️ Change the details يغيّر العنوان والمؤلف وISBN والصفحات والصفحة التي أنت عندها والتواريخ. 🗑 Delete يزيل كتابًا والقراءة المسجلة له.</p>
+
+        <h3>⏱️ مؤقت القراءة</h3>
+        <p>اضغط ⏱️ Start the timer على كتاب في رف Reading. تعرض تبويبة ⏱️ Reading الكتاب والوقت الذي بدأت فيه. يواصل المؤقت العمل عندما تغادر التطبيق أو تطفئ الشاشة، لأنه يحفظ فقط الوقت الذي بدأ فيه.</p>
+        <p>عندما تضع الكتاب، اضغط ⏹ Stop and save. تُملأ الدقائق (مقرَّبة إلى أقرب دقيقة، 1 على الأقل)؛ اكتب الصفحة التي بلغتها واضغط Save. Keep timing يعود إلى المؤقت، وDiscard يوقفه دون حفظ. يعمل مؤقت واحد في كل مرة.</p>
+
+        <h3>📝 تسجيل القراءة</h3>
+        <p>📝 Log reading يضيف قراءة لم تقِس وقتها: التاريخ والدقائق والصفحة التي بلغتها. الصفحات المقروءة هي الصفحة التي بلغتها ناقص الصفحة التي كنت عندها. مثال: كنت عند الصفحة 120 وبلغت الصفحة 145، فقد قرأت 25 صفحة.</p>
+        <p>عندما تبلغ الصفحة الأخيرة، يسأل التطبيق هل ينقل الكتاب إلى Finished. الكتاب في To read أو Stopped ينتقل إلى Reading عندما تسجّل قراءة له.</p>
+        <p>تعرض تبويبة ⏱️ Reading اليوم وآخر 7 أيام، والكتب التي تقرؤها، وكل ما سُجّل، الأحدث أولًا. اضغط على قراءة مسجلة لحذفها؛ والصفحة التي عندها الكتاب لا تتغير.</p>
+
+        <h3>📅 الصفحات في اليوم</h3>
+        <p>📅 Finish by… على كتاب يحدد اليوم الذي تريد إنهاءه فيه. يوزّع التطبيق الصفحات المتبقية على الأيام المتبقية، محتسبًا اليوم وذلك اليوم معًا، ويقرّب إلى الأعلى. مثال: كتاب من 300 صفحة، أنت عند الصفحة 100 وتريد إنهاءه خلال 10 أيام: 200 صفحة على 10 أيام هي 20 صفحة في اليوم. يظهر الرقم تحت الكتاب وينخفض كلما قرأت. يحتاج إلى عدد صفحات الكتاب.</p>
+
+        <h3>🎯 سنتك</h3>
+        <p>تعرض تبويبة 📅 Year هدف السنة ومدى تقدمك: الكتب المنتهية والكتب التي ما زال عليك إنهاؤها والأيام المتبقية في السنة. يُحتسب الكتاب في السنة التي أنهيته فيها. 🎯 Set a goal يأخذ عدد الكتب، حتى 1,000.</p>
+        <p>📊 السنة بالأرقام: الكتب المنتهية والصفحات المقروءة والوقت المقروء والأيام التي فيها قراءة. تأتي الصفحات والوقت من القراءة التي سجلتها، لذا فالكتاب الذي أنهيته دون تسجيل قراءة يُحتسب كتابًا لكنه لا يضيف صفحات أو وقتًا. اختر سنة سابقة في الأعلى عندما تكون لديك.</p>
+        <p>مع Pro، يعرض 📈 Month by month كتب كل شهر وصفحاته ووقته، مع شريط للصفحات.</p>
+
+        <h3>⭐ التقييمات والملاحظات والاقتباسات</h3>
+        <p>⭐ Rate it يعطي كتابًا منتهيًا من 1 إلى 5 نجوم، أو بلا تقييم. 📝 Notes يحفظ ملاحظاتك الخاصة عن كتاب. 💬 Quotes يحفظ الأسطر التي تريد تذكرها، كل منها مع صفحتها. تبقى على هذا الهاتف.</p>
+
+        <h3>📄 مراجعة السنة وجدول البيانات</h3>
+        <p>مع Pro، يُنشئ 📄 Year review (PDF) في تبويبة 📅 Year سنتك بصيغة PDF: الهدف والأرقام وشهرًا بشهر وكل كتاب أنهيته، بتاريخه وتقييمه.</p>
+        <p>مع Pro، يحفظ 📊 All books (CSV) كل كتاب لجدول بيانات: العنوان والمؤلف وISBN والتقييم والصفحات والرف والتواريخ (مكتوبة سنة-شهر-يوم) والصفحة التي أنت عندها والوقت والصفحات المسجلة وملاحظاتك واقتباساتك. أسماء الأعمدة هي التي يستخدمها تصدير Goodreads.</p>
+        <p>مع Pro، يقرأ 📥 Add books from a CSV file ملفًا أنشأه هذا التطبيق أو تصدير Goodreads (My Books › Import and export › Export Library): العنوان والمؤلف وISBN والصفحات والتقييم والرف والتواريخ والمراجعة. الكتب التي لديك بالفعل تُترك، ويخبرك التطبيق كم كتابًا سيضيف قبل أن يضيفها.</p>
+
+        <h3>📄 Paper for the PDFs</h3>
+        <p>📤 Share the manual في أعلى هذا التبويب يصنع هذا الدليل بصيغة PDF. ملفات PDF على ورق A4 أو Letter، بحسب بلد هاتفك (Letter في الولايات المتحدة وكندا والمكسيك وبعض البلدان الأخرى). يغيّره 📄 Paper for the PDFs، في نهاية هذا التبويب، ويُحفظ اختيارك.</p>
+
+        <h3>⭐ Pro</h3>
+        <p>دفعة واحدة مدى الحياة، بدون اشتراك:</p>
+        <ul>
+            <li>📚 ما تشاء من الكتب (المجاني: 10)</li>
+            <li>📈 سنتك شهرًا بشهر</li>
+            <li>📄 مراجعة السنة بصيغة PDF</li>
+            <li>📊 كل كتبك في جدول بيانات (CSV)</li>
+            <li>📥 أضف كتبًا من ملف CSV، وكذلك من تصدير Goodreads</li>
+        </ul>
+        <p>المجاني يتضمن دائمًا حتى 10 كتب ومسح ISBN ومؤقت القراءة والقراءة المسجلة والصفحات في اليوم وهدفًا سنويًا والتقييمات والملاحظات والاقتباسات. اضغط GO PRO في الأعلى. Restore purchase يعيد Pro على هاتف جديد بحساب Google نفسه.</p>
+
+        <h3>🔒 الخصوصية</h3>
+        <p>بلا حساب وبلا إعلانات. لا يطلب التطبيق أي أذونات: لا وصول إلى الكاميرا أو جهات الاتصال أو الموقع أو التخزين، ولا يستخدم الإنترنت من تلقاء نفسه (لـ Google Play Billing، المستخدم لـ Pro، استخدامه الخاص). يستخدم مسح ISBN شاشة ماسح الرموز من Google، ويُختار ملف CSV للإضافة في منتقي الملفات في Android.</p>
+        <p>كتبك وقراءتك وملاحظاتك واقتباساتك تبقى على هذا الهاتف، ولا تغادره إلا عندما تشارك ملف PDF أو جدول البيانات. النسخ الاحتياطية للهاتف لا تتضمنها: قبل تغيير الهواتف، شارك جدول البيانات لنفسك (مع Pro) وأضفه على الهاتف الجديد.</p>
+
+        <h3>حول التطبيق</h3>
+        <p>Reading Log Buddy v1.1 (Build 2)</p>
+        <p>الناشر: AppStack Studio</p>
+
+        <h3>📚 لماذا READING LOG BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>السؤال</th><th>كثير من تطبيقات القراءة</th><th>Reading Log Buddy</th></tr>
+            <tr><td>كم يكلّف؟</td><td>اشتراك شهري أو سنوي</td><td><strong>المجاني فيه الرفوف والمؤقت والهدف؛ وPro دفعة واحدة مدى الحياة (بلا اشتراك)</strong></td></tr>
+            <tr><td>المزيد من الكتب</td><td>شاهد إعلانات أو ادفع لإضافة كتاب آخر</td><td><strong>المجاني يحفظ 10 كتب؛ وPro يحفظ ما تشاء</strong></td></tr>
+            <tr><td>الحساب</td><td>التسجيل، غالبًا بحساب اجتماعي</td><td><strong>بدون حساب، بدون تسجيل</strong></td></tr>
+            <tr><td>بياناتك</td><td>تُحفظ على خوادمهم</td><td><strong>تبقى على هاتفك؛ ولا تُشارك إلا عندما ترسل ملف PDF أو جدول البيانات</strong></td></tr>
+            <tr><td>سنتك</td><td>إحصاءات خلف اشتراك</td><td><strong>الهدف وأرقام السنة مجانًا؛ وشهرًا بشهر وملف PDF مع Pro</strong></td></tr>
+            <tr><td>الانتقال إليه</td><td>ابدأ من الصفر</td><td><strong>مع Pro، أضف كتبك من تصدير Goodreads (CSV)</strong></td></tr>
+        </table>
+
+        <h3>⚠️ من الجيد أن تعرف</h3>
+        <ul>
+            <li>التطبيق لا يبحث عن الكتب في الإنترنت، لذا لا توجد أغلفة أو أوصاف: أنت تكتب العنوان والمؤلف، ويمكن كتابة ISBN أو مسحه.</li>
+            <li>يستخدم مسح ISBN شاشة ماسح الرموز من Google، وهي جزء من خدمات Google Play؛ وفي المرة الأولى قد يحتاج الهاتف إلى اتصال بالإنترنت لتجهيزه.</li>
+            <li>لا توجد مزامنة بين الهواتف ولا نسخة سحابية. مع Pro، يحتوي جدول البيانات كل كتاب ويمكن إضافته على هاتف جديد.</li>
+            <li>المجاني يحفظ حتى 10 كتب، مع المؤقت والقراءة المسجلة والهدف والتقييمات والملاحظات والاقتباسات.</li>
+        </ul>
+    </div>
+
+    <h2>معرض لقطات الشاشة</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../reading-log-buddy/reading-log-buddy-books.jpg" alt="Books"><p><strong>1. Books</strong><br>رفوفك والمؤقت وكل كتاب مع موضعك فيه.</p></div>
+        <div class="screenshot-card"><img src="../../reading-log-buddy/reading-log-buddy-reading.jpg" alt="Reading"><p><strong>2. Reading</strong><br>المؤقت واليوم وآخر 7 أيام، والصفحات في اليوم للإنهاء بحلول تاريخ.</p></div>
+        <div class="screenshot-card"><img src="../../reading-log-buddy/reading-log-buddy-year.jpg" alt="Year"><p><strong>3. Year</strong><br>هدفك وسنتك بالأرقام.</p></div>
+        <div class="screenshot-card"><img src="../../reading-log-buddy/reading-log-buddy-manual.jpg" alt="الدليل"><p><strong>4. The manual</strong><br>كل شيء مشروح، في التطبيق وبصيغة PDF.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">لقطات الشاشة: Reading Log Buddy 1.0 على هاتف Samsung Galaxy؛ والكتب والقراءة المعروضة بيانات نموذجية.</p>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

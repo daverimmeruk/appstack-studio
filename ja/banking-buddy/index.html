@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ユーザーマニュアルとスクリーンショット — Banking Buddy</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0F172A; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #0EA5E9; }
+        h2 { color: #38BDF8; margin-top: 30px; }
+        h3 { color: #7DD3FC; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #1E293B; border: 1px solid #334155; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #1E293B; border: 1px solid #334155; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #334155; padding-top: 20px; text-align: center; }
+        a { color: #0EA5E9; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0F172A; color: #38BDF8; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #334155; }
+        .btn { display: inline-block; background-color: #1E293B; color: #0EA5E9; border: 1px solid #0EA5E9; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #0EA5E9; color: #0F172A; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/banking-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/banking-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/banking-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/banking-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/banking-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/banking-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/banking-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/banking-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/banking-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/banking-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/banking-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/banking-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/banking-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/banking-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ja/banking-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 日本語 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../banking-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/banking-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/banking-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/banking-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/banking-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/banking-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/banking-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/banking-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/banking-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/banking-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/banking-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li>
+                <li><a href="../../ko/banking-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/banking-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ja";
+        var pages = {"en": "../../banking-buddy/index.html", "es": "../../es/banking-buddy/index.html", "pt": "../../pt/banking-buddy/index.html", "fr": "../../fr/banking-buddy/index.html", "de": "../../de/banking-buddy/index.html", "it": "../../it/banking-buddy/index.html", "tr": "../../tr/banking-buddy/index.html", "id": "../../id/banking-buddy/index.html", "ar": "../../ar/banking-buddy/index.html", "hi": "../../hi/banking-buddy/index.html", "ja": "../../ja/banking-buddy/index.html", "ko": "../../ko/banking-buddy/index.html", "zh": "../../zh/banking-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🏦 Banking Buddy — ユーザーマニュアル</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国際版</p>
+    <p class="app-lang-note">アプリは英語です。ボタン名とタブ名は、アプリで表示されるとおり英語のままで載せています。</p>
+    <img src="../../banking-buddy/banking-buddy-feature-banner.png" alt="Banking Buddy のフィーチャーバナー" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; AppStack Studio に戻る</a></p>
+    <div class="btn-group">
+        <a href="https://play.google.com/store/apps/details?id=com.bankingbuddy.app&amp;hl=ja" class="btn">▶️ Google Play で手に入れよう</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/banking-buddy/banking-buddy-privacy.html" class="btn">🔒 プライバシーポリシー（英語）</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/banking-buddy/banking-buddy-support.html" class="btn">🛡️ App Support (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 利用規約（英語）</a>
+    </div>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h2>📖 Banking Buddy マニュアル</h2>
+        <p>Banking Buddy の使い方を順番に説明します</p>
+
+        <h3>Banking Buddy でできること</h3>
+        <p>銀行アプリは、お金が入ったときや出たときに通知を送ります。Banking Buddy は、選んだすべての銀行アプリからその通知を 1 か所に集めるので、銀行ごとにアプリを開く必要がありません。</p>
+        <p>通知は、それぞれ 💚 Money in、❤️ Money out、🔔 Notice のいずれかに分類され、Logs に保存されます。Logs では、メモを追加したり共有したりできます。拒否された支払いや失敗した支払い、支払い期日のお知らせは、お金が動いていないため、🔔 Notice に分類されます。</p>
+
+        <h3>⚠️ 重要：銀行自身の通知がオンになっている必要があります</h3>
+        <p>Banking Buddy は銀行に接続せず、銀行のログイン情報やパスワードを求めることもありません。このスマートフォンで銀行アプリがすでに表示している通知しか見ることができません。</p>
+        <ul>
+            <li>それぞれの銀行アプリを開き、通知（支払い、取引、利用額の通知）をオンにしてください。名前は銀行ごとに違います。</li>
+            <li>また、Android がその銀行アプリの通知表示を許可しているかも確認してください（Settings &gt; Notifications）。</li>
+            <li>銀行が何かについて通知を送らない場合、Banking Buddy はそれを表示できません。</li>
+            <li>Banking Buddy をオンにする前に届いた通知は、追加できません。</li>
+        </ul>
+
+        <h3>はじめかた（3 ステップ）</h3>
+        <p>1. Banks タブ：+ Bank をタップして、銀行アプリを選びます。銀行アプリらしいアプリが、アイコンつきで先頭に表示されます。</p>
+        <p>2. 上部の Turn on をタップし、短い説明を読んで Agree &amp; continue をタップします。Android の Notification access 画面で Banking Buddy を探してオンにし、アプリに戻ります。上部のカードが緑になり、「Banking Buddy is on」と表示されます。</p>
+        <p>3. これで完了です。これ以降、選んだ銀行アプリが送るすべての通知が Logs タブに保存されます。</p>
+
+        <h3>🧪 Demo bank</h3>
+        <p>Banking Buddy には「Demo Bank」が付いています。ご自身の銀行から何も届く前に、すべての機能を試せるサンプル通知です。本物のお金ではなく、デモが表示されている間は Logs にもそう表示されます。</p>
+        <ul>
+            <li>サンプル通知の日付は、今月とその前の 2 か月です（新しい月が始まると更新されます）。給与、カード払い、自動車ローン、電気料金、ユーロでの返金、ドルでの支払い、拒否された支払い、明細のお知らせがあり、メモつきの 1 件、⭐ Saved の通知 1 件、定期的な支払い 2 件（Salary と Car loan）も含まれます。金額は、スマートフォンの通貨で表示されます。</li>
+            <li>📨 Send a demo alert（Banks タブ）：銀行の通知が保存されるのと同じ方法で、ポップアップとともに新しいデモ通知を追加します。Demo Bank のスイッチとご自身の Filters も適用されます。</li>
+            <li>デモは、無料版の枠（銀行アプリ 2 件、定期的な支払い 2 件）を使わず、その通知は常に表示されます。</li>
+            <li>サンプルの金額が、実際のお金に加算されることはありません。All Banks の合計（Today の行、📊 Summary、📄 CSV）には、ご自身の銀行だけが含まれます。</li>
+            <li>無料版：Logs で Demo Bank を選ぶと、サンプル通知で ⭐ CSV と ⭐ Summary を試せます。今日のサンプル通知は ⚠️ new の状態から始まるので、未読の通知がどう表示されるかも確認できます。</li>
+            <li>🙈 Hide demo（または Demo Bank のごみ箱）でデモを非表示にします。ご自身の銀行と通知には影響しません。🧪 Show the demo bank で、新しいサンプル通知とともに元に戻ります。</li>
+        </ul>
+
+        <h3>Banks タブ</h3>
+        <ul>
+            <li>+ Bank：スマートフォンから銀行アプリを選びます。</li>
+            <li>スイッチ：オン = その銀行の通知を保存、オフ = その銀行の通知を無視。</li>
+            <li>Bin：そのアプリを Banking Buddy から削除します（先に確認があります）。すでに保存された通知は Logs に残ります。</li>
+            <li>無料版で読み取れる銀行アプリは 2 件です。Pro では好きなだけ読み取れます。「Needs Pro - alerts not being read」と表示されている銀行は、無料の上限を超えています。</li>
+            <li>⚠️ 2 new · tap to read：まだ見ていない新しい通知です。ポップアップを消した場合も表示されます。タップすると、Logs でその銀行が開きます。✓ Mark all alerts read で、すべての ⚠️ を一度に消せます。</li>
+        </ul>
+
+        <h3>Filters タブ</h3>
+        <p>保存する通知を選びます。</p>
+        <ul>
+            <li>Money In、Money Out、General Bank Notices は、それぞれオフにできます。</li>
+            <li>Must include：これらの言葉のどれかを含む通知だけを保存します。言葉の間にはコンマを入れます。たとえば Salary, Rent のようにします。</li>
+            <li>Exclude：これらの言葉を含む通知は保存しません（たとえば Offer, Marketing）。</li>
+            <li>Enable Filtering Rules をオフにすると、すべて保存されます。</li>
+        </ul>
+        <p>終わったら Save Filter Settings をタップしてください。Filters タブを離れたときにも変更は保存されます。Filters は新しい通知に適用されます。</p>
+
+        <h3>Logs タブ</h3>
+        <ul>
+            <li>上部の銀行名をタップするとその銀行だけが、All Banks をタップするとすべてが表示されます。</li>
+            <li>銀行名の下：今日の通知から合計した、今日の入金と出金。</li>
+            <li>🔍 Search：店名、支払先、金額、メモを入力して通知を探します。</li>
+            <li>各通知には、MONEY IN、MONEY OUT、NOTICE のいずれか、銀行名、時刻、銀行のメッセージが表示されます。</li>
+            <li>新しい通知には、銀行名の前に ⚠️ NEW が付きます。Logs で見たあと、Logs を離れる、別の銀行に切り替える、またはアプリを閉じると既読になり、Banks タブの ⚠️ も消えます。</li>
+        </ul>
+        <p>各通知のボタン：</p>
+        <ul>
+            <li>✏️ Note：ご自身のメモを追加します。クイックボタン（Salary、Rent、Bills、Shopping、Business、Transfer）をタップするか、自由に入力します。メモを削除するには、✏️ Note をタップし、Delete note をタップします（通知は残ります）。</li>
+            <li>💾 Save：通知に ⭐ Saved を付けます。Saved の通知は、Clear をタップしても残ります。</li>
+            <li>🔁 Regular：給与や自動車ローンなど、定期的に届く支払いに名前を付けます（Regular タブを参照）。</li>
+            <li>📤 Share：WhatsApp、メール、テキスト、その他のアプリで通知を 1 件送ります。</li>
+            <li>🗑️：通知を 1 件削除します（先に確認があります）。</li>
+        </ul>
+        <ul>
+            <li>上部の 📤 Share：表示されているすべての通知を共有します。</li>
+            <li>Clear：表示中の銀行だけでなく、すべての銀行の通知を削除します。⭐ Saved のものは除きます。</li>
+            <li>⭐ CSV と ⭐ Summary：下の ⭐ Pro を参照してください。</li>
+        </ul>
+        <p>無料版では、過去 30 日間（と ⭐ Saved の通知）が表示されます。それより古い通知はスマートフォンに残り、Pro にすると再び表示されます。Banking Buddy は最大 1,000 件の通知を保持し、いっぱいになると、Saved でない古いものから削除されます。</p>
+
+        <h3>🔁 Regular タブ</h3>
+        <p>Salary（入金）や Car loan（出金）のように、定期的な支払いに名前を付けます。</p>
+        <p>1. Logs で、その通知の 🔁 Regular をタップします。</p>
+        <p>2. 名前を入力するか、クイックボタン（Salary、Car loan、Rent、Mortgage…）をタップします。</p>
+        <p>3. 探す言葉を確認します。Banking Buddy は、通知から支払元または支払先を提案します。たとえば「ACME LTD」です。Save をタップします。</p>
+        <p>同じ銀行アプリで、それらの言葉を含む保存済みの通知には、すぐに名前が付き、新しい通知にも付きます。名前が付いた通知には 🔁 と名前が表示され、ポップアップにも、たとえば「💚 Salary · Your Bank」と表示されます。</p>
+        <p>Regular タブには、それぞれの最後の金額と日付が一覧表示され、さらに次のどちらかが表示されます。</p>
+        <ul>
+            <li>✅ Seen this month、または</li>
+            <li>⏳ Not seen yet this month。2 か月以上確認できている場合は、いつもの日も表示されます。</li>
+        </ul>
+        <p>これは、スマートフォンが受け取った通知だけから計算されます。</p>
+        <p>定期的な支払いをタップすると変更でき、ごみ箱で削除できます（通知自体は残ります）。無料版では定期的な支払いを 2 件まで、Pro では好きなだけ名前を付けられます。</p>
+
+        <h3>ポップアップ</h3>
+        <p>新しい通知が保存されると、Banking Buddy は画面の下部に短いポップアップを表示します。たとえば「💚 Money in · Your Bank」と、銀行の見出しです。</p>
+        <p>Android 13 以降では、Banking Buddy を閉じている間にこのポップアップを表示するには、通知を許可する必要があります。Banking Buddy は、通知アクセスがオンになったあとで 1 回だけ確認します。あとで変更するには、Settings &gt; Apps &gt; Banking Buddy &gt; Notifications を開いてください。通知はどちらの場合も保存されます。</p>
+        <p>銀行が同じ通知を 2 分以内にもう一度送った場合は、1 回だけ保存して表示します。</p>
+
+        <h3>🌍 どの通貨でも、どの国でも</h3>
+        <p>Banking Buddy は、銀行の通知に書かれた金額を、どの通貨でも見つけます。£、€、$、¥、₹、zł、kr、R$、CHF など、または EUR や JPY などの通貨コード。数字の書き方は、お住まいの国の書き方（1,234.56 · 1.234,56 · 1 234,56）に対応します。合計は通貨ごとに分けて管理され、スマートフォンのお金の書き方で表示されます。</p>
+        <ul>
+            <li>$、¥、kr、Rs の記号だけの場合、それがスマートフォンの通貨のひとつであれば、その通貨として読み取られます（たとえば、オーストラリアのスマートフォンならオーストラリアドル）。そうでなければ、$ は米ドルを意味します。</li>
+            <li>Banking Buddy は、銀行が使う入金と出金の言葉を、英語、ドイツ語、フランス語、スペイン語、イタリア語、オランダ語、ポルトガル語、ポーランド語で認識します。ほかの言語の通知も保存されます。入金か出金か判断できないときは、通知は 🔔 Notice として保存され、合計には加算されません。</li>
+        </ul>
+
+        <h3>⭐ Pro</h3>
+        <p>Pro は買い切りです。サブスクリプションはありません。</p>
+        <ul>
+            <li>銀行アプリを無制限に追加</li>
+            <li>通知の履歴をすべて表示</li>
+            <li>定期的な支払いを無制限に追加</li>
+            <li>📊 Summary：Week、Month、Year を選びます。銀行ごとに、入金、出金、その差（入金から出金を引いた額）が、種類別に表示されます。名前を付けた定期的な支払い（Salary、Car loan…）、続いて Other money in と Other money out です。Logs で All Banks を選んでいる場合は、すべての銀行をまとめた表示も出ます（ご自身の銀行のみで、Demo Bank のサンプル通知は除きます）。通貨が違うものは分けて表示されます。週は、スマートフォンの週の開始曜日から始まります。CSV は常に月曜日から日曜日です。</li>
+            <li>📄 CSV：まず、All banks together か、1 つの銀行を選びます。ファイルには、Summary（銀行別と種類別の、すべての週、月、年。選んだ場合は全銀行の合計も）、続いてすべての通知が、日付、時刻、銀行、種類、定期的な支払いの名前、金額（出金はマイナス）、メッセージ、ご自身のメモとともに含まれます。Excel、Google Sheets、会計士に渡す用途に使えます。</li>
+            <li>合計は、通知に書かれた金額から集計されます。Notice や金額のない通知は数えられないため、合計が銀行の明細と違うことがあります。</li>
+        </ul>
+        <p>上部の GO PRO をタップしてください。すでに購入済みの場合や、同じ Google アカウントで新しいスマートフォンを使う場合は、Restore purchase をタップしてください。</p>
+
+        <h3>プライバシー</h3>
+        <ul>
+            <li>Banking Buddy は、追加してオンにした銀行アプリの通知だけを読み取ります。それ以外のアプリの通知は無視され、保存されることはありません。</li>
+            <li>通知は、このスマートフォンの中だけに保存されます。バックアップされず、アプリがどこかに送信することもありません。スマートフォンの外に出るのは、Share をタップしたときと、CSV をエクスポートしたときだけです。</li>
+            <li>銀行のログイン情報、パスワード、アカウントは必要ありません。</li>
+            <li>Banking Buddy が通知を読み取らないようにするには、緑のカードの Settings をタップして、Banking Buddy をオフにしてください。</li>
+        </ul>
+
+        <h3>📄 PDF のマニュアル</h3>
+        <p>Manual タブの 📤 Share the manual (PDF) は、このマニュアルを PDF にして、保存、メール送信、印刷ができるようにします。</p>
+        <p>📄 Paper：A4 または Letter。お住まいの地域に合わせて設定されていて、タップすると変更できます。</p>
+
+        <h3>通知が表示されない場合</h3>
+        <ul>
+            <li>上部のカードは緑（「Banking Buddy is on」）ですか。そうでなければ、Turn on をタップしてください。</li>
+            <li>Banks タブで、その銀行のスイッチはオンですか。</li>
+            <li>銀行アプリ自体の中で、通知はオンになっていますか。Banking Buddy が表示できるのは、銀行が送る通知だけです。</li>
+            <li>Filters で、その種類の通知がオフになっていませんか。</li>
+            <li>無料版：読み取れる銀行アプリは 2 件だけです。</li>
+        </ul>
+
+        <h3>アプリについて</h3>
+        <p>Banking Buddy v1.14 (Build 16)</p>
+        <p>発行元：AppStack Studio</p>
+
+        <h3>⚡ BANKING BUDDY が選ばれる理由</h3>
+        <p>Banking Buddy は、選んだすべての銀行アプリからの入金と出金の通知を、スマートフォンの中の 1 つの一覧にまとめます。</p>
+        <p>🌍 <strong>どの通貨でも検出して動作します：</strong>£、€、$、¥、₹、zł、kr、R$ など。合計は通貨ごとに分けて、お住まいの国の書き方で表示されます。入金と出金は、英語、ドイツ語、フランス語、スペイン語、イタリア語、オランダ語、ポルトガル語、ポーランド語で認識されます。</p>
+
+        <table class="rival-table">
+            <tr>
+                <th>機能</th>
+                <th>銀行アプリを 1 つずつ開く</th>
+                <th>Banking Buddy</th>
+            </tr>
+            <tr>
+                <td>すべての銀行の通知を 1 か所に</td>
+                <td>1 つのアプリずつ</td>
+                <td><strong>1 つの一覧で、銀行ごとにフィルターできます</strong></td>
+            </tr>
+            <tr>
+                <td>支払いにご自身のメモを付ける</td>
+                <td>銀行によって異なる</td>
+                <td><strong>どの通知にも ✏️ Note</strong></td>
+            </tr>
+            <tr>
+                <td>名前を付けた定期的な支払い（例：Salary、Car loan）</td>
+                <td>銀行によって異なる</td>
+                <td><strong>🔁 Regular タブ：最後の金額と「seen this month」</strong></td>
+            </tr>
+            <tr>
+                <td>銀行ごと、全銀行をまとめた、週、月、年の合計</td>
+                <td>1 つの銀行ずつ</td>
+                <td><strong>📊 Summary (Pro)：入金、出金、その差を、種類別に表示</strong></td>
+            </tr>
+            <tr>
+                <td>消してしまった新しい通知</td>
+                <td>通知バーから消える</td>
+                <td><strong>⚠️ Logs で見るまで、銀行のカードに New が表示される</strong></td>
+            </tr>
+            <tr>
+                <td>銀行のログイン情報が必要か</td>
+                <td>はい、アプリごとに必要</td>
+                <td><strong>不要：銀行アプリがすでに表示している通知を読み取ります</strong></td>
+            </tr>
+        </table>
+
+        <h3>⚠️ 重要な免責事項</h3>
+        <ul>
+            <li>Banking Buddy は銀行ではなく、どの銀行ともつながっていません。銀行アプリがこのスマートフォンに送る通知を表示するだけです。</li>
+            <li>入金と出金、金額、合計は、それらの通知の文面から読み取られるため、銀行の明細と違うことがあります。実際の残高は、必ず銀行アプリまたは明細で確認してください。</li>
+            <li>Banking Buddy は、どの銀行とも提携していません。アプリに表示される銀行名とアイコンは、それぞれの所有者のもので、スマートフォンにインストールされているアプリから取得されます。</li>
+        </ul>
+    </div>
+
+    <h2>アプリのスクリーンショット ギャラリー</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card">
+            <img src="../../banking-buddy/banking-buddy-banks.jpg" alt="Banks">
+            <p><strong>1. Banks</strong><br>選んだ銀行アプリを、アイコン、オン/オフのスイッチ、⚠️ 新しい通知とともに表示。</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../banking-buddy/banking-buddy-logs.jpg" alt="Logs">
+            <p><strong>2. Logs</strong><br>入金と出金の通知、今日の合計、⚠️ NEW の印、検索、メモ、共有。</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../banking-buddy/banking-buddy-currencies.jpg" alt="どの通貨の通知も">
+            <p><strong>3. Any currency</strong><br>ポンド、ユーロ、ウォン、ズウォティなどの通知。今日の入金と出金を通貨ごとに分けて表示。</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../banking-buddy/banking-buddy-regular.jpg" alt="定期的な支払い">
+            <p><strong>4. Regular</strong><br>名前を付けた定期的な支払い：最後の金額と「seen this month」。</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../banking-buddy/banking-buddy-manual.jpg" alt="ユーザーマニュアル">
+            <p><strong>5. Manual</strong><br>アプリ内のすべてのガイド。🌍 どの通貨でも、どの国でも、も含みます。</p>
+        </div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">スクリーンショットは、サンプルの銀行アプリからのいくつかの通貨でのテスト通知と、内蔵の Demo Bank（本物のお金ではなくサンプルの通知）を、無料版で表示したものです。</p>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 記事とガイド</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/track-spending-without-giving-your-bank-login.html" style="color: inherit; font-weight: bold; text-decoration: none;">どのアプリにも銀行のログイン情報を渡さずに、支出を記録する方法</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/did-my-salary-arrive-check-regular-payments.html" style="color: inherit; font-weight: bold; text-decoration: none;">給与は届いた？ 銀行アプリを 1 つずつ開かずに定期的な支払いを確認する方法</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/bank-alerts-in-several-currencies-one-list.html" style="color: inherit; font-weight: bold; text-decoration: none;">ポンド、ユーロ、ドルの口座がある？ すべての銀行の通知を 1 つの一覧にまとめる</a></p>
+        <p class="older-articles" style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/archive.html#banking-buddy" style="color: inherit; text-decoration: underline;">📚 過去の記事 (1)</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

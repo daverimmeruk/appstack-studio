@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Pengguna &amp; Tangkapan Layar — Moving Box Buddy</title>
+    <meta name="description" content="Moving Box Buddy memberi nomor pada kotak pindahan Anda, menyimpan isi setiap kotak dengan foto, mencetak label ruangan berkode warna, dan menemukan di kotak mana suatu barang berada. Tanpa iklan, sekali bayar, tanpa langganan.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #5EEAD4; }
+        h2 { color: #99F6E4; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #5EEAD4; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #99F6E4; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #5EEAD4; border: 1px solid #5EEAD4; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #5EEAD4; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/moving-box-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/id/moving-box-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Bahasa Indonesia ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../moving-box-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/moving-box-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/moving-box-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/moving-box-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/moving-box-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/moving-box-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/moving-box-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/moving-box-buddy/index.html" hreflang="id" lang="id" data-lang="id" aria-current="true">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/moving-box-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/moving-box-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/moving-box-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/moving-box-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/moving-box-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "id";
+        var pages = {"en": "../../moving-box-buddy/index.html", "es": "../../es/moving-box-buddy/index.html", "pt": "../../pt/moving-box-buddy/index.html", "fr": "../../fr/moving-box-buddy/index.html", "de": "../../de/moving-box-buddy/index.html", "it": "../../it/moving-box-buddy/index.html", "tr": "../../tr/moving-box-buddy/index.html", "id": "../../id/moving-box-buddy/index.html", "ar": "../../ar/moving-box-buddy/index.html", "hi": "../../hi/moving-box-buddy/index.html", "ja": "../../ja/moving-box-buddy/index.html", "ko": "../../ko/moving-box-buddy/index.html", "zh": "../../zh/moving-box-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>📦 Moving Box Buddy — Panduan Pengguna</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versi internasional</p>
+    <p class="app-lang-note">Aplikasinya berbahasa Inggris. Nama tombol dan tab ditampilkan di sini dalam bahasa Inggris, sama seperti yang akan Anda lihat di aplikasi.</p>
+    <img src="../../moving-box-buddy/moving-box-buddy-feature-banner.png" alt="Moving Box Buddy: Tahu isi setiap kotak" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Kembali ke AppStack Studio</a></p>
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.movingboxbuddy&amp;hl=id" class="btn">▶️ Dapatkan di Google Play</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/moving-box-buddy/privacy.html" class="btn">🔒 Kebijakan Privasi (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/moving-box-buddy/support.html" class="btn">🛟 Dukungan Aplikasi (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Ketentuan Layanan (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Manual Moving Box Buddy</h2>
+        <p>Semua yang ada di bawah ini adalah teks yang sama dengan Manual di aplikasi (tab 📖 Manual), diterjemahkan.</p>
+
+
+        <h3>👋 Apa yang dilakukan Moving Box Buddy</h3>
+        <p>Moving Box Buddy menyimpan daftar kotak pindahan Anda: nomor untuk setiap kotak, ruangan tujuannya di rumah baru, isinya, dan foto. Aplikasi mencetak label dengan nomor besar dan warna ruangan, dan menemukan di kotak mana suatu barang berada.</p>
+
+        <h3>📦 Menambah kotak</h3>
+        <p>Di 📦 Boxes, ketuk ＋ Add a box. Pilih ruangan tujuannya, lalu ketik isinya, satu barang per baris (misalnya "Ketel", "Cangkir", "Handuk"). Pilih Fragile atau Open first jika perlu.</p>
+        <p>Aplikasi memberi setiap kotak nomor berikutnya. Tulis nomornya di kotak, atau cetak labelnya.</p>
+        <p>Lalu ambil foto isi kotak sebelum menutupnya, atau lewati saja. Ketuk kotak nanti untuk menambah barang, menambah foto, menandainya sudah dibongkar, atau menghapusnya.</p>
+
+        <h3>🎨 Ruangan dan warna</h3>
+        <p>Setiap ruangan punya warnanya sendiri, ditampilkan di daftar kotak dan dicetak di label. Tempelkan stiker yang sama atau kertas berwarna di pintu setiap ruangan di rumah baru, supaya para pembantu tahu ke mana kotak harus dibawa.</p>
+        <p>Ketuk 🎨 Rooms di 📦 Boxes untuk menambah ruangan, mengganti nama, atau mengubah warnanya.</p>
+
+        <h3>🔍 Find</h3>
+        <p>Di 🔍 Find, ketik apa yang Anda cari (misalnya "pengisi daya"). Aplikasi menampilkan setiap kotak yang memuat kata itu di isi, ruangan, atau catatannya, beserta baris yang cocok. Anda juga bisa mengetik nomor kotak.</p>
+
+        <h3>🏷️ Label</h3>
+        <p>Di 📄 Print, ketuk 🏷️ Box labels. PDF memuat dua label di setiap halaman (A4 atau Letter: diatur dari wilayah Anda; ubah dengan 📄 Paper di 📄 Print): gunting sepanjang garis putus-putus dan tempelkan satu di sisi setiap kotak.</p>
+        <p>Setiap label menampilkan nomor kotak, ruangan dengan warnanya, FRAGILE atau OPEN FIRST, isinya, dan "Box 3 of 24" (hanya "Box 3" setelah sebuah kotak dihapus, agar jumlahnya tidak pernah salah). Tambahkan alamat baru atau nama dan tanggal pindahan di 📄 Print agar dicetak di bagian bawah.</p>
+        <p>Tidak punya printer? Tulis nomor kotak dan ruangan di kotak: aplikasi tetap tahu isinya.</p>
+
+        <h3>✅ Membongkar</h3>
+        <p>Saat membongkar, ketuk sebuah kotak dan pilih ✅ Unpacked. Tab 📦 Boxes menunjukkan berapa banyak yang masih harus dibongkar, dan kotak yang sudah dibongkar pindah ke akhir daftar.</p>
+
+        <h3>📄 Daftar isi dan spreadsheet</h3>
+        <ul>
+            <li>🏷️ Box labels (gratis).</li>
+            <li>📄 Contents list PDF (Pro): setiap kotak dengan ruangan dan isinya, serta foto. Berguna untuk asuransi atau perusahaan pindahan.</li>
+            <li>📊 Spreadsheet (Pro): setiap kotak sebagai CSV untuk Excel atau Google Sheets.</li>
+        </ul>
+
+        <h3>⭐ Free dan Pro</h3>
+        <p>Gratis: hingga 30 kotak, isi dan foto, pencarian, warna ruangan, dan label kotak. Tanpa iklan.</p>
+        <p>Pro (sekali bayar, tanpa langganan): kotak tanpa batas, PDF daftar isi, dan spreadsheet.</p>
+        <p>Ketuk GO PRO di bagian atas. Restore purchase mengembalikan Pro di ponsel baru dengan akun Google yang sama.</p>
+
+        <h3>🔒 Privasi</h3>
+        <p>Tanpa akun, tanpa masuk, dan tanpa iklan. Kotak dan foto Anda disimpan hanya di penyimpanan aplikasi sendiri di ponsel ini. Moving Box Buddy tidak punya server. PDF atau spreadsheet hanya keluar dari ponsel saat Anda membagikannya sendiri.</p>
+        <p>Google Play menangani pembelian Pro.</p>
+
+        <h3>Tentang</h3>
+        <p>Moving Box Buddy v1.8 (Build 9)</p>
+        <p>Penerbit: AppStack Studio</p>
+
+        <h3>⚡ MENGAPA MOVING BOX BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>Pertanyaan</th><th>Banyak aplikasi pindahan</th><th>Moving Box Buddy</th></tr>
+            <tr><td>Label</td><td>Daftar biasa</td><td><strong>Label yang bisa dicetak: nomor kotak besar, warna ruangan, Fragile / Open first, dan isinya</strong></td></tr>
+            <tr><td>Menemukan barang</td><td>Gulir dan berharap</td><td><strong>Ketik "ketel" dan langsung lihat nomor kotaknya</strong></td></tr>
+            <tr><td>Harga</td><td>Gratis dengan iklan atau langganan</td><td><strong>Gratis untuk 30 kotak; Pro sekali bayar seumur hidup (tanpa langganan)</strong></td></tr>
+        </table>
+        <ul>
+            <li>📦 Setiap kotak otomatis mendapat nomor berikutnya.</li>
+            <li>🎨 Setiap ruangan punya warnanya sendiri, di layar dan di label.</li>
+            <li>🔍 Temukan di kotak mana suatu barang berada, berdasarkan kata, ruangan, atau nomor.</li>
+            <li>🏷️ Label untuk dicetak: dua per halaman (A4 atau Letter), dengan alamat baru dan tanggal pindahan Anda.</li>
+        </ul>
+        <h3>⚠️ PERLU DIKETAHUI</h3>
+        <ul>
+            <li>Aplikasi tidak membutuhkan internet, notifikasi, atau izin khusus apa pun.</li>
+            <li>Tidak punya printer? Tulis nomor kotak di kotaknya: aplikasi tetap tahu isinya.</li>
+            <li>Kotak dan foto Anda disimpan hanya di ponsel Anda.</li>
+        </ul>
+    </div>
+    <h2>Galeri Tangkapan Layar Aplikasi</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../moving-box-buddy/moving-box-buddy-boxes.jpg" alt="Kotak bernomor dengan ruangan dan isinya"><p><strong>1. Boxes</strong><br>Setiap kotak dengan nomor, warna ruangan, dan isinya.</p></div>
+        <div class="screenshot-card"><img src="../../moving-box-buddy/moving-box-buddy-room-colours.jpg" alt="Daftar ruangan, masing-masing dengan warnanya sendiri"><p><strong>2. Room colours</strong><br>Setiap ruangan punya warnanya sendiri, di layar dan di label.</p></div>
+        <div class="screenshot-card"><img src="../../moving-box-buddy/moving-box-buddy-find.jpg" alt="Pencarian yang menunjukkan kotak mana yang berisi ketel"><p><strong>3. Find</strong><br>Ketik sebuah kata dan lihat di kotak mana barang itu berada.</p></div>
+        <div class="screenshot-card"><img src="../../moving-box-buddy/moving-box-buddy-print.jpg" alt="Label, tanggal pindahan, dan daftar"><p><strong>4. Print</strong><br>Label kotak, alamat baru dan tanggal pindahan Anda, serta daftarnya.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Tangkapan layar: Moving Box Buddy 1.7 di Samsung Galaxy S20, dengan contoh kotak.</p>
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 Artikel &amp; Panduan</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-label-moving-boxes.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Memberi Label pada Kotak Pindahan agar Anda Bisa Menemukan Apa Pun di Hari Pertama</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

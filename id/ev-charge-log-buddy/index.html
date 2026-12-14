@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Pengguna &amp; Tangkapan Layar — EV Charge Log Buddy</title>
+    <meta name="description" content="EV Charge Log Buddy menyimpan catatan setiap pengisian mobil listrik Anda: kWh, kapan, di mana, dan berapa biayanya. Pengisian di rumah dihitung dari tarif Anda sendiri, termasuk jam malam yang lebih murah; lihat biaya per bulan, harga rata-rata per kWh, dan, dari odometer Anda, biaya per mil atau km. Tanpa iklan, tanpa akun. Sekali bayar untuk Pro, tanpa langganan.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #86EFAC; }
+        h2 { color: #BBF7D0; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #86EFAC; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #BBF7D0; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #86EFAC; border: 1px solid #86EFAC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #86EFAC; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/ev-charge-log-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/ev-charge-log-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/ev-charge-log-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/ev-charge-log-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/ev-charge-log-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/ev-charge-log-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/ev-charge-log-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/ev-charge-log-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/ev-charge-log-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/ev-charge-log-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/ev-charge-log-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/ev-charge-log-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/id/ev-charge-log-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Bahasa Indonesia ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../ev-charge-log-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/ev-charge-log-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/ev-charge-log-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/ev-charge-log-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/ev-charge-log-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/ev-charge-log-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/ev-charge-log-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/ev-charge-log-buddy/index.html" hreflang="id" lang="id" data-lang="id" aria-current="true">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/ev-charge-log-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/ev-charge-log-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/ev-charge-log-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/ev-charge-log-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/ev-charge-log-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "id";
+        var pages = {"en": "../../ev-charge-log-buddy/index.html", "es": "../../es/ev-charge-log-buddy/index.html", "pt": "../../pt/ev-charge-log-buddy/index.html", "fr": "../../fr/ev-charge-log-buddy/index.html", "de": "../../de/ev-charge-log-buddy/index.html", "it": "../../it/ev-charge-log-buddy/index.html", "tr": "../../tr/ev-charge-log-buddy/index.html", "id": "../../id/ev-charge-log-buddy/index.html", "ar": "../../ar/ev-charge-log-buddy/index.html", "hi": "../../hi/ev-charge-log-buddy/index.html", "ja": "../../ja/ev-charge-log-buddy/index.html", "ko": "../../ko/ev-charge-log-buddy/index.html", "zh": "../../zh/ev-charge-log-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>⚡ EV Charge Log Buddy — Panduan Pengguna</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versi internasional</p>
+    <p class="app-lang-note">Aplikasinya berbahasa Inggris. Nama tombol dan tab ditampilkan di sini dalam bahasa Inggris, sama seperti yang akan Anda lihat di aplikasi.</p>
+    <img src="../../ev-charge-log-buddy/ev-charge-log-buddy-feature-banner.png" alt="EV Charge Log Buddy: catatan setiap pengisian mobil listrik Anda" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Kembali ke AppStack Studio</a></p>
+    <div>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/privacy.html" class="btn">🔒 Kebijakan Privasi (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/support.html" class="btn">🛟 Dukungan Aplikasi (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Ketentuan Layanan (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Manual EV Charge Log Buddy</h2>
+        <p>Semua yang ada di bawah ini adalah teks yang sama dengan Manual di aplikasi (tab 📖 Manual), diterjemahkan.</p>
+        <h3>👋 Fungsi EV Charge Log Buddy</h3>
+        <p>Aplikasi ini menyimpan catatan pengisian Anda: berapa kWh, kapan, di mana, dan berapa biaya masing-masing. Untuk pengisian di rumah, aplikasi menghitung biaya dari tarif Anda sendiri, termasuk jam malam yang lebih murah. 📊 Costs menjumlahkan semuanya per bulan dan, jika Anda mengetik odometer saat mengisi, menunjukkan berapa jauh Anda menempuh per kWh dan biaya per mil atau km.</p>
+        <p>Aplikasi tidak terhubung ke mobil atau pengisi daya Anda: Anda mengetik kWh yang ditampilkan pengisi daya atau mobil.</p>
+
+        <h3>🏠 Tarif rumah Anda</h3>
+        <p>Di ⚡ Charge, ketuk Set the home tariff: harga normal Anda per kWh dan, jika tarif Anda punya, harga yang lebih murah dan jamnya (misalnya 00:30 sampai 05:30; jam bisa melewati tengah malam). Biaya tetap tidak disertakan, karena dibayar baik Anda mengisi maupun tidak.</p>
+
+        <h3>⚡ Tambah pengisian</h3>
+        <p>Ketuk ＋ Add a charge dan isi:</p>
+        <ul>
+            <li>kWh: energi yang ditambahkan, dari pengisi daya, aplikasinya, atau mobil</li>
+            <li>Kapan dimulai dan, jika Anda tahu, kapan selesai</li>
+            <li>Di mana: 🏠 Home, 🏢 Work, 🔌 Public charger, atau 🆓 Free charger</li>
+            <li>Biaya: Home tariff (dihitung), Price per kWh, Total paid, atau Free</li>
+            <li>Odometer (opsional): angka di mobil saat Anda mencolokkan</li>
+            <li>Catatan (opsional), misalnya nama pengisi daya</li>
+        </ul>
+        <p>Angka bisa diketik dengan cara ponsel (12.5 atau 12,5).</p>
+
+        <h3>🌙 Cara pengisian di rumah dihitung</h3>
+        <p>Dengan waktu mulai dan selesai, kWh disebar merata selama pengisian (mobil mengisi dengan daya yang kurang lebih sama selama sebagian besar pengisian), dan setiap menit dihitung dengan tarif untuk waktu itu. Jadi pengisian dari 22:30 sampai 02:30 pada tarif yang lebih murah dari 00:30 sampai 05:30 menunjukkan bahwa 50% di antaranya berada pada tarif yang lebih murah. Tanpa waktu selesai, seluruh pengisian dihitung dengan tarif yang berlaku saat dimulai.</p>
+        <p>Biaya dihitung saat Anda menyimpan pengisian dan disimpan bersamanya, jadi mengubah tarif nanti tidak mengubah pengisian lama (✏️ Edit dan simpan pengisian untuk menghitung ulang).</p>
+
+        <h3>📋 Log</h3>
+        <p>Pengisian pada bulan yang ditampilkan, yang terbaru lebih dulu, dengan ◀ dan ▶ untuk bulan lain. Masing-masing menampilkan di mana, kWh, biaya, waktu dan, untuk pengisian di rumah, berapa bagian yang pada tarif lebih murah. Ketuk pengisian untuk ✏️ Edit atau 🗑 Delete. Versi gratis menyimpan 30 pengisian; Pro menyimpan sebanyak yang Anda mau.</p>
+
+        <h3>📊 Costs</h3>
+        <p>Untuk bulan yang ditampilkan: kWh, biaya, harga rata-rata per kWh, dan pengisian menurut tempat. Lalu semua bulan bersama.</p>
+        <p>Efficiency: saat setidaknya dua pengisian punya pembacaan odometer, aplikasi mengambil jarak dari pembacaan pertama sampai terakhir dan kWh yang diisi setelah yang pertama: itulah jarak per kWh dan biaya per mil atau km Anda. kWh dari pengisi daya dinding sudah termasuk kehilangan saat pengisian, jadi sedikit lebih rendah dari angka mobil sendiri.</p>
+        <p>Pro: bandingkan dengan mobil berbahan bakar: ketik konsumsi bahan bakarnya dan harga bahan bakar, dan lihat biaya bahan bakarnya per mil atau km di samping biaya Anda.</p>
+
+        <h3>⚙️ Settings</h3>
+        <p>Di 📊 Costs:</p>
+        <ul>
+            <li>Your country: ditemukan di ponsel Anda pada awalnya (dari SIM, atau jika tidak, dari pengaturan ponsel). Mengubahnya menetapkan satuan jarak dan satuan konsumsi bahan bakar yang lazim di negara itu; Anda tetap bisa mengubah masing-masing.</li>
+            <li>Distance: mil atau km (odometer dan biaya per jarak).</li>
+            <li>Currency: mata uang ponsel Anda pada awalnya; ubah ke mata uang lain mana pun.</li>
+            <li>Paper for the PDFs: A4 atau Letter (lihat di bawah).</li>
+        </ul>
+
+        <h3>📄 Spreadsheet dan PDF</h3>
+        <p>Pro: 📊 Every charge as a spreadsheet (CSV) berisi setiap pengisian, satu baris masing-masing. 📄 Charging report for the month (PDF) berisi pengisian dan total bulan itu. Keduanya membuka menu berbagi: simpan, kirim email, atau cetak. Berguna untuk pemberi kerja yang mengganti biaya pengisian di rumah.</p>
+        <p>PDF (laporan dan manual) memakai kertas A4 atau Letter, diatur dari negara ponsel Anda (Letter di AS, Kanada, Meksiko, dan beberapa lainnya). 📊 Costs › 📄 Paper for the PDFs mengubahnya, dan pilihan Anda disimpan.</p>
+
+        <h3>⭐ Pro</h3>
+        <p>Sekali bayar seumur hidup, tanpa langganan:</p>
+        <ul>
+            <li>📋 Simpan pengisian sebanyak yang Anda mau (gratis: 30)</li>
+            <li>⛽ Bandingkan dengan mobil berbahan bakar</li>
+            <li>📄 Laporan pengisian bulanan (PDF)</li>
+            <li>📊 Setiap pengisian sebagai spreadsheet (CSV)</li>
+        </ul>
+        <p>Ketuk GO PRO di bagian atas. Restore purchase mengembalikan Pro di ponsel baru dengan akun Google yang sama.</p>
+
+        <h3>🔒 Privasi</h3>
+        <p>Tanpa akun dan tanpa iklan. Aplikasi tidak memakai internet sendiri dan tidak memerlukan izin selain Google Play Billing. Catatan Anda tetap di ponsel ini; sesuatu hanya keluar saat Anda membagikannya (spreadsheet, PDF, atau manual).</p>
+
+        <h3>Tentang</h3>
+        <p>EV Charge Log Buddy v1.1 (Build 2)</p>
+        <p>Penerbit: AppStack Studio</p>
+
+        <h3>⚡ MENGAPA EV CHARGE LOG BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>Pertanyaan</th><th>Banyak aplikasi EV</th><th>EV Charge Log Buddy</th></tr>
+            <tr><td>Berapa biayanya?</td><td>Langganan tahunan atau bulanan</td><td><strong>Tanpa iklan; Pro adalah sekali bayar seumur hidup (tanpa langganan)</strong></td></tr>
+            <tr><td>Akun</td><td>Login dan tautan ke akun cloud mobil</td><td><strong>Tanpa akun: catatan Anda tetap di ponsel Anda</strong></td></tr>
+            <tr><td>Pengisian di rumah</td><td>Satu harga tetap per kWh</td><td><strong>Tarif Anda sendiri, dengan jam yang lebih murah, dihitung menit demi menit</strong></td></tr>
+            <tr><td>Setiap pengisi daya</td><td>Hanya pengisi daya satu jaringan</td><td><strong>Rumah, kantor, umum, atau gratis: pengisi daya apa pun, jaringan apa pun</strong></td></tr>
+            <tr><td>Administrasi</td><td>Terkunci di dalam aplikasi</td><td><strong>Pro: laporan pengisian sebulan (PDF) dan setiap pengisian sebagai spreadsheet (CSV)</strong></td></tr>
+        </table>
+
+        <h3>⚠️ PERLU DIKETAHUI</h3>
+        <ul>
+            <li>Aplikasi tidak terhubung ke mobil atau pengisi daya Anda: Anda mengetik kWh.</li>
+            <li>Biaya tetap dari tarif Anda tidak disertakan.</li>
+            <li>Tanggal, waktu, angka, dan uang mengikuti pengaturan ponsel Anda.</li>
+        </ul>
+    </div>
+
+    <h2>Galeri Tangkapan Layar Aplikasi</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../ev-charge-log-buddy/ev-charge-log-buddy-charge.jpg" alt="Charge"><p><strong>1. Charge</strong><br>Tambah pengisian, tarif rumah Anda, dan pengisian terakhir.</p></div>
+        <div class="screenshot-card"><img src="../../ev-charge-log-buddy/ev-charge-log-buddy-log.jpg" alt="Log"><p><strong>2. Log</strong><br>Setiap pengisian pada bulan itu, dengan biayanya.</p></div>
+        <div class="screenshot-card"><img src="../../ev-charge-log-buddy/ev-charge-log-buddy-costs.jpg" alt="Costs"><p><strong>3. Costs</strong><br>Bulan itu, menurut tempat, efisiensi, dan mobil berbahan bakar.</p></div>
+        <div class="screenshot-card"><img src="../../ev-charge-log-buddy/ev-charge-log-buddy-manual.jpg" alt="Manual"><p><strong>4. Manual</strong><br>Semuanya dijelaskan, di dalam aplikasi dan sebagai PDF.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Tangkapan layar: EV Charge Log Buddy 1.0 di ponsel Samsung Galaxy, dengan pengisian uji yang diketik untuk gambar.</p>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

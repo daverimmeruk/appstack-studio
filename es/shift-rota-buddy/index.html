@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de usuario y capturas de pantalla — Shift Rota Buddy</title>
+    <meta name="description" content="Shift Rota Buddy muestra tus turnos con meses de antelación a partir de tu patrón de turnos: 5 de trabajo y 2 de descanso, 4 y 4, días y noches, 3 y 3, 2-2-3 (Panamá) o el tuyo. Cambia un día, pide permiso, añade horas extra o una nota, mira las horas pagadas por semana y por mes, y pasa la alarma de tu próximo turno a la app Reloj. Sin anuncios, sin cuenta. Un solo pago por Pro, sin suscripción.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #C7D2FE; }
+        h2 { color: #E0E7FF; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #C7D2FE; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #E0E7FF; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #C7D2FE; border: 1px solid #C7D2FE; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #C7D2FE; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/shift-rota-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/shift-rota-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/shift-rota-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/shift-rota-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/shift-rota-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/shift-rota-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/shift-rota-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/shift-rota-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/shift-rota-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/shift-rota-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/shift-rota-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/shift-rota-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/es/shift-rota-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Español ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../shift-rota-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/shift-rota-buddy/index.html" hreflang="es" lang="es" data-lang="es" aria-current="true">Español</a></li>
+                <li><a href="../../pt/shift-rota-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/shift-rota-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/shift-rota-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/shift-rota-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/shift-rota-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/shift-rota-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/shift-rota-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/shift-rota-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/shift-rota-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/shift-rota-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/shift-rota-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "es";
+        var pages = {"en": "../../shift-rota-buddy/index.html", "es": "../../es/shift-rota-buddy/index.html", "pt": "../../pt/shift-rota-buddy/index.html", "fr": "../../fr/shift-rota-buddy/index.html", "de": "../../de/shift-rota-buddy/index.html", "it": "../../it/shift-rota-buddy/index.html", "tr": "../../tr/shift-rota-buddy/index.html", "id": "../../id/shift-rota-buddy/index.html", "ar": "../../ar/shift-rota-buddy/index.html", "hi": "../../hi/shift-rota-buddy/index.html", "ja": "../../ja/shift-rota-buddy/index.html", "ko": "../../ko/shift-rota-buddy/index.html", "zh": "../../zh/shift-rota-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🗓 Shift Rota Buddy — Manual de usuario</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versión internacional</p>
+    <p class="app-lang-note">La app está en inglés. Los nombres de botones y pestañas se muestran aquí en inglés, tal como los verás en la app.</p>
+    <img src="../../shift-rota-buddy/shift-rota-buddy-feature-banner.png" alt="Shift Rota Buddy: tus turnos con meses de antelación, a partir de tu patrón de turnos" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Volver a AppStack Studio</a></p>
+    <div>
+        <a href="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/privacy.html" class="btn">🔒 Política de privacidad (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/support.html" class="btn">🛟 Soporte de la app (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Términos del servicio (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Manual de Shift Rota Buddy</h2>
+        <p>Todo lo que sigue es el mismo texto del Manual de la app (pestaña 📖 Manual), traducido.</p>
+        <h3>👋 Qué hace Shift Rota Buddy</h3>
+        <p>Calcula tus turnos a partir de tu patrón de turnos: qué días trabajas, qué turno y cuándo libras, con tanta antelación como quieras. Cambia un día, pide permiso, añade horas extra o una nota en cualquier fecha. 📊 Hours suma tus horas pagadas por semana y por mes.</p>
+        <p>La app no guarda alarmas propias. ⏰ Set an alarm pasa la hora de tu próximo turno a la app Reloj de tu teléfono, que pone la alarma por ti.</p>
+
+        <h3>🔁 Configurar tu patrón</h3>
+        <p>En 🔁 Pattern, toca 🔁 Choose a pattern:</p>
+        <ul>
+            <li>5 de trabajo, 2 de descanso (de lunes a viernes)</li>
+            <li>4 de trabajo, 4 de descanso</li>
+            <li>4 de trabajo, 4 de descanso: 2 días, 2 noches</li>
+            <li>3 de trabajo, 3 de descanso</li>
+            <li>2-2-3 (Panamá, 14 días): 2 de trabajo, 2 de descanso, 3 de trabajo, 2 de descanso, 2 de trabajo, 3 de descanso</li>
+            <li>Crea el tuyo: elige cuántos días tiene el ciclo y luego fija cada día.</li>
+        </ul>
+        <p>Después elige el turno para los días de trabajo (y para las noches) y la fecha del día 1: un día que sepas que es el primer día de trabajo del ciclo. Toca cualquier día del ciclo en 🔁 Pattern para fijarlo en un turno, libre o permiso (esto cambia todos los ciclos); 📅 Change day 1 mueve el día 1.</p>
+
+        <h3>🕐 Tipos de turno</h3>
+        <p>Un tipo de turno tiene un nombre, un emoji, una hora de inicio y de fin y una pausa sin pagar. Un turno que termina antes de empezar (de 19:00 a 07:00) termina a la mañana siguiente y cuenta en el día en que empieza. Tiempo pagado = la duración menos la pausa.</p>
+        <p>Hay cuatro listos: ☀️ Day, 🌙 Night, 🌅 Early y 🌆 Late. Cambia sus horas en 🔁 Pattern › ✏️ Edit. Free tiene 4 tipos de turno; Pro tiene tantos como quieras. Un tipo de turno solo se puede borrar cuando ningún día lo usa.</p>
+
+        <h3>🗓 Rota</h3>
+        <p>Arriba: hoy y tu próximo turno. Debajo: el mes, con el turno de cada día; ◀ y ▶ van a otros meses. Con texto muy grande el mes se muestra como lista, un día por línea.</p>
+        <p>Toca un día para:</p>
+        <ul>
+            <li>🔄 Change this day: otro turno, libre o 🌴 permiso (vuelve al patrón en cualquier momento)</li>
+            <li>➕ Overtime: horas extra pagadas ese día</li>
+            <li>📝 Note: por ejemplo un cambio con un compañero</li>
+        </ul>
+        <p>Un día cambiado muestra ✎ para que veas que no es el día propio del patrón.</p>
+
+        <h3>⏰ Alarma para tu próximo turno</h3>
+        <p>⏰ Set an alarm abre la app Reloj de tu teléfono con la hora ya rellenada: el inicio de tu próximo turno menos el tiempo que elijas (por ejemplo 90 minutos antes). Entonces la app Reloj pone la alarma (algunas apps Reloj la muestran primero para que la guardes). El Reloj de Android solo pone una alarma para la próxima vez que llegue esa hora, así que la app la ofrece cuando tu próximo turno empieza dentro de 24 horas. Durante un turno, la alarma es para el turno siguiente.</p>
+
+        <h3>📊 Hours</h3>
+        <p>Para el mes mostrado: el número de cada tipo de turno, los días de permiso, las horas pagadas, las horas extra y el total, y luego cada semana (las semanas empiezan en el primer día de la semana de tu teléfono). Un turno cuenta en la semana y el mes en que empieza.</p>
+        <p>Pro: fija tu pago por hora (y por hora extra) y mira el pago del mes antes de impuestos y deducciones, en tu moneda: al principio la moneda de tu teléfono; toca Currency para elegir cualquier otra.</p>
+
+        <h3>📄 PDF del rota y archivo de calendario</h3>
+        <p>Pro: 📄 Rota for the month (PDF) crea un PDF con cada día del mes, su turno y horas, y las horas. 📅 Calendar file (ICS) pone tus turnos de los próximos 3 meses en un archivo que tu app de calendario puede añadir (Google Calendar, Outlook, Samsung Calendar): compártelo y luego ábrelo con tu calendario.</p>
+        <p>Los PDF (el rota y el manual) son en papel A4 o Letter, según el país de tu teléfono (Letter en EE. UU., Canadá, México y algunos más). 📊 Hours › 📄 Paper for the PDFs lo cambia, y tu elección se guarda.</p>
+
+        <h3>💡 Consejos</h3>
+        <ul>
+            <li>Fija el día 1 en una fecha que conozcas: el primer día de trabajo de tu ciclo actual.</li>
+            <li>Turnos que cambian cada pocas semanas: cambia los días del ciclo, o usa cambios para el día suelto.</li>
+            <li>Las horas y las fechas siguen los ajustes de tu teléfono (reloj de 24 o de 12 horas, el primer día de la semana).</li>
+        </ul>
+
+        <h3>⭐ Pro</h3>
+        <p>Un solo pago para siempre, sin suscripción:</p>
+        <ul>
+            <li>🕐 Tantos tipos de turno como quieras (Free: 4)</li>
+            <li>💰 Pago del mes con tus tarifas, antes de impuestos</li>
+            <li>📄 Rota del mes (PDF)</li>
+            <li>📅 Tus turnos como archivo de calendario (ICS), 3 meses por delante</li>
+        </ul>
+        <p>Toca GO PRO en la parte superior. Restore purchase recupera Pro en un teléfono nuevo con la misma cuenta de Google.</p>
+
+        <h3>🔒 Privacidad</h3>
+        <p>Sin cuenta y sin anuncios. La app no usa internet por sí misma y no necesita permisos aparte de Google Play Billing y pasar una hora de alarma a la app Reloj. Tu rota se queda en este teléfono; algo solo sale de él cuando lo compartes (un PDF, un archivo de calendario o el manual).</p>
+
+        <h3>Acerca de</h3>
+        <p>Shift Rota Buddy v1.2 (Build 3)</p>
+        <p>Editor: AppStack Studio</p>
+
+        <h3>🗓 POR QUÉ SHIFT ROTA BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>Pregunta</th><th>Muchas apps de turnos</th><th>Shift Rota Buddy</th></tr>
+            <tr><td>¿Cuánto cuesta?</td><td>Una suscripción anual o mensual</td><td><strong>Sin anuncios; Pro es un solo pago para siempre (sin suscripción)</strong></td></tr>
+            <tr><td>Cuenta</td><td>Inicio de sesión y una cuenta en la nube</td><td><strong>Sin cuenta: tu rota se queda en tu teléfono</strong></td></tr>
+            <tr><td>Patrones</td><td>Escribir cada turno a mano</td><td><strong>Elige un patrón y el día 1, y los meses se rellenan solos; cambia días sueltos encima</strong></td></tr>
+            <tr><td>Turnos de noche</td><td>Repartidos entre dos días</td><td><strong>Un turno que termina a la mañana siguiente cuenta en el día en que empieza</strong></td></tr>
+            <tr><td>Calendario</td><td>Encerrado dentro de la app</td><td><strong>Pro: un archivo de calendario (ICS) para Google Calendar, Outlook o Samsung Calendar</strong></td></tr>
+        </table>
+
+        <h3>⚠️ CONVIENE SABER</h3>
+        <ul>
+            <li>La app no guarda alarmas propias: ⏰ Set an alarm pasa la hora a la app Reloj de tu teléfono, que pone la alarma.</li>
+            <li>El pago es antes de impuestos y deducciones, con las tarifas que escribes.</li>
+            <li>Las horas y las fechas siguen los ajustes de tu teléfono.</li>
+        </ul>
+    </div>
+
+    <h2>Galería de capturas de la app</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../shift-rota-buddy/shift-rota-buddy-rota.jpg" alt="Rota"><p><strong>1. Rota</strong><br>Hoy, tu próximo turno y el mes.</p></div>
+        <div class="screenshot-card"><img src="../../shift-rota-buddy/shift-rota-buddy-pattern.jpg" alt="Pattern"><p><strong>2. Pattern</strong><br>Tu ciclo, el día 1 y tus tipos de turno.</p></div>
+        <div class="screenshot-card"><img src="../../shift-rota-buddy/shift-rota-buddy-hours.jpg" alt="Hours"><p><strong>3. Hours</strong><br>Horas pagadas por mes y semana, y tu pago.</p></div>
+        <div class="screenshot-card"><img src="../../shift-rota-buddy/shift-rota-buddy-manual.jpg" alt="El manual"><p><strong>4. The manual</strong><br>Todo explicado, en la app y como PDF.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Capturas de pantalla: Shift Rota Buddy 1.0 en teléfonos Samsung Galaxy, con un rota de prueba preparado para las imágenes.</p>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

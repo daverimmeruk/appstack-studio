@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل المستخدم ولقطات الشاشة — Phone Check Buddy</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #00B4D8; }
+        h2 { color: #48CAE4; margin-top: 30px; }
+        h3 { color: #90E0EF; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #00B4D8; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #48CAE4; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #00B4D8; border: 1px solid #00B4D8; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #00B4D8; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/phone-check-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/phone-check-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/phone-check-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/phone-check-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/phone-check-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/phone-check-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/phone-check-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/phone-check-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/phone-check-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/phone-check-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/phone-check-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/phone-check-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ar/phone-check-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 العربية ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../phone-check-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/phone-check-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/phone-check-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/phone-check-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/phone-check-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/phone-check-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/phone-check-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/phone-check-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/phone-check-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar" aria-current="true">العربية</a></li>
+                <li><a href="../../hi/phone-check-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/phone-check-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/phone-check-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/phone-check-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ar";
+        var pages = {"en": "../../phone-check-buddy/index.html", "es": "../../es/phone-check-buddy/index.html", "pt": "../../pt/phone-check-buddy/index.html", "fr": "../../fr/phone-check-buddy/index.html", "de": "../../de/phone-check-buddy/index.html", "it": "../../it/phone-check-buddy/index.html", "tr": "../../tr/phone-check-buddy/index.html", "id": "../../id/phone-check-buddy/index.html", "ar": "../../ar/phone-check-buddy/index.html", "hi": "../../hi/phone-check-buddy/index.html", "ja": "../../ja/phone-check-buddy/index.html", "ko": "../../ko/phone-check-buddy/index.html", "zh": "../../zh/phone-check-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>📱 Phone Check Buddy — دليل المستخدم</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 نسخة دولية</p>
+    <p class="app-lang-note">التطبيق باللغة الإنجليزية. تظهر أسماء الأزرار والتبويبات هنا بالإنجليزية كما سترونها في التطبيق.</p>
+    <img src="../../phone-check-buddy/phone-check-buddy-feature-banner.png" alt="Phone Check Buddy Feature Banner" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; العودة إلى AppStack Studio</a></p>
+    <div class="btn-group">
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.phonecheckbuddy&amp;hl=ar" class="btn">▶️ احصل عليه من Google Play</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/privacy.html" class="btn">🔒 سياسة الخصوصية (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/support.html" class="btn">🛡️ App Support (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 شروط الخدمة (English)</a>
+    </div>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h2>📖 Phone Check Buddy Manual</h2>
+        <p>كيف يعمل Phone Check Buddy، خطوة بخطوة</p>
+
+        <h3>ما الذي يفعله Phone Check Buddy</h3>
+        <p>Phone Check Buddy يساعد الناس على شراء الهواتف المستعملة وبيعها بثقة.</p>
+        <ul>
+            <li>ورقة المواصفات: طراز الهاتف وإصدار Android والمعالج والذاكرة (RAM) والتخزين والشاشة والكاميرات والاتصالات وشريحة SIM، تُقرأ من الهاتف نفسه.</li>
+            <li>اختبار الحالة: السماعة وسماعة المكالمات والميكروفونات والاهتزاز والكاميرات والمستشعرات والبطارية وGPS وBluetooth وغيرها، يقيسها الهاتف.</li>
+            <li>تقرير موثّق: تُوقَّع النتائج داخل شريحة الأمان في الهاتف وتُفحص مقابل شهادات Google، فيستطيع أي شخص لديه الرمز أن يرى أن التقرير جاء من ذلك الهاتف ولم يتغير.</li>
+        </ul>
+
+        <h3>🛒 فحص هاتف</h3>
+        <p>1. اضغط 🛒 Check a phone. تحصل على رمز فحص مثل 7K4M-29QX-D3HZ.</p>
+        <p>2. اضغط 📤 Send لمشاركته برسالة نصية أو WhatsApp أو البريد الإلكتروني أو أي رسالة في سوق إلكتروني.</p>
+        <p>3. الشخص الذي لديه الهاتف يثبّت Phone Check Buddy (مجاني)، ويضغط 🔑 Enter a code ويكتب رمزك. يختبر هاتفه نفسه في نحو 2 دقيقة ويرسل التقرير.</p>
+        <p>4. يظهر التقرير تحت 📨 My check codes على هاتفك. اضغط 📋 Open report.</p>
+        <p>تصل التقارير عندما تفتح التطبيق، أو اضغط 🔄 Check for report.</p>
+
+        <h3>🏷️ إثبات هاتفك أنت</h3>
+        <p>1. اضغط 🏷️ Prove my phone.</p>
+        <p>2. شغّل Bluetooth وWi-Fi والموقع، وأوقف عدم الإزعاج، وضع الهاتف مسطحًا على طاولة في غرفة هادئة واضغط Start. يعمل الاختبار من تلقاء نفسه.</p>
+        <p>3. تحصل على رمز. اضغط 📤 Send، أو ضعه في إعلانك.</p>
+        <p>4. من لديه الرمز يكتبه في Phone Check Buddy (مجاني) ويرى التقرير الموثّق.</p>
+
+        <h3>🔑 إدخال رمز</h3>
+        <p>كتابة رمز أُرسل إليك مجانية دائمًا.</p>
+        <ul>
+            <li>إذا أُنشئ الرمز بـ 🛒 Check a phone، يُجري هاتفك الاختبار التلقائي ويرسل التقرير.</li>
+            <li>إذا أُنشئ الرمز بـ 🏷️ Prove my phone، ترى التقرير الموثّق لذلك الهاتف.</li>
+        </ul>
+        <p>تتكون الرموز من 12 حرفًا ورقمًا. لا تُستخدم الأحرف O وI وL ولا الرقمان 0 و1 أبدًا، ويُكتشف الرمز المكتوب خطأً فورًا.</p>
+
+        <h3>ما الذي يفحصه الاختبار التلقائي</h3>
+        <p>عندما يرد هاتف على رمز فحص، تعمل هذه الخطوات من تلقاء نفسها:</p>
+        <ul>
+            <li>قراءة الهاتف: ورقة المواصفات والبطارية والأمان والأجزاء وWi-Fi وشبكة الجوال والمستشعرات.</li>
+            <li>مكبر الصوت وسماعة المكالمات: يُشغَّل نغمة (يُرفع مستوى الصوت للاختبار ثم يُعاد) ويقيسها كل ميكروفون.</li>
+            <li>الاهتزاز: يُقاس بمستشعر الحركة بينما الهاتف ساكن.</li>
+            <li>الكاميرات: تُفتح كل كاميرا وتُفحص صورتها. وبينما الهاتف على ظهره، تواجه الكاميرات الخلفية الطاولة: تُعرض على أنها تعمل لكن لا يُحكم عليها (ℹ️)، وليس على أنها فاشلة.</li>
+            <li>GPS: ينتظر حتى 60 ثانية موقعًا من قمر صناعي.</li>
+            <li>Bluetooth: يستمع إلى الأجهزة القريبة حتى 10 ثوانٍ.</li>
+        </ul>
+        <p>إذا طلب Android إذنًا (الميكروفون أو الكاميرا أو الموقع أو الأجهزة القريبة)، فاضغط Allow، وإلا تُعرض تلك الخطوة على أنها لم تُختبر.</p>
+        <p>الاختبارات اليدوية (المصباح ومستشعر القرب وشاشة اللمس وألوان الشاشة والأزرار والشحن) تحتاج إلى شخص، لذا فالتقرير الذي يُنشأ بالرد على رمز أو بالإثبات به يسردها على أنها لم تُختبر.</p>
+
+        <h3>قراءة تقرير</h3>
+        <p>✅ نجح · ❌ فشل · ℹ️ معلومة · ⏭ لم يُختبر.</p>
+        <p>تذكر كل نتيجة كيف أُخذت: مقيسة (بمستشعرات الهاتف واختبارات التطبيق)، أو مقروءة من الهاتف، أو مؤكَّدة من الشخص الذي يختبر (أشياء لا يراها إلا شخص، مثل ألوان الشاشة، في الاختبار الكامل).</p>
+        <p>في الأعلى، يذكر التحقق:</p>
+        <ul>
+            <li>موقَّع من عتاد آمن في الهاتف، ومعتمد من Google.</li>
+            <li>التقرير كما أنتجه الاختبار تمامًا.</li>
+            <li>هل بدأ الهاتف ببرنامج الشركة المصنّعة دون تعديل وبـ bootloader مقفل.</li>
+            <li>هل المفاتيح في قائمة Google للمفاتيح المسحوبة (الملغاة) (يُفحص عبر الإنترنت).</li>
+        </ul>
+        <p>إذا تغيّر التقرير، أو لم يُوقَّع بشريحة أمان هاتف حقيقي، أو سُحبت مفاتيحه، فلا يُعرض التقرير إطلاقًا لأنه لا يمكن الوثوق بمحتواه. الهاتف ذو البرنامج المعدّل أو الـ bootloader المفتوح يحصل على تقريره مع تحذير ⚠️ أو ❌ في الأعلى.</p>
+        <p>اضغط 📄 PDF لحفظ التقرير أو مشاركته بصيغة PDF.</p>
+
+        <h3>🔍 اختبار هذا الهاتف بنفسك</h3>
+        <p>▶ Start full test يُجري كل خطوة على هذا الهاتف، بما فيها اليدوية: المصباح ومستشعر القرب وشاشة اللمس وألوان الشاشة والأزرار والشحن. تظهر النتائج تحت 🔍 Condition test.</p>
+        <p>Skip يترك خطوة على أنها لم تُختبر. في خطوة مستشعر القرب، Didn't react يسجّل المستشعر على أنه فاشل.</p>
+        <p>🔋 Original battery capacity: لا يخبر Android التطبيقات بالحجم الأصلي للبطارية. أدخله من العلبة أو من مواصفات الشركة المصنّعة (مثل 4000 mAh) وتُقدَّر صحة البطارية منه.</p>
+        <p>🌡️ Units: تُعرض حرارة البطارية ودقة GPS بوحدة °C والمتر، أو °F والقدم. يبدأ التطبيق بالوحدات المستخدمة حيث يُضبط هاتفك؛ اضغط 🌡️ Units لتغييرها. تعرض التقارير الوحدة الأخرى بين قوسين أيضًا، مثل 31.2°C (88.2°F)، لتكون واضحة أينما قُرئت.</p>
+
+        <h3>📄 ملفات PDF والورق</h3>
+        <p>📤 Share، في أسفل 📖 Manual، يُنشئ هذا الدليل بصيغة PDF للحفظ أو الإرسال بالبريد أو الطباعة. 📄 PDF على تقرير يفعل الشيء نفسه للتقرير.</p>
+        <p>📄 Paper: A4 أو Letter زر في الشاشة الرئيسية، تحت 🌡️ Units. يُضبط حسب منطقتك؛ اضغط عليه لتغييره. كلا ملفي PDF يستخدم الورق الظاهر.</p>
+
+        <h3>الدفع مقابل رموز الفحص</h3>
+        <p>من يُنشئ رمز فحص هو من يدفع ثمنه. كتابة رمز أُرسل إليك مجانية دائمًا.</p>
+        <ul>
+            <li>Buy 1 credit (one phone test): يُنشئ رمز فحص واحدًا. دفعة واحدة عبر Google Play.</li>
+            <li>Buy Pro (unlimited credits): دفعة واحدة لرموز فحص غير محدودة، لمن يشترون الهواتف ويبيعونها كثيرًا. بلا اشتراك.</li>
+        </ul>
+        <p>لا يُستهلك الرصيد إلا بعد إنشاء رمز فحص به. يمكن أن يكون لديك رصيد واحد غير مستخدم في كل مرة. يعود Pro، أو رصيد دفعت ثمنه ولم تستخدمه، من تلقاء نفسه عندما تفتح التطبيق على هذا الهاتف أو على هاتف آخر بحساب Google نفسه.</p>
+        <p>📜 History يسرد كل ما تم على هذا الهاتف، الأحدث أولًا: الأرصدة وPro المشتراة (مع أرصدتك المتاحة، والرموز المنشأة بكل منها مسرودة تحتها: اضغط رمزًا لإرساله مرة أخرى)، والتقارير المرسلة والمستلمة، والرموز المنتهية. اضغط 📋 Open report لترى تقريرًا مرة أخرى. 🗑 يحذف سطرًا من History؛ وأي رمز فيه يبقى يعمل. يُحفظ History على هذا الهاتف فقط. 📨 My check codes في الشاشة الرئيسية يعرض أحدث رمز لم تنتهِ صلاحيته؛ والرموز الأقدم في 📜 History.</p>
+
+        <h3>الخصوصية</h3>
+        <ul>
+            <li>يقرأ الاختبار عتاد الهاتف وإعداداته فقط. لا يقرأ الصور أو الرسائل أو جهات الاتصال أو الحسابات أو الملفات أبدًا.</li>
+            <li>لا يغادر التقرير الهاتف إلا عندما ترد على رمز فحص أو تنشئه. يُقفل بالرمز قبل إرساله، فلا تستطيع خدمة الفحص قراءته.</li>
+            <li>يُحذف التقرير من خدمة الفحص بمجرد استخدام الرمز، ولا يمكن فتحه بعد 7 أيام.</li>
+            <li>نتائج الاختبار الكامل والتقارير المستلمة تبقى على هذا الهاتف.</li>
+            <li>بلا حساب وبلا إعلانات وبلا تتبع.</li>
+        </ul>
+
+        <h3>ما لا يستطيع Phone Check Buddy فحصه</h3>
+        <ul>
+            <li>لا يسمح Android للتطبيقات بقراءة IMEI، لذا لا يستطيع فحص هل أُبلغ عن الهاتف كمفقود أو مسروق، أو هل حُظر من شبكة. افحص IMEI لدى الشبكة أو عبر خدمة فحص.</li>
+            <li>لا يستطيع الرؤية داخل الهاتف: لا يمكن اكتشاف تلف المياه أو الأجزاء المستبدلة.</li>
+            <li>صحة البطارية تقدير يُحسب من أرقام Android والسعة الأصلية التي تدخلها.</li>
+            <li>النتائج المؤكَّدة من الشخص الذي يختبر تعتمد على ما رآه أو سمعه.</li>
+        </ul>
+
+        <h3>حول التطبيق</h3>
+        <p>Phone Check Buddy v1.10 (Build 13)</p>
+        <p>الناشر: AppStack Studio</p>
+        <p>الدعم والخصوصية: daverimmeruk.github.io/appstack-studio/phone-check-buddy/</p>
+
+        <h3>⚡ لماذا PHONE CHECK BUDDY</h3>
+        <p>شراء هاتف مستعمل يعني الوثوق بوصف غريب. Phone Check Buddy يتيح للهاتف أن يصف نفسه: مواصفاته الكاملة واختبار حالة مقيس، موقَّع في شريحة الأمان فيه حتى لا يمكن تزوير التقرير أو تعديله.</p>
+
+        <table class="rival-table">
+            <tr>
+                <th>الميزة</th>
+                <th>تطبيقات اختبار الهاتف المعتادة</th>
+                <th>Phone Check Buddy</th>
+            </tr>
+            <tr>
+                <td>هل يمكن الوثوق بالنتائج؟</td>
+                <td>لقطات شاشة، يسهل تعديلها</td>
+                <td><strong>موقَّع في شريحة أمان الهاتف ومفحوص مقابل شهادات Google: التقرير المعدَّل يُرفض</strong></td>
+            </tr>
+            <tr>
+                <td>فحص هاتف عن بُعد</td>
+                <td>عادةً غير متاح</td>
+                <td><strong>أرسل رمز فحص: يختبر الهاتف الآخر نفسه ويرسل لك التقرير</strong></td>
+            </tr>
+            <tr>
+                <td>الهواتف المعدَّلة أو المعمولة بـ root</td>
+                <td>نادرًا ما تُعرض</td>
+                <td><strong>حالة verified boot وbootloader من شريحة الأمان</strong></td>
+            </tr>
+            <tr>
+                <td>السماعة والميكروفونات</td>
+                <td>"هل سمعتها؟"</td>
+                <td><strong>نغمة يقيسها كل ميكروفون، بوحدة dB فوق ضجيج الغرفة</strong></td>
+            </tr>
+            <tr>
+                <td>مواصفات دقيقة</td>
+                <td>كثيرًا ما تعرض الإعداد الحالي فقط</td>
+                <td><strong>اسم الشريحة وسرعات الأنوية وRAM وحجم تخزين الطراز والشاشة والكاميرات ومعيار Wi-Fi وSIM</strong></td>
+            </tr>
+            <tr>
+                <td>تقرير تحتفظ به</td>
+                <td>كثيرًا ما لا يكون متاحًا</td>
+                <td><strong>📄 تقرير حالة بصيغة PDF</strong></td>
+            </tr>
+            <tr>
+                <td>الإعلانات والتتبع</td>
+                <td>شائعة</td>
+                <td><strong>لا شيء</strong></td>
+            </tr>
+        </table>
+
+        <h3>⚠️ إخلاء مسؤولية مهم</h3>
+        <ul>
+            <li>Phone Check Buddy يعرض ما يخبره به عتاد الهاتف نفسه وAndroid، وما تقيسه اختباراته وقت الاختبار.</li>
+            <li>لا يستطيع فحص IMEI، لذا لا يستطيع القول هل الهاتف مفقود أو مسروق أو محظور من شبكة: افحص IMEI لدى الشبكة أو عبر خدمة فحص.</li>
+            <li>صحة البطارية تقدير. والنتائج المؤكَّدة من الشخص الذي يختبر تعتمد على ما رآه أو سمعه.</li>
+            <li>التقرير الموثّق يثبت أن التقرير جاء من ذلك الهاتف ولم يتغير. ولا يضمن حالة الهاتف مستقبلًا.</li>
+        </ul>
+    </div>
+
+    <h2>معرض لقطات الشاشة</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card">
+            <img src="../../phone-check-buddy/phone-check-buddy-main.jpg" alt="الشاشة الرئيسية">
+            <p><strong>1. Main screen</strong><br>افحص هاتفًا، أو أثبت هاتفك، أو أدخل رمزًا.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../phone-check-buddy/phone-check-buddy-code.jpg" alt="رمز الفحص الخاص بك">
+            <p><strong>2. Your check code</strong><br>أرسله إلى صاحب الهاتف: يختبر هاتفه نفسه ويرسل لك التقرير.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../phone-check-buddy/phone-check-buddy-seller.jpg" alt="شخص يريد فحص هذا الهاتف">
+            <p><strong>3. Answering a code</strong><br>اكتب الرمز واضغط Start: يعمل الاختبار من تلقاء نفسه.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../phone-check-buddy/phone-check-buddy-report.jpg" alt="تقرير موثّق">
+            <p><strong>4. Verified report</strong><br>موقَّع في شريحة أمان الهاتف، ومفحوص مقابل شهادات Google.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../phone-check-buddy/phone-check-buddy-my-codes.jpg" alt="My check codes">
+            <p><strong>5. My check codes</strong><br>تصل التقارير هنا عندما يرد الهاتف الآخر.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../phone-check-buddy/phone-check-buddy-spec.jpg" alt="ورقة المواصفات">
+            <p><strong>6. Spec sheet</strong><br>المواصفات الدقيقة للهاتف، تُقرأ من الهاتف نفسه.</p>
+        </div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">لقطات الشاشة التُقطت على Samsung Galaxy S20.</p>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 مقالات وأدلة &amp;</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/used-phone-battery-screen-buttons-what-to-test.html" style="color: inherit; font-weight: bold; text-decoration: none;">هاتف مستعمل: كيف تفحص البطارية والشاشة والأزرار</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/is-a-used-phone-running-its-original-software.html" style="color: inherit; font-weight: bold; text-decoration: none;">هل يعمل الهاتف المستعمل ببرنامجه الأصلي؟ كيف تفحص bootloader والأمان</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/check-a-used-phone-before-you-pay.html" style="color: inherit; font-weight: bold; text-decoration: none;">فحص هاتف مستعمل قبل أن تدفع: ماذا تختبر وكيف تعرف أن التقرير حقيقي</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

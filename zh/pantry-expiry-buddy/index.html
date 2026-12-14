@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户手册与截图 — Pantry Expiry Buddy</title>
+    <meta name="description" content="Pantry Expiry Buddy 保存你冰箱、冷冻室和橱柜里的食物清单，记下每个包装上的“消费截止日期”或“最佳食用日期”，告诉你该先吃什么，并在每天早上提醒你。无需相机权限即可扫描条形码，还有购物清单，没有广告，无需账号。Pro 只需一次付费，无需订阅。">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #FB923C; }
+        h2 { color: #FED7AA; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #FB923C; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #FED7AA; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #FB923C; border: 1px solid #FB923C; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #FB923C; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/pantry-expiry-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/pantry-expiry-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/pantry-expiry-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/pantry-expiry-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/pantry-expiry-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/pantry-expiry-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/pantry-expiry-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/pantry-expiry-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/pantry-expiry-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/pantry-expiry-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/pantry-expiry-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/pantry-expiry-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/zh/pantry-expiry-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 中文（简体） ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../pantry-expiry-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/pantry-expiry-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/pantry-expiry-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/pantry-expiry-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/pantry-expiry-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/pantry-expiry-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/pantry-expiry-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/pantry-expiry-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/pantry-expiry-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/pantry-expiry-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/pantry-expiry-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/pantry-expiry-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/pantry-expiry-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh" aria-current="true">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "zh";
+        var pages = {"en": "../../pantry-expiry-buddy/index.html", "es": "../../es/pantry-expiry-buddy/index.html", "pt": "../../pt/pantry-expiry-buddy/index.html", "fr": "../../fr/pantry-expiry-buddy/index.html", "de": "../../de/pantry-expiry-buddy/index.html", "it": "../../it/pantry-expiry-buddy/index.html", "tr": "../../tr/pantry-expiry-buddy/index.html", "id": "../../id/pantry-expiry-buddy/index.html", "ar": "../../ar/pantry-expiry-buddy/index.html", "hi": "../../hi/pantry-expiry-buddy/index.html", "ja": "../../ja/pantry-expiry-buddy/index.html", "ko": "../../ko/pantry-expiry-buddy/index.html", "zh": "../../zh/pantry-expiry-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🥫 Pantry Expiry Buddy — 用户手册</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国际版</p>
+    <p class="app-lang-note">应用是英文的。按钮和标签页的名称在这里保持英文，与你在应用中看到的一样。</p>
+    <img src="../../pantry-expiry-buddy/pantry-expiry-buddy-feature-banner.png" alt="Pantry Expiry Buddy：知道该先吃什么" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; 返回 AppStack Studio</a></p>
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.pantryexpirybuddy&amp;hl=zh-CN" class="btn">▶️ 在 Google Play 上获取</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/privacy.html" class="btn">🔒 隐私政策（English）</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/support.html" class="btn">🛟 应用支持（English）</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 服务条款（English）</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Pantry Expiry Buddy Manual</h2>
+        <p>以下内容是应用内手册（📖 Manual 标签页）的翻译，文字内容相同。</p>
+
+        <h3>👋 Pantry Expiry Buddy 能做什么</h3>
+        <p>Pantry Expiry Buddy 保存你冰箱、冷冻室和橱柜里的食物清单，记下每个包装上的日期，并告诉你该先吃什么。每天早上的提醒会告诉你今天或明天要吃掉什么，购物清单则记录要买什么。</p>
+        <p>一切都留在你的手机上：无需账号，没有广告。</p>
+
+        <h3>➕ 添加食物</h3>
+        <p>在 🥫 Pantry 上，点按 ➕ Add food。输入名称，也可以输入数量（例如 2 tins），选择存放位置（🥛 Fridge、🧊 Freezer 或 🥫 Cupboard）以及包装上的日期。使用快捷按钮（+3 days、+1 week、+1 month）或 📅 Pick the date。</p>
+        <p>选择它是哪种日期：“Use by”或“Best before”，没有日期的食物选择“No date”。</p>
+
+        <h3>📷 扫描条形码</h3>
+        <p>点按 📷 Scan a barcode，把手机对准包装上的条形码。相机界面是 Google 的扫码器，通过 Google Play services 内置于 Android，所以应用不需要使用相机的权限。</p>
+        <p>第一次扫描某个产品时，请输入它的名称。Pantry Expiry Buddy 会把它记在你的手机上，所以下次名称和位置会自动填好：你只需添加日期。不会在网上查询任何内容。</p>
+        <p>第一次使用时，Android 可能需要一点时间来准备扫描器。</p>
+
+        <h3>📅 Use by 和 Best before</h3>
+        <p>“Use by”关乎安全：过了消费截止日期就不要再吃，即使它看起来和闻起来都没问题。</p>
+        <p>“Best before”关乎品质：食物在最佳食用日期之后往往仍然可以吃。吃之前请检查它的外观和气味。</p>
+        <p>请始终遵循包装上的储存说明。在消费截止日期之前冷冻食物可以保存得更久：把它移到 🧊 Freezer 时，请把日期改为你打算吃掉它的日期。</p>
+
+        <h3>⚠️ Use first</h3>
+        <p>在 🥫 Pantry 顶部，⚠️ Use first 列出已过期、今天到期或未来 3 天内到期的食物。它下面按日期顺序列出其他所有食物，最早到期的在前；没有日期的食物排在最后。</p>
+        <p>用位置按钮一次只显示一个位置（例如只看 🧊 Freezer），或选择 All places。</p>
+        <p>点按某个食物，说明它的去向：✅ Used it 或 🗑 Threw it away（两者都会把它从清单中移除，并计入本月的统计），✏️ Change it，或 🛒 把它加入购物清单。❌ Delete 用于误添加的食物（不计入统计）。</p>
+
+        <h3>🔔 早晨提醒</h3>
+        <p>每天早上 9:00 左右，会有一条通知列出今天或明天要吃的食物，以及任何已过期的食物。如果没有到期的食物，就不会有通知。</p>
+        <p>在 🥫 Pantry 底部开启或关闭它。Android 会询问一次是否允许应用显示通知。时间是大约的：Android 为了省电会把提醒合并发出。</p>
+
+        <h3>🛒 购物清单</h3>
+        <p>在 🛒 Shopping 上，点按 ➕ Add to the list，或在某个食物用完时从它的 🥫 Pantry 卡片上添加。东西放进购物车后，点按该项把它勾掉；🧹 Clear ticked items 会移除已勾选的项目。长按某一项可将其移除。📤 Share 会把清单以文字发送出去，例如发给替你购物的人。</p>
+
+        <h3>⭐ Free 与 Pro</h3>
+        <p>Free：同时最多 30 种食物、条形码扫描、Use first、早晨提醒、购物清单和本月统计。没有广告。</p>
+        <p>Pro（一次付费，无需订阅）：不限数量的食物、📄 按月的已食用和浪费报告（PDF）、🖨️ 冰箱、冷冻室和橱柜里所存物品的可打印清单（PDF），以及供 Excel 或 Google Sheets 使用的 📊 电子表格（CSV）。</p>
+        <p>📄 Paper：A4 或 Letter，在 🥫 Pantry 的电子表格按钮下方（有 Pro 时）和 Manual 标签页上。它根据你所在的地区设定；点按即可更改。每份 PDF 都使用它所显示的纸张。</p>
+        <p>点按顶部的 GO PRO。Restore purchase 可以在新手机上用同一个 Google 账号找回 Pro。</p>
+
+        <h3>🔒 隐私</h3>
+        <p>无需账号，无需登录，没有广告。你的食物、购物清单和统计只保存在这部手机上应用自己的存储空间中。Pantry Expiry Buddy 没有服务器，条形码也从不在网上查询。只有当你分享时，内容才会离开手机。</p>
+        <p>卸载应用会删除它保存的所有内容。Pro 的购买由 Google Play 处理。</p>
+
+        <h3>关于</h3>
+        <p>Pantry Expiry Buddy v1.3 (Build 4)</p>
+        <p>发布者：AppStack Studio</p>
+
+        <h3>⚡ 为什么选择 PANTRY EXPIRY BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>问题</th><th>许多保质期应用</th><th>Pantry Expiry Buddy</th></tr>
+            <tr><td>广告</td><td>常常有横幅或全屏广告</td><td><strong>永远没有广告</strong></td></tr>
+            <tr><td>账号</td><td>常常要登录并使用云账号</td><td><strong>无需账号：你的清单保存在你的手机上</strong></td></tr>
+            <tr><td>日期</td><td>所有东西只有一个“保质期”日期</td><td><strong>把 Use by（安全）和 best before（品质）分开</strong></td></tr>
+            <tr><td>价格</td><td>按月或按年订阅</td><td><strong>最多 30 种食物免费；Pro 一次付费终身使用（无需订阅）</strong></td></tr>
+        </table>
+        <ul>
+            <li>⚠️ Use first：已过期或未来 3 天内到期的食物，排在顶部。</li>
+            <li>📷 条形码记在手机上：下次你只需添加日期。</li>
+            <li>🔔 一条早晨通知，告诉你今天或明天要吃什么。</li>
+            <li>🛒 可以分享的购物清单。</li>
+        </ul>
+        <h3>⚠️ 请注意</h3>
+        <ul>
+            <li>应用显示的是你从包装上输入的日期；它不会判断食物是否安全。请始终遵循包装上的储存说明。</li>
+            <li>相机界面是 Google 代码扫描器，是你手机上 Google Play services 的一部分。</li>
+            <li>你的食物、购物清单和统计只保存在你的手机上。</li>
+        </ul>
+    </div>
+    <h2>应用截图展示</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../pantry-expiry-buddy/pantry-expiry-buddy-use-first.jpg" alt="Use first 清单"><p><strong>1. Use first</strong><br>已过期或即将到期的食物，排在顶部。</p></div>
+        <div class="screenshot-card"><img src="../../pantry-expiry-buddy/pantry-expiry-buddy-add.jpg" alt="添加一种食物"><p><strong>2. Add food</strong><br>名称、位置，以及包装上的日期：use by 或 best before。</p></div>
+        <div class="screenshot-card"><img src="../../pantry-expiry-buddy/pantry-expiry-buddy-food.jpg" alt="已过期的食物"><p><strong>3. Used it or threw it away</strong><br>食物用完后点按它；本月统计会记下数量。</p></div>
+        <div class="screenshot-card"><img src="../../pantry-expiry-buddy/pantry-expiry-buddy-shopping.jpg" alt="购物清单"><p><strong>4. Shopping list</strong><br>在商店里把项目勾掉，或分享清单。</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">截图：Samsung Galaxy 手机上的 Pantry Expiry Buddy 1.0，图中的食物是编造的测试数据。</p>
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

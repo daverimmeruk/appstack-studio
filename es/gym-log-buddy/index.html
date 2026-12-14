@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de usuario y capturas de pantalla — Gym Log Buddy</title>
+    <meta name="description" content="Gym Log Buddy es un registro de entrenamientos que se guarda solo en tu teléfono: series, repeticiones y pesos, rutinas, un temporizador de descanso, marcas personales y gráficos de progreso, kg o lb. Sin cuenta, sin anuncios, sin sincronización. Un solo pago por Pro, sin suscripción.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #B08968; }
+        h2 { color: #DDC7B3; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #B08968; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #DDC7B3; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #B08968; border: 1px solid #B08968; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #B08968; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/gym-log-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/gym-log-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/gym-log-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/gym-log-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/gym-log-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/gym-log-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/gym-log-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/gym-log-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/gym-log-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/gym-log-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/gym-log-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/gym-log-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/gym-log-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/gym-log-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/es/gym-log-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Español ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../gym-log-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/gym-log-buddy/index.html" hreflang="es" lang="es" data-lang="es" aria-current="true">Español</a></li>
+                <li><a href="../../pt/gym-log-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/gym-log-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/gym-log-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/gym-log-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/gym-log-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/gym-log-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/gym-log-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/gym-log-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/gym-log-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/gym-log-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/gym-log-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "es";
+        var pages = {"en": "../../gym-log-buddy/index.html", "es": "../../es/gym-log-buddy/index.html", "pt": "../../pt/gym-log-buddy/index.html", "fr": "../../fr/gym-log-buddy/index.html", "de": "../../de/gym-log-buddy/index.html", "it": "../../it/gym-log-buddy/index.html", "tr": "../../tr/gym-log-buddy/index.html", "id": "../../id/gym-log-buddy/index.html", "ar": "../../ar/gym-log-buddy/index.html", "hi": "../../hi/gym-log-buddy/index.html", "ja": "../../ja/gym-log-buddy/index.html", "ko": "../../ko/gym-log-buddy/index.html", "zh": "../../zh/gym-log-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🏋️ Gym Log Buddy — Manual de usuario</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versión internacional</p>
+    <p class="app-lang-note">La app está en inglés. Los nombres de botones y pestañas se muestran aquí en inglés, tal como los verás en la app.</p>
+    <img src="../../gym-log-buddy/gym-log-buddy-feature-banner.png" alt="Gym Log Buddy: series, repeticiones, temporizador de descanso, progreso" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Volver a AppStack Studio</a></p>
+    <div>
+        <a href="https://daverimmeruk.github.io/appstack-studio/gym-log-buddy/privacy.html" class="btn">🔒 Política de privacidad (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/gym-log-buddy/support.html" class="btn">🛟 Soporte de la app (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Términos del servicio (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Manual de Gym Log Buddy</h2>
+        <p>Todo lo que sigue es el mismo texto del Manual de la app (pestaña 📖 Manual), traducido.</p>
+        <h3>👋 Qué hace Gym Log Buddy</h3>
+        <p>Es un registro para el entrenamiento de fuerza: los ejercicios que haces, y el peso y las repeticiones de cada serie. Guarda rutinas, mide tus descansos, muestra tus marcas personales y cómo va cada ejercicio con el tiempo, y guarda un archivo de copia de seguridad de todo.</p>
+        <p>Lo que no hace: no sugiere pesos, planes ni ejercicios, y no da consejos de salud ni médicos. No tiene cuenta y no se sincroniza entre teléfonos.</p>
+
+        <h3>🏋️ Un entrenamiento</h3>
+        <p>En la pestaña 🏋️ Workout toca ▶️ Start a workout, o 📋 Start a routine para empezar con los ejercicios de una rutina. ➕ Add exercise añade uno: los que usaste por última vez están arriba, y luego cada ejercicio por grupo. Exercise ▾ sube o baja un ejercicio, o lo quita.</p>
+        <p>✏️ Name and note da un nombre y una nota al entrenamiento. 🏁 Finish lo guarda, con su duración; los ejercicios sin ninguna serie se dejan fuera, y se muestra una nueva serie más pesada. 🗑 Throw away borra el entrenamiento en curso. Solo puede haber un entrenamiento en curso a la vez.</p>
+
+        <h3>✍️ Registrar series</h3>
+        <p>✓ Log set bajo un ejercicio pide el peso y las repeticiones. Se rellena con tu última serie de ese ejercicio ahora, o si no con la primera serie de la última vez, así que el mismo peso es un solo toque. Deja el peso vacío (o 0) para un ejercicio con tu peso corporal, como las dominadas. El peso admite hasta 2 decimales, con punto o coma, hasta 2000; las repeticiones, un número entero hasta 1000.</p>
+        <p>Last time muestra las series de ese ejercicio en tu último entrenamiento con él. Toca una serie para cambiarla o borrarla, también en un entrenamiento terminado. Volume son las repeticiones por el peso, sumadas.</p>
+
+        <h3>⏱ El temporizador de descanso</h3>
+        <p>Después de ✓ Log set el temporizador de descanso empieza y cuenta hacia atrás; +30 s añade tiempo y Skip the rest lo detiene. Al final el teléfono reproduce un sonido corto y vibra. ⏱ Start a rest lo inicia a mano.</p>
+        <p>El temporizador cuenta mientras la app está en pantalla, y la pantalla se queda encendida durante un descanso. Si sales de la app, el descanso sigue; cuando vuelves, la app dice cuándo terminó, sin sonido. En ⚙️ Settings en la pestaña 📋 Routines: el tiempo de descanso (de 30 segundos a 5 minutos, 1:30 al principio), si empieza cuando se registra una serie, y el sonido. El sonido sigue el volumen de notificaciones del teléfono.</p>
+
+        <h3>📋 Rutinas</h3>
+        <p>Una rutina es una lista de ejercicios que haces juntos, por ejemplo Push, Pull y Legs. En la pestaña 📋 Routines, ➕ New routine: un nombre y sus ejercicios en orden (▲ sube uno, ✕ lo quita). Sin rutinas, 📋 Add the examples añade Push, Pull y Legs. Toca una rutina para empezarla, cambiarla o borrarla; borrar una rutina no cambia tus entrenamientos.</p>
+        <p>La versión gratis guarda 3 rutinas; Pro guarda las que quieras.</p>
+
+        <h3>🏋️ Ejercicios</h3>
+        <p>Hay 39 ejercicios incluidos, en grupos: pecho, espalda, piernas, hombros, brazos y core. ➕ New exercise añade los tuyos, con un nombre y un grupo, por ejemplo una máquina de tu gimnasio; 📖 All exercises los lista todos. Toca uno propio para cambiarlo o borrarlo. Un ejercicio borrado sale de tus rutinas, y tus entrenamientos lo conservan con su nombre. Tus propios ejercicios son gratis.</p>
+
+        <h3>📈 Progreso y marcas personales</h3>
+        <p>La pestaña 📈 Progress muestra esta semana (desde el primer día de la semana fijado en tu teléfono), este mes y todos tus entrenamientos: entrenamientos, series y volumen. Elige un ejercicio con 🏋️ ▾ para ver sus marcas personales: la serie más pesada, las máximas repeticiones en una serie, el mejor volumen de entrenamiento y el número de entrenamientos con él, y sus entrenamientos recientes. Al final está la serie más pesada de cada ejercicio.</p>
+        <p>Con Pro, el gráfico muestra el ejercicio entrenamiento a entrenamiento: la serie más pesada o el volumen, los últimos 100 entrenamientos como máximo, con los valores más bajo y más alto y el primer y el último día.</p>
+
+        <h3>🧮 Calculadora de discos</h3>
+        <p>Con Pro, 🧮 Plates en un entrenamiento (o 🧮 Plate calculator en la pestaña 📋 Routines) muestra los discos de cada lado de la barra. Escribe el peso que quieres y la barra (20 kg o 45 lb al principio). Los discos son de 25, 20, 15, 10, 5, 2.5 y 1.25 kg, o de 45, 35, 25, 10, 5 y 2.5 lb, tantos de cada uno como haga falta, los más pesados primero. Cuando no pueden formar el peso exacto, dice el peso más cercano que pueden formar.</p>
+
+        <h3>📄 PDF y hoja de cálculo</h3>
+        <p>Con Pro, 📄 Workouts (PDF) en la pestaña 📋 Routines crea todos los entrenamientos o un año como PDF: los totales, la serie más pesada de cada ejercicio, y luego cada entrenamiento con sus ejercicios, series, volumen y nota, el más nuevo primero. 📊 Spreadsheet (CSV) pone cada serie de cada entrenamiento en un archivo para una hoja de cálculo: una fila por serie, con las fechas escritas como año-mes-día, los pesos en tu unidad con un punto como separador decimal, y la unidad en los nombres de las columnas. Guárdalos, envíalos o imprímelos desde el menú de compartir. 📤 Share as text en un entrenamiento terminado envía ese entrenamiento como texto, gratis.</p>
+
+        <h3>💾 Copia de seguridad y restauración</h3>
+        <p>Las copias de seguridad del teléfono no incluyen tus entrenamientos. 💾 Back up everything en la pestaña 📋 Routines guarda cada entrenamiento, rutina y ejercicio propio en un archivo, en un lugar que eliges con el selector de archivos de Android: guarda también una copia fuera del teléfono. Es gratis.</p>
+        <p>📥 Restore from a backup abre un archivo así, dice lo que contiene y, cuando aceptas, lo pone en lugar de todo lo que hay ahora en la app. Úsalo en un teléfono nuevo, o para volver a una copia anterior. El archivo es texto sin formato (JSON), así que también se puede leer sin la app.</p>
+
+        <h3>⚖️ kg o lb</h3>
+        <p>Los pesos están en kg, o en lb en EE. UU., Liberia y Myanmar, según el país de tu teléfono. ⚖️ Weights en ⚙️ Settings en la pestaña 📋 Routines lo cambia, y se guarda tu elección. Cada serie conserva la unidad en la que se registró; en la otra unidad se muestra convertida (1 kg son unas 2.2 lb), con 2 decimales.</p>
+
+        <h3>📄 Paper para los PDF</h3>
+        <p>📤 Share the manual en la parte superior de esta pestaña genera este manual como PDF. Los PDF son en papel A4 o Letter, según el país de tu teléfono (Letter en EE. UU., Canadá, México y algunos más). 📄 Paper for the PDFs, al final de esta pestaña, lo cambia, y se guarda tu elección.</p>
+
+        <h3>⭐ Pro</h3>
+        <p>Un solo pago para siempre, sin suscripción:</p>
+        <ul>
+            <li>📋 Tantas rutinas como quieras (gratis: 3)</li>
+            <li>📈 Un gráfico de progreso de cada ejercicio</li>
+            <li>📄 Tus entrenamientos como PDF</li>
+            <li>📊 Cada serie en una hoja de cálculo (CSV)</li>
+            <li>🧮 La calculadora de discos</li>
+        </ul>
+        <p>La versión gratis siempre incluye cada entrenamiento y todo el historial (hasta 20 000 entrenamientos), tus propios ejercicios, el temporizador de descanso, las marcas personales, compartir un entrenamiento como texto y la copia de seguridad. Toca GO PRO en la parte superior. Restore purchase recupera Pro en un teléfono nuevo con la misma cuenta de Google.</p>
+
+        <h3>🔒 Privacidad</h3>
+        <p>Sin cuenta y sin anuncios. La app no pide permisos para leer tus cosas: ni acceso a la cámara, los contactos, la ubicación, el almacenamiento ni los datos de salud, y no usa internet por sí misma (Google Play Billing, que se usa para Pro, tiene el suyo). Puede hacer vibrar el teléfono al final de un descanso. Las copias de seguridad se guardan y se abren mediante el selector de archivos de Android.</p>
+        <p>Tus entrenamientos se quedan en este teléfono, y solo salen de él cuando compartes un entrenamiento, el PDF, la hoja de cálculo o un archivo de copia de seguridad.</p>
+
+        <h3>Acerca de</h3>
+        <p>Gym Log Buddy v1.1 (Build 2)</p>
+        <p>Editor: AppStack Studio</p>
+
+        <h3>🏋️ POR QUÉ GYM LOG BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>Pregunta</th><th>Muchas apps de registro de gimnasio</th><th>Gym Log Buddy</th></tr>
+            <tr><td>¿Cuánto cuesta?</td><td>Una suscripción mensual o anual, o un precio vitalicio alto</td><td><strong>La versión gratis registra cada entrenamiento y guarda todo el historial; Pro es un solo pago para siempre (sin suscripción)</strong></td></tr>
+            <tr><td>Cuenta</td><td>Registrarse antes de tu primera serie</td><td><strong>Sin cuenta, sin registro: ábrela y registra</strong></td></tr>
+            <tr><td>Tus entrenamientos</td><td>Se guardan en sus servidores y se sincronizan</td><td><strong>Se guardan solo en tu teléfono; se comparten solo cuando envías un entrenamiento, el PDF, el CSV o una copia de seguridad</strong></td></tr>
+            <tr><td>Tu copia de seguridad</td><td>Exportar, tras el plan de pago</td><td><strong>Un archivo de copia de seguridad de todo, gratis, donde tú elijas</strong></td></tr>
+            <tr><td>kg o lb</td><td>Se fija a mano</td><td><strong>Se elige según el país de tu teléfono, se puede cambiar en Settings; al escribir admite punto o coma</strong></td></tr>
+        </table>
+
+        <h3>⚠️ CONVIENE SABER</h3>
+        <ul>
+            <li>No hay sincronización entre teléfonos ni copia en la nube. Haz una copia de todo en un archivo y restáurala en el teléfono nuevo.</li>
+            <li>Es un registro, no un entrenador: no da planes, ni estimaciones de una repetición máxima, ni consejos de salud.</li>
+            <li>El temporizador de descanso cuenta mientras la app está en pantalla y mantiene la pantalla encendida mientras descansas; si sales de la app, te dice al volver que el descanso terminó.</li>
+            <li>La versión gratis guarda 3 rutinas; cada entrenamiento, todo el historial, las marcas personales, el temporizador de descanso, compartir un entrenamiento como texto y la copia de seguridad son todos gratis.</li>
+        </ul>
+    </div>
+
+    <h2>Galería de capturas de la app</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../gym-log-buddy/gym-log-buddy-workout.jpg" alt="Un entrenamiento"><p><strong>1. A workout</strong><br>Registra cada serie; el temporizador de descanso empieza solo.</p></div>
+        <div class="screenshot-card"><img src="../../gym-log-buddy/gym-log-buddy-progress.jpg" alt="Progreso"><p><strong>2. Progress</strong><br>Esta semana, este mes, todos los entrenamientos y las marcas personales de cada ejercicio.</p></div>
+        <div class="screenshot-card"><img src="../../gym-log-buddy/gym-log-buddy-workouts.jpg" alt="Entrenamientos"><p><strong>3. Workouts</strong><br>Cada entrenamiento, el más nuevo primero, con sus series, tiempo y volumen.</p></div>
+        <div class="screenshot-card"><img src="../../gym-log-buddy/gym-log-buddy-routines.jpg" alt="Rutinas"><p><strong>4. Routines</strong><br>Push, Pull y Legs, o las tuyas; y tus propios ejercicios.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Capturas: Gym Log Buddy 1.0 en un teléfono Samsung Galaxy; los entrenamientos que se muestran son datos de ejemplo.</p>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

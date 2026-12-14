@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuale utente e schermate — Level &amp; Tilt Buddy: livella a bolla</title>
+    <meta name="description" content="Level &amp; Tilt Buddy è una livella a bolla e un misuratore di angoli senza pubblicità: una bolla rotonda con il telefono appoggiato in piano, una bolla a tubo con il telefono in piedi (orizzontale o verticale), letture a 0,1°, e una calibrazione in due passi che funziona su qualsiasi superficie. Pro aggiunge la messa in piano della roulotte. Un solo pagamento, nessun abbonamento.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #A3E635; }
+        h2 { color: #BEF264; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #A3E635; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #BEF264; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #A3E635; border: 1px solid #A3E635; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #A3E635; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/level-tilt-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/level-tilt-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/level-tilt-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/level-tilt-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/level-tilt-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/level-tilt-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/level-tilt-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/level-tilt-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/level-tilt-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/level-tilt-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/level-tilt-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/level-tilt-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/level-tilt-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/level-tilt-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/it/level-tilt-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Italiano ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../level-tilt-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/level-tilt-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/level-tilt-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/level-tilt-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/level-tilt-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/level-tilt-buddy/index.html" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li>
+                <li><a href="../../tr/level-tilt-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/level-tilt-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/level-tilt-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/level-tilt-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/level-tilt-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/level-tilt-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/level-tilt-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "it";
+        var pages = {"en": "../../level-tilt-buddy/index.html", "es": "../../es/level-tilt-buddy/index.html", "pt": "../../pt/level-tilt-buddy/index.html", "fr": "../../fr/level-tilt-buddy/index.html", "de": "../../de/level-tilt-buddy/index.html", "it": "../../it/level-tilt-buddy/index.html", "tr": "../../tr/level-tilt-buddy/index.html", "id": "../../id/level-tilt-buddy/index.html", "ar": "../../ar/level-tilt-buddy/index.html", "hi": "../../hi/level-tilt-buddy/index.html", "ja": "../../ja/level-tilt-buddy/index.html", "ko": "../../ko/level-tilt-buddy/index.html", "zh": "../../zh/level-tilt-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>📐 Level &amp; Tilt Buddy — Manuale utente</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versione internazionale</p>
+    <p class="app-lang-note">L'app è in inglese. I nomi dei pulsanti e delle schede sono mostrati qui in inglese, come li vedrai nell'app.</p>
+    <img src="../../level-tilt-buddy/level-tilt-buddy-feature-banner.png" alt="Level &amp; Tilt Buddy: livella, angoli e messa in piano della roulotte" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Torna a AppStack Studio</a></p>
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.leveltiltbuddy&amp;hl=it" class="btn">▶️ Scaricalo su Google Play</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/level-tilt-buddy/privacy.html" class="btn">🔒 Informativa sulla privacy (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/level-tilt-buddy/support.html" class="btn">🛟 Assistenza app (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Termini di servizio (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Manuale di Level &amp; Tilt Buddy</h2>
+        <p>Tutto quello che segue è il testo del Manuale dell'app (scheda 📖 Manual), tradotto.</p>
+
+
+        <h3>👋 Cosa fa Level &amp; Tilt Buddy</h3>
+        <p>Level &amp; Tilt Buddy trasforma il tuo telefono in una livella a bolla e un misuratore di angoli, senza pubblicità. Legge il sensore di movimento del telefono (accelerometro), ne fa la media su 0,7 secondi così i numeri restano fermi, e mostra l'angolo a 0,1°.</p>
+        <p>Non chiede mai permessi e funziona senza internet.</p>
+
+        <h3>📐 Due modi di misurare</h3>
+        <ul>
+            <li>In piano (schermo in alto): una bolla rotonda e due angoli. ↔ è da lato a lato, ↕ è da davanti a dietro (dall'estremità superiore a quella inferiore).</li>
+            <li>In piedi: orizzontale (sul lato lungo, come una livella su una mensola) o verticale (per esempio contro lo stipite di una porta): una bolla a tubo e un angolo. Va bene in entrambi i versi; l'immagine ruota così è sempre dal lato giusto per te.</li>
+        </ul>
+        <p>L'app sceglie il modo da sola da come tieni il telefono.</p>
+        <p>Come una vera livella, la bolla va verso il lato ALTO. Sotto i numeri dice quale lato o estremità è basso, per esempio «Right side low». In piedi, inclinare il telefono in avanti o indietro non cambia la lettura.</p>
+
+        <h3>✅ In piano, bip e vibrazione</h3>
+        <p>La bolla, l'anello e i numeri diventano verdi quando il telefono è entro il tuo limite di messa in piano (±0,2° a meno che tu non lo cambi in ⚙️ Settings: ±0,1°, ±0,2°, ±0,5° o ±1°).</p>
+        <p>🔔 Beep and buzz when level (⚙️ Settings, spento finché non lo attivi): un breve bip e una vibrazione quando diventa in piano, così puoi regolare qualcosa senza guardare lo schermo.</p>
+        <p>Lo schermo resta acceso mentre l'app è aperta.</p>
+
+        <h3>🟢 Steady o hold still</h3>
+        <p>Sotto la livella: 🟢 Steady significa che il telefono è fermo e la lettura è affidabile. 🟡 Hold still significa che si muove o viene toccato.</p>
+        <p>Movement ±… mostra quanto le singole letture si disperdono attorno alla media negli ultimi 0,7 secondi (in gradi). È misurato, non stimato.</p>
+
+        <h3>🎯 Calibrare (due passi)</h3>
+        <p>Il sensore di ogni telefono è leggermente fuori, e una cover può inclinarlo. Calibrare misura questo e lo toglie da ogni lettura.</p>
+        <p>1. Metti il telefono dove misurerai: in piano, o in piedi nel modo in cui lo userai (orizzontale o verticale). La superficie NON deve essere in piano. Tienilo fermo e tocca Step 1.</p>
+        <p>2. Fai girare il telefono sul posto (mezzo giro): in piano, come un piatto di giradischi, così la parte superiore punta nell'altra direzione; in piedi, tieni lo stesso lato sulla superficie e giralo come una porta girevole, così lo schermo guarda dall'altra parte. Tocca Step 2. Sui telefoni con giroscopio l'app controlla che sia stato davvero girato, e lo richiede se non è così.</p>
+        <p>L'inclinazione della superficie appare in senso opposto nei due passi e si annulla; ciò che resta è l'errore del telefono stesso. L'app ti dice di quanto era fuori il telefono e di quanto era inclinata la superficie.</p>
+        <p>In piano, orizzontale (su entrambi i lati) e verticale (in entrambi i versi) vengono calibrati ciascuno a parte. Calibra di nuovo dopo aver messo una cover diversa. ⚙️ Settings › Clear calibration la rimuove.</p>
+
+        <h3>⏸ Hold</h3>
+        <p>⏸ Hold blocca la lettura sullo schermo, così puoi togliere il telefono da un posto difficile da vedere e leggerla. Tocca ▶ Go on per misurare di nuovo.</p>
+
+        <h3>📐 Zero (Pro)</h3>
+        <p>Misura l'angolo tra due superfici invece che dal piano. Metti il telefono sulla prima superficie, aspetta 🟢 Steady e tocca 📐 Zero, poi mettilo sulla seconda superficie: i numeri mostrano la differenza. ✖ Zero off misura di nuovo dal piano. La messa in piano della roulotte misura sempre dal piano.</p>
+
+        <h3>📏 Unità</h3>
+        <p>⚙️ Settings › Units. Gratis: gradi (°) e pendenza (%). ⭐ Pro ha anche millimetri per metro, pollici per piede, rapporto (1 in …) e pendenza del tetto (… in 12).</p>
+        <p>+ significa che il lato destro, l'estremità destra o l'estremità superiore è più bassa; − significa che è più alta.</p>
+
+        <h3>🚐 Roulotte e camper (Pro)</h3>
+        <p>Ti dice quale ruota sollevare e di quanto.</p>
+        <p>1. ✏️ Inserisci una volta le tue misure: roulotte o camper, la larghezza tra le ruote (dal centro di una ruota al centro dell'altra) e dalla ruota di appoggio all'asse (camper: dall'asse anteriore a quello posteriore). 📏 Measurements in passa tra centimetri e pollici (all'inizio pollici negli USA, centimetri altrove); cambiare converte ciò che hai scritto. Facoltativo: i gradini delle tue rampe di livellamento, per esempio 3, 6, 9.</p>
+        <p>2. Calibra in piano (📐 Level › 🎯 Calibrate).</p>
+        <p>3. Appoggia il telefono in piano al centro del pavimento con la parte superiore rivolta verso la parte anteriore (o cambia dove punta in ✏️ Change).</p>
+        <p>Mostra, per esempio, «raise the LEFT wheel by 3.5&nbsp;cm → ramp step 3&nbsp;cm» e «raise the front by 2&nbsp;cm» (ruota di appoggio), arrotondato ai 0,5&nbsp;cm più vicini (in pollici: al quarto di pollice più vicino). Entro 0,5&nbsp;cm (circa 0,2&nbsp;pollici) conta come in piano. Sinistra e destra sono viste stando dietro il veicolo e guardando in avanti.</p>
+        <p>Le altezze sono calcolate dall'angolo misurato e dalle tue misure, quindi misura con attenzione.</p>
+
+        <h3>💾 Letture salvate (Pro)</h3>
+        <p>💾 Save nella scheda Level salva ciò che è sullo schermo con un nome, la data e l'ora, e se il telefono era calibrato. La scheda 💾 Saved le elenca; tocca una per eliminarla. 📄 Share PDF e 📊 Share CSV (per Excel o Google Sheets) le inviano tutte.</p>
+
+        <h3>💡 Consigli per letture precise</h3>
+        <ul>
+            <li>Calibra su una superficie solida, e di nuovo dopo aver cambiato la cover.</li>
+            <li>Aspetta 🟢 Steady prima di leggere o salvare.</li>
+            <li>Non toccare il telefono mentre misura; usa ⏸ Hold o il bip.</li>
+            <li>Il rilievo della fotocamera inclina un telefono appoggiato sul retro: calibrare in piano toglie quell'inclinazione.</li>
+            <li>Per una superficie lunga, misura in alcuni punti: il telefono è corto, quindi mostra solo la pendenza sotto di esso.</li>
+        </ul>
+
+        <h3>📄 Formato carta del PDF: A4 o Letter</h3>
+        <p>Il PDF del manuale e il PDF Pro delle tue letture salvate sono creati su carta A4 o Letter.</p>
+        <p>📄 Paper: A4 o Letter è il pulsante sotto questa sezione nella scheda Manual. Viene impostato in base alla tua regione; toccalo per cambiarlo. Entrambi i PDF usano il formato carta mostrato.</p>
+
+        <h3>⭐ Free e Pro</h3>
+        <p>Gratis: la livella completa in piano e in piedi (orizzontale e verticale), gradi e %, calibrazione, Hold, Steady, bip e vibrazione. Niente pubblicità.</p>
+        <p>Pro (un solo pagamento, nessun abbonamento): 📐 Zero, messa in piano di roulotte e camper, più unità, e letture salvate con PDF e CSV.</p>
+        <p>Tocca GO PRO in alto. Restore purchase ti ridà Pro su un telefono nuovo con lo stesso account Google.</p>
+
+        <h3>🔒 Privacy</h3>
+        <p>Nessun account, nessun accesso, e non chiede mai permessi. Le tue impostazioni, la calibrazione e le letture salvate sono conservate solo nella memoria dell'app su questo telefono. Level &amp; Tilt Buddy non ha server. Un PDF o un CSV lascia il telefono solo quando lo condividi tu.</p>
+        <p>Google Play gestisce l'acquisto di Pro.</p>
+
+        <h3>About</h3>
+        <p>Level &amp; Tilt Buddy v1.7 (Build 10)</p>
+        <p>Editore: AppStack Studio</p>
+
+        <h3>⚡ PERCHÉ LEVEL &amp; TILT BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>Domanda</th><th>Molte app livella</th><th>Level &amp; Tilt Buddy</th></tr>
+            <tr><td>Pubblicità?</td><td>Molte sono finanziate dalla pubblicità, alcune senza modo di pagare per toglierla</td><td><strong>Mai pubblicità</strong></td></tr>
+            <tr><td>Prezzo</td><td>Per lo più gratis con pubblicità</td><td><strong>Livella completa gratuita senza pubblicità; Pro è un unico pagamento per sempre (nessun abbonamento)</strong></td></tr>
+        </table>
+        <ul>
+            <li>🎯 Calibrazione in due passi su qualsiasi superficie solida, in piano o no; sui telefoni con giroscopio controlla che tu abbia girato il telefono.</li>
+            <li>🟢 Steady / 🟡 Hold still, con il movimento misurato in gradi, così sai quando leggere.</li>
+            <li>In piedi in orizzontale o in verticale, in entrambi i versi, con l'immagine sempre dal lato giusto; inclinare il telefono non cambia la lettura.</li>
+            <li>⭐ Pro messa in piano di roulotte e camper: quale ruota sollevare, di quanto (cm o pollici) e quale gradino della rampa.</li>
+        </ul>
+        <h3>⚠️ DA SAPERE</h3>
+        <ul>
+            <li>Gli angoli vengono dal sensore di movimento del telefono. Calibra per la migliore precisione, e calibra di nuovo dopo aver cambiato la cover del telefono.</li>
+            <li>Il telefono è corto, quindi mostra solo la pendenza proprio sotto di esso: su una superficie lunga, misura in alcuni punti.</li>
+            <li>Le altezze della roulotte sono calcolate dall'angolo misurato e dalle misure che scrivi, quindi misura con attenzione.</li>
+        </ul>
+    </div>
+    <h2>Galleria degli screenshot</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../level-tilt-buddy/level-tilt-buddy-flat.jpg" alt="Bolla rotonda con il telefono appoggiato in piano"><p><strong>1. In piano</strong><br>Bolla rotonda, angoli laterale e frontale, e quale lato è basso.</p></div>
+        <div class="screenshot-card"><img src="../../level-tilt-buddy/level-tilt-buddy-standing.jpg" alt="Bolla a tubo con il telefono in piedi in orizzontale"><p><strong>2. In piedi</strong><br>Bolla a tubo in orizzontale o in verticale, girata dal lato giusto per te.</p></div>
+        <div class="screenshot-card"><img src="../../level-tilt-buddy/level-tilt-buddy-caravan.jpg" alt="Messa in piano della roulotte: quale ruota sollevare e di quanto"><p><strong>3. Roulotte (Pro)</strong><br>Quale ruota sollevare, di quanto (cm o pollici) e quale gradino della rampa.</p></div>
+        <div class="screenshot-card"><img src="../../level-tilt-buddy/level-tilt-buddy-saved.jpg" alt="Letture salvate con PDF e CSV"><p><strong>4. Saved readings (Pro)</strong><br>Nome, data e ora, condivise come PDF o CSV.</p></div>
+        <div class="screenshot-card"><img src="../../level-tilt-buddy/level-tilt-buddy-settings.jpg" alt="Settings"><p><strong>5. Settings</strong><br>Unità, limite di livello, bip e vibrazione, e calibrazione.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Screenshot: Level &amp; Tilt Buddy 1.0 su un Samsung Galaxy S24.</p>
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 Articoli e guide</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/measure-a-slope-or-angle-with-your-phone.html" style="color: inherit; font-weight: bold; text-decoration: none;">Come misurare una pendenza o un angolo con il telefono</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-a-shelf-is-level-with-your-phone.html" style="color: inherit; font-weight: bold; text-decoration: none;">Come controllare che una mensola sia in piano con il telefono (e ottenere una misura precisa)</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

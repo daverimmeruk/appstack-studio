@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CellCoverage 5g — Kullanım Kılavuzu & Ekran Görüntüleri | AppStack Studio</title>
+    <style>
+        :root {
+            --bg-color: #0D1117;
+            --card-bg: #161B22;
+            --primary-color: #00E676;
+            --secondary-color: #29B6F6;
+            --text-color: #F0F6FC;
+            --text-muted: #8B949E;
+            --border-color: #30363D;
+            --gold-accent: #FFD700;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #010409;
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo h1 {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+        }
+
+        nav {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            background-color: #21262D;
+            border: 1px solid var(--border-color);
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        nav a:hover {
+            background-color: #30363D;
+            color: var(--primary-color);
+        }
+
+        .hero-banner {
+            max-width: 1200px;
+            margin: 1.5rem auto 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .hero-banner img {
+            width: 100%;
+            height: auto;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: #FFFFFF;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--primary-color);
+            display: inline-block;
+            padding-bottom: 4px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .screenshot-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .screenshot-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 0.8rem;
+        }
+
+        .screenshot-card h4 {
+            color: var(--primary-color);
+            margin-bottom: 0.3rem;
+        }
+
+        .screenshot-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .comparison-table-wrapper {
+            overflow-x: auto;
+            margin-bottom: 3rem;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.5rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: #010409;
+            color: var(--primary-color);
+        }
+
+        td.feature-name {
+            font-weight: 600;
+            color: #FFFFFF;
+        }
+
+        td.our-app {
+            background-color: rgba(0, 230, 118, 0.1);
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .manual-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .manual-card h3 {
+            color: var(--secondary-color);
+            margin-bottom: 0.8rem;
+        }
+
+        footer {
+            background-color: #010409;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/cellcoverage/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/cellcoverage/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/cellcoverage/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/cellcoverage/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/cellcoverage/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/cellcoverage/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/cellcoverage/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/cellcoverage/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/cellcoverage/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/cellcoverage/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/cellcoverage/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/cellcoverage/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/cellcoverage/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/tr/cellcoverage/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Türkçe ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../cellcoverage/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/cellcoverage/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/cellcoverage/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/cellcoverage/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/cellcoverage/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/cellcoverage/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/cellcoverage/index.html" hreflang="tr" lang="tr" data-lang="tr" aria-current="true">Türkçe</a></li>
+                <li><a href="../../id/cellcoverage/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/cellcoverage/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/cellcoverage/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/cellcoverage/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/cellcoverage/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/cellcoverage/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "tr";
+        var pages = {"en": "../../cellcoverage/index.html", "es": "../../es/cellcoverage/index.html", "pt": "../../pt/cellcoverage/index.html", "fr": "../../fr/cellcoverage/index.html", "de": "../../de/cellcoverage/index.html", "it": "../../it/cellcoverage/index.html", "tr": "../../tr/cellcoverage/index.html", "id": "../../id/cellcoverage/index.html", "ar": "../../ar/cellcoverage/index.html", "hi": "../../hi/cellcoverage/index.html", "ja": "../../ja/cellcoverage/index.html", "ko": "../../ko/cellcoverage/index.html", "zh": "../../zh/cellcoverage/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <!-- Header with Complete Navigation -->
+    <header>
+        <div class="logo">
+            <h1>📡 CellCoverage 5g</h1>
+            <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Uluslararası sürüm</p>
+    <p class="app-lang-note">Uygulama İngilizcedir. Düğme ve sekme adları burada uygulamada göreceğiniz gibi İngilizce gösterilir.</p>
+        </div>
+        <nav>
+            <a href="https://daverimmeruk.github.io/appstack-studio/index.html">🏠 Studio Home</a>
+            <a href="https://play.google.com/store/apps/details?id=com.cellcoverage5g&amp;hl=tr">▶️ Get it on Google Play</a>
+            <a href="cellcoverage-policy.html">🔒 Privacy Policy</a>
+            <a href="cellcoverage-support.html">🛡️ App Support</a>
+            <a href="https://daverimmeruk.github.io/appstack-studio/terms.html">📄 Terms of Service</a>
+        </nav>
+    </header>
+
+    <!-- Banner -->
+    <div class="hero-banner">
+        <img src="../../cellcoverage/wavescan_5g_banner.svg" alt="CellCoverage 5g Banner">
+    </div>
+
+    <!-- Container -->
+    <main class="container">
+
+        <!-- Screenshots Grid -->
+        <h2 class="section-title">📱 Uygulama Arayüzü & Ekran Görüntüleri</h2>
+        <p style="color: var(--text-muted); margin-bottom: 1.5rem;">CellCoverage 5g'nin 5 ekranını keşfedin. Gösterilen her değer kendi telefonunuz tarafından canlı ölçülür:</p>
+
+        <div class="gallery-grid">
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-main.jpg" alt="Step 1: Cell">
+                <h4>1. Step 1: Cell (FREE)</h4>
+                <p>Canlı bağlantınız: operatör, 4G / 5G (NSA veya SA), bant, RSRP, RSRQ, SINR ve RSSI; hedeflenecek değerlerle ve doğrudan telefonunuzun kendi çubuklarından sinyal kalitesiyle.</p>
+            </div>
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-map.jpg" alt="Coverage Map">
+                <h4>2. Coverage Map (FREE)</h4>
+                <p>Yürüdüğünüz yerlerde kendi sinyal okumalarınızı renkli halkalar olarak gösteren OpenStreetMap (o okumayı görmek için bir halkaya dokunun), ayrıca bir 5G Heatmap anahtarı.</p>
+            </div>
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-coverage.jpg" alt="Coverage">
+                <h4>3. 📶 Coverage (FREE)</h4>
+                <p>Her odadaki alımı canlı Wi-Fi sinyalinizden ve Coverage skorundan test edin ve bir Wi-Fi genişletici veya mesh düğümünün nerede yardımcı olacağını görün.</p>
+            </div>
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-blueprint.jpg" alt="Blueprint">
+                <h4>4. 📐 Blueprint (PRO)</h4>
+                <p>Oda oda gerçek Wi-Fi okumaları kaydedin, sonra router'ınız için en iyi odayı bulmak üzere Compare All Rooms'u kullanın (2 dB içindeki odalar ayırt edilemeyecek kadar yakındır).</p>
+            </div>
+            <div class="screenshot-card">
+                <img src="../../cellcoverage/cellcoverage-manual.jpg" alt="Kullanım Kılavuzu">
+                <h4>5. User Manual</h4>
+                <p>Her ekran, 3GPP sinyal değerleri, bant değiştirme ve router / anten yerleşimi için adım adım rehber.</p>
+            </div>
+        </div>
+
+        <!-- Free & Pro Feature Table -->
+        <h2 class="section-title">⚡ Neler Dahil: Free & Pro</h2>
+        <div class="comparison-table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ana Özellik</th>
+                        <th>CellCoverage 5g</th>
+                        <th>FREE</th>
+                        <th>PRO</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="feature-name">Canlı Sinyal (Adım 1)</td>
+                        <td class="our-app">✅ Operatör, 4G / 5G, bant, RSRP, RSRQ, SINR, RSSI</td>
+                        <td>✅</td>
+                        <td>✅</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Kapsama Haritası & 5G Heatmap</td>
+                        <td class="our-app">✅ OpenStreetMap üzerinde kendi okumalarınız</td>
+                        <td>✅</td>
+                        <td>✅</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">📶 Oda Kapsaması & Genişletici Rehberi</td>
+                        <td class="our-app">✅ Canlı Wi-Fi sinyali</td>
+                        <td>✅</td>
+                        <td>✅</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">📐 Çok Odalı Blueprint & Oda Karşılaştırma</td>
+                        <td class="our-app">✅ Odalar ölçülen sinyale göre sıralanır</td>
+                        <td>❌</td>
+                        <td>✅</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">PDF Rapor Dışa Aktarma / Paylaşma</td>
+                        <td class="our-app">✅ E-posta, WhatsApp ve daha fazlası</td>
+                        <td>❌</td>
+                        <td>✅</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Operating Manual Instructions -->
+        <h2 class="section-title">📖 Eksiksiz Saha Kullanım Talimatları</h2>
+
+        <div class="manual-card">
+            <h3>📖 CellCoverage 5g Kullanım Kılavuzu</h3>
+            <p style="color: var(--text-muted);">🌍 Uluslararası sürüm</p>
+            <p style="color: var(--text-muted);">Canlı sinyaliniz, kapsama ısı haritaları &amp; sinyal optimizasyonu için eksiksiz rehber</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Bölüm 1: Canlı Mobil Sinyaliniz (Adım 1)</h3>
+            <p>1. 'Step 1: Cell' ekranını açın. Telefonun ölçtüğü canlı bağlantınızı gösterir: operatör, şebeke (4G / 5G), bant, sinyal düzeyi (RSRP), RSRQ, SINR ve hücre kimlikleri.<br>
+2. 'Signal Quality' telefonunuzun kendi derecelendirmesidir, doğrudan telefondan: sinyal çubukları (durum çubuğu simgesiyle aynı), örn. 'Great (phone: 4/4 bars)'. YEŞİL = 4 çubuk (Great), MAVİ = 3 (Good), AMBER = 2 (Moderate), KIRMIZI = 0-1 (Poor / None). Telefon çubuklarını bildirmezse Bölüm 2'deki RSRP aralığı kullanılır ve satır bunu söyler.<br>
+3. Uygulama açıkken evinizin çevresinde yürüyün ve sinyal düzeyini izleyin: ne kadar yüksekse (0 dBm'e yakınsa) o kadar iyi. Baz istasyonunuza bakan pencereler genellikle en iyi okur.<br>
+4. Sonra odaları karşılaştırmak ve router'ınız için en iyi yeri bulmak için 📶 Coverage ve 📐 Blueprint'i kullanın (Bölüm 3 ve 4).</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Bölüm 2: Kapsama Haritası &amp; Sinyal Isı Haritaları (%100 ÜCRETSİZ)</h3>
+            <p>1. 'Map' sekmesini açın. Harita mevcut GPS konumunuza ortalanır ve uygulama açıkken yürüdüğünüz her yerde kendi sinyal okumalarınızı renk kodlu kapsama halkaları olarak gösterir (DENEYSEL: GPS yaklaşık 5-15 m (15-50 fit) doğruluktadır). Android baz istasyonlarının nerede olduğunu bildirmez, bu yüzden istasyonlar çizilmez. 5G'nin olduğu yerleri görmek için üstteki '5G Heatmap'e dokunun: telefonunuz bildirdiğinde 5G gücüne göre renklendirilir, mor = 5G ama bu telefon 5G düzeyini bildirmiyor (örn. Samsung), gri = 5G yok (yalnızca 4G).<br>
+2. Renk Kodlu Sinyal Isı Haritası Göstergesi:<br>
+&nbsp;&nbsp;&nbsp;• 🟢 Yeşil: 5G Mükemmel (RSRP &gt; -85 dBm)<br>
+&nbsp;&nbsp;&nbsp;• 🔵 Mavi: 5G/4G İyi (RSRP -85 ila -95 dBm)<br>
+&nbsp;&nbsp;&nbsp;• 🟡 Amber: Orta (RSRP -95 ila -105 dBm)<br>
+&nbsp;&nbsp;&nbsp;• 🔴 Kırmızı: Zayıf (RSRP &lt; -105 dBm)<br>
+&nbsp;&nbsp;&nbsp;(Bu renkler sinyal gücünü gösterir. 5G'de olup olmadığınız '5G Heatmap' anahtarıyla gösterilir.)<br>
+3. Sokak seviyesine (17.0x) yakınlaşmak veya daha geniş bir alan görmek için uzaklaşmak üzere '+' ve '-' yakınlaştırma düğmelerini kullanın. Etrafa bakmak için haritayı sürükleyin; o okumayı görmek için bir halkaya dokunun (operatör, şebeke, sinyal düzeyi ve bant); yeşil konum düğmesi sizi bulunduğunuz yere geri getirir. Telefonun GPS konumu olana kadar harita dünya görünümünü ve '🌍 Waiting for GPS…' gösterir.</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Bölüm 3: 📶 Hücresel Sinyal Kapsaması &amp; Genişletme Haritası (ÜCRETSİZ)</h3>
+            <p>1. '📶 Coverage'a dokunun. Ana router'ınıza en uzak odaya veya alana yürüyün.<br>
+2. Diyagram ve renkler canlı Wi-Fi okumanızı izler; başlığın altındaki satır bunu gösterir, örn. 'From Wi-Fi -59 dBm (68%)'. %75 skor veya daha fazlasında (-55 dBm veya daha iyi) yeşil, %50'den (-70 dBm'e kadar) amber, altında kırmızı. İç mekanda uygulama yalnızca Wi-Fi kullanır: mobil sinyali oda oda belirlemek zordur, oysa Wi-Fi noktadan noktaya belirgin biçimde değişir. Wi-Fi kapalıysa 'WI-FI NOT CONNECTED' gösterir. Teşhis için '📶 Test Room Reception'a dokunun:<br>
+&nbsp;&nbsp;&nbsp;- Yeşil = Güçlü sinyal (%75-89 skor): '🟢 STRONG SIGNAL (No extension nodes needed)'; ekran '🟢 GREEN — STRONG SIGNAL' gösterir.<br>
+&nbsp;&nbsp;&nbsp;- Yanıp sönen yeşil = Mükemmel (%90 veya daha fazla, -46 dBm veya daha iyi, genellikle router'ınızın hemen yanında): '🔥 EXCELLENT SIGNAL (No extension nodes needed)'; ekran arka plan atarken yeşil YANIP SÖNER ve '🌟 FLASHING GREEN — EXCELLENT SIGNAL!' gösterir.<br>
+&nbsp;&nbsp;&nbsp;- Amber: '⚡ GOOD RECEPTION (Move router 30 cm or about 1 ft closer to window)'.<br>
+&nbsp;&nbsp;&nbsp;- Kırmızı, -80 dBm'e kadar: '⚠️ WEAK SIGNAL. A WI-FI EXTENDER / MESH NODE MAY HELP HERE.'<br>
+&nbsp;&nbsp;&nbsp;- Kırmızı, -80 dBm'den zayıf: '⚠️ WEAK SIGNAL DEAD-ZONE! FITMENT OF A WI-FI EXTENDER / MESH NODE RECOMMENDED HERE.'<br>
+3. '🧪 Test Weak Signal', ölü bölge ekranının nasıl göründüğünü gösterir (-95 dBm simülasyonu, açıkça etiketli); sonrasında canlıya geri dönün.<br>
+4. '📶 Extender Node Guide': uzatma düğümünü router'ınız ile ölü bölge arasında yaklaşık yarı yola yerleştirin.<br>
+5. '📄 Export Extender Report' (PRO) okumaların PDF raporunu paylaşır.</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Bölüm 4: 📐 Oda Seçimi &amp; Blueprint Modelleyici (PRO)</h3>
+            <p>1. '📐 Blueprint'e dokunun. En üstte Room A, Room B veya Room C'yi seçin (yeniden adlandırmak veya oda eklemek için bir sekmeye uzun basın).<br>
+2. O odaya yürüyün. Sarı Router Simgesini (📡) bulunduğunuz yere dokunup sürükleyin ve bırakın: o oda için gerçek bir Wi-Fi okuması kaydedilir (Wi-Fi bağlı olmalı). Oda başına en az 3 okuma alın.<br>
+3. Başlık, odanın derecesini 📶 Coverage ile aynı Coverage skoruyla, orta Wi-Fi okumasından gösterir: 🟢 Excellent (%75 veya daha fazla), 🟡 Good (%50 veya daha fazla), 🔴 Weak (%50'nin altı, -80 dBm'e kadar) veya 🔴 Avoid (-80 dBm'den zayıf). Yalnızca bir oda ölçüldüğünde henüz karşılaştıracak bir şey yoktur.<br>
+4. Sıralamayı görmek için '🏆 Compare All Rooms'a dokunun. Odalar orta Wi-Fi okumalarına ve Coverage skoruna göre sıralanır; okuması olmayan odalar ölçülmemiş olarak listelenir. En üstteki odalar birbirinin 2 dB içindeyse, bunların ayırt edilemeyecek kadar yakın olduğunu söyler (okumalar kendi kendine birkaç dB oynar).<br>
+5. Physical Motion Warning: yürümeden oda sekmelerini değiştirirseniz (GPS'e göre 3 m'den veya yaklaşık 10 fitten az hareket), bir uyarı doğru bir okuma için o odaya yürümenizi hatırlatır. GPS'e dayanır; iç mekanda GPS 5-15 m (15-50 fit) veya daha fazla sapabilir, bu yüzden her zaman görünmeyebilir ve oda değiştirmek istemediğinizde de görünebilir.<br>
+6. '📄 Export Floorplan Report' sıralamayı PDF raporu olarak paylaşır.<br>
+7. '📄 Paper: A4 (change)' (PRO), 📶 Coverage ve 📐 Blueprint üzerindeki düğmelerin üstünde: PDF raporları için A4 veya Letter kağıdı. Bölgenize göre ayarlanır; değiştirmek için dokunun. Her iki PDF raporu da gösterdiği kağıdı kullanır.</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Bölüm 5: 3GPP Sinyal Telemetrisini Anlama</h3>
+            <p>• RSRP (Sinyal Gücü): Ultra hızlı 5G genişbant için hedef &gt; -85 dBm. -105 dBm altındaki her şey zayıf sinyal gösterir.<br>
+• RSRQ (Sinyal Kalitesi): Hedef &gt; -10 dB. Sinyal saflığını ölçer.<br>
+• SINR (Sinyal-Gürültü Oranı): Hedef &gt; 15 dB. Daha yüksek SINR daha hızlı indirme/yükleme hızı sağlar.<br>
+• Band n78 (3500 MHz): Yüksek hızlı 5G C-Band (net görüş hattı gerektirir).<br>
+• Band n28 / B20 (700-800 MHz): Kırsal alanlar veya kalın duvarlardan geçiş için uzun menzilli kapsama bandı.</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Bölüm 6: Radyo Bandı Değiştirme &amp; Şebeke Seçimi</h3>
+            <p>1. Android Radio Testing ekranını açmak için telefonunuzun tuş takımında `*#*#4636#*#*` çevirin (her telefonda bulunmaz).<br>
+2. 'Set Preferred Network Type' altında:<br>
+&nbsp;&nbsp;&nbsp;- 5G/4G genişbant için 'NR/LTE' seçin.<br>
+&nbsp;&nbsp;&nbsp;- Telefonunuzu kalabalık 5G hücrelerinden alternatif 4G LTE kulelerine zorlamak için 'LTE Only' seçin.<br>
+3. Android Settings'teki 'Network Operators' altında, alternatif operatör baz istasyonlarını elle aramak ve onlara kaydolmak için 'Select Automatically'i kapatın!</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Bölüm 7: 5G/LTE Ev Ağ Geçidi &amp; Yagi Anten Hizalama</h3>
+            <p>1. Sinyalinizin en yüksek okunduğu pencereyi veya duvarı bulun (Adım 1, 📶 Coverage veya 📐 Blueprint).<br>
+2. 5G/LTE dış mekan yönlü Yagi/MIMO antenizi o yöne doğrultun veya ev ağ geçidi router'ınızı o pencereye koyun.<br>
+3. Router yönetim paneline girin (örn. 192.168.1.1) ve bant kilitlemeye izin veriyorsa size en iyi sonucu veren banda kilitleyin (Adım 1 şu anda hangi bantta olduğunuzu gösterir).</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Bölüm 8: Önemli Uyarı — Sinyal Farklılıkları SSS</h3>
+            <p>Gelen radyo dalgaları aynı olsa da telefondaki donanım ve yazılım bu verinin nasıl yorumlandığını değiştirir.<br>
+<br>
+1. Sinyal Kalitesi Farkları (Donanım Etkeni)<br>
+Tamamen aynı baz istasyonu, içindeki fiziksel bileşenler nedeniyle yan yana duran iki farklı markada tamamen farklı okunabilir:<br>
+• Modem ve anten: Premium markalar, telefonun gövdesine örülmüş hassas biçimde tasarlanmış anten bantlarıyla eşleşen üst düzey modemler kullanır. Bütçe dostu markalar çoğunlukla alternatif modemler ve daha az verimli iç antenler kullanır. Bu, premium bir telefonun temiz ve güçlü bir bağlantıyı koruyabileceği, bütçe dostu bir telefonun ise aynı kuleden bozulmuş, gürültülü bir sinyal görebileceği anlamına gelir.<br>
+• Sinyal yumuşatma (yazılım): Ekranınızda gördükleriniz yazılımla ağır biçimde işlenir. Bazı üreticiler, kullanıcı sinyal çubuklarının çılgınca zıpladığını görmesin diye sinyal düşüşlerini yumuşatmak için agresif yazılım filtreleme uygular. Bir marka bir sinyali kararlı ama zayıf olarak bildirirken, bir diğeri son derece değişken olarak bildirebilir.<br>
+<br>
+2. Yön ve Yönelim Verisi (Geliş Açısı)<br>
+Tam yönü (telefondan baz istasyonuna yön veya açı) hesaplamak karmaşıktır ve markaya ve şebeke neslini göre değişir:<br>
+• Geliş Açısı (AoA): Modern 5G ve gelişmiş 4G şebekeleri Geliş Açısı adı verilen bir teknik kullanır. Baz istasyonu, telefonunuzun sinyalinin ona çarptığı tam açıyı ölçmek için anten dizilerini kullanır. Ancak telefonun kendisi kulenin yönünü doğal olarak bilmez; yalnızca bir sinyal aldığını bilir.<br>
+• Markalar yönü nasıl hesaplar: Telefon tarafından bir baz istasyonuna yön tahmin etmek için cihazın hücresel sinyal verisini dahili pusulası (manyetometre) ve jiroskopuyla birleştirmesi gerekir.<br>
+• Sensör kalibrasyon sorunu: Markaların önemli ölçüde ayrıştığı yer burasıdır. Üst düzey telefonlar dahili pusulalarını arka planda GPS verisiyle sürekli kalibre eder. Diğer cihazlarda kalibre edilmemiş veya farklı kalitede manyetometreler olabilir. Telefonun dahili pusulası yanlış hizalıysa, telefonun yerel baz istasyonlarına göre yönünü haritalamaya çalışan telemetri uygulamaları yanlışlıklarla karşılaşabilir.<br>
+<br>
+Markalar Arasında Neler Değişir Özeti:<br>
+• Premium markalar: Rafine dahili sensör verisi (pusula/jiroskop) sağlar, yani yazılım yönleri kulelere daha güvenilir biçimde eşleyebilir. Modemleri daha temiz bir sinyal çeker.<br>
+• Bütçe dostu markalar: Sensör kayması olabilir (pusula gerçek kuzeyi kolayca kaybeder), bu da yön telemetrisini daha az doğru yapar. Modemleri sinyal girişimine daha yatkın olabilir, bu da konum doğruluğunu etkiler.<br>
+<br>
+Lütfen bu uygulamada sağlanan özellikleri ve çeşitli ölçümleri yalnızca toplu bir rehber olarak kullanın.</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>Bölüm 9: Uygulama Bilgisi &amp; Sürüm</h3>
+            <p>• Uygulama adı: CellCoverage 5g<br>
+• Sürüm: v1.14 (Build 15)<br>
+• Paket kimliği: com.cellcoverage5g<br>
+• Pro: Google Play üzerinden ömür boyu tek ödeme, abonelik yok. Satın alımlar yeniden yüklemede otomatik olarak geri yüklenir.<br>
+• Geliştirici: AppStack Studio<br>
+• Resmi Müşteri Desteği: appstack1966@gmail.com<br>
+• Resmi Web Sitesi: https://daverimmeruk.github.io/appstack-studio/</p>
+        </div>
+
+        <div class="manual-card">
+            <h3>📚 Makaleler &amp; Rehberler</h3>
+            <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/two-phones-same-place-different-signal.html" style="color: inherit; font-weight: bold; text-decoration: none;">Aynı Yerdeki İki Telefon Neden Farklı Sinyal Gösterir?</a></p>
+            <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-really-on-5g.html" style="color: inherit; font-weight: bold; text-decoration: none;">Telefonum Gerçekten 5G'de mi? 5G Simgesi Ne Anlama Gelir (NSA, SA ve 5G+)</a></p>
+            <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/weak-wifi-in-one-room-best-room-for-router.html" style="color: inherit; font-weight: bold; text-decoration: none;">Bir Odada Wi-Fi Zayıf mı? Router'ınız İçin En İyi Oda Nasıl Bulunur</a></p>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Appstack-Studio. Tüm hakları saklıdır. | Destek: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">Studio Ana Sayfa</a> | <a href="cellcoverage-policy.html">Gizlilik Politikası (English)</a> | <a href="cellcoverage-support.html">Müşteri Desteği (English)</a></p>
+    </footer>
+
+</body>
+</html>

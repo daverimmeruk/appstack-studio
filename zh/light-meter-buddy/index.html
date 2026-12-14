@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户手册与截图 — Light Meter Buddy: Lux Meter</title>
+    <meta name="description" content="Light Meter Buddy 用手机的光线传感器以勒克斯（lux）为单位测量光线，并用通俗的话告诉你某个位置是否足够明亮：适合室内植物、书桌还是拍照。没有广告，不需要任何权限。Pro 增加已保存的位置、全天光线记录和 PDF 报告。只需一次付费，无需订阅。">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #FBBF24; }
+        h2 { color: #FCD34D; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #FBBF24; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #FCD34D; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #FBBF24; border: 1px solid #FBBF24; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #FBBF24; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/light-meter-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/light-meter-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/light-meter-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/light-meter-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/light-meter-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/light-meter-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/light-meter-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/light-meter-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/light-meter-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/light-meter-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/light-meter-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/light-meter-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/zh/light-meter-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 中文（简体） ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../light-meter-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/light-meter-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/light-meter-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/light-meter-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/light-meter-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/light-meter-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/light-meter-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/light-meter-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/light-meter-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/light-meter-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/light-meter-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/light-meter-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/light-meter-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh" aria-current="true">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "zh";
+        var pages = {"en": "../../light-meter-buddy/index.html", "es": "../../es/light-meter-buddy/index.html", "pt": "../../pt/light-meter-buddy/index.html", "fr": "../../fr/light-meter-buddy/index.html", "de": "../../de/light-meter-buddy/index.html", "it": "../../it/light-meter-buddy/index.html", "tr": "../../tr/light-meter-buddy/index.html", "id": "../../id/light-meter-buddy/index.html", "ar": "../../ar/light-meter-buddy/index.html", "hi": "../../hi/light-meter-buddy/index.html", "ja": "../../ja/light-meter-buddy/index.html", "ko": "../../ko/light-meter-buddy/index.html", "zh": "../../zh/light-meter-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>💡 Light Meter Buddy — 用户手册</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国际版</p>
+    <p class="app-lang-note">应用是英文的。按钮和标签页的名称在这里保持英文，与你在应用中看到的一样。</p>
+    <img src="../../light-meter-buddy/light-meter-buddy-feature-banner.png" alt="Light Meter Buddy：这个位置够亮吗？植物、书桌、拍照" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; 返回 AppStack Studio</a></p>
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.lightmeterbuddy&amp;hl=zh-CN" class="btn">▶️ 在 Google Play 上获取</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/privacy.html" class="btn">🔒 隐私政策（English）</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/support.html" class="btn">🛟 应用支持（English）</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 服务条款（English）</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Light Meter Buddy Manual</h2>
+        <p>以下内容是应用内手册（📖 Manual 标签页）的翻译，文字内容相同。</p>
+
+
+        <h3>👋 Light Meter Buddy 能做什么</h3>
+        <p>Light Meter Buddy 用手机自带的光线传感器，以勒克斯为单位测量落在某个位置上的光线量，并用通俗的话告诉你它意味着什么：昏暗、低、中或高亮度的房间、非常明亮或日光。它能检查某个位置是否适合植物生长、书桌是否亮得足以工作，并给出一个简单的相机曝光值。</p>
+        <p>它从不要求任何权限，没有网络也能使用。</p>
+
+        <h3>📱 如何测量</h3>
+        <p>光线传感器在屏幕顶部，紧挨着前置摄像头。</p>
+        <ul>
+            <li>把手机放在你想了解光线的位置，屏幕朝上，或朝向窗户或灯。</li>
+            <li>不要让你的手、头和影子挡住传感器。</li>
+            <li>显示的数字是最近 2 秒的中间值，所以不会乱跳。🟢 Steady 表示光线没有变化；🟡 Changing 表示光线在变化（灯在闪烁、云在移动，或手机在动）。</li>
+            <li>⏸ Hold 会冻结读数，这样你就可以把手机拿开再读数。</li>
+        </ul>
+        <p>屏幕自身的亮度不会影响读数。</p>
+
+        <h3>🎯 它有多准？</h3>
+        <p>手机的光线传感器是为调节屏幕亮度而做的，不是用来测量的，所以读数只是近似值。我们把两部手机放在同一盏灯下对比测试时，其中一部的读数比另一部高 15-30%。</p>
+        <ul>
+            <li>通俗说法的答案使用较宽的区间，所以这样的差异很少会改变答案。</li>
+            <li>要比较不同位置（哪个窗台最亮？），请用同一部手机测量所有位置：这样比较才公平。</li>
+            <li>低于 5&nbsp;lux 时，传感器无法正常测量：它以整数勒克斯计数，会把昏暗的光线向下取整。此时应用会显示“under 5&nbsp;lux”和 🌑 Very dim，而不是一个不可信的数字。</li>
+        </ul>
+        <p>如果工作需要有认证的读数（例如照明勘测），请使用经过校准的照度计。</p>
+
+        <h3>💡 数字的含义</h3>
+        <ul>
+            <li>低于 5&nbsp;lux：非常昏暗（暗到无法测量）</li>
+            <li>5-50&nbsp;lux：昏暗，像走廊或傍晚的房间</li>
+            <li>50-200&nbsp;lux：低亮度房间，像普通的客厅照明</li>
+            <li>200-500&nbsp;lux：中等亮度房间，像厨房或阅读用光</li>
+            <li>500-1,000&nbsp;lux：高亮度房间，像办公室照明或非常明亮的房间</li>
+            <li>1,000-10,000&nbsp;lux：靠近窗户，或室外多云的日光</li>
+            <li>超过 10,000&nbsp;lux：室外日光或阳光直射</li>
+        </ul>
+        <p>在美国，应用默认使用英尺烛光（foot-candle），因为美国的植物和照明指南都用它；其他地方默认使用勒克斯。在 ⚙️ Settings › Units 中可以切换（1 英尺烛光约等于 11&nbsp;lux）。</p>
+
+        <h3>🪴 Plants</h3>
+        <p>选择你的植物需要多少光线，然后把手机举到叶片的高度，朝向窗户：</p>
+        <ul>
+            <li>🌿 Low light（金钱树、虎尾兰、蜘蛛抱蛋）：约 500-2,500&nbsp;lux</li>
+            <li>🪴 Medium light（绿萝、龟背竹、白鹤芋、喜林芋）：约 2,500-10,000&nbsp;lux</li>
+            <li>🌞 High light（琴叶榕、橡皮树、玉树、香草）：约 10,000-25,000&nbsp;lux</li>
+            <li>🌵 Direct sun（仙人掌、多肉植物、结果植物）：约 25,000-100,000&nbsp;lux</li>
+        </ul>
+        <p>这些是常见的室内植物范围。请在白天测量，最好在中午前后：窗边的光线会随一天的时间和季节变化很大。⭐ Pro 的 📈 Light log 可以全天记录某个位置的光线。</p>
+
+        <h3>💼 Desk check</h3>
+        <p>阅读、书写和屏幕工作的常用建议是书桌上约 500&nbsp;lux（例如办公室的欧洲标准 EN 12464-1）。低于 300&nbsp;lux 对纸面工作来说偏暗；低于 100&nbsp;lux 会让眼睛疲劳。书桌上过强的光线（阳光或强灯）会在屏幕上造成眩光。</p>
+        <p>把手机平放在你阅读或打字的书桌上，屏幕朝上。</p>
+
+        <h3>📷 Photo help (Pro)</h3>
+        <p>像相机的手持测光表一样，根据你选择的光圈和 ISO 给出快门速度。把手机放在拍摄对象所在的位置，屏幕朝向相机，这样它测量的就是落在拍摄对象上的光线。</p>
+        <p>这只是一个起点：请检查第一张照片，再做调整。</p>
+
+        <h3>📍 Spots (Pro)</h3>
+        <p>💾 Save spot 会把某个地点的光线连同名称（例如“Kitchen windowsill”）、日期和时间一起保存。📍 Spots 标签页按最亮优先列出它们，每个都有一根条形，让你一眼看出最亮和最暗的位置。点按某个位置可删除它。📄 Share PDF 和 📊 Share CSV 会把它们全部发送出去。</p>
+        <p>📄 Paper：A4 或 Letter，在 📍 Spots 和 Manual 标签页上都有。它根据你所在的地区设定；点按即可更改。每份 PDF 都使用它所显示的纸张。</p>
+
+        <h3>📈 Light log (Pro)</h3>
+        <p>在同一个位置连续记录几个小时的光线，例如整整一天的窗台光线。</p>
+        <p>1. 在 📍 Spots 上，点按 📈 Start a light log 并给它起个名字。记录的频率在 ⚙️ Settings 中设置（每分钟、5 分钟或 15 分钟；不更改的话是 5 分钟）。</p>
+        <p>2. 把手机留在该位置，屏幕朝向光源，并保持应用打开。长时间记录时请接上电源。</p>
+        <p>3. 屏幕会变暗以节省电池（这不影响读数），但应用会继续测量。点按屏幕即可查看。</p>
+        <p>4. 完成后点按 ⏹ Stop。</p>
+        <p>每条记录都包含该时段内最低、中间和最高的光线。摘要显示最亮的时间，以及有多少小时的光线足够你的植物使用。如果你离开应用或锁定手机，记录会暂停，这段时间不计算在内。</p>
+
+        <h3>⭐ Free 与 Pro</h3>
+        <p>Free：以勒克斯或英尺烛光显示的实时光线计、通俗说法的答案、Hold、植物检查和书桌检查。没有广告。</p>
+        <p>Pro（一次付费，无需订阅）：已保存的位置按最亮优先比较、📈 光线记录、📷 拍照帮助，以及 PDF 和 CSV 报告。</p>
+        <p>点按顶部的 GO PRO。Restore purchase 可以在新手机上用同一个 Google 账号找回 Pro。</p>
+
+        <h3>🔒 隐私</h3>
+        <p>无需账号，无需登录，也从不请求权限。你的设置、位置和光线记录只保存在这部手机上应用自己的存储空间中。Light Meter Buddy 没有服务器。只有当你自己分享时，PDF 或 CSV 才会离开手机。</p>
+        <p>Pro 的购买由 Google Play 处理。</p>
+
+        <h3>关于</h3>
+        <p>Light Meter Buddy v1.6 (Build 8)</p>
+        <p>发布者：AppStack Studio</p>
+
+
+        <h3>⚡ 为什么选择 LIGHT METER BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>问题</th><th>许多光线计应用</th><th>Light Meter Buddy</th></tr>
+            <tr><td>有广告吗？</td><td>许多靠广告赚钱</td><td><strong>永远没有广告</strong></td></tr>
+            <tr><td>价格</td><td>免费但有广告，或植物功能需要订阅</td><td><strong>免费的光线计、植物检查和书桌检查，没有广告；Pro 一次付费终身使用（无需订阅）</strong></td></tr>
+            <tr><td>非常昏暗的光线</td><td>常常显示 0 或传感器其实无法测量的数字</td><td><strong>显示“under 5 lux”和 🌑 Very dim，而不是一个不可信的数字</strong></td></tr>
+        </table>
+        <ul>
+            <li>💬 通俗说法的答案：昏暗、低、中或高亮度的房间、非常明亮或日光，而不只是一个数字。</li>
+            <li>🪴 针对低光、中光、高光植物和阳光直射的植物检查。</li>
+            <li>💼 对照阅读和屏幕工作常用建议（约 500 lux）的书桌检查。</li>
+            <li>⭐ Pro：已保存的位置按最亮优先比较、📈 全天光线记录、📷 拍照帮助，以及 PDF 和 CSV 报告。</li>
+        </ul>
+        <h3>⚠️ 请注意</h3>
+        <ul>
+            <li>手机的光线传感器只是近似值。在我们的测试中，两部手机在同一盏灯下相差 15-30%。请用同一部手机来比较不同位置。</li>
+            <li>传感器在屏幕顶部，紧挨着前置摄像头：不要让你的手和影子遮住它。</li>
+            <li>如需有认证的读数（例如照明勘测），请使用经过校准的照度计。</li>
+        </ul>
+    </div>
+    <h2>应用截图展示</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../light-meter-buddy/light-meter-buddy-light.jpg" alt="以勒克斯显示的实时光线读数，附通俗说法的答案"><p><strong>1. Light</strong><br>以勒克斯为单位的光线、通俗说法，以及书桌检查。</p></div>
+        <div class="screenshot-card"><img src="../../light-meter-buddy/light-meter-buddy-plants.jpg" alt="植物检查：这个位置对植物够亮吗"><p><strong>2. Plants</strong><br>选择你的植物需要多少光线，看看这个位置是否合适。</p></div>
+        <div class="screenshot-card"><img src="../../light-meter-buddy/light-meter-buddy-spots.jpg" alt="已保存的位置，最亮的在前"><p><strong>3. Spots (Pro)</strong><br>并排显示你的位置，最亮的在前，并提供 PDF 或 CSV。</p></div>
+        <div class="screenshot-card"><img src="../../light-meter-buddy/light-meter-buddy-log.jpg" alt="光线记录摘要"><p><strong>4. Light log (Pro)</strong><br>某个位置数小时的光线：最亮的时间，以及光线足够你的植物使用的小时数。</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">截图：Samsung Galaxy 手机上的 Light Meter Buddy 1.1（Light、Plants、Light log）和 1.5（Spots）。</p>
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 文章 &amp; 指南</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/is-my-desk-bright-enough-measure-lux.html" style="color: inherit; font-weight: bold; text-decoration: none;">你的书桌够亮吗？如何用手机测量书桌光线</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

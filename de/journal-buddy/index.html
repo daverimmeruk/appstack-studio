@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benutzerhandbuch &amp; Screenshots — Journal Buddy</title>
+    <meta name="description" content="Journal Buddy ist ein privates Tagebuch, das nur auf deinem Handy bleibt: Einträge mit Tag und Uhrzeit, einem Titel, Fotos, dem Ort und Tags, Suche nach Wörtern oder Tags, ein Kalender der Tage, an denen du geschrieben hast, on this day und eine kostenlose Backup-Datei. Kein Konto, keine Werbung, keine Synchronisierung. Einmalzahlung für Pro, kein Abo.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #C9B79C; }
+        h2 { color: #E8DECB; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #C9B79C; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #E8DECB; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #C9B79C; border: 1px solid #C9B79C; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #C9B79C; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/journal-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/journal-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/journal-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/journal-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/journal-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/journal-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/journal-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/journal-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/journal-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/journal-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/journal-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/journal-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/journal-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/journal-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/de/journal-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Deutsch ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../journal-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/journal-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/journal-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/journal-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/journal-buddy/index.html" hreflang="de" lang="de" data-lang="de" aria-current="true">Deutsch</a></li>
+                <li><a href="../../it/journal-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/journal-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/journal-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/journal-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/journal-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/journal-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/journal-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/journal-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "de";
+        var pages = {"en": "../../journal-buddy/index.html", "es": "../../es/journal-buddy/index.html", "pt": "../../pt/journal-buddy/index.html", "fr": "../../fr/journal-buddy/index.html", "de": "../../de/journal-buddy/index.html", "it": "../../it/journal-buddy/index.html", "tr": "../../tr/journal-buddy/index.html", "id": "../../id/journal-buddy/index.html", "ar": "../../ar/journal-buddy/index.html", "hi": "../../hi/journal-buddy/index.html", "ja": "../../ja/journal-buddy/index.html", "ko": "../../ko/journal-buddy/index.html", "zh": "../../zh/journal-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>📓 Journal Buddy — Benutzerhandbuch</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Internationale Version</p>
+    <p class="app-lang-note">Die App ist auf Englisch. Schaltflächen- und Tab-Namen stehen hier auf Englisch, so wie du sie in der App siehst.</p>
+    <img src="../../journal-buddy/journal-buddy-feature-banner.png" alt="Journal Buddy: Tagebuch, Fotos, Tags, privat" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Zurück zu AppStack Studio</a></p>
+    <div>
+        <a href="https://daverimmeruk.github.io/appstack-studio/journal-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/journal-buddy/support.html" class="btn">🛟 App-Support (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Nutzungsbedingungen (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Journal Buddy Manual</h2>
+        <p>Alles unten ist der Text der Anleitung aus der App (Tab 📖 Manual), übersetzt.</p>
+        <h3>👋 Was Journal Buddy macht</h3>
+        <p>Es ist ein privates Tagebuch: Einträge mit Tag und Uhrzeit, einem Titel, deinem Text, Fotos, dem Ort und Tags. Du kannst Einträge nach ihren Wörtern oder Tags finden, die Tage, an denen du geschrieben hast, in einem Kalender sehen, lesen, was du an diesem Tag in früheren Jahren geschrieben hast, und eine Backup-Datei von allem führen.</p>
+        <p>Was es nicht macht: Es hat kein Konto, synchronisiert nicht zwischen Handys und hält nirgends eine Kopie außer auf diesem Handy. Der Ort wird von dir eingegeben: Die App nutzt deinen Standort nicht.</p>
+
+        <h3>✏️ Einen Eintrag schreiben</h3>
+        <p>Tippe auf dem Tab 📝 Entries auf ✏️ Write. Der Tag und die Uhrzeit sind jetzt; tippe darauf, um sie zu ändern. Der Titel, der Ort, die Tags und die Fotos sind optional. Ein Eintrag fasst bis zu 20,000 Zeichen Text.</p>
+        <p>Save speichert den Eintrag. Cancel oder Back fragt nach, bevor es verwirft, was du geschrieben hast. Tippe auf einen Eintrag, um ihn ganz zu lesen: ✏️ Change ändert ihn, 📤 Share as text sendet seinen Tag, Titel, Ort, seine Tags und seinen Text an eine andere App, und 🗑 Delete entfernt ihn mit seinen Fotos. Unter dem Text stehen die Zahl der Wörter und der Tag der letzten Änderung.</p>
+
+        <h3>📷 Fotos</h3>
+        <p>📷 Add a photo in einem Eintrag macht ein Foto mit der Kamera-App des Handys oder wählt eines aus deinen Fotos. Die App behält eine eigene Kopie, höchstens 1,600 Pixel breit, sodass ein aus der Galerie gelöschtes Foto im Eintrag bleibt. Tippe im Formular auf ein Foto, um es aus dem Eintrag zu nehmen; tippe beim Lesen des Eintrags darauf, um es groß zu sehen.</p>
+        <p>Kostenlos behält 1 Foto in jedem Eintrag; Pro bis zu 20. Die Kamera-App und die Fotoauswahl sind die von Android, daher fragt diese App nach keiner Kamera- oder Speicherberechtigung.</p>
+
+        <h3>🏷️ Tags, Ort und Einträge finden</h3>
+        <p>Tags sind kurze Wörter, die Einträge gruppieren, zum Beispiel walk, family oder work. Gib sie mit einem Komma dazwischen ein; jeder Eintrag behält bis zu 20. Der Ort ist, wo du warst, so eingegeben, wie du magst.</p>
+        <p>🔍 Find zeigt die Einträge, die jedes Wort enthalten, das du eingibst, im Titel, im Text, im Ort oder in den Tags, in Groß- oder Kleinschreibung. 🏷️ Tag zeigt die Einträge mit einem Tag, und der Tab 📚 Journals listet jeden Tag mit der Zahl seiner Einträge. Tippe noch einmal auf 🔍 oder 🏷️, um alle Einträge zu zeigen.</p>
+
+        <h3>📅 Kalender und on this day</h3>
+        <p>Der Tab 📅 Calendar zeigt einen Monat. Ein gefüllter Kreis ist ein Tag mit einem Eintrag, und heute hat einen Ring. Tippe auf einen Tag, um seine Einträge zu sehen, oder auf ✏️ Write for this day, um einen dafür hinzuzufügen. ◀ und ▶ gehen zum Monat davor und danach.</p>
+        <p>Days in a row zählt die Tage mit einem Eintrag bis heute; eine Serie, die gestern endete, zählt noch, bis heute vorbei ist. 🔁 On this day oben auf 📝 Entries zeigt, was du am selben Tag in früheren Jahren geschrieben hast.</p>
+
+        <h3>📚 Journals</h3>
+        <p>Alles ist in einem Journal, und die App beginnt mit einem namens My journal. Mit Pro kannst du mehr führen, zum Beispiel eines für Reisen und eines für die Arbeit: ➕ New journal auf dem Tab 📚 Journals. Tippe auf ein Journal, um es anzuzeigen, umzubenennen oder mit seinen Einträgen und Fotos zu löschen. Die Tabs 📝 Entries und 📅 Calendar zeigen das gewählte Journal.</p>
+
+        <h3>📋 Vorlagen</h3>
+        <p>Mit Pro füllt 📋 Start from a template in einem neuen Eintrag ein paar feste Fragen aus: Gratitude, Daily review, Travel day oder Week ahead. 📋 Templates auf dem Tab 📚 Journals zeigt sie und behält deine eigenen: ➕ New template, mit einem Namen und dem Text, mit dem ein neuer Eintrag beginnt.</p>
+
+        <h3>🔒 Die App-Sperre</h3>
+        <p>Mit Pro lässt 🔒 App lock auf dem Tab 📚 Journals die App bei jedem Öffnen oder jeder Rückkehr nach deinem Fingerabdruck, Gesicht oder der Bildschirmsperre des Handys fragen. Auch das Ein- oder Ausschalten fragt danach. Es braucht eine Bildschirmsperre auf dem Handy. Wenn du innerhalb von 5 Minuten aus der Kamera, der Fotoauswahl oder dem Teilen-Menü zurückkommst, fragt sie nicht noch einmal.</p>
+        <p>Die Sperre hält andere aus der App auf diesem Handy heraus, und das Bild der App in den zuletzt genutzten Apps bleibt leer (Android 13 und neuer). Sie verschlüsselt deine Einträge nicht und ersetzt nicht die eigene Bildschirmsperre des Handys.</p>
+
+        <h3>📄 Das Tagebuchbuch</h3>
+        <p>Mit Pro macht 📄 Journal book (PDF) auf dem Tab 📚 Journals das angezeigte Journal zu einem PDF: das ganze Journal oder ein Jahr, der älteste Eintrag zuerst, jeder mit Tag und Uhrzeit, Titel, Ort, Tags, Text und Fotos. Speichere es, sende es oder drucke es über das Teilen-Menü.</p>
+
+        <h3>💾 Sichern und wiederherstellen</h3>
+        <p>Handy-Backups enthalten dein Journal nicht. 💾 Back up everything auf dem Tab 📚 Journals speichert jedes Journal, jeden Eintrag, jede Vorlage und jedes Foto in einer ZIP-Datei, an einem Ort deiner Wahl mit dem Dateiwähler von Android: Bewahre auch eine Kopie außerhalb des Handys auf. Das ist kostenlos.</p>
+        <p>📥 Restore from a backup öffnet so eine Datei, sagt, was sie enthält, und setzt sie, nachdem du zugestimmt hast, an die Stelle von allem, was jetzt in der App ist. Nutze das auf einem neuen Handy oder um zu einem früheren Backup zurückzugehen. In der ZIP-Datei enthält journal.json den Text jedes Eintrags, sodass deine Worte auch ohne die App gelesen werden können.</p>
+
+        <h3>📄 Paper für die PDFs</h3>
+        <p>📤 Share the manual oben auf diesem Tab macht dieses Handbuch zu einem PDF. Die PDFs sind auf A4- oder Letter-Papier, eingestellt nach dem Land deines Handys (Letter in den USA, Kanada, Mexiko und einigen anderen). 📄 Paper für die PDFs am Ende dieses Tabs ändert das, und deine Wahl bleibt erhalten.</p>
+
+        <h3>⭐ Pro</h3>
+        <p>Eine Einmalzahlung, für immer, kein Abo:</p>
+        <ul>
+            <li>📚 Mehr Journale (kostenlos: 1)</li>
+            <li>📷 Bis zu 20 Fotos in jedem Eintrag (kostenlos: 1)</li>
+            <li>📄 Das Tagebuchbuch als PDF</li>
+            <li>🔒 Die App-Sperre</li>
+            <li>📋 Vorlagen, eingebaute und deine eigenen</li>
+        </ul>
+        <p>Immer kostenlos enthalten sind bis zu 20,000 Einträge, ein Foto in jedem, Tags, der Ort, 🔍 Find, der Kalender, on this day, das Teilen eines Eintrags als Text und Sichern und Wiederherstellen. Tippe oben auf GO PRO. Restore purchase bringt Pro auf einem neuen Handy mit demselben Google-Konto zurück.</p>
+
+        <h3>🔒 Datenschutz</h3>
+        <p>Kein Konto und keine Werbung. Die App fragt nach keinen Berechtigungen, um deine Sachen zu lesen: kein Zugriff auf Kamera, Kontakte, Standort oder Speicher, und sie nutzt das Internet nicht selbst (Google Play Billing, das für Pro verwendet wird, hat seinen eigenen Zugriff). Fotos kommen über die Kamera-App des Handys oder die Fotoauswahl von Android und Backups über den Dateiwähler von Android.</p>
+        <p>Deine Einträge und Fotos bleiben auf diesem Handy und verlassen es nur, wenn du einen Eintrag, das Tagebuchbuch oder eine Backup-Datei teilst.</p>
+
+        <h3>About</h3>
+        <p>Journal Buddy v1.1 (Build 2)</p>
+        <p>Herausgeber: AppStack Studio</p>
+
+        <h3>📓 WARUM JOURNAL BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>Frage</th><th>Viele Tagebuch-Apps</th><th>Journal Buddy</th></tr>
+            <tr><td>Was kostet es?</td><td>Eine Monats- oder Jahresmitgliedschaft</td><td><strong>Kostenlos hat das Tagebuch, ein Foto in jedem Eintrag, Tags, Suche, den Kalender und das Backup; Pro ist eine Einmalzahlung, für immer (kein Abo)</strong></td></tr>
+            <tr><td>Fotos</td><td>Fotos nur mit einem Bezahlplan</td><td><strong>Ein Foto in jedem Eintrag kostenlos; bis zu 20 in jedem mit Pro</strong></td></tr>
+            <tr><td>Konto</td><td>Registrieren, oft mit einem Social-Media-Konto</td><td><strong>Kein Konto, keine Registrierung</strong></td></tr>
+            <tr><td>Deine Einträge</td><td>Auf deren Servern gehalten und synchronisiert</td><td><strong>Nur auf deinem Handy gehalten; nur geteilt, wenn du einen Eintrag, das Buch-PDF oder ein Backup sendest</strong></td></tr>
+            <tr><td>Dein Backup</td><td>Export hinter dem Bezahlplan</td><td><strong>Eine Backup-Datei von allem, kostenlos, wo du willst</strong></td></tr>
+            <tr><td>Suche</td><td>Ein Wort nach dem anderen</td><td><strong>Jedes Wort, das du eingibst, im Titel, Text, Ort und in den Tags</strong></td></tr>
+        </table>
+
+        <h3>⚠️ GUT ZU WISSEN</h3>
+        <ul>
+            <li>Es gibt keine Synchronisierung zwischen Handys und keine Cloud-Kopie. Sichere alles in einer ZIP-Datei und stelle sie auf dem neuen Handy wieder her.</li>
+            <li>Die App-Sperre (Pro) nutzt den Fingerabdruck, das Gesicht oder die Bildschirmsperre deines Handys. Sie hält andere aus der App heraus; sie verschlüsselt deine Einträge nicht.</li>
+            <li>Der Ort wird von dir eingegeben: Die App nutzt deinen Standort nicht.</li>
+            <li>Kostenlos behält ein Journal und 1 Foto in jedem Eintrag; Einträge, Tags, Suche, der Kalender, on this day und das Backup sind alle kostenlos.</li>
+        </ul>
+    </div>
+
+    <h2>App-Screenshots</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../journal-buddy/journal-buddy-entries.jpg" alt="Entries"><p><strong>1. Entries</strong><br>Dein Journal, on this day und jeder Eintrag, die neuesten zuerst.</p></div>
+        <div class="screenshot-card"><img src="../../journal-buddy/journal-buddy-entry.jpg" alt="Ein Eintrag"><p><strong>2. Ein Eintrag</strong><br>Der Tag und die Uhrzeit, Titel, Ort, Tags, Text und Fotos.</p></div>
+        <div class="screenshot-card"><img src="../../journal-buddy/journal-buddy-calendar.jpg" alt="Calendar"><p><strong>3. Calendar</strong><br>Die Tage, an denen du geschrieben hast, und die Tage in Folge.</p></div>
+        <div class="screenshot-card"><img src="../../journal-buddy/journal-buddy-manual.jpg" alt="Das Handbuch"><p><strong>4. Das Handbuch</strong><br>Alles erklärt, in der App und als PDF.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Screenshots: Journal Buddy 1.0 auf einem Samsung-Galaxy-Handy; die gezeigten Einträge und Fotos sind Beispieldaten.</p>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

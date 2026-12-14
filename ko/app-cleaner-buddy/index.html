@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사용 설명서 &amp; 스크린샷 — App-Cleaner Buddy</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #00B4D8; }
+        h2 { color: #48CAE4; margin-top: 30px; }
+        h3 { color: #90E0EF; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #00B4D8; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #48CAE4; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #00B4D8; border: 1px solid #00B4D8; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #00B4D8; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/app-cleaner-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/app-cleaner-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/app-cleaner-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../app-cleaner-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/app-cleaner-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/app-cleaner-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/app-cleaner-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/app-cleaner-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/app-cleaner-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/app-cleaner-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/app-cleaner-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/app-cleaner-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/app-cleaner-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/app-cleaner-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/app-cleaner-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="../../zh/app-cleaner-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "../../app-cleaner-buddy/index.html", "es": "../../es/app-cleaner-buddy/index.html", "pt": "../../pt/app-cleaner-buddy/index.html", "fr": "../../fr/app-cleaner-buddy/index.html", "de": "../../de/app-cleaner-buddy/index.html", "it": "../../it/app-cleaner-buddy/index.html", "tr": "../../tr/app-cleaner-buddy/index.html", "id": "../../id/app-cleaner-buddy/index.html", "ar": "../../ar/app-cleaner-buddy/index.html", "hi": "../../hi/app-cleaner-buddy/index.html", "ja": "../../ja/app-cleaner-buddy/index.html", "ko": "../../ko/app-cleaner-buddy/index.html", "zh": "../../zh/app-cleaner-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🧹 App-Cleaner Buddy — 사용 설명서</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 국제 버전</p>
+    <p class="app-lang-note">앱은 영어로 되어 있습니다. 버튼과 탭 이름은 앱에서 보이는 그대로 영어로 표시했습니다.</p>
+    <img src="../../app-cleaner-buddy/app-cleaner-buddy-feature-banner.png" alt="App-Cleaner Buddy 기능 배너" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; AppStack Studio로 돌아가기</a></p>
+    <div class="btn-group">
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.appcleanerbuddy&amp;hl=ko" class="btn">▶️ Google Play에서 다운로드</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/app-cleaner-buddy/app-cleaner-buddy-privacy.html" class="btn">🔒 개인정보처리방침 (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/app-cleaner-buddy/app-cleaner-buddy-support.html" class="btn">🛡️ App Support</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 이용약관 (English)</a>
+    </div>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h2>📖 App-Cleaner Buddy 설명서</h2>
+        <p>App-Cleaner Buddy 사용 방법, 단계별 안내</p>
+
+        <h3>App-Cleaner Buddy가 하는 일</h3>
+        <p>App-Cleaner Buddy는 Android가 직접 제공하는 수치로 휴대폰 저장 공간이 어디에 쓰이는지 보여 주고, 지우면 좋은 앱을 찾아 줍니다. 몇 달 동안 열지 않은 앱, 거의 쓰지 않는데 공간을 많이 차지하는 앱, 계속 커지는 앱을 알려 드립니다.</p>
+        <p>앱이 스스로 무언가를 삭제하는 일은 절대 없습니다. Uninstall, Archive, App info를 누르면 Android 자체 화면이 열리고, 확인은 그 화면에서 합니다. 광고도, 팝업 경고도, "정크"나 "부스트" 버튼도 없습니다. 모든 숫자는 Android가 알려 주는 값입니다.</p>
+        <p>이 설명서를 보관하려면 Manual 탭 맨 위의 📤 Share the manual을 누르세요. 저장, 이메일 전송, 인쇄할 수 있는 PDF가 만들어집니다.</p>
+
+        <h3>Usage access를 요청하는 이유</h3>
+        <p>Android는 앱에 Usage access를 켜 주어야만 다른 앱의 크기, 마지막 사용 시점, 사용 시간을 알려 줍니다. 맨 위 카드에서 Turn on을 누르고, 목록에서 App-Cleaner Buddy를 찾아 켜세요.</p>
+        <ul>
+            <li>Usage access는 이 휴대폰에서 앱 크기와 앱 사용 내역을 읽는 데만 쓰입니다. 어디로도 전송되지 않습니다.</li>
+            <li>이 권한이 없으면 App-Cleaner Buddy는 전체 공간과 남은 공간만 보여 줄 수 있습니다. 데모는 그대로 사용할 수 있습니다.</li>
+        </ul>
+
+        <h3>Overview 탭</h3>
+        <ul>
+            <li>사용 중인 공간과 남은 공간, 그리고 Apps, Photos, Videos, Audio, System &amp; other, Free를 색으로 나눠 보여 주는 막대입니다.</li>
+            <li>System &amp; other는 다른 항목에 포함되지 않은 사용 공간입니다. Android 자체, 다운로드, 기타 파일이 여기에 들어갑니다.</li>
+            <li>사용하지 않는 앱으로 가는 바로가기와 그 앱들이 차지하는 공간입니다.</li>
+            <li>🎯 I need space for… (Pro)와 🔮 Storage forecast (Pro)는 아래를 보세요.</li>
+            <li>✅ 지금까지 확보한 공간은 아래를 보세요.</li>
+        </ul>
+        <p>크기는 1 GB = 1,000 MB로 계산합니다. 일부 휴대폰은 1 GB = 1,024 MB로 계산하기 때문에 128 GB 휴대폰이 여기에서는 137 GB로 표시됩니다. 이런 경우 App-Cleaner Buddy는 남은 공간 아래에 그렇게 알려 드립니다.</p>
+
+        <h3>Unused 탭</h3>
+        <p>30일, 60일, 90일 동안 열지 않은 앱을 큰 순서대로 보여 줍니다(눌러서 선택). 각 앱을 Android가 마지막으로 사용한 것으로 기록한 시점과 최근 30일 동안의 사용 시간도 함께 나옵니다.</p>
+        <ul>
+            <li>"No use recorded by Android"는 Android가 기록을 보관하는 기간(보통 최대 약 2년) 동안 그 앱을 사용한 기록이 없다는 뜻입니다. 이때는 대신 설치 날짜가 표시됩니다.</li>
+            <li>휴대폰에 기본으로 들어 있던 앱은 삭제할 수 없으므로 여기에 나오지 않습니다.</li>
+            <li>🗑️ Uninstall을 누르면 Android 자체의 "Uninstall this app?" 화면이 열립니다. 확인은 그 화면에서 합니다.</li>
+            <li>📦 Archive (Android 15 이상)는 아래를 보세요.</li>
+            <li>ℹ️ App info를 누르면 해당 앱의 Android App info 화면이 열립니다.</li>
+            <li>앱을 체크하고 🧹 Remove를 누르면 여러 앱을 한 번에 제거할 수 있습니다. 아래를 보세요.</li>
+        </ul>
+
+        <h3>Apps 탭</h3>
+        <p>앱 목록에 있는 모든 앱입니다. Total, Barely used, Data, Cache 기준으로 정렬할 수 있습니다.</p>
+        <ul>
+            <li>Overview 탭의 Apps 수치는 더 큽니다. 앱 목록에 나오지 않는 Android 자체 앱과 서비스도 함께 계산하기 때문입니다.</li>
+            <li>App = 앱 자체입니다. Data = 캐시를 포함해 앱이 저장한 모든 것입니다. Cache = 앱이 다시 내려받거나 다시 만들 수 있는 파일입니다.</li>
+            <li>Barely used: 최근 30일 동안 거의 쓰지 않으면서 공간을 가장 많이 차지하는 앱이 먼저 나오고, 각 앱을 얼마나 오래 사용했는지도 표시됩니다. 휴대폰에 기본으로 들어 있던 앱은 제외됩니다.</li>
+            <li>앱의 캐시를 지우려면 ℹ️ App info를 누른 다음 Storage, Clear cache 순서로 누르세요. Android에서는 앱마다 직접 지우는 방식만 허용합니다. 🧭 Guided cache clean (Pro)은 캐시가 큰 앱부터 하나씩 안내해 드립니다.</li>
+            <li>휴대폰에 기본으로 들어 있던 앱에는 "came with the phone"이라고 표시되고 Uninstall 버튼이 없습니다. 일부는 App info에서 비활성화할 수 있습니다.</li>
+            <li>앱을 체크하고 🧹 Remove를 누르면 여러 앱을 한 번에 제거할 수 있습니다. 아래를 보세요.</li>
+        </ul>
+
+        <h3>📦 Archive (Android 15 이상)</h3>
+        <p>Archive는 앱 자체와 캐시를 제거하지만 데이터와 로그인 정보는 그대로 둡니다. 앱 아이콘은 홈 화면에 남아 있으며, 언제든 누르면 Android가 앱을 예전 그대로 다시 가져옵니다.</p>
+        <ul>
+            <li>확인 창은 Android가 직접 보여 주고, 보관 처리도 Android가 합니다.</li>
+            <li>보관을 지원하는 앱 스토어(예: Google Play)에서 받은 앱만 Archive할 수 있습니다. Android가 처리할 수 없는 경우 App-Cleaner Buddy가 그렇게 알려 드립니다.</li>
+            <li>Android 14 이하에는 Archive 버튼이 없습니다. Uninstall을 사용하세요.</li>
+        </ul>
+
+        <h3>🧹 여러 앱을 한 번에 제거하기</h3>
+        <p>Unused 탭이나 Apps 탭에서 제거할 앱을 체크한 다음(Unused 탭에서는 Select all을 누르면 목록의 모든 앱이 체크됩니다) 🧹 Remove를 누르세요. Android가 앱마다 차례로 물어봅니다. 확인하면 제거되고, Cancel을 누르면 그대로 둡니다.</p>
+        <ul>
+            <li>Android 15 이상에서는 📦 Archive(각 앱의 데이터와 로그인 정보 유지) 또는 🗑️ Uninstall(모두 제거)을 선택하세요.</li>
+            <li>휴대폰에 기본으로 들어 있던 앱은 체크할 수 없습니다.</li>
+            <li>마지막에 App-Cleaner Buddy가 제거된 앱의 수와 확보한 공간을 보여 줍니다. 공간은 각 앱의 이전 크기와 이후 크기를 비교해 계산합니다.</li>
+        </ul>
+
+        <h3>✅ 지금까지 확보한 공간</h3>
+        <p>App-Cleaner Buddy에서 앱을 삭제하거나 보관하거나 저장 공간을 지운 뒤 앱으로 돌아오면, 그 앱의 크기를 다시 측정하여 확보한 공간을 누적 합계에 더하고 Overview 탭에 표시합니다. 실제로 확보된 것으로 측정된 공간만 계산합니다.</p>
+
+        <h3>🎯 I need space for… (Pro)</h3>
+        <p>Overview 탭에서 🎯 I need space for…를 누르고 확보해야 할 공간(1, 2, 4, 8 또는 16 GB)을 고르세요. 예를 들어 업데이트나 휴가 영상을 위한 공간입니다. App-Cleaner Buddy는 14일 동안 열지 않은 앱 중에서, 거의 쓰지 않으면서 공간을 가장 많이 차지하는 앱부터 골라 가장 적은 수의 앱으로 그만큼의 공간을 확보할 수 있게 목록을 만들어 줍니다. 목록에서 바로 Archive나 Uninstall을 하거나, 🧹 Remove all을 눌러 한 번에 제거할 수 있습니다.</p>
+
+        <h3>🧭 Guided cache clean (Pro)</h3>
+        <p>Apps 탭에서 🧭 Guided cache clean을 누르세요. App-Cleaner Buddy가 캐시가 가장 큰 앱(20 MB 초과)을 한 번에 하나씩 안내합니다.</p>
+        <p>1. Open App info를 누른 다음 Storage, Clear cache 순서로 누릅니다.</p>
+        <p>2. Back 버튼으로 돌아옵니다. App-Cleaner Buddy가 캐시를 다시 측정해 확보한 공간을 보여 주고 다음 앱으로 넘어갑니다.</p>
+        <p>원하지 않는 앱은 Skip하고, 언제든 Stop할 수 있습니다. 앱은 사용하는 동안 새 캐시를 만들기 때문에 일부는 시간이 지나면 다시 생깁니다.</p>
+
+        <h3>📈 Growth 탭 (Pro)</h3>
+        <p>App-Cleaner Buddy는 하루에 한 번, 남은 공간과 각 앱의 크기를 이 휴대폰에 저장합니다. 이 기록으로 다음을 보여 드립니다.</p>
+        <ul>
+            <li>Growing fastest: 약 30일 전에 가장 가까운 기록과 비교해 가장 많이 커진 앱입니다. 예: "Chat app +1.2 GB".</li>
+            <li>🕵️ Growing in the background: 그 이후로 Android가 사용한 기록이 없는데도 50 MB 넘게 커진 앱입니다.</li>
+            <li>Free space over time: 남은 공간의 변화를 보여 주는 그래프입니다.</li>
+            <li>첫 번째 비교는 24시간 이상 간격을 둔 기록이 두 개 생기면 나타납니다.</li>
+        </ul>
+        <p>일일 기록이 실행되는 정확한 시점은 Android가 정하기 때문에 어떤 날은 건너뛸 수 있습니다.</p>
+
+        <h3>🔮 Storage forecast (Pro)</h3>
+        <p>App-Cleaner Buddy는 최근 60일간의 일일 기록으로 남은 공간이 얼마나 빨리 줄고 있는지, 이 속도라면 휴대폰이 언제 가득 찰지 계산합니다. 7일에 걸쳐 기록이 4개 이상 필요합니다.</p>
+        <p>남은 공간이 줄고 있지 않으면 그렇게 알려 드립니다. 예측은 대략적인 참고용입니다. 큰 파일을 설치하거나 삭제하면 달라집니다.</p>
+
+        <h3>🔔 Alerts, 📬 weekly summary, 📱 widget (Pro)</h3>
+        <ul>
+            <li>🔔 Low-storage alert: Growth 탭에서 기준(1, 2, 5 또는 10 GB)을 고르세요. 일일 기록에서 남은 공간이 그보다 적으면 App-Cleaner Buddy가 알림을 보냅니다. 하루에 최대 한 번입니다.</li>
+            <li>📬 Weekly summary: Growth 탭에서 켜세요. 일주일에 한 번, 남은 공간이 어떻게 달라졌는지와 가장 많이 커진 앱을 알려 드립니다. 첫 요약은 일일 기록이 일주일 치 쌓이면 도착합니다.</li>
+            <li>📱 Widget: 홈 화면을 길게 누르고 Widgets를 누른 다음 App-Cleaner Buddy를 추가하세요. 남은 공간과 예측을 보여 주며, 일일 기록이 실행될 때와 앱을 열 때마다 갱신됩니다.</li>
+        </ul>
+        <p>Android 13 이상에서는 요청이 나오면 알림을 허용하세요.</p>
+
+        <h3>📄 CSV and PDF report (Pro)</h3>
+        <ul>
+            <li>CSV: 모든 앱의 크기, 최근 30일 사용량, 마지막 사용 시점, 설치 날짜가 들어 있고 그 뒤에 일일 기록이 이어집니다. Excel이나 Google Sheets에서 열 수 있습니다. 휴대폰에 기본으로 들어 있던 앱은 Android에서 실제 설치 날짜를 알려 주지 않는 경우가 많아 CSV에 "not recorded"라고 표시됩니다.</li>
+            <li>PDF report: 저장 공간 분석, 예측, 사용하지 않는 큰 앱(최대 20개), 가장 큰 앱, 가장 빠르게 커지는 앱이 들어 있습니다.</li>
+        </ul>
+        <p>파일은 Android 공유 화면에서 앱을 직접 선택했을 때만 공유됩니다.</p>
+        <p>📄 Paper: A4 or Letter는 Growth 탭 맨 아래와 Manual 탭에 있습니다. 지역에 맞춰 설정되어 있으며, 누르면 바꿀 수 있습니다. 모든 PDF(보고서와 이 설명서)는 표시된 용지 크기를 사용합니다.</p>
+
+        <h3>🧪 Demo</h3>
+        <p>🧪 Try the demo(맨 위 카드 또는 Manual 탭)를 누르면 샘플 앱과 60일 치 샘플 기록으로 모든 화면을 볼 수 있습니다. 노란색 띠에 DEMO: sample apps, not this phone이라고 표시되며, 데모에서 만든 내보내기 파일에도 DEMO라고 표시됩니다. 데모에서는 Growth, 예측, I need space for…, CSV, PDF report를 무료로 체험할 수 있습니다. Exit demo를 누르면 내 휴대폰 화면으로 돌아갑니다.</p>
+        <p>Pro를 구매하고 나면 맨 위 카드와 Manual 탭에서 🧪 Try the demo가 더 이상 표시되지 않습니다.</p>
+
+        <h3>할 수 없는 일</h3>
+        <ul>
+            <li>사진, 동영상, 파일 삭제: Google Play에서는 갤러리와 파일 관리 앱만 모든 사진과 파일을 읽을 수 있도록 허용합니다.</li>
+            <li>다른 앱의 캐시를 대신 지우기: Android에서는 각 앱의 App info에서만 지울 수 있습니다.</li>
+            <li>메모리나 속도 "부스트": 메모리는 Android가 스스로 관리합니다.</li>
+        </ul>
+        <p>사진과 다운로드 파일은 휴대폰의 Gallery 또는 Files 앱을 사용하세요.</p>
+
+        <h3>⭐ Pro</h3>
+        <p>Pro는 한 번 결제로 평생 사용합니다. 구독이 아닙니다.</p>
+        <ul>
+            <li>🎯 I need space for…</li>
+            <li>🧭 Guided cache clean</li>
+            <li>📈 App growth 및 🕵️ growing in the background</li>
+            <li>🔮 Storage forecast</li>
+            <li>🔔 Low-storage alert 및 📬 weekly summary</li>
+            <li>📱 Home-screen widget</li>
+            <li>🕒 Free-space history graph</li>
+            <li>📄 CSV and PDF report</li>
+        </ul>
+        <p>무료 버전에는 저장 공간 분석, 사용하지 않는 앱, 거의 쓰지 않는 앱, 🧹 여러 앱을 한 번에 제거하기, Archive, 확보한 공간 합계가 항상 포함됩니다.</p>
+        <p>맨 위의 GO PRO를 누르세요. 이미 구매했거나 같은 Google 계정으로 새 휴대폰을 쓰고 있나요? Restore purchase를 누르세요.</p>
+
+        <h3>개인정보 보호</h3>
+        <ul>
+            <li>앱 크기, 앱 사용 내역, 일일 기록은 이 휴대폰에만 저장됩니다. 백업되지 않으며 어디로도 전송되지 않습니다.</li>
+            <li>계정도 광고도 없습니다. Pro는 Google Play를 통해 구매합니다.</li>
+            <li>CSV나 PDF를 직접 공유할 때만 파일이 휴대폰 밖으로 나갑니다.</li>
+        </ul>
+
+        <h3>앱 정보</h3>
+        <p>App-Cleaner Buddy v2.1 (Build 13)</p>
+        <p>게시자: AppStack Studio</p>
+
+        <h3>⚡ WHY APP-CLEANER BUDDY</h3>
+        <p>App-Cleaner Buddy는 Android가 직접 제공하는 수치로 저장 공간이 어디에 쓰이는지 보여 주고, 지울 만한 앱을 찾아 줍니다. 더 이상 열지 않는 앱과 계속 커지는 앱입니다. 광고도, 팝업 경고도, "정크"나 "부스트" 버튼도 없습니다.</p>
+
+        <table class="rival-table">
+            <tr>
+                <th>기능</th>
+                <th>일반적인 "클리너" 앱</th>
+                <th>App-Cleaner Buddy</th>
+            </tr>
+            <tr>
+                <td>숫자의 출처</td>
+                <td>다음 날 다시 생기는 "정크 발견" 합계</td>
+                <td><strong>Android가 직접 제공하는 수치: 앱별 앱, 데이터, 캐시</strong></td>
+            </tr>
+            <tr>
+                <td>더 이상 쓰지 않는 앱</td>
+                <td>표시되지 않는 경우가 많음</td>
+                <td><strong>30일, 60일, 90일 동안 열지 않은 앱을 큰 순서대로, Android가 기록한 마지막 날짜와 함께</strong></td>
+            </tr>
+            <tr>
+                <td>앱 데이터는 남기고 공간 확보</td>
+                <td>Uninstall만 가능</td>
+                <td><strong>📦 Archive (Android 15+): 앱은 제거되고 데이터와 로그인 정보는 유지, 한 번 누르면 복원</strong></td>
+            </tr>
+            <tr>
+                <td>사용량에 맞는 공간</td>
+                <td>크기만 표시</td>
+                <td><strong>Barely used: 최근 30일 동안 거의 쓰지 않으면서 공간을 가장 많이 차지하는 앱부터</strong></td>
+            </tr>
+            <tr>
+                <td>"업데이트에 4 GB가 필요해요"</td>
+                <td>직접 계산해야 함</td>
+                <td><strong>⭐ Pro: 그만큼의 공간을 확보하는 데 필요한 최소한의 앱</strong></td>
+            </tr>
+            <tr>
+                <td>계속 커지는 앱</td>
+                <td>표시되지 않음</td>
+                <td><strong>⭐ Pro: 내 휴대폰의 일일 기록으로 본, 약 30일 전부터의 증가량</strong></td>
+            </tr>
+            <tr>
+                <td>내 휴대폰은 언제 가득 찰까?</td>
+                <td>표시되지 않음</td>
+                <td><strong>⭐ Pro: 내 기록으로 계산한 예측과 low-storage alert</strong></td>
+            </tr>
+            <tr>
+                <td>광고와 겁주는 팝업</td>
+                <td>흔함</td>
+                <td><strong>없음</strong></td>
+            </tr>
+        </table>
+
+        <h3>⚠️ 중요 안내</h3>
+        <ul>
+            <li>App-Cleaner Buddy는 Android가 알려 주는 크기와 마지막 사용 날짜를 보여 줍니다. 일부 휴대폰은 1 GB = 1,024 MB로 계산하므로 합계가 휴대폰 자체 설정과 다르게 보일 수 있습니다.</li>
+            <li>"마지막으로 연 시점"은 Android의 사용 기록만큼만 정확합니다. 이 기록은 제한된 기간(보통 최대 약 2년) 동안만 보관됩니다.</li>
+            <li>예측은 과거 기록에 바탕을 둔 대략적인 참고용입니다. 큰 파일을 설치하거나 삭제하면 달라집니다.</li>
+            <li>App-Cleaner Buddy는 스스로 아무것도 삭제하지 않습니다. Uninstall, Archive, 🧹 Remove, App info는 Android 자체 화면을 열고 확인은 그곳에서 합니다. 표시되는 앱 이름과 아이콘은 각 소유자의 것입니다.</li>
+        </ul>
+    </div>
+
+    <h2>앱 스크린샷 갤러리</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card">
+            <img src="../../app-cleaner-buddy/app-cleaner-buddy-overview.jpg" alt="Overview">
+            <p><strong>1. Overview</strong><br>사용 중인 공간과 남은 공간, 공간이 쓰이는 곳, 사용하지 않는 앱, 예측.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../app-cleaner-buddy/app-cleaner-buddy-unused.jpg" alt="Unused apps">
+            <p><strong>2. Unused</strong><br>30일, 60일, 90일 동안 열지 않은 앱을 큰 순서대로.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../app-cleaner-buddy/app-cleaner-buddy-apps.jpg" alt="Apps">
+            <p><strong>3. Apps</strong><br>모든 앱의 크기, 데이터, 캐시.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../app-cleaner-buddy/app-cleaner-buddy-barely.jpg" alt="Barely used">
+            <p><strong>4. Barely used</strong><br>거의 쓰지 않으면서 공간을 가장 많이 차지하는 앱부터, 30일 동안의 사용 시간(분)과 함께.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../app-cleaner-buddy/app-cleaner-buddy-freeup.jpg" alt="I need space for (Pro)">
+            <p><strong>5. I need space for… (Pro)</strong><br>필요한 공간을 확보하기 위해 제거할 최소한의 앱.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../app-cleaner-buddy/app-cleaner-buddy-growth.jpg" alt="Growth (Pro)">
+            <p><strong>6. Growth (Pro)</strong><br>가장 빠르게 커지는 앱, 백그라운드에서 커지는 앱, 시간에 따른 남은 공간.</p>
+        </div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">스크린샷은 앱에 내장된 데모(실제 휴대폰이 아닌 샘플 앱)이며 Pro가 켜진 상태입니다.</p>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 Articles &amp; Guides</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/archive-or-uninstall-apps-you-never-use.html" style="color: inherit; font-weight: bold; text-decoration: none;">Archive할까요, Uninstall할까요? 쓰지 않는 앱 처리 방법</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/phone-storage-full-which-apps-to-remove.html" style="color: inherit; font-weight: bold; text-decoration: none;">휴대폰 저장 공간이 가득 찼나요? 어떤 앱이 공간을 쓰는지 찾는 방법</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

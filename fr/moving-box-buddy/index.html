@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuel d'utilisation et captures d'écran — Moving Box Buddy</title>
+    <meta name="description" content="Moving Box Buddy numérote vos cartons de déménagement, garde le contenu de chacun avec une photo, imprime des étiquettes de pièce en couleur et trouve dans quel carton se trouve n&#x27;importe quel objet. Pas de publicité, un seul paiement, sans abonnement.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #5EEAD4; }
+        h2 { color: #99F6E4; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #5EEAD4; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #99F6E4; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #5EEAD4; border: 1px solid #5EEAD4; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #5EEAD4; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/moving-box-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/moving-box-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/fr/moving-box-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Français ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../moving-box-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/moving-box-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/moving-box-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/moving-box-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a></li>
+                <li><a href="../../de/moving-box-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/moving-box-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/moving-box-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/moving-box-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/moving-box-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/moving-box-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/moving-box-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/moving-box-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/moving-box-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "fr";
+        var pages = {"en": "../../moving-box-buddy/index.html", "es": "../../es/moving-box-buddy/index.html", "pt": "../../pt/moving-box-buddy/index.html", "fr": "../../fr/moving-box-buddy/index.html", "de": "../../de/moving-box-buddy/index.html", "it": "../../it/moving-box-buddy/index.html", "tr": "../../tr/moving-box-buddy/index.html", "id": "../../id/moving-box-buddy/index.html", "ar": "../../ar/moving-box-buddy/index.html", "hi": "../../hi/moving-box-buddy/index.html", "ja": "../../ja/moving-box-buddy/index.html", "ko": "../../ko/moving-box-buddy/index.html", "zh": "../../zh/moving-box-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>📦 Moving Box Buddy — Manuel d'utilisation</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Version internationale</p>
+    <p class="app-lang-note">L'app est en anglais. Les noms des boutons et des onglets sont montrés ici en anglais, tels que vous les verrez dans l'app.</p>
+    <img src="../../moving-box-buddy/moving-box-buddy-feature-banner.png" alt="Moving Box Buddy : sachez ce qu'il y a dans chaque carton" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Retour à AppStack Studio</a></p>
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.movingboxbuddy&amp;hl=fr" class="btn">▶️ Disponible sur Google Play</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/moving-box-buddy/privacy.html" class="btn">🔒 Politique de confidentialité (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/moving-box-buddy/support.html" class="btn">🛟 Assistance de l'app (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Conditions d'utilisation (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Manuel de Moving Box Buddy</h2>
+        <p>Tout ce qui suit est le même texte que le Manuel de l'app (onglet 📖 Manual), traduit.</p>
+
+
+        <h3>👋 Ce que fait Moving Box Buddy</h3>
+        <p>Moving Box Buddy tient la liste de vos cartons de déménagement : un numéro pour chaque carton, la pièce où il ira dans le nouveau logement, son contenu et une photo. Il imprime des étiquettes avec un grand numéro et la couleur de la pièce, et trouve dans quel carton se trouve n'importe quel objet.</p>
+
+        <h3>📦 Ajouter un carton</h3>
+        <p>Dans 📦 Boxes, touchez ＋ Add a box. Choisissez la pièce de destination, puis saisissez le contenu, une chose par ligne (par exemple « Bouilloire », « Mugs », « Serviettes »). Sélectionnez Fragile ou Open first si besoin.</p>
+        <p>L'application donne à chaque carton le numéro suivant. Écrivez le numéro sur le carton, ou imprimez les étiquettes.</p>
+        <p>Prenez ensuite une photo du contenu avant de fermer le carton, ou passez cette étape. Touchez un carton plus tard pour ajouter des choses, ajouter une photo, le marquer comme déballé ou le supprimer.</p>
+
+        <h3>🎨 Pièces et couleurs</h3>
+        <p>Chaque pièce a sa propre couleur, affichée dans la liste des cartons et imprimée sur les étiquettes. Collez une gommette assortie ou un papier de couleur sur la porte de chaque pièce du nouveau logement, pour que ceux qui vous aident sachent où poser les cartons.</p>
+        <p>Touchez 🎨 Rooms dans 📦 Boxes pour ajouter une pièce, en renommer une ou changer sa couleur.</p>
+
+        <h3>🔍 Find</h3>
+        <p>Dans 🔍 Find, saisissez ce que vous cherchez (par exemple « chargeur »). L'application affiche chaque carton dont le contenu, la pièce ou la note contient ce mot, ainsi que les lignes correspondantes. Vous pouvez aussi saisir un numéro de carton.</p>
+
+        <h3>🏷️ Étiquettes</h3>
+        <p>Dans 📄 Print, touchez 🏷️ Box labels. Le PDF contient deux étiquettes par page (A4 ou Letter : réglé selon votre région ; changez-le avec 📄 Paper dans 📄 Print) : découpez le long de la ligne en pointillés et collez-en une sur le côté de chaque carton.</p>
+        <p>Chaque étiquette indique le numéro du carton, la pièce dans sa couleur, FRAGILE ou OPEN FIRST, le contenu et « Box 3 of 24 » (juste « Box 3 » une fois qu'un carton a été supprimé, pour que le compte ne soit jamais faux). Ajoutez votre nouvelle adresse ou un nom et la date du déménagement dans 📄 Print pour les imprimer en bas.</p>
+        <p>Pas d'imprimante ? Écrivez le numéro du carton et la pièce sur le carton : l'application sait toujours ce qu'il y a dedans.</p>
+
+        <h3>✅ Déballage</h3>
+        <p>Au fur et à mesure du déballage, touchez un carton et choisissez ✅ Unpacked. L'onglet 📦 Boxes montre combien il en reste à déballer, et les cartons déballés passent à la fin de la liste.</p>
+
+        <h3>📄 Liste du contenu et tableur</h3>
+        <ul>
+            <li>🏷️ Box labels (gratuit).</li>
+            <li>📄 Contents list PDF (Pro) : chaque carton avec sa pièce et son contenu, et les photos. Pratique pour l'assurance ou une entreprise de déménagement.</li>
+            <li>📊 Spreadsheet (Pro) : chaque carton en CSV pour Excel ou Google Sheets.</li>
+        </ul>
+
+        <h3>⭐ Free et Pro</h3>
+        <p>Gratuit : jusqu'à 30 cartons, contenu et photos, recherche, couleurs des pièces et étiquettes des cartons. Pas de publicité.</p>
+        <p>Pro (un seul paiement, sans abonnement) : cartons illimités, le PDF de la liste du contenu et le tableur.</p>
+        <p>Touchez GO PRO en haut. Restore purchase récupère Pro sur un nouveau téléphone avec le même compte Google.</p>
+
+        <h3>🔒 Confidentialité</h3>
+        <p>Pas de compte, pas de connexion, pas de publicité. Vos cartons et photos sont conservés uniquement dans le stockage propre à l'application sur ce téléphone. Moving Box Buddy n'a aucun serveur. Un PDF ou un tableur ne quitte le téléphone que lorsque vous le partagez vous-même.</p>
+        <p>Google Play gère l'achat de Pro.</p>
+
+        <h3>À propos</h3>
+        <p>Moving Box Buddy v1.8 (Build 9)</p>
+        <p>Éditeur : AppStack Studio</p>
+
+        <h3>⚡ POURQUOI MOVING BOX BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>Question</th><th>Beaucoup d'applications de déménagement</th><th>Moving Box Buddy</th></tr>
+            <tr><td>Étiquettes</td><td>Simples listes</td><td><strong>Étiquettes imprimables : grand numéro de carton, couleur de la pièce, Fragile / Open first et le contenu</strong></td></tr>
+            <tr><td>Retrouver les objets</td><td>Faire défiler et espérer</td><td><strong>Saisissez « bouilloire » et voyez tout de suite le numéro du carton</strong></td></tr>
+            <tr><td>Prix</td><td>Gratuit avec publicités ou avec un abonnement</td><td><strong>Gratuit pour 30 cartons ; Pro est un seul paiement à vie (sans abonnement)</strong></td></tr>
+        </table>
+        <ul>
+            <li>📦 Chaque carton reçoit automatiquement le numéro suivant.</li>
+            <li>🎨 Chaque pièce a sa propre couleur, à l'écran et sur les étiquettes.</li>
+            <li>🔍 Trouvez dans quel carton se trouve n'importe quel objet, par mot, pièce ou numéro.</li>
+            <li>🏷️ Étiquettes à imprimer : deux par page (A4 ou Letter), avec votre nouvelle adresse et la date du déménagement.</li>
+        </ul>
+        <h3>⚠️ BON À SAVOIR</h3>
+        <ul>
+            <li>L'application n'a besoin ni d'Internet, ni de notifications, ni d'aucune autorisation spéciale.</li>
+            <li>Pas d'imprimante ? Écrivez le numéro du carton dessus : l'application sait toujours ce qu'il y a dedans.</li>
+            <li>Vos cartons et photos sont conservés uniquement sur votre téléphone.</li>
+        </ul>
+    </div>
+    <h2>Galerie de captures d'écran de l'app</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../moving-box-buddy/moving-box-buddy-boxes.jpg" alt="Cartons numérotés avec pièces et contenu"><p><strong>1. Boxes</strong><br>Chaque carton avec son numéro, la couleur de sa pièce et son contenu.</p></div>
+        <div class="screenshot-card"><img src="../../moving-box-buddy/moving-box-buddy-room-colours.jpg" alt="La liste des pièces, chacune avec sa propre couleur"><p><strong>2. Room colours</strong><br>Chaque pièce a sa propre couleur, à l'écran et sur les étiquettes.</p></div>
+        <div class="screenshot-card"><img src="../../moving-box-buddy/moving-box-buddy-find.jpg" alt="La recherche montrant quel carton contient la bouilloire"><p><strong>3. Find</strong><br>Saisissez un mot et voyez dans quel carton il se trouve.</p></div>
+        <div class="screenshot-card"><img src="../../moving-box-buddy/moving-box-buddy-print.jpg" alt="Étiquettes, date du déménagement et listes"><p><strong>4. Print</strong><br>Étiquettes des cartons, votre nouvelle adresse et la date du déménagement, et les listes.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Captures d'écran : Moving Box Buddy 1.7 sur un Samsung Galaxy S20, avec des cartons d'exemple.</p>
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 Articles et guides</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-label-moving-boxes.html" style="color: inherit; font-weight: bold; text-decoration: none;">Comment étiqueter vos cartons de déménagement pour tout retrouver dès le premier jour</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

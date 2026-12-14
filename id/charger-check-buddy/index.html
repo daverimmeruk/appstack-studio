@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Pengguna &amp; Tangkapan Layar — Charger Check Buddy: Uji Pengisi Daya &amp; Kesehatan Baterai</title>
+    <meta name="description" content="Charger Check Buddy mengukur berapa arus yang sebenarnya masuk ke baterai Anda dari setiap pengisi daya dan kabel, memperkirakan kesehatan baterai, dan menampilkan aplikasi yang terus berjalan di latar belakang. Diukur di ponsel Anda.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #34D399; }
+        h2 { color: #6EE7B7; margin-top: 30px; }
+        h3 { color: #FCD34D; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #34D399; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #6EE7B7; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #34D399; border: 1px solid #34D399; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #34D399; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/charger-check-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/charger-check-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/charger-check-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/charger-check-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/charger-check-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/charger-check-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/charger-check-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/charger-check-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/charger-check-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/charger-check-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/charger-check-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/charger-check-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/id/charger-check-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Bahasa Indonesia ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../charger-check-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/charger-check-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/charger-check-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/charger-check-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/charger-check-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/charger-check-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/charger-check-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/charger-check-buddy/index.html" hreflang="id" lang="id" data-lang="id" aria-current="true">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/charger-check-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/charger-check-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/charger-check-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/charger-check-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/charger-check-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "id";
+        var pages = {"en": "../../charger-check-buddy/index.html", "es": "../../es/charger-check-buddy/index.html", "pt": "../../pt/charger-check-buddy/index.html", "fr": "../../fr/charger-check-buddy/index.html", "de": "../../de/charger-check-buddy/index.html", "it": "../../it/charger-check-buddy/index.html", "tr": "../../tr/charger-check-buddy/index.html", "id": "../../id/charger-check-buddy/index.html", "ar": "../../ar/charger-check-buddy/index.html", "hi": "../../hi/charger-check-buddy/index.html", "ja": "../../ja/charger-check-buddy/index.html", "ko": "../../ko/charger-check-buddy/index.html", "zh": "../../zh/charger-check-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🔋 Charger Check Buddy — Panduan Pengguna</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versi internasional</p>
+    <p class="app-lang-note">Aplikasinya berbahasa Inggris. Nama tombol dan tab ditampilkan di sini dalam bahasa Inggris, sama seperti yang akan Anda lihat di aplikasi.</p>
+    <img src="../../charger-check-buddy/charger-check-buddy-feature-banner.png" alt="Charger Check Buddy: uji pengisi daya, kesehatan baterai, dan aplikasi yang selalu berjalan" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Kembali ke AppStack Studio</a></p>
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&amp;hl=id" class="btn">▶️ Dapatkan di Google Play</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/privacy.html" class="btn">🔒 Kebijakan Privasi (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/support.html" class="btn">🛡️ App Support (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Ketentuan Layanan (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Manual Charger Check Buddy</h2>
+        <p>Semua yang di bawah ini adalah teks yang sama dengan tab Manual di aplikasi.</p>
+
+        <h3>Fungsi Charger Check Buddy</h3>
+        <p>Charger Check Buddy mengukur berapa arus yang sebenarnya masuk ke baterai Anda dari setiap pengisi daya dan kabel, memperkirakan seberapa sehat baterainya, dan menampilkan aplikasi mana yang terus berjalan di latar belakang. Setiap angka diukur atau dibaca oleh ponsel ini.</p>
+        <p>Aplikasi tidak mengubah pengaturan apa pun dan tidak berjalan di latar belakang.</p>
+        <p>Untuk menyimpan manual ini, ketuk 📤 Share the manual di bagian atas tab Manual: manual akan dibuat menjadi PDF untuk disimpan, dikirim lewat email, atau dicetak.</p>
+
+        <h3>Tab Charger: uji pengisi daya</h3>
+        <ul>
+            <li>Kartu di bagian atas menampilkan yang dibaca ponsel sekarang: ke apa ponsel tersambung (pengisi daya dinding, port USB, atau pengisi daya nirkabel), arus yang masuk ke baterai dalam mA, daya dalam W, persentase baterai, suhu, dan tegangannya. Jika ponsel memberikannya, aplikasi juga menampilkan apakah pengisian cepat aktif dan perkiraan Android sendiri tentang waktu hingga penuh.</li>
+            <li>Colokkan pengisi daya dan kabel yang ingin Anda uji lalu ketuk ▶ Test this charger (1 minute). Beri nama yang mudah Anda kenali, misalnya "Kitchen plug + white cable".</li>
+            <li>Uji membaca arus sekali per detik selama 1 menit. 10 detik pertama tidak dihitung: ponsel butuh beberapa detik untuk menetap pada kecepatan pengisian.</li>
+            <li>Selama uji, aplikasi menjaga layar tetap menyala dengan kecerahan yang sama, sehingga setiap pengisi daya diuji dengan cara yang sama. Jaga ponsel tetap diam dan aplikasi terbuka: meninggalkan aplikasi atau mencabut kabel menghentikan uji.</li>
+            <li>Hasilnya menampilkan arus dan daya rata-rata ke baterai, arus terendah dan tertinggi, serta persentase baterai dan suhu.</li>
+        </ul>
+        <p>Perlu diketahui: ini adalah daya yang masuk ke baterai. Pengisi daya memberi sedikit lebih banyak, karena ponsel sendiri memakai sebagian. Ponsel yang menentukan seberapa cepat pengisiannya, jadi pengisi daya tidak bisa lebih cepat dari yang diizinkan ponsel.</p>
+
+        <h3>Perbandingan yang adil</h3>
+        <ul>
+            <li>Uji setiap pengisi daya dan kabel di bawah baterai 80%. Ponsel mengisi lebih lambat di atas sekitar 80% untuk melindungi baterai; uji di atas 80% menyebutkannya di hasil.</li>
+            <li>Saat baterai penuh atau hampir penuh, atau ponsel tersambung tetapi tidak mengisi (misalnya perlindungan baterai menghentikan pengisian di 80% atau 85%), uji tidak bisa menilai pengisi daya dan mengatakannya.</li>
+            <li>Untuk menemukan kabel yang rusak, uji dua kabel dengan colokan yang sama. Untuk membandingkan colokan, pakai kabel yang sama.</li>
+            <li>Ponsel mengisi lebih lambat saat hangat: hasil menyebutkan jika baterai berada di 40&nbsp;°C (104&nbsp;°F) atau lebih hangat.</li>
+        </ul>
+
+        <h3>Tab Battery</h3>
+        <ul>
+            <li>Health (estimate): muatan yang ditampung baterai saat penuh, dibandingkan dengan kapasitas yang tertera. Aplikasi membagi penghitung muatan ponsel dengan persentase baterai. Diperlukan 50% atau lebih dan paling tepat pada 95% atau lebih, jadi isi sampai 100% dan lihat lagi untuk angka terbaik.</li>
+            <li>Kapasitas yang tertera berasal dari profil daya ponsel sendiri (angka yang diberikan pembuat ke Android). Biasanya itu angka minimum dari pembuat, jadi baterai baru bisa menampilkan sedikit di atas 100%.</li>
+            <li>Battery details: muatan di baterai sekarang, tingkat, status kesehatan dari Android, tegangan, suhu, teknologi, siklus pengisian (hanya jika ponsel melaporkannya), dan sumber daya.</li>
+            <li>Phone details: model, versi Android dan pembaruan keamanan, chip, inti prosesor, memori (RAM) yang bisa dipakai Android, penyimpanan untuk aplikasi dan file, serta layar. Ponsel yang dijual sebagai 8&nbsp;GB atau 128&nbsp;GB menampilkan sedikit lebih kecil di sini, karena Android sendiri memakai sebagian.</li>
+            <li>Temperature: suhu ditampilkan dalam °C atau °F. Aplikasi dimulai dengan satuan yang dipakai di tempat ponsel Anda diatur; ketuk 🌡️ Temperature di tab Battery untuk mengubahnya. Hasil juga menampilkan satuan lain dalam tanda kurung, misalnya 31.2&nbsp;°C (88.2&nbsp;°F), jadi hasil yang dibagikan jelas di mana pun dibaca. Hasil yang disimpan sebelumnya tetap memakai satuan saat disimpan.</li>
+            <li>📋 Copy all battery and phone details menaruh semuanya di clipboard, siap ditempel ke pesan, email, atau catatan.</li>
+            <li>⚙️ Open Android's battery settings membuka halaman baterai bawaan ponsel.</li>
+        </ul>
+        <p>Tidak tersedia untuk aplikasi: Android menyimpan nomor seri baterai (ID), tanggal pembuatan, tanggal pertama dipakai, dan persentase kesehatan dari Android sendiri hanya untuk aplikasi sistemnya, jadi tidak ada aplikasi dari Google Play yang bisa menampilkannya.</p>
+
+        <h3>Tab Drain: aplikasi yang selalu berjalan</h3>
+        <ul>
+            <li>Aplikasi yang menjaga layanan latar belakang tetap berjalan memakai baterai bahkan saat Anda tidak memakainya. Daftar berasal dari catatan pemakaian Android sendiri untuk 24 jam terakhir.</li>
+            <li>Untuk setiap aplikasi, daftar menampilkan berapa lama aplikasi menjaga layanan latar belakang berjalan, berapa banyak di antaranya saat layar mati, berapa kali aplikasi memulainya (atau bahwa sudah berjalan 24 jam lalu), dan berapa notifikasi baru yang ditampilkannya.</li>
+            <li>Ketuk aplikasi untuk membuka pengaturannya: opsi Battery di sana memungkinkan Anda membatasi pemakaian latar belakangnya.</li>
+            <li>Aplikasi memerlukan Usage access: ketuk Allow usage access, cari Charger Check Buddy, lalu aktifkan. Tidak ada yang keluar dari ponsel Anda.</li>
+        </ul>
+        <p>Perlu diketahui: Android tidak mengizinkan aplikasi membaca baterai yang dipakai setiap aplikasi, jadi daftar menampilkan yang dicatat Android: waktu latar belakang. Settings › Battery menampilkan pemakaian per aplikasi dari Android sendiri.</p>
+
+        <h3>Drain test (Pro)</h3>
+        <ul>
+            <li>Mengukur seberapa cepat baterai benar-benar habis, misalnya semalaman, dan aplikasi mana yang berjalan selama itu.</li>
+            <li>Cabut ponsel dan ketuk ▶ Start a drain test. Pakai ponsel seperti biasa atau biarkan. Selesaikan setelah minimal 1 jam.</li>
+            <li>Tidak ada yang berjalan di latar belakang: aplikasi mencatat muatan baterai saat Anda memulai dan saat Anda mengetuk ✅ Finish, jadi aplikasi tidak menambah pengurasan sendiri.</li>
+            <li>Hasil menampilkan waktu uji, persentase baterai di awal dan akhir, mAh yang terpakai dan arus rata-rata, pengurasan dalam % per jam dengan nilai, waktu layar mati dan layar menyala, serta aplikasi yang menjaga layanan latar belakang berjalan.</li>
+            <li>Jika ponsel diisi daya selama uji, hasil tidak bisa diukur: mulai yang baru.</li>
+        </ul>
+
+        <h3>Nilai</h3>
+        <p>Nilai adalah panduan dari Charger Check Buddy:</p>
+        <ul>
+            <li>Pengisian (daya ke baterai): 🌟 Fast 15&nbsp;W atau lebih · 🟢 Good 7,5&nbsp;W atau lebih · 🟡 Slow 2,5&nbsp;W atau lebih · 🔴 Very slow di bawah 2,5&nbsp;W (kira-kira yang diberikan port USB komputer).</li>
+            <li>Kesehatan baterai (perkiraan): 🌟 Like new 90% atau lebih · 🟢 Good 80% atau lebih · 🟡 Worn 70% atau lebih · 🔴 Very worn di bawah 70%.</li>
+            <li>Pengurasan (baterai terpakai per jam): 🌟 Low drain hingga 0,5% · 🟢 Normal hingga 1% · 🟡 High hingga 2% · 🔴 Very high di atas 2%.</li>
+        </ul>
+
+        <h3>Kertas untuk PDF</h3>
+        <p>📄 Paper: A4 atau Letter adalah tombol di bawah bagian ini di tab Manual. Ukuran ini diatur dari wilayah Anda; ketuk untuk mengubahnya. PDF manual dan laporan PDF memakai ukuran kertas yang tertera.</p>
+
+        <h3>Pro</h3>
+        <p>Pro adalah sekali bayar seumur hidup, tanpa langganan. Pro menambahkan:</p>
+        <ul>
+            <li>⭐ Results: setiap pengisi daya dan kabel yang Anda uji, diurutkan dari yang tercepat</li>
+            <li>⭐ Drain test: seberapa cepat baterai habis dan aplikasi mana yang berjalan</li>
+            <li>⭐ Semua hasil Anda disimpan, hapus satu atau kosongkan semua</li>
+            <li>⭐ Laporan PDF dengan detail baterai dan ponsel Anda, pengisi daya Anda yang diurutkan, dan uji pengurasan terbaru Anda</li>
+        </ul>
+        <p>Semua yang lain gratis. Ketuk GO PRO di bagian atas untuk membeli atau memulihkan pembelian di ponsel baru.</p>
+
+        <h3>Privasi</h3>
+        <ul>
+            <li>Tanpa akun dan tanpa login.</li>
+            <li>Hasil hanya disimpan di ponsel ini. Hasil tidak dicadangkan ke cloud dan tidak disalin ke ponsel baru.</li>
+            <li>Aplikasi tidak memakai internet sendiri (hanya Google Play untuk pembelian Pro).</li>
+            <li>Usage access hanya dibaca di ponsel ini, untuk mendaftar aplikasi yang berjalan di latar belakang.</li>
+            <li>PDF hanya keluar dari ponsel jika Anda membagikannya.</li>
+        </ul>
+
+        <h3>Tentang</h3>
+        <p>Charger Check Buddy v1.9 (Build 13)</p>
+        <p>Penerbit: AppStack Studio</p>
+
+        <h3>⚡ MENGAPA CHARGER CHECK BUDDY</h3>
+        <p>Charger Check Buddy hanya menampilkan yang diukur atau dilaporkan ponsel Anda, dan mengatakan dengan jelas apa yang boleh dilihat aplikasi dari Android dan apa yang tidak.</p>
+
+        <table class="rival-table">
+            <tr>
+                <th>Pertanyaan</th>
+                <th>Aplikasi baterai pada umumnya</th>
+                <th>Charger Check Buddy</th>
+            </tr>
+            <tr>
+                <td>Pengisi daya dan kabel mana yang tercepat?</td>
+                <td>Angka langsung yang melompat-lompat</td>
+                <td><strong>Uji 1 menit dengan kecerahan layar yang sama untuk setiap pengisi daya, dirata-rata dan diberi nilai</strong></td>
+            </tr>
+            <tr>
+                <td>Apakah hasilnya adil?</td>
+                <td>Tidak dijelaskan</td>
+                <td><strong>Mengatakan saat tidak bisa menilai: baterai penuh, tidak mengisi, di atas 80%, atau terlalu hangat</strong></td>
+            </tr>
+            <tr>
+                <td>Seberapa sehat baterai saya?</td>
+                <td>Sering tebakan setelah berminggu-minggu pelacakan</td>
+                <td><strong>Perkiraan dari penghitung muatan ponsel dan kapasitas tertera di profil dayanya sendiri, dengan kedua angka ditampilkan</strong></td>
+            </tr>
+            <tr>
+                <td>Apa yang menguras baterai saya?</td>
+                <td>Tombol "penghemat baterai" atau "pembersih"</td>
+                <td><strong>Aplikasi yang dicatat Android berjalan di latar belakang, dengan waktu masing-masing berjalan saat layar mati</strong></td>
+            </tr>
+            <tr>
+                <td>Nomor seri baterai atau tanggal pembuatan</td>
+                <td>Kadang diklaim</td>
+                <td><strong>Tidak ditampilkan: Android menyimpannya hanya untuk aplikasi sistem, dan aplikasi mengatakannya</strong></td>
+            </tr>
+            <tr>
+                <td>Harga</td>
+                <td>Sering berlangganan</td>
+                <td><strong>Gratis, Pro adalah sekali bayar seumur hidup (tanpa langganan)</strong></td>
+            </tr>
+        </table>
+
+        <h3>⚠️ PENAFIAN PENTING</h3>
+        <ul>
+            <li>Uji pengisi daya mengukur daya yang masuk ke baterai. Pengisi daya memberi sedikit lebih banyak, karena ponsel sendiri memakai sebagian, dan ponsel yang menentukan seberapa cepat pengisiannya.</li>
+            <li>Angka kesehatan baterai adalah perkiraan, bukan angka kesehatan dari Android sendiri.</li>
+            <li>Android tidak mengizinkan aplikasi membaca baterai yang dipakai setiap aplikasi. Daftar yang selalu berjalan menampilkan waktu latar belakang dari catatan pemakaian Android sendiri.</li>
+            <li>Charger Check Buddy tidak berafiliasi dengan pembuat ponsel atau pembuat pengisi daya mana pun.</li>
+        </ul>
+    </div>
+
+    <h2>Galeri Tangkapan Layar Aplikasi</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card">
+            <img src="../../charger-check-buddy/charger-check-buddy-charger.jpg" alt="Tab Charger">
+            <p><strong>1. Charger</strong><br>Arus yang masuk ke baterai, langsung, serta grafik dan hasil uji 1 menit terakhir.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../charger-check-buddy/charger-check-buddy-battery.jpg" alt="Tab Battery">
+            <p><strong>2. Battery</strong><br>Perkiraan kesehatan dan setiap detail baterai yang diberikan Android ke aplikasi.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../charger-check-buddy/charger-check-buddy-phone.jpg" alt="Detail ponsel">
+            <p><strong>3. Phone details</strong><br>Model, Android, chip, memori, penyimpanan, dan layar, siap disalin.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../charger-check-buddy/charger-check-buddy-drain.jpg" alt="Tab Drain">
+            <p><strong>4. Drain</strong><br>Aplikasi yang menjaga layanan latar belakang berjalan dalam 24 jam terakhir.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../charger-check-buddy/charger-check-buddy-results.jpg" alt="Tab Results">
+            <p><strong>5. Results (Pro)</strong><br>Setiap pengisi daya yang Anda uji, dari yang tercepat.</p>
+        </div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Tangkapan layar: pembacaan nyata di Samsung Galaxy S24.</p>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 Artikel &amp; Panduan</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-battery-health-on-android.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Memeriksa Kesehatan Baterai Ponsel Anda di Android (dan Arti Angkanya)</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

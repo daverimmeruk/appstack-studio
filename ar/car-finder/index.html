@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل المستخدم ولقطات الشاشة &amp; — Car Finder</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #121212; color: #e0e0e0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #00FF99; }
+        h2 { color: #64B5F6; margin-top: 30px; }
+        h3 { color: #81C784; }
+        p, li { color: #ccc; }
+        .section-box { background: #1F1F1F; border: 1px solid #333; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #1F1F1F; border: 1px solid #333; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #444; }
+        .footer { margin-top: 50px; font-size: 13px; color: #888; border-top: 1px solid #333; padding-top: 20px; text-align: center; }
+        a { color: #00FF99; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #444; padding: 10px; text-align: left; }
+        .rival-table th { background: #262626; color: #00FF99; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #333; }
+        .btn { display: inline-block; background-color: #2A2A2A; color: #00FF99; border: 1px solid #00FF99; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #00FF99; color: #000; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/car-finder/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/car-finder/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/car-finder/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/car-finder/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/car-finder/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/car-finder/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/car-finder/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/car-finder/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/car-finder/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/car-finder/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/car-finder/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/car-finder/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/car-finder/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/car-finder/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ar/car-finder/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 العربية ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../car-finder/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/car-finder/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/car-finder/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/car-finder/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/car-finder/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/car-finder/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/car-finder/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/car-finder/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/car-finder/index.html" hreflang="ar" lang="ar" data-lang="ar" aria-current="true">العربية</a></li>
+                <li><a href="../../hi/car-finder/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/car-finder/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/car-finder/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/car-finder/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ar";
+        var pages = {"en": "../../car-finder/index.html", "es": "../../es/car-finder/index.html", "pt": "../../pt/car-finder/index.html", "fr": "../../fr/car-finder/index.html", "de": "../../de/car-finder/index.html", "it": "../../it/car-finder/index.html", "tr": "../../tr/car-finder/index.html", "id": "../../id/car-finder/index.html", "ar": "../../ar/car-finder/index.html", "hi": "../../hi/car-finder/index.html", "ja": "../../ja/car-finder/index.html", "ko": "../../ko/car-finder/index.html", "zh": "../../zh/car-finder/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🚗 Car Finder — دليل ميداني شامل</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 نسخة دولية</p>
+    <p class="app-lang-note">التطبيق باللغة الإنجليزية. تظهر أسماء الأزرار والتبويبات هنا بالإنجليزية كما سترونها في التطبيق.</p>
+    <img src="../../car-finder/car-finder-feature-banner.png" alt="Car Finder Feature Banner" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; العودة إلى AppStack Studio</a></p>
+    <div class="btn-group">
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.carfinder&amp;hl=ar" class="btn">▶️ احصل عليه من Google Play</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/car-finder/carfinder-privacy.html" class="btn">🔒 سياسة الخصوصية (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/car-finder/carfinder-support.html" class="btn">🛡️ App Support (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 شروط الخدمة (English)</a>
+    </div>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h2>📖 Car Finder — دليل ميداني شامل</h2>
+        <p>🌍 نسخة دولية</p>
+        <p>تعليمات كاملة خطوة بخطوة وشرح للقياسات التقنية لـ Car Finder.</p>
+
+        <h3>🗺️ الجزء 1: الركن في الخارج &amp; بوصلة الواقع المعزز مع الخريطة (مجاني)</h3>
+        <p>علّم موقع سيارتك عند الركن في الخارج واعثر على طريق العودة بسهولة:</p>
+        <ul>
+            <li><strong>1. حالة البدء:</strong> تبقى إبرة البوصلة ثابتة إلى الأمام عند 0° مع '📍 Ready to Mark Location' إلى أن تعلّم مكانك.</li>
+            <li><strong>2. تعليم الموقع:</strong> اضغط '📍 Mark Parked Car Here' وأبقِ الهاتف ثابتًا أثناء العدّ التنازلي للقمر الصناعي لمدة 5 ثوانٍ لتثبيت مكانك. تُتجاهل الضغطات الإضافية أثناء العدّ التنازلي. إذا كانت سيارة محفوظة أصلًا وأنت بعيد عنها، يسأل التطبيق قبل استبدالها، فلا تُفقد سيارتك بضغطة عرضية.</li>
+            <li><strong>3. قاعدة الابتعاد 10 m (حوالي 33 ft):</strong> ما دمت ضمن 10 m (حوالي 33 ft) من مركبتك، تبقى الإبرة ثابتة وتعرض '🚶 Walk away to begin live tracking' (بدون تعليمات انعطاف). هذا يُبقي الشاشة هادئة إلى أن تبتعد.</li>
+            <li><strong>4. التتبع المباشر:</strong> عندما تتجاوز 10 m (حوالي 33 ft)، تستيقظ إبرة بوصلة الواقع المعزز 360° وترشدك بنشاط بمسافة مباشرة (مثل 🚗 35 m؛ وفي الولايات المتحدة وليبيريا وميانمار تعرض الأقدام والأميال، مثل 🚗 115 ft) واتجاهات الانعطاف. أمسك هاتفك مسطحًا أو مائلًا نحوك، مع توجيه أعلاه نحو الجهة التي تمشي إليها.</li>
+            <li><strong>5. بوصلة تصحح نفسها:</strong> السيارات وأبراج الكهرباء والمعادن الأخرى قد تُخلّ ببوصلة الهاتف. إذا حدث هذا سترى رسالة كهرمانية '⚠️ Compass disturbed by metal' - واصل المشي بوتيرة عادية وسيصحح السهم نفسه خلال بضع ثوانٍ باستخدام اتجاه حركتك من GPS.</li>
+            <li><strong>6. خط الرؤية بالواقع المعزز &amp; العثور على الموقع:</strong> دوّر هاتفك حتى تتحول الإبرة والتقاطع إلى الأخضر النيوني ('🟢 Pointing at your car' و'🎯 Car is straight ahead: walk forward'). عند العودة إلى ضمن 3 m (حوالي 10 ft)، يعرض '😊 Car's location found!'.</li>
+            <li><strong>7. الانتهاء / إعادة الضبط:</strong> اضغط '🔄 Reset Car's Location' لمسح حالتي Map وUnderground Radar والعودة إلى وضع الاستعداد النظيف. يسأل التطبيق أولًا، فلا تُفقد سيارتك بضغطة عرضية.</li>
+        </ul>
+
+        <h3>⚙️ كيف تعمل ميزة الخريطة والواقع المعزز في الخارج</h3>
+        <ul>
+            <li><strong>محرك OpenStreetMap (OSM):</strong> يعرض خرائط شوارع واضحة حول العالم دون الاعتماد على واجهات خرائط مملوكة.</li>
+            <li><strong>تثبيت إحداثيات GPS:</strong> يلتقط خط العرض وخط الطول عبر GPS في جهازك وتثليث الشبكة.</li>
+            <li><strong>حساب الاتجاه والمتجه:</strong> يحسب باستمرار المسافة الجيوديسية والاتجاه بين موقعك المباشر من GPS والإحداثيات المركونة.</li>
+            <li><strong>دمج المستشعرات وتتبع السمت:</strong> يستخدم متجهات دوران الجهاز والترشيح منخفض التمرير لحساب اتجاه هاتفك بدقة بالنسبة إلى الشمال الحقيقي، فيضمن دوران سلسًا لسهم البوصلة بلا اهتزاز ومحاذاة خط الرؤية بالواقع المعزز.</li>
+            <li><strong>تصحيح المسار بـ GPS:</strong> أثناء المشي، يُقارن اتجاه حركتك من GPS ببوصلة الهاتف. يُقاس أي خطأ سببه معدن قريب ويُزال من السهم تلقائيًا.</li>
+            <li><strong>كشف الاضطراب المغناطيسي:</strong> يقارن التطبيق المجال المغناطيسي الذي يقيسه هاتفك بالمجال المتوقع لموقعك، ويحذرك عندما يؤثر معدن قريب في البوصلة.</li>
+        </ul>
+
+        <h3>📡 الجزء 2: 🅿️ رادار الركن تحت الأرض (PRO)</h3>
+        <p>اعثر على طريق العودة في مواقف السيارات متعددة الطوابق أو تحت الأرض، حيث يفشل GPS غالبًا:</p>
+        <ul>
+            <li><strong>1. تعليم الموقف:</strong> عندما تركن، افتح هذا التبويب واضغط '📍 Mark Parked Car Here'. اكتب الطابق ورقم الموقف إن شئت (مثل Level B2, bay 47).</li>
+            <li><strong>2. ما يُحفظ:</strong> شبكات Wi-Fi التي يستطيع هاتفك رؤيتها عند الموقف، وضغط الهواء (إن كان في هاتفك بارومتر) وملاحظتك، إضافة إلى موضع GPS إن توفر.</li>
+            <li><strong>3. عند العودة:</strong> اضغط 'Start Radar Scan'. يقارن التطبيق قراءات جديدة بالمحفوظة ويخبرك هل أنت أعلى أم أدنى من سيارتك (بالأمتار، أو بالأقدام في الولايات المتحدة وليبيريا وميانمار، إضافة إلى طوابق تقريبية) ومدى تطابق Wi-Fi مع موقفك.</li>
+            <li>4. يستخدم سهم البوصلة والمسافة GPS، وهو غير موثوق تحت الأرض: ثق أكثر بالطابق وتطابق Wi-Fi داخل المباني.</li>
+            <li><strong>5. الانتهاء:</strong> اضغط '🔄 Reset Car's Location' عندما تعود إلى سيارتك.</li>
+        </ul>
+
+        <h3>⚙️ كيف تعمل ميزة تحت الأرض / متعددة الطوابق</h3>
+        <ul>
+            <li><strong>بصمة Wi-Fi:</strong> عند موقفك يسجل التطبيق نقاط وصول Wi-Fi القريبة (BSSIDs) ومستويات إشارتها (dBm). عند العودة يعدّ كم منها لا يزال مسموعًا وكيف تغيرت مستوياتها. التطابق الوثيق يعني أنك على الأرجح قرب موقفك؛ وعدم التطابق يعني عادةً طابقًا أو منطقة مختلفة.</li>
+            <li><strong>ارتفاع البارومتر:</strong> ينخفض ضغط الهواء حوالي 0.12 hPa لكل متر (حوالي 0.04 hPa لكل قدم) من الارتفاع. مقارنة الضغط الآن بالضغط عند موقفك تعطي فرق الارتفاع، معروضًا بالأمتار (الأقدام في الولايات المتحدة وليبيريا وميانمار) وبطوابق تقريبية (حوالي 3 m أو 10 ft لكل طابق). يغيّر الطقس ضغط الهواء ببطء، لذا تكون القراءات المأخوذة بينها ساعات كثيرة تقريبية.</li>
+            <li><strong>ملاحظتك:</strong> يُعرض لك الطابق ورقم الموقف اللذان كتبتهما.</li>
+            <li>إذا لم يكن في موقف السيارات Wi-Fi أو لم يكن في هاتفك بارومتر، يخبرك التطبيق بدلًا من التخمين.</li>
+        </ul>
+
+        <h3>⚡ لماذا يتميز CAR FINDER PRO</h3>
+        <p>تتعثر تطبيقات الملاحة التقليدية في مواقف السيارات الخرسانية متعددة الطوابق والمناطق الميتة حيث تفشل إشارات GPS من الأقمار الصناعية تمامًا.</p>
+        <p><strong>كيف يتغلب عليها Car Finder Pro:</strong></p>
+        <ul>
+            <li><strong>فحص Wi-Fi والبارومتر تحت الأرض:</strong> حيث يفشل GPS العادي تحت الأرض، يقارن Car Finder شبكات Wi-Fi وضغط الهواء عند موقفك بقراءات جديدة، فيخبرك هل أنت أعلى أم أدنى من سيارتك ومدى تطابق Wi-Fi مع موقفك.</li>
+            <li><strong>بوصلة واقع معزز تصحح نفسها:</strong> التقاطع الأخضر المتوهج وتحذير الاضطراب المغناطيسي وتصحيح المسار التلقائي بـ GPS تُبقي السهم على المسار.</li>
+            <li><strong>ميزات أساسية مجانية:</strong> الخريطة والواقع المعزز في الخارج والدليل الميداني داخل التطبيق مجانية.</li>
+        </ul>
+
+        <table class="rival-table">
+            <tr>
+                <th>الميزة</th>
+                <th>تطبيقات الخرائط العادية (Google / Apple)</th>
+                <th>Car Finder Pro</th>
+            </tr>
+            <tr>
+                <td>التتبع تحت الأرض / متعدد الطوابق</td>
+                <td>يفشل (فُقدت إشارة GPS)</td>
+                <td><strong>بصمة Wi-Fi + فحص مستوى الطابق بالبارومتر</strong></td>
+            </tr>
+            <tr>
+                <td>بوصلة خط الرؤية بالواقع المعزز</td>
+                <td>نقطة زرقاء / سهم أساسي</td>
+                <td><strong>رادار مسح تكتيكي وتقاطع</strong></td>
+            </tr>
+            <tr>
+                <td>الخريطة والواقع المعزز في الخارج</td>
+                <td>عامة الغرض، غير مصنوعة للعثور على سيارتك</td>
+                <td><strong>نظيف وسريع ومخصص</strong></td>
+            </tr>
+        </table>
+
+
+        <h3>👑 الجزء 3: PRO (عبر Google Play)</h3>
+        <p>الخريطة والواقع المعزز في الخارج مجانية. رادار الركن تحت الأرض جزء من Pro:</p>
+        <ul>
+            <li>Pro دفعة واحدة مدى الحياة عبر Google Play، بدون اشتراك. يعرض Google Play السعر عند الدفع.</li>
+            <li>تُستعاد المشتريات تلقائيًا عند إعادة التثبيت (أو اضغط Restore في شاشة Pro).</li>
+            <li>إذا اشتركت من قبل، يمكنك إدارة اشتراكك أو إلغاءه في Google Play › Payments &amp; subscriptions.</li>
+        </ul>
+
+        <h3>ℹ️ الجزء 4: حول التطبيق &amp; معلومات التطبيق (الإصدار 2.13)</h3>
+        <ul>
+            <li><strong>اسم التطبيق:</strong> Car Finder</li>
+            <li><strong>الإصدار:</strong> 2.13 (Build 25)</li>
+            <li><strong>Target SDK:</strong> Android 36 (Edge-to-Edge Optimized)</li>
+            <li><strong>الوحدات الأساسية:</strong> Outside Map &amp; AR Compass, Underground Parking Radar (Wi-Fi fingerprint + barometer level check), Sensor-Fusion Azimuth Tracking, GPS Course-Corrected Compass, Magnetic Disturbance Warning, 5s Weighted GPS Centroid Locking, 10 m (33 ft) Calm Walk Away Rule, and In-App Field Guide.</li>
+            <li><strong>الناشر:</strong> AppStack Studio</li>
+            <li><strong>الدعم:</strong> appstack1966@gmail.com</li>
+        </ul>
+
+        <h3>⚠️ الجزء 5: إخلاء مسؤولية مهم — أسئلة شائعة عن اختلاف الإشارات</h3>
+        <p>الهواتف ليست كلها متشابهة، لذا قد يتصرف Car Finder بشكل مختلف قليلًا من هاتف إلى آخر:</p>
+        <p><strong>1. دقة GPS (عامل العتاد)</strong></p>
+        <ul>
+            <li>تحتوي الهواتف الراقية عادةً على شرائح GPS وهوائيات أفضل، وبعضها يستخدم ترددين لـ GPS. قد تكون الهواتف الاقتصادية أقل دقة بعدة أمتار، خاصة بين المباني العالية أو تحت الأشجار.</li>
+            <li>داخل المباني وتحت الأرض، يكون GPS ضعيفًا أو مفقودًا. لهذا يستخدم Underground Radar شبكات Wi-Fi وضغط الهواء بدلًا منه.</li>
+            <li>الرقم '±' المعروض عند تعليم سيارتك (أمتار، أو أقدام في الولايات المتحدة وليبيريا وميانمار) هو الدقة التي أبلغ عنها هاتفك لذلك الموضع.</li>
+        </ul>
+        <p><strong>2. البوصلة والاتجاه (عامل المستشعرات)</strong></p>
+        <ul>
+            <li>يستخدم السهم بوصلة هاتفك (magnetometer) ومستشعرات الحركة. تعاير الهواتف الراقية بوصلتها باستمرار؛ وقد تنحرف بوصلة غيرها.</li>
+            <li>معادن مثل السيارات وأبراج الكهرباء والمنشآت الفولاذية قد تُخرج البوصلة عن مسارها. يحذرك Car Finder ويصحح السهم من اتجاه حركتك من GPS أثناء المشي.</li>
+            <li>إذا بدا السهم خاطئًا، فحرّك الهاتف على شكل رقم 8 بعيدًا عن المعادن لإعادة معايرة البوصلة.</li>
+        </ul>
+        <p>يُرجى استخدام الميزات والقياسات المختلفة في هذا التطبيق كدليل إرشادي مجتمعة فقط.</p>
+
+        <h3>📚 مقالات وأدلة &amp;</h3>
+        <ul style="list-style: none; padding: 0;">
+        <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-in-a-big-car-park.html" style="color: inherit; font-weight: bold; text-decoration: none;">نسيت أين ركنت؟ كيف تجد سيارتك في موقف سيارات كبير مكشوف</a></li>
+        <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-underground-car-park.html" style="color: inherit; font-weight: bold; text-decoration: none;">كيف تجد سيارتك في موقف تحت الأرض عندما يتوقف GPS عن العمل</a></li>
+        <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-after-a-concert-match-or-festival.html" style="color: inherit; font-weight: bold; text-decoration: none;">اعثر على سيارتك بعد حفل أو مباراة أو مهرجان</a></li>
+        </ul>
+    </div>
+
+    <h2>معرض لقطات الشاشة</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card">
+            <img src="../../car-finder/map-ar.jpg" alt="Outside Map &amp; AR">
+            <p><strong>1. Outside Map &amp; AR</strong><br>علّم سيارتك المركونة؛ وتقودك البوصلة والمسافة عائدًا إليها.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../car-finder/radar.jpg" alt="Underground Radar">
+            <p><strong>2. Underground Radar</strong><br>فحص الموقف: ملاحظة طابقك وارتفاعك وتطابق Wi-Fi.</p>
+        </div>
+        <div class="screenshot-card">
+            <img src="../../car-finder/manual.jpg" alt="دليل المستخدم">
+            <p><strong>3. User Manual</strong><br>دليل ميداني شامل داخل التطبيق.</p>
+        </div>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

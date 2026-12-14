@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户手册 &amp; 截图 — Doc Scan Buddy</title>
+    <meta name="description" content="Doc Scan Buddy 用 Google 的文档扫描器，在你的手机上把信件、收据和表格扫描成干净的 PDF：自动找到边缘、校正页面、清除阴影。无需相机权限，无需账号，没有水印。Pro 可在手机上读取文字、在文档内查找词语、把页面分享为图片，并合并文档。一次付费，无需订阅。">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #60A5FA; }
+        h2 { color: #BFDBFE; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #60A5FA; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #BFDBFE; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #60A5FA; border: 1px solid #60A5FA; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #60A5FA; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/doc-scan-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/doc-scan-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/doc-scan-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/doc-scan-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/doc-scan-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/doc-scan-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/doc-scan-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/doc-scan-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/doc-scan-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/doc-scan-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/doc-scan-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/doc-scan-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/doc-scan-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/doc-scan-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/zh/doc-scan-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 中文（简体） ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../doc-scan-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/doc-scan-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/doc-scan-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/doc-scan-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/doc-scan-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/doc-scan-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/doc-scan-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/doc-scan-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/doc-scan-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/doc-scan-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/doc-scan-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/doc-scan-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/doc-scan-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh" aria-current="true">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "zh";
+        var pages = {"en": "../../doc-scan-buddy/index.html", "es": "../../es/doc-scan-buddy/index.html", "pt": "../../pt/doc-scan-buddy/index.html", "fr": "../../fr/doc-scan-buddy/index.html", "de": "../../de/doc-scan-buddy/index.html", "it": "../../it/doc-scan-buddy/index.html", "tr": "../../tr/doc-scan-buddy/index.html", "id": "../../id/doc-scan-buddy/index.html", "ar": "../../ar/doc-scan-buddy/index.html", "hi": "../../hi/doc-scan-buddy/index.html", "ja": "../../ja/doc-scan-buddy/index.html", "ko": "../../ko/doc-scan-buddy/index.html", "zh": "../../zh/doc-scan-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>📄 Doc Scan Buddy — 用户手册</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国际版</p>
+    <p class="app-lang-note">应用是英文的。按钮和标签页的名称在这里保持英文，与你在应用中看到的一样。</p>
+    <img src="../../doc-scan-buddy/doc-scan-buddy-feature-banner.png" alt="Doc Scan Buddy：把纸质文件扫描成干净的 PDF" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; 返回 AppStack Studio</a></p>
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.docscanbuddy&amp;hl=zh-CN" class="btn">▶️ 在 Google Play 上获取</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/doc-scan-buddy/privacy.html" class="btn">🔒 隐私政策（English）</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/doc-scan-buddy/support.html" class="btn">🛟 应用支持（English）</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 服务条款（English）</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Doc Scan Buddy 手册</h2>
+        <p>以下内容是应用内手册（📖 Manual 标签页）的翻译，文字内容相同。</p>
+
+        <h3>👋 Doc Scan Buddy 能做什么</h3>
+        <p>Doc Scan Buddy 把信件、收据、表格和笔记变成干净的 PDF。它会找到页面的边缘，校正并清理页面，然后把文档保存在你的手机上，随时可以分享。</p>
+        <p>扫描界面是 Google 的文档扫描器，通过 Google Play 服务内置在 Android 中。它在手机上运行，所以应用不需要使用你相机的权限，你的页面也不会被发送到任何地方。</p>
+
+        <h3>📷 扫描文档</h3>
+        <p>在 📄 Documents 上点 📷 Scan a document。在光线良好的地方把手机放在页面上方：扫描器会找到边缘并拍照（或者你自己点快门按钮）。</p>
+        <p>保存之前，你可以重拍一页、裁剪、旋转、添加更多页面，或使用滤镜清除阴影和污渍。要扫描你已经拍好的页面，请使用扫描器的相册按钮。</p>
+        <p>点 Save：文档会出现在列表顶部，以日期和时间命名。第一次使用时，Android 可能需要片刻来准备好扫描器。</p>
+
+        <h3>📄 你的文档</h3>
+        <p>点一个文档可以分享它的 PDF、查看它的页面、重命名或删除它。</p>
+        <ul>
+            <li>📤 Share the PDF：用邮件发送、保存到 Drive 或 Files、打印，或在消息中发送。</li>
+            <li>👁 Look at the pages：所有页面，一页接一页向下排列。</li>
+            <li>✏️ Rename：起一个你以后找得到的名字，比如“Car insurance 2026”。</li>
+        </ul>
+        <p>在 🔍 Find 中输入内容，只显示名称包含这些词的文档。</p>
+
+        <h3>🔤 读取文字 (Pro)</h3>
+        <p>使用 Pro，🔤 Read the text 会把页面上的文字变成可以复制、粘贴或发送的文本。它在手机上运行，不需要互联网（第一次使用时，Android 可能需要联网一次来准备好文字识别器）。</p>
+        <p>它能读取拉丁字母：英语、西班牙语、法语、德语以及其他用这些字母书写的语言。其他文字，如西里尔文、希腊文、阿拉伯文、中文或日文，无法读取。</p>
+        <p>它在光线良好、印刷清晰的文字上效果最好。手写和褪色的印刷文字可能会出错，所以请核对任何重要内容。文档的文字读取完成后，🔍 Find 也会在其内部查找。</p>
+
+        <h3>🗂 Pro 的更多功能</h3>
+        <ul>
+            <li>🖼️ Share as pictures：每一页作为一张 JPEG 图片。</li>
+            <li>🗂 Combine documents：把两个或更多文档按你选择的顺序合并成一个 PDF。</li>
+        </ul>
+        <p>📄 Paper：A4 或 Letter，位于 Manual 标签页和 🗂 Combine documents 中。它根据你所在的地区设定；点一下即可更改。手册 PDF 和合并后的文档都使用它所显示的纸张。扫描生成的 PDF 是扫描器自己的，不会被更改。</p>
+
+        <h3>⭐ Free 与 Pro</h3>
+        <p>免费版：不限次数的扫描、每个文档的 PDF、分享、重命名和按名称查找。没有广告，没有水印。</p>
+        <p>Pro（一次付费，无需订阅）：读取文字、在文档内查找词语、把页面分享为图片，以及合并文档。</p>
+        <p>点按顶部的 GO PRO。Restore purchase 可以在新手机上用同一个 Google 账号找回 Pro。</p>
+
+        <h3>🔒 隐私</h3>
+        <p>无需账号，无需登录，没有广告。你的文档只保存在这部手机上应用自己的存储空间里。Doc Scan Buddy 没有服务器：扫描和读取文字都在手机上完成。只有你自己分享时，文档才会离开手机。</p>
+        <p>卸载应用会删除其中的文档，所以请先分享或保存任何你想保留的内容。Pro 的购买由 Google Play 处理。</p>
+
+        <h3>关于</h3>
+        <p>Doc Scan Buddy v1.3 (Build 4)</p>
+        <p>发布者：AppStack Studio</p>
+
+        <h3>⚡ 为什么选择 DOC SCAN BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>问题</th><th>许多扫描应用</th><th>Doc Scan Buddy</th></tr>
+            <tr><td>水印</td><td>免费的 PDF 上往往有</td><td><strong>绝不会有：每份 PDF 都是干净的，不论免费版还是 Pro</strong></td></tr>
+            <tr><td>账号</td><td>往往需要登录或上传到云端</td><td><strong>无需账号；文档留在你的手机上</strong></td></tr>
+            <tr><td>相机权限</td><td>通常需要</td><td><strong>不需要：Google 的扫描器只把你保存的页面交给应用</strong></td></tr>
+            <tr><td>价格</td><td>按周或按年订阅</td><td><strong>扫描免费；Pro 一次付费，终身使用（无需订阅）</strong></td></tr>
+        </table>
+        <ul>
+            <li>📐 找到页面的边缘、校正页面并清除阴影。</li>
+            <li>📄 多页放进一个 PDF，随时可以发邮件、打印或保存到 Drive。</li>
+            <li>🔤 Pro 在手机上读取文字，没有互联网也可以。</li>
+            <li>🗂 Pro 按你选择的顺序把文档合并成一个 PDF。</li>
+        </ul>
+        <h3>⚠️ 请注意</h3>
+        <ul>
+            <li>扫描界面是 Google 的文档扫描器，是你手机上 Google Play 服务的一部分。</li>
+            <li>读取文字适用于拉丁字母，对印刷清晰的文字效果最好；请核对任何重要内容。</li>
+            <li>你的文档只保存在你的手机上：卸载之前，请分享或保存任何你想保留的内容。</li>
+        </ul>
+    </div>
+    <h2>应用截图展示</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../doc-scan-buddy/doc-scan-buddy-documents.jpg" alt="带页数的已扫描文档"><p><strong>1. Documents</strong><br>每次扫描及其页面，随时可以作为 PDF 分享。</p></div>
+        <div class="screenshot-card"><img src="../../doc-scan-buddy/doc-scan-buddy-pages.jpg" alt="一个已扫描文档的页面"><p><strong>2. 页面</strong><br>校正并清理过的页面，一页接一页向下排列。</p></div>
+        <div class="screenshot-card"><img src="../../doc-scan-buddy/doc-scan-buddy-text.jpg" alt="从收据上读取的文字"><p><strong>3. Read the text (Pro)</strong><br>页面上的文字变成可以复制或发送的文本。</p></div>
+        <div class="screenshot-card"><img src="../../doc-scan-buddy/doc-scan-buddy-manual.jpg" alt="应用里的手册"><p><strong>4. Manual</strong><br>应用里的完整指南，也有 PDF 版。</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">截图：Samsung Galaxy 手机上的 Doc Scan Buddy 1.0（图 4：版本 1.3），使用编造的测试信件和收据。</p>
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 文章 &amp; 指南</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-get-a-clear-scan-without-shadows.html" style="color: inherit; font-weight: bold; text-decoration: none;">如何用手机扫描出没有阴影和模糊的清晰文档</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

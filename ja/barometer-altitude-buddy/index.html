@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ユーザーマニュアルとスクリーンショット — Barometer &amp; Altitude Buddy</title>
+    <meta name="description" content="Barometer &amp; Altitude Buddy は、スマートフォン自身のセンサーで気圧を測り、過去 3 時間で上がっているか下がっているか、高度から求めた海面気圧、そしてどれだけ上がった・下がったか（メートルまたはフィート、階数）を表示します。どの国でも使えます：hPa、mbar、inHg、mmHg、kPa。広告もアカウントもありません。Pro は買い切りで、サブスクリプションはありません。">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #38BDF8; }
+        h2 { color: #BAE6FD; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #38BDF8; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #BAE6FD; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #38BDF8; border: 1px solid #38BDF8; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #38BDF8; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/barometer-altitude-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/barometer-altitude-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/barometer-altitude-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/barometer-altitude-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/barometer-altitude-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/barometer-altitude-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/barometer-altitude-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/barometer-altitude-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/barometer-altitude-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/barometer-altitude-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/barometer-altitude-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/barometer-altitude-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ja/barometer-altitude-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 日本語 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../barometer-altitude-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/barometer-altitude-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/barometer-altitude-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/barometer-altitude-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/barometer-altitude-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/barometer-altitude-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/barometer-altitude-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/barometer-altitude-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/barometer-altitude-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/barometer-altitude-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/barometer-altitude-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li>
+                <li><a href="../../ko/barometer-altitude-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/barometer-altitude-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ja";
+        var pages = {"en": "../../barometer-altitude-buddy/index.html", "es": "../../es/barometer-altitude-buddy/index.html", "pt": "../../pt/barometer-altitude-buddy/index.html", "fr": "../../fr/barometer-altitude-buddy/index.html", "de": "../../de/barometer-altitude-buddy/index.html", "it": "../../it/barometer-altitude-buddy/index.html", "tr": "../../tr/barometer-altitude-buddy/index.html", "id": "../../id/barometer-altitude-buddy/index.html", "ar": "../../ar/barometer-altitude-buddy/index.html", "hi": "../../hi/barometer-altitude-buddy/index.html", "ja": "../../ja/barometer-altitude-buddy/index.html", "ko": "../../ko/barometer-altitude-buddy/index.html", "zh": "../../zh/barometer-altitude-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🌡️ Barometer &amp; Altitude Buddy — ユーザーマニュアル</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国際版</p>
+    <p class="app-lang-note">アプリは英語です。ボタン名とタブ名は、アプリで表示されるとおり英語のままで載せています。</p>
+    <img src="../../barometer-altitude-buddy/barometer-altitude-buddy-feature-banner.png" alt="Barometer &amp; Altitude Buddy：気圧、推移、高さ" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; AppStack Studio に戻る</a></p>
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.barometerbuddy&amp;hl=ja" class="btn">▶️ Google Play で手に入れよう</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/privacy.html" class="btn">🔒 プライバシーポリシー（英語）</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/support.html" class="btn">🛟 アプリのサポート（英語）</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 利用規約（英語）</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Barometer &amp; Altitude Buddy マニュアル</h2>
+        <p>以下は、アプリ内のマニュアル（📖 Manual タブ）と同じ内容を翻訳したものです。</p>
+        <h3>👋 Barometer &amp; Altitude Buddy でできること</h3>
+        <p>スマートフォン自身の気圧センサー（気圧計）で気圧を測り、過去 3 時間と数日間で気圧がどう変化したかを表示します。また、ゼロに設定した場所からどれだけ上がった、または下がったかを計算します。</p>
+        <p>アプリ内のすべての気圧は、スマートフォンが測定した値です。海面気圧と高度は、その測定値から計算され、そのように表示されます。気圧センサーのないスマートフォンでは測定できません。その場合、アプリがそう表示します。</p>
+
+        <h3>🌡️ Now</h3>
+        <p>アプリは、測定せずに開きます。▶️ Start をタップすると気圧が表示されます。最後の桁が安定するように、直近 20 回の測定値の平均です。測定中は画面がオンのままです。終わったら ⏹ Stop をタップしてください。アプリを離れても停止します。</p>
+        <p>The last 3 hours には変化が表示されます。たとえば -1.2 hPa · Falling slowly です。これには、測定中に保存された 3 時間分の測定値が必要です（📈 Trend を参照）。表現は、天気予報で使われる標準的なものです。steady（0.1 hPa 未満）、slowly（0.1〜1.5 hPa）、rising または falling（1.6〜3.5 hPa）、quickly（3.6〜6 hPa）、very rapidly（6 hPa 超）。</p>
+
+        <h3>🌊 海面気圧</h3>
+        <p>天気予報では海面での気圧が示されるので、丘の上で測った値より高くなります。⛰️ Set your height をタップし、地図や GPS アプリで調べた海抜の高さを入力してください。アプリはその高さと測定値から海面気圧を計算する（標準大気）ので、天気予報と比べられます。</p>
+
+        <h3>🌦️ 気圧からわかること</h3>
+        <p>気圧が上がると、天気が安定することが多く、気圧が下がると、天気が崩れることが多いです。3 時間で 3 hPa（約 0.09 inHg）以上下がると、風や雨が近づいていることがよくあります。これは目安であり、予報ではありません。</p>
+
+        <h3>📈 推移と気圧ログ</h3>
+        <p>アプリは測定中、5 分ごとに測定値を気圧ログに保存します。測定するのは画面に開いている間だけ（画面はオンのまま）で、バックグラウンドでは測定しません。数時間から数日間の気圧を追うには、たとえば充電器につないで、卓上の気圧計のように測定したままにしてください。測定していなかった部分は、グラフに空白として表示されます。過去 31 日分がスマートフォンに保存されます。</p>
+        <p>グラフには過去 24 時間と、最新、最高、最低の測定値が表示されます。Pro では 7 日間と 30 日間が追加されます。🗑 Clear the log は、すべての測定値を削除します。</p>
+
+        <h3>🏢 高さ</h3>
+        <p>ゼロにしたい場所（たとえば 1 階や、車を停めた階）に立ち、📍 Set zero here をタップします（少しの間、スマートフォンを動かさずに持ちます）。すると、アプリはメートルまたはフィートで、どれだけ上がった・下がったか、おおよそ何階分かを表示します。1 階分の高さは Settings で変更できます（初期値は 3 m）。</p>
+        <p>海面付近では、気圧は 1 メートルにつき約 0.12 hPa 下がります（100 フィートにつき約 0.11 inHg）。また、天気によっても少しずつ変わります。だから、使う直前にもう一度ゼロを設定してください。数分間（階段、エレベーター、駐車場）なら有効ですが、数時間は持ちません。</p>
+
+        <h3>🌍 単位</h3>
+        <p>気圧は、スマートフォンの設定地域で一般的な単位から始まります。米国では水銀柱インチ、カナダではキロパスカル、ロシア、ベラルーシ、カザフスタンでは水銀柱ミリメートル、それ以外ではヘクトパスカル（hPa、ミリバールと同じ）です。高さは、米国、リベリア、ミャンマーではフィート、それ以外ではメートルから始まります。どちらも 📈 Trend › Units で変更できます。数字は、スマートフォンの小数点の書き方で表示されます。</p>
+
+        <h3>⭐ Pro</h3>
+        <p>無料：リアルタイムの気圧、3 時間の変化、24 時間のグラフ、海面気圧、高さの変化。広告なし。</p>
+        <p>Pro、買い切り（サブスクリプションなし）：7 日間と 30 日間のグラフ、気圧レポート（PDF）、スプレッドシート（CSV）。バナーの GO PRO をタップしてください。この Google アカウントで購入済みの場合は、同じポップアップの Restore purchase をタップしてください。</p>
+
+        <h3>📄 Reports (Pro)</h3>
+        <p>📄 Pressure report：過去 7 日間の PDF。グラフ、最新、最高、最低の測定値、3 時間の変化、そして約 3 時間ごとの測定値（3 時間ごとの区切りに最も近い保存済みの測定値）が含まれます。</p>
+        <p>📊 Spreadsheet (CSV)：ログ内のすべての測定値を、日付と時刻、hPa とお使いの単位での気圧とともに出力します。</p>
+        <p>📄 Paper：A4 または Letter。📈 Trend の Reports の下と、Manual タブにあります。お住まいの地域に合わせて設定されていて、タップすると変更できます。すべての PDF は、表示されている用紙サイズで作成されます。</p>
+        <p>ファイルを共有するとアプリを離れたことになるため、測定が止まります。戻ったら、もう一度 ▶️ Start をタップしてください。</p>
+
+        <h3>🔒 プライバシー</h3>
+        <p>アカウントもサインインもありません。測定値は、このスマートフォンの中だけに残ります。Barometer &amp; Altitude Buddy にはサーバーがなく、何もどこにも送信しません。PDF とスプレッドシートがスマートフォンの外に出るのは、ご自身で共有したときだけです。気圧センサーには権限が必要なく、アプリも権限を求めません。アプリをアンインストールすると、中のものはすべて削除されます。</p>
+        <h3>アプリについて</h3>
+        <p>Barometer &amp; Altitude Buddy v1.3 (Build 4)</p>
+        <p>発行元：AppStack Studio</p>
+
+        <h3>🌡️ BAROMETER &amp; ALTITUDE BUDDY が選ばれる理由</h3>
+        <table class="rival-table">
+            <tr><th>項目</th><th>多くの気圧計アプリ</th><th>Barometer &amp; Altitude Buddy</th></tr>
+            <tr><td>数値の出どころ</td><td>気象サービスの数値が混ざっていることが多い</td><td><strong>スマートフォン自身のセンサーが測定したものだけ。計算した値には、そのように表示</strong></td></tr>
+            <tr><td>上がっている？ 下がっている？</td><td>基準のない矢印</td><td><strong>3 時間の変化を、天気予報で使われる標準的な言葉で表示（steady から very rapidly まで）</strong></td></tr>
+            <tr><td>バッテリーと権限</td><td>位置情報とバックグラウンドでの追跡</td><td><strong>権限は不要。使っている間（▶️ Start から ⏹ Stop まで）だけ測定</strong></td></tr>
+            <tr><td>広告とアカウント</td><td>広告やサインインがあることが多い</td><td><strong>広告なし、アカウントなし：すべてスマートフォンの中だけ</strong></td></tr>
+            <tr><td>料金</td><td>サブスクリプションや有料の追加機能</td><td><strong>無料で使えます。Pro は買い切りです（サブスクリプションなし）</strong></td></tr>
+        </table>
+        <ul>
+            <li>🌡️ 現在の気圧。最後の桁まで安定（20 回の測定値の平均）。</li>
+            <li>🌊 高さから求めた海面気圧。天気予報と比べられます。</li>
+            <li>🏢 ゼロに設定した場所からの高さの変化を、メートルまたはフィート、階数で表示。</li>
+            <li>📈 7 日間と 30 日間のグラフ、A4 または Letter の PDF レポート、スプレッドシート (Pro)。</li>
+            <li>🌍 hPa、mbar、inHg、mmHg、kPa に対応。数字はスマートフォンの書き方で表示。</li>
+        </ul>
+
+        <h3>⚠️ 知っておきたいこと</h3>
+        <ul>
+            <li>このアプリには、気圧センサー（気圧計）のあるスマートフォンが必要です。ない場合は測定できず、アプリがそう表示します。</li>
+            <li>測定するのは、画面に開いている間だけです。数時間にわたって気圧を追うには、充電器につないで測定したままにしてください。</li>
+            <li>気圧の上昇や下降は、天気の目安であり、予報ではありません。気圧から求めた高さは、天気の変化とともにずれていくので、使う直前にゼロを設定してください。</li>
+        </ul>
+    </div>
+
+    <h2>アプリのスクリーンショット ギャラリー</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../barometer-altitude-buddy/barometer-altitude-buddy-now.jpg" alt="現在の気圧"><p><strong>1. 現在の気圧</strong><br>スマートフォンのセンサーで測定し、お使いの単位で表示。</p></div>
+        <div class="screenshot-card"><img src="../../barometer-altitude-buddy/barometer-altitude-buddy-trend.jpg" alt="気圧のグラフ"><p><strong>2. 上がっている？ 下がっている？</strong><br>測定中に保存された測定値のグラフ。</p></div>
+        <div class="screenshot-card"><img src="../../barometer-altitude-buddy/barometer-altitude-buddy-height.jpg" alt="ゼロからの高さの変化"><p><strong>3. 高さの変化</strong><br>ゼロに設定した場所からどれだけ上がった・下がったか、階数も表示。</p></div>
+        <div class="screenshot-card"><img src="../../barometer-altitude-buddy/barometer-altitude-buddy-manual.jpg" alt="マニュアル"><p><strong>4. The manual</strong><br>すべてを説明。アプリ内でも PDF でも読めます。</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">スクリーンショット：Samsung Galaxy スマートフォン上の Barometer &amp; Altitude Buddy 1.0（4 枚目の画像：バージョン 1.3）。それぞれのスマートフォン自身のセンサーが測定した値です。</p>
+
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 記事とガイド</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/what-does-falling-barometric-pressure-mean.html" style="color: inherit; font-weight: bold; text-decoration: none;">気圧が下がると天気はどうなる？</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

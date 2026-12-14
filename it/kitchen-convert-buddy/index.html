@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuale utente e schermate — Kitchen Convert Buddy</title>
+    <meta name="description" content="Kitchen Convert Buddy trasforma tazze e cucchiai di una ricetta in grammi per ogni ingrediente, con la fonte di ogni peso; converte le temperature del forno tra °C, °F e tacche del gas; e adatta una ricetta per più o meno persone. Tazze e cucchiai USA, metrici e australiani. Nessun account, nessuna pubblicità; tutto resta sul tuo telefono. Un solo pagamento per Pro, nessun abbonamento.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #BFCF8F; }
+        h2 { color: #DDE6C2; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #BFCF8F; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #DDE6C2; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #BFCF8F; border: 1px solid #BFCF8F; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #BFCF8F; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/kitchen-convert-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/kitchen-convert-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/kitchen-convert-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/kitchen-convert-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/kitchen-convert-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/kitchen-convert-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/kitchen-convert-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/kitchen-convert-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/kitchen-convert-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/kitchen-convert-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/kitchen-convert-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/kitchen-convert-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/kitchen-convert-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/kitchen-convert-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/it/kitchen-convert-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Italiano ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../kitchen-convert-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/kitchen-convert-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/kitchen-convert-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/kitchen-convert-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/kitchen-convert-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/kitchen-convert-buddy/index.html" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li>
+                <li><a href="../../tr/kitchen-convert-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/kitchen-convert-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/kitchen-convert-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/kitchen-convert-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/kitchen-convert-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/kitchen-convert-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/kitchen-convert-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "it";
+        var pages = {"en": "../../kitchen-convert-buddy/index.html", "es": "../../es/kitchen-convert-buddy/index.html", "pt": "../../pt/kitchen-convert-buddy/index.html", "fr": "../../fr/kitchen-convert-buddy/index.html", "de": "../../de/kitchen-convert-buddy/index.html", "it": "../../it/kitchen-convert-buddy/index.html", "tr": "../../tr/kitchen-convert-buddy/index.html", "id": "../../id/kitchen-convert-buddy/index.html", "ar": "../../ar/kitchen-convert-buddy/index.html", "hi": "../../hi/kitchen-convert-buddy/index.html", "ja": "../../ja/kitchen-convert-buddy/index.html", "ko": "../../ko/kitchen-convert-buddy/index.html", "zh": "../../zh/kitchen-convert-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>⚖️ Kitchen Convert Buddy — Manuale utente</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versione internazionale</p>
+    <p class="app-lang-note">L'app è in inglese. I nomi dei pulsanti e delle schede sono mostrati qui in inglese, come li vedrai nell'app.</p>
+    <img src="../../kitchen-convert-buddy/kitchen-convert-buddy-feature-banner.png" alt="Kitchen Convert Buddy: tazze, grammi, forno e adattatore di ricette" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Torna a AppStack Studio</a></p>
+    <div>
+        <a href="https://daverimmeruk.github.io/appstack-studio/kitchen-convert-buddy/privacy.html" class="btn">🔒 Informativa sulla privacy (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/kitchen-convert-buddy/support.html" class="btn">🛟 Assistenza app (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Termini di servizio (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Manuale di Kitchen Convert Buddy</h2>
+        <p>Tutto quello che segue è il testo del Manuale dell'app (scheda 📖 Manual), tradotto.</p>
+        <h3>👋 Cosa fa Kitchen Convert Buddy</h3>
+        <p>Trasforma le tazze e i cucchiai di una ricetta in grammi e viceversa, cambia le temperature del forno tra °C, °F e gas mark, e adatta una ricetta per più o meno persone.</p>
+        <p>Il peso di una tazza dipende dall'ingrediente: una tazza di farina pesa molto meno di una tazza di zucchero. L'app usa il peso pubblicato di una tazza di ogni ingrediente e ti dice da dove viene. Non pesa nulla da sola.</p>
+
+        <h3>⚖️ Convert</h3>
+        <p>Tocca Choose the ingredient, scrivi la quantità e tocca Unit per scegliere grammi, chilogrammi, once, libbre, tazze, cucchiai, cucchiaini, millilitri, litri, once liquide o pinte. Il numero grande è il peso (o, per un peso che hai scritto, le tazze); sotto ci sono le altre unità.</p>
+        <p>Un valore con = è una conversione esatta (grammi in once, tazze in millilitri). Un valore con ≈ è calcolato dal peso di una tazza di quell'ingrediente, quindi è vicino ma non esatto: una tazza dello stesso ingrediente può pesare di più o di meno, pressata, setacciata o versata. Per i dolci, pesa quando puoi.</p>
+        <p>Le quantità si possono scrivere con il punto decimale o con la virgola decimale.</p>
+
+        <h3>📚 Da dove vengono i pesi</h3>
+        <p>Il peso di una tazza di ogni ingrediente nell'elenco viene dall'Ingredient Weight Chart di King Arthur Baking, che dà il peso di una tazza o di un cucchiaio USA di ciascuno. 📚 Where the weights come from, nella scheda ⚖️ Convert, mostra il valore della tabella per l'ingrediente scelto. Per le tazze metriche e australiane l'app calcola il peso dalla dimensione della tazza. L'acqua è 1&nbsp;g per ogni ml.</p>
+        <p>Per l'avena e l'uvetta la tabella ha due valori; l'app usa il primo e mostra il secondo. La tabella dà alcuni liquidi, come latte e panna, come 227&nbsp;g a tazza: è il valore arrotondato della tabella stessa.</p>
+
+        <h3>🥄 Tazze e cucchiai</h3>
+        <p>Le ricette usano tazze e cucchiai diversi:</p>
+        <ul>
+            <li>US: tazza 236.6&nbsp;ml, cucchiaio 14.8&nbsp;ml, cucchiaino 4.9&nbsp;ml</li>
+            <li>Metric: tazza 250&nbsp;ml, cucchiaio 15&nbsp;ml, cucchiaino 5&nbsp;ml</li>
+            <li>Australian: tazza 250&nbsp;ml, cucchiaio 20&nbsp;ml, cucchiaino 5&nbsp;ml</li>
+        </ul>
+        <p>La prima scelta viene dal paese del tuo telefono (US negli USA, in Liberia e in Myanmar, Australian in Australia, metrico altrove). Change the cups and spoons, nelle schede ⚖️ Convert e 🍽️ Scale, imposta quelli con cui la ricetta è stata scritta, e la tua scelta viene conservata. Le once liquide e le pinte sono quelle USA con le tazze USA (29.6&nbsp;ml, 473&nbsp;ml) e quelle imperiali con le altre (28.4&nbsp;ml, 568&nbsp;ml).</p>
+
+        <h3>🌡️ Forno</h3>
+        <p>Scegli °C, °F o Gas mark e scrivi la temperatura; l'app la mostra nelle altre due. Cambiare la scala converte ciò che hai scritto.</p>
+        <p>Gas mark 1 è 275&nbsp;°F e ogni mark sono 25&nbsp;°F in più, fino al gas mark 9 (475&nbsp;°F); ½ è 250&nbsp;°F e ¼ è 225&nbsp;°F. Una temperatura tra due mark mostra il più vicino come «about». I valori in °C sono esatti; le ricette spesso li arrotondano, quindi 350&nbsp;°F si scrive spesso 180&nbsp;°C.</p>
+        <p>Forni ventilati: le ricette spesso danno una temperatura per il forno ventilato più bassa di circa 20&nbsp;°C, e l'app mostra anche quel valore. La guida del tuo forno è la cosa migliore.</p>
+
+        <h3>🍽️ Adattare una ricetta</h3>
+        <p>Scrivi o incolla gli ingredienti, uno per riga, poi scrivi per quante persone è la ricetta e per quante la vuoi (o tocca ×0.5, ×2 o ×3). Ogni quantità all'inizio di una riga cambia; il resto della riga resta com'è. Le righe senza quantità, come «sale quanto basta», restano come sono.</p>
+        <p>Le quantità possono essere numeri interi, decimali, frazioni (1/2, 1 1/2, ½) o un intervallo (2-3). Tazze, cucchiai e pezzi sono mostrati con frazioni da cucina dove ci stanno (1 ½ tazze); le altre unità come numeri.</p>
+        <p>Pesi accanto a tazze e cucchiai: per una riga con una quantità in tazze, cucchiai o millilitri e un ingrediente dell'elenco, il peso è mostrato sotto, insieme all'ingrediente che l'app ha riconosciuto. Per once e libbre vengono dati i grammi, e con le tazze USA i grammi danno le once. Disattiva per nasconderli.</p>
+        <p>📋 Copy the list copia l'elenco adattato, da incollare in una nota o in un messaggio. La ricetta che stai adattando viene conservata quando chiudi l'app.</p>
+
+        <h3>📒 Ricette salvate</h3>
+        <p>💾 Save the recipe la conserva con un nome. Le ricette salvate sono elencate in 📒 Saved recipes: tocca una per aprirla o eliminarla. Salvare di nuovo una ricetta aperta la modifica. ＋ New recipe svuota le caselle per una nuova; le ricette salvate vengono conservate.</p>
+
+        <h3>🧂 I tuoi ingredienti</h3>
+        <p>Con Pro, ＋ Add your own ingredient ne aggiunge uno che non è nell'elenco: riempi una tazza come fai di solito, livellala, pesala e scrivi il peso in grammi. Poi è nell'elenco della scheda ⚖️ Convert e viene usato per i pesi in 🍽️ Scale. Toccalo in 🧂 Your own ingredients per cambiarlo o eliminarlo.</p>
+
+        <h3>📄 PDF</h3>
+        <p>Con Pro, 📄 Recipe PDF nella scheda 🍽️ Scale crea un PDF della ricetta: ogni riga come scritta e adattata, con il suo peso, e le tazze e i cucchiai usati.</p>
+        <p>📤 Share the manual in alto in questa scheda crea questo manuale come PDF. I PDF sono su carta A4 o Letter, impostata in base al paese del tuo telefono (Letter negli USA, in Canada, in Messico e in pochi altri). 📄 Paper for the PDFs, in fondo a questa scheda, la cambia, e la tua scelta viene conservata.</p>
+
+        <h3>⭐ Pro</h3>
+        <p>Un unico pagamento per sempre, nessun abbonamento:</p>
+        <ul>
+            <li>🧂 I tuoi ingredienti, con il tuo peso per tazza</li>
+            <li>📒 Quante ricette salvate vuoi (gratis: 2)</li>
+            <li>📄 Recipe PDF: adattata e convertita, da stampare o condividere</li>
+        </ul>
+        <p>La versione gratuita include sempre ogni ingrediente dell'elenco, ogni unità e dimensione di tazza, le temperature del forno, l'adattamento delle ricette e 2 ricette salvate. Tocca GO PRO in alto. Restore purchase riporta Pro su un telefono nuovo con lo stesso account Google.</p>
+
+        <h3>🔒 Privacy</h3>
+        <p>Nessun account e nessuna pubblicità. L'app non chiede permessi: nessun accesso a posizione, fotocamera, microfono, notifiche o archivio, e non usa internet per conto proprio (Google Play Billing, usato per Pro, ha il suo).</p>
+        <p>Le tue ricette e i tuoi ingredienti restano su questo telefono. I backup del telefono non li includono: prima di cambiare telefono, copia le tue ricette o salvale come PDF (Pro).</p>
+
+        <h3>About</h3>
+        <p>Kitchen Convert Buddy v1.1 (Build 2)</p>
+        <p>Editore: AppStack Studio</p>
+
+        <h3>⚖️ PERCHÉ KITCHEN CONVERT BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>Domanda</th><th>Molte app per convertire in cucina</th><th>Kitchen Convert Buddy</th></tr>
+            <tr><td>Quanto costa?</td><td>Pubblicità, o un abbonamento per l'elenco completo degli ingredienti</td><td><strong>Ogni ingrediente, unità e dimensione di tazza gratis; Pro è un unico pagamento per sempre (nessun abbonamento)</strong></td></tr>
+            <tr><td>Da dove vengono i pesi</td><td>Non lo dicono</td><td><strong>Ogni ingrediente mostra il suo valore pubblicato e la fonte</strong></td></tr>
+            <tr><td>Dimensioni delle tazze</td><td>Una tazza per tutti</td><td><strong>Tazze e cucchiai USA, metrici e australiani, impostati in base al tuo paese e modificabili</strong></td></tr>
+            <tr><td>Adattare una ricetta</td><td>Una quantità alla volta</td><td><strong>Incolla l'intero elenco: ogni quantità cambia, con il peso accanto a tazze e cucchiai</strong></td></tr>
+            <tr><td>Forno</td><td>Solo °C e °F</td><td><strong>°C, °F e gas mark, con i °C esatti</strong></td></tr>
+            <tr><td>Pubblicità</td><td>Pubblicità tra una schermata e l'altra</td><td><strong>Niente pubblicità</strong></td></tr>
+        </table>
+
+        <h3>⚠️ DA SAPERE</h3>
+        <ul>
+            <li>Una tazza dello stesso ingrediente può pesare di più o di meno: pressata, setacciata o versata. I pesi sono medie pubblicate; per i dolci, pesa quando puoi.</li>
+            <li>I pesi vengono dall'Ingredient Weight Chart di King Arthur Baking (tazze USA); per le tazze metriche e australiane l'app li calcola dalla dimensione della tazza.</li>
+            <li>L'app non pesa nulla da sola e non ha una ricerca di ricette: scrivi o incolli tu la tua ricetta.</li>
+        </ul>
+    </div>
+
+    <h2>Galleria degli screenshot</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../kitchen-convert-buddy/kitchen-convert-buddy-convert.jpg" alt="Convert"><p><strong>1. Convert</strong><br>Da tazze e cucchiai a grammi per ogni ingrediente, e viceversa.</p></div>
+        <div class="screenshot-card"><img src="../../kitchen-convert-buddy/kitchen-convert-buddy-oven.jpg" alt="Forno"><p><strong>2. Oven</strong><br>°C, °F e gas mark, con una tabella di ogni mark.</p></div>
+        <div class="screenshot-card"><img src="../../kitchen-convert-buddy/kitchen-convert-buddy-scale.jpg" alt="Scale a recipe"><p><strong>3. Scale a recipe</strong><br>Incolla gli ingredienti e di' per quante persone la vuoi.</p></div>
+        <div class="screenshot-card"><img src="../../kitchen-convert-buddy/kitchen-convert-buddy-manual.jpg" alt="Il manuale"><p><strong>4. Il manuale</strong><br>Tutto spiegato, nell'app e come PDF.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Schermate: Kitchen Convert Buddy 1.0 su un telefono Samsung Galaxy; la ricetta mostrata è un dato di esempio.</p>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

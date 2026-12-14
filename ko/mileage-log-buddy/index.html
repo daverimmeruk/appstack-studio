@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사용 설명서 &amp; 스크린샷 — Mileage Log Buddy</title>
+    <meta name="description" content="Mileage Log Buddy는 업무와 세금용 주행 기록을 관리합니다. 앱을 연 상태에서 GPS로 주행을 기록하거나, 거리나 주행거리계 값을 입력해 직접 추가할 수 있습니다. 업무, 통근, 개인, 기타 주행을 구분하고, 마일 또는 km당 직접 정한 단가(1개 또는 2개)를 적용하며, 차량별 월별 과세연도 합계를 보여 줍니다. 마일 또는 km, 어떤 통화든 가능합니다. 광고도 계정도 없고 백그라운드 추적도 없습니다. Pro는 한 번만 결제하면 되며 구독이 아닙니다.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #99F6E4; }
+        h2 { color: #CCFBF1; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #99F6E4; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #CCFBF1; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #99F6E4; border: 1px solid #99F6E4; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #99F6E4; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/mileage-log-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/mileage-log-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/mileage-log-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/mileage-log-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/mileage-log-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/mileage-log-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/mileage-log-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/mileage-log-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/mileage-log-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/mileage-log-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/mileage-log-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/mileage-log-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/mileage-log-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/mileage-log-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/mileage-log-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../mileage-log-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/mileage-log-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/mileage-log-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/mileage-log-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/mileage-log-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/mileage-log-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/mileage-log-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/mileage-log-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/mileage-log-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/mileage-log-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/mileage-log-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/mileage-log-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="../../zh/mileage-log-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "../../mileage-log-buddy/index.html", "es": "../../es/mileage-log-buddy/index.html", "pt": "../../pt/mileage-log-buddy/index.html", "fr": "../../fr/mileage-log-buddy/index.html", "de": "../../de/mileage-log-buddy/index.html", "it": "../../it/mileage-log-buddy/index.html", "tr": "../../tr/mileage-log-buddy/index.html", "id": "../../id/mileage-log-buddy/index.html", "ar": "../../ar/mileage-log-buddy/index.html", "hi": "../../hi/mileage-log-buddy/index.html", "ja": "../../ja/mileage-log-buddy/index.html", "ko": "../../ko/mileage-log-buddy/index.html", "zh": "../../zh/mileage-log-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🚗 Mileage Log Buddy — 사용 설명서</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 국제 버전</p>
+    <p class="app-lang-note">앱은 영어로 되어 있습니다. 버튼과 탭 이름은 앱에서 보이는 그대로 영어로 표시했습니다.</p>
+    <img src="../../mileage-log-buddy/mileage-log-buddy-feature-banner.png" alt="Mileage Log Buddy: 업무 주행거리, 과세연도, PDF 기록부" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; AppStack Studio로 돌아가기</a></p>
+    <div>
+        <a href="https://daverimmeruk.github.io/appstack-studio/mileage-log-buddy/privacy.html" class="btn">🔒 개인정보처리방침 (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/mileage-log-buddy/support.html" class="btn">🛟 앱 지원 (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 이용약관 (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Mileage Log Buddy Manual</h2>
+        <p>아래 내용은 앱 안의 설명서(📖 Manual 탭)와 같은 글을 번역한 것입니다.</p>
+        <h3>👋 Mileage Log Buddy가 하는 일</h3>
+        <p>주행 기록을 관리합니다. 날짜, 거리, 운전한 이유(업무, 통근, 개인, 기타), 출발지와 도착지, 고객 이름 같은 메모를 기록합니다. 📊 Totals는 과세연도별 업무 거리를 합산하고, 차량별로 설정한 단가로 금액을 계산합니다.</p>
+        <p>앱은 스스로 사용자를 추적하지 않습니다. GPS는 🚗 Trip에서 앱을 화면에 열어 둔 채 주행을 기록하는 동안에만 켜집니다.</p>
+
+        <h3>🚗 GPS로 주행 기록하기</h3>
+        <p>📍 Record with GPS를 누르세요. 처음에는 Android가 위치 권한을 묻는데, 앱을 사용하는 동안 허용하세요. 운전하는 동안 거리가 올라가고, 그 아래에 GPS 정확도(예: ±4 m, 피트를 쓰는 곳에서는 ±13 ft)가 표시되며, 화면은 켜진 채로 유지됩니다.</p>
+        <ul>
+            <li>Mileage Log Buddy를 화면에 열어 두세요(휴대폰 거치대가 도움이 됩니다). 앱에서 나가면 기록이 일시 정지됩니다. 일시 정지된 동안 운전한 거리는 계산되지 않으며, 주행 기록에는 일시 정지된 횟수가 표시됩니다.</li>
+            <li>⏸ Pause와 ▶️ Resume으로 일부러 거리 계산을 멈출 수 있습니다. 예를 들어 개인적으로 돌아간 구간에 쓸 수 있습니다.</li>
+            <li>±25 m(약 80 ft) 이내의 좋은 GPS 위치만 계산하고, 멈춰 있을 때의 작은 튀는 값은 무시하므로 신호 대기 중에는 거리가 늘지 않습니다.</li>
+            <li>⏹ Finish를 누르면 거리가 채워진 주행 입력 화면이 열립니다. 값을 바꿀 수 있으며, 바꾸면 주행 기록에 직접 수정했다고 표시됩니다.</li>
+            <li>🗑 Discard는 기록을 버립니다(확인 질문 후).</li>
+        </ul>
+        <p>GPS 거리는 정확한 값이 아니라 측정값입니다. 터널, 높은 건물, 가방 깊숙이 넣은 휴대폰은 거리를 실제보다 짧게 만듭니다. 세금용 기록에는 주행거리계 값이 가장 정확합니다.</p>
+
+        <h3>✏️ 직접 주행 추가하기</h3>
+        <p>✏️ Add a trip을 누르세요. 거리를 입력하거나, 출발할 때와 도착했을 때의 주행거리계 값을 입력하세요(거리는 자동 계산됩니다). 그런 다음 날짜, 목적, 출발지와 도착지(선택), 고객이나 이유 같은 메모를 입력합니다. 차량이 둘 이상이면 어느 차량인지 고르세요. 숫자는 휴대폰 방식대로 입력할 수 있습니다(12.5 또는 12,5).</p>
+
+        <h3>📋 Log</h3>
+        <p>맨 위에 표시된 과세연도의 주행이 최신순으로 나옵니다. 각 항목에는 날짜, 목적, 거리, 출발지와 도착지, 거리를 구한 방법(📍 GPS, 🔢 Odometer, ✏️ Typed)이 표시되고, 차량이 둘 이상이면 차량도 표시됩니다. ◀ 또는 ▶를 눌러 다른 과세연도를 볼 수 있습니다. 주행 항목을 누르면 ✏️ Edit 또는 🗑 Delete를 할 수 있습니다.</p>
+        <p>Free는 주행 40건까지 보관하고, Pro는 원하는 만큼 보관합니다.</p>
+
+        <h3>📊 합계</h3>
+        <p>표시된 과세연도의 차량별 업무 거리와 금액, 목적별 거리, 월별 거리가 나옵니다. 금액에는 업무 주행만 더해집니다.</p>
+        <p>차량에는 단가를 1개 또는 2개 설정할 수 있습니다. 과세연도 중 일정 거리까지는 첫 번째 단가, 그 이후는 두 번째 단가입니다(일부 국가는 정해진 업무 거리를 넘으면 마일이나 km당 금액을 낮춥니다). 단가와 규정은 나라마다 다르고 바뀌므로, 항상 본인의 세무서나 회사가 알려 주는 수치를 쓰세요. 앱이 단가를 대신 채워 넣는 일은 없습니다.</p>
+        <p>두 번째 단가는 그 차량의 업무 거리만 계산합니다. 세무서가 모든 자동차를 합쳐서 계산한다면 하나의 차량으로 관리하세요.</p>
+
+        <h3>🌍 단위와 통화</h3>
+        <p>📊 Totals에서:</p>
+        <ul>
+            <li>Your country: 처음에는 휴대폰에서 찾습니다(SIM, 없으면 휴대폰 설정). 바꾸면 그 나라의 일반적인 거리 단위와 과세연도 시작일이 설정되며, 각각 따로 바꿀 수도 있습니다.</li>
+            <li>Distance: 마일 또는 km. 주행은 정확한 거리로 보관되므로, 바꾸면 표시되는 모든 숫자가 바뀝니다.</li>
+            <li>Currency: 처음에는 휴대폰의 통화이며, 다른 통화로 바꿀 수 있습니다.</li>
+            <li>Tax year starts: 과세연도의 첫날입니다(처음에는 앱이 아는 경우 해당 국가의 일반적인 시작일, 아니면 1월 1일). 원하는 날짜로 바꿀 수 있습니다.</li>
+            <li>Paper for the PDFs: A4 또는 Letter이며 국가에 맞춰 설정됩니다(미국, 캐나다, 멕시코 등 일부 국가는 Letter). 눌러서 바꿀 수 있습니다.</li>
+            <li>🚙 Vehicles: 이름, 마일 또는 km, 단가 설정. Free는 차량 1대, Pro는 원하는 만큼 가능합니다. 주행 기록이 쓰고 있지 않은 차량만 삭제할 수 있습니다.</li>
+        </ul>
+
+        <h3>📄 주행 기록과 스프레드시트</h3>
+        <p>Pro: 📄 Mileage log (PDF)는 과세연도의 기록부를 만듭니다. 모든 주행의 날짜, 장소, 목적, 메모, 거리, 측정 방법이 들어가고, 이어서 합계와 차량별 단가에 따른 금액이 나옵니다. 📊 Spreadsheet (CSV)에는 같은 주행이 한 줄에 하나씩 들어 있어 스프레드시트나 회계사에게 쓸 수 있습니다. 둘 다 공유 메뉴가 열리며 저장, 이메일, 인쇄를 할 수 있습니다. PDF는 A4 또는 Letter 용지이고(🌍 단위와 통화), 스프레드시트는 2026-04-06 같은 날짜와 소수점을 사용해 어느 나라에서나 같으므로 어떤 스프레드시트 프로그램에서도 읽을 수 있습니다.</p>
+
+        <h3>💡 팁</h3>
+        <ul>
+            <li>과세연도 시작 때와 끝날 때의 주행거리계 값을 적어 두세요. 세무서가 요구하는 경우가 많습니다.</li>
+            <li>메모(고객, 장소, 이유)는 그때그때 추가하세요. 주행 기록에서 가장 자주 빠지는 부분입니다.</li>
+            <li>GPS는 터널과 지하 주차장에서는 작동하지 않습니다. 저장하기 전에 거리를 확인하세요.</li>
+            <li>평소 근무지로의 통근은 대개 업무 주행이 아닙니다. 세무서의 규정을 확인하세요.</li>
+        </ul>
+
+        <h3>⭐ Pro</h3>
+        <p>한 번 결제로 평생 사용, 구독 없음:</p>
+        <ul>
+            <li>📋 주행을 원하는 만큼 보관 (Free: 40건)</li>
+            <li>🚙 차량을 원하는 만큼, 각각 자체 단가로 (Free: 1대)</li>
+            <li>📄 과세연도의 주행 기록부 (PDF)</li>
+            <li>📊 과세연도 주행의 스프레드시트 (CSV)</li>
+        </ul>
+        <p>맨 위의 GO PRO를 누르세요. Restore purchase를 누르면 같은 Google 계정의 새 휴대폰에서 Pro가 복원됩니다.</p>
+
+        <h3>🔒 개인정보</h3>
+        <p>계정도 광고도 없습니다. 앱 자체는 인터넷을 사용하지 않습니다. 앱을 연 채 🚗 Trip에서 주행을 기록하는 동안에만 위치를 사용하며 백그라운드에서는 절대 사용하지 않고, 경로는 저장하지 않고 거리만 저장합니다. 기록은 이 휴대폰에 남으며, 공유할 때만(PDF, 스프레드시트, 설명서) 밖으로 나갑니다.</p>
+
+        <h3>앱 정보</h3>
+        <p>Mileage Log Buddy v1.2 (Build 3)</p>
+        <p>게시자: AppStack Studio</p>
+
+        <h3>🚗 WHY MILEAGE LOG BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>항목</th><th>여러 주행 기록 앱</th><th>Mileage Log Buddy</th></tr>
+            <tr><td>비용은 얼마인가요?</td><td>연간 또는 월간 구독</td><td><strong>광고 없음, Pro는 한 번 결제로 평생 사용(구독 없음)</strong></td></tr>
+            <tr><td>추적</td><td>하루 종일 백그라운드에서 추적함</td><td><strong>앱을 연 채 주행을 기록하는 동안에만 GPS 사용. 백그라운드 동작 없음</strong></td></tr>
+            <tr><td>정확한 거리</td><td>GPS만 사용</td><td><strong>GPS, 주행거리계 값, 직접 입력한 거리 중 선택. 각 주행에 측정 방법이 표시됨</strong></td></tr>
+            <tr><td>단가</td><td>한 나라의 단가가 내장됨</td><td><strong>마일 또는 km당 직접 정한 단가, 차량당 1개 또는 2개, 어떤 통화든 가능</strong></td></tr>
+            <tr><td>과세연도</td><td>달력상의 연도만 지원</td><td><strong>해당 국가의 과세연도, 시작일은 자유롭게 변경 가능</strong></td></tr>
+            <tr><td>내 데이터</td><td>업체 서버에 저장</td><td><strong>휴대폰에 보관되며 PDF나 스프레드시트를 만들 때만 공유됨</strong></td></tr>
+        </table>
+
+        <h3>⚠️ 알아 두세요</h3>
+        <ul>
+            <li>GPS 거리는 정확한 값이 아니라 측정값입니다. 터널, 높은 건물, 가방 깊숙이 넣은 휴대폰은 거리를 실제보다 짧게 만듭니다. 주행거리계 값이 가장 정확합니다.</li>
+            <li>앱은 화면에 열려 있는 동안에만 기록합니다. 앱에서 나가면 주행이 일시 정지되며, 주행 기록에 일시 정지된 횟수가 표시됩니다.</li>
+            <li>단가와 규정은 나라마다 다르고 바뀝니다. 항상 본인의 세무서나 회사가 알려 주는 수치를 사용하세요.</li>
+        </ul>
+    </div>
+
+    <h2>앱 스크린샷 갤러리</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../mileage-log-buddy/mileage-log-buddy-trip.jpg" alt="Trip"><p><strong>1. Trip</strong><br>GPS로 주행을 기록하거나 직접 추가합니다.</p></div>
+        <div class="screenshot-card"><img src="../../mileage-log-buddy/mileage-log-buddy-log.jpg" alt="Log"><p><strong>2. Log</strong><br>과세연도의 모든 주행과 측정 방법.</p></div>
+        <div class="screenshot-card"><img src="../../mileage-log-buddy/mileage-log-buddy-totals.jpg" alt="Totals"><p><strong>3. Totals</strong><br>차량별 업무 거리와 금액.</p></div>
+        <div class="screenshot-card"><img src="../../mileage-log-buddy/mileage-log-buddy-manual.jpg" alt="설명서"><p><strong>4. The manual</strong><br>앱 안에서도, PDF로도 모든 것을 설명합니다.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">스크린샷: Samsung Galaxy 휴대폰의 Mileage Log Buddy 1.0. 사진용으로 테스트 주행을 입력했습니다.</p>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

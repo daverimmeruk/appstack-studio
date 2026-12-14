@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cell Tower Finder 4G/5G Signal — Ultimate 5G/LTE Telemetry Suite</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-gold: #FFD700;
+            --accent-red: #FF4444;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 32px 16px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: var(--accent-green);
+            margin: 0 0 8px 0;
+            font-size: 2.1rem;
+        }
+
+        header p {
+            color: var(--subtext-color);
+            margin: 0;
+            font-size: 1.1rem;
+        }
+
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: var(--accent-green);
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 24px 16px;
+        }
+
+        /* Juiced-Up Hero Banner */
+        .hero-banner {
+            background: linear-gradient(135deg, #1F1F1F 0%, #15251D 100%);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 32px;
+            box-shadow: 0 8px 24px rgba(0,255,153,0.15);
+        }
+
+        .hero-banner h2 {
+            color: var(--accent-green);
+            margin-top: 0;
+            font-size: 1.6rem;
+        }
+
+        .badge-list {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 16px 0;
+        }
+
+        .badge {
+            background-color: #121212;
+            color: var(--accent-green);
+            border: 1px solid var(--accent-green);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        /* Screenshots Gallery Styling */
+        .gallery-section {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            padding: 24px;
+            margin-bottom: 32px;
+        }
+
+        .gallery-section h2 {
+            color: var(--accent-green);
+            margin-top: 0;
+            font-size: 1.4rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .gallery-card {
+            background-color: #151515;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 10px;
+            text-align: center;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .gallery-card:hover {
+            border-color: var(--accent-green);
+            transform: scale(1.03);
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+            border: 1px solid #333333;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+
+        .gallery-card h4 {
+            color: var(--accent-green);
+            font-size: 0.85rem;
+            margin: 10px 0 4px 0;
+        }
+
+        .gallery-card p {
+            color: var(--subtext-color);
+            font-size: 0.75rem;
+            margin: 0;
+        }
+
+        /* Competitor Comparison Table */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.9rem;
+        }
+
+        .comparison-table th, .comparison-table td {
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: left;
+        }
+
+        .comparison-table th {
+            background-color: #181818;
+            color: var(--accent-green);
+        }
+
+        .comparison-table tr:nth-child(even) {
+            background-color: #1A1A1A;
+        }
+
+        .check { color: var(--accent-green); font-weight: bold; }
+        .cross { color: var(--accent-red); font-weight: bold; }
+
+        /* Section Card Styling */
+        .section-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            margin-bottom: 24px;
+        }
+
+        .section-card h2 {
+            color: var(--accent-green);
+            margin-top: 0;
+            font-size: 1.3rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+
+        .section-card h3 {
+            color: #66FFCC;
+            font-size: 1.1rem;
+            margin-top: 16px;
+        }
+
+        ul, ol {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+            color: var(--subtext-color);
+            font-size: 0.85rem;
+        }
+
+        footer a {
+            color: var(--accent-green);
+        }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/cell-tower-finder/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/cell-tower-finder/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/cell-tower-finder/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/cell-tower-finder/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/cell-tower-finder/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/cell-tower-finder/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/cell-tower-finder/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/cell-tower-finder/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/cell-tower-finder/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/cell-tower-finder/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/cell-tower-finder/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/cell-tower-finder/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/de/cell-tower-finder/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Deutsch ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../cell-tower-finder/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/cell-tower-finder/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/cell-tower-finder/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/cell-tower-finder/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/cell-tower-finder/index.html" hreflang="de" lang="de" data-lang="de" aria-current="true">Deutsch</a></li>
+                <li><a href="../../it/cell-tower-finder/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/cell-tower-finder/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/cell-tower-finder/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/cell-tower-finder/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/cell-tower-finder/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/cell-tower-finder/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/cell-tower-finder/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/cell-tower-finder/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "de";
+        var pages = {"en": "../../cell-tower-finder/index.html", "es": "../../es/cell-tower-finder/index.html", "pt": "../../pt/cell-tower-finder/index.html", "fr": "../../fr/cell-tower-finder/index.html", "de": "../../de/cell-tower-finder/index.html", "it": "../../it/cell-tower-finder/index.html", "tr": "../../tr/cell-tower-finder/index.html", "id": "../../id/cell-tower-finder/index.html", "ar": "../../ar/cell-tower-finder/index.html", "hi": "../../hi/cell-tower-finder/index.html", "ja": "../../ja/cell-tower-finder/index.html", "ko": "../../ko/cell-tower-finder/index.html", "zh": "../../zh/cell-tower-finder/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+<header>
+    <h1>🗼 Cell Tower Finder</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Internationale Version</p>
+    <p class="app-lang-note">Die App ist auf Englisch. Schaltflächen- und Tab-Namen stehen hier auf Englisch, so wie du sie in der App siehst.</p>
+    <p>Indoor Router AR, Multi-Room Floorplan Modeler & 32-Band FFT Acoustic Suite</p>
+</header>
+
+<nav>
+    <a href="https://daverimmeruk.github.io/appstack-studio/index.html">🏠 Studio Home</a>
+    <a href="https://play.google.com/store/apps/details?id=com.celltowerfinder.app&amp;hl=de">▶️ Get it on Google Play</a>
+    <a href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/index.html">📖 Field Guide & Visuals</a>
+    <a href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/privacy.html">🔒 Privacy Policy</a>
+    <a href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/support.html">🛡️ App Support</a>
+    <a href="https://daverimmeruk.github.io/appstack-studio/terms.html">📄 Terms of Service</a>
+</nav>
+
+<div class="container">
+
+    <!-- Juiced-Up Marketing Hero -->
+    <div class="hero-banner">
+        <h2>🔥 Finde deinen besten 5G/LTE-Signalplatz aus deinem eigenen Live-Signal</h2>
+        <p>Genug von langsamem 5G/LTE-Heiminternet, abgebrochenen Anrufen und zufälligen Funklöchern? <strong>Cell Tower Finder</strong> verlässt sich nicht auf Crowd-Sourcing-Datenbanken für Funkmasten, die ungefähr oder veraltet sein können. Die App arbeitet mit dem, was dein eigenes Handy gerade jetzt misst: deine Live-Signalstärke, die Zelle, mit der du verbunden bist, die Entfernungsmessung des Netzes, wenn dein Handy sie meldet, und GPS. Sie zeigt, in welcher Richtung dein Signal stärker wird, markiert einen ⭐ starken Platz, vergleicht Räume mit dem Multi-Room-Blueprint und analysiert den Raumhall mit einem akustischen 32-Band-FFT-Analysator.</p>
+        <p><small style="color: #00FF99;">Support-Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #00FF99; font-weight: bold;">appstack1966@gmail.com</a></small></p>
+
+        <div class="badge-list">
+            <span class="badge">📡 No Crowd-Sourced Maps</span>
+            <span class="badge">🎯 Signal-Direction Aim Lock</span>
+            <span class="badge">📷 Indoor Router AR (Free)</span>
+            <span class="badge">📐 Floorplan Modeler</span>
+            <span class="badge">📶 Dead-Zone Simulator</span>
+            <span class="badge">🗺 3D Heatmap Matrix</span>
+            <span class="badge">🔊 32-Band FFT Analyzer</span>
+            <span class="badge">🔒 Readings Stay On Your Phone</span>
+        </div>
+    </div>
+
+    <!-- Screenshots Visual Showcase (7 Screenshots) -->
+    <div class="gallery-section">
+        <h2>📸 App-Screenshots & Funktionsbilder</h2>
+        <div class="gallery-grid">
+            <div class="gallery-card">
+                <img src="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/screenshots/step1-cell-tower-map.png" alt="Step 1: Cell Tower Map">
+                <h4>Step 1: Cell Tower Map</h4>
+                <p>Live-Signal-Heatmap, ⭐ starker Platz & Kompass</p>
+            </div>
+            <div class="gallery-card">
+                <img src="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/screenshots/step2-ar-camera.png" alt="Step 2: AR Camera Alignment">
+                <h4>Step 2: AR Camera</h4>
+                <p>Live-WLAN-Fadenkreuz & Router-Anker-Box</p>
+            </div>
+            <div class="gallery-card">
+                <img src="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/screenshots/step3-blueprint-modeler.png" alt="Step 3: Blueprint Modeler">
+                <h4>Step 3: Blueprint</h4>
+                <p>Grundriss-Modellierer & Raum-Rangliste</p>
+            </div>
+            <div class="gallery-card">
+                <img src="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/screenshots/step4-cellular-coverage.png" alt="Step 4: Cellular Coverage">
+                <h4>Step 4: Reception Scanner</h4>
+                <p>Live-Signal-Scanner & Funkloch-Warnung</p>
+            </div>
+            <div class="gallery-card">
+                <img src="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/screenshots/extra-tools-heatmap.png" alt="3D Heatmap Matrix">
+                <h4>3D Heatmap Matrix</h4>
+                <p>Raster der HF-Barriere-Materialdämpfung</p>
+            </div>
+            <div class="gallery-card">
+                <img src="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/screenshots/extra-tools-acoustic%20spectrum.png" alt="32-Band FFT Spectrum">
+                <h4>32-Band FFT Spectrum</h4>
+                <p>Akustische Echo-Resonanz in Echtzeit</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Why Cell Tower Finder Pro Beats Competitors -->
+    <div class="section-card">
+        <h2>🏆 Wie Cell Tower Finder im Vergleich zu einer einfachen Signal-App abschneidet</h2>
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th>Funktion / Fähigkeit</th>
+                    <th>Cell Tower Finder</th>
+                    <th>Eine einfache Signalbalken- oder Kompass-App</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Ausrichtung nach Signalrichtung</strong></td>
+                    <td><span class="check">✔ Der Zielbalken wird GRÜN innerhalb von ±10° deiner gemessenen Signalrichtung</span></td>
+                    <td><span class="cross">✖ Nur Kompass, keine gemessene Signalrichtung</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Kamera-AR-Overlays</strong></td>
+                    <td><span class="check">✔ Live-WLAN-Fadenkreuz (Coverage-Score) & 120-cm-Höhenanker (etwa 4 ft)</span></td>
+                    <td><span class="cross">✖ Keine Live-WLAN-Kameraansicht</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Indoor-Multi-Room-Suite</strong></td>
+                    <td><span class="check">✔ Blueprint-Modellierer per Drag & Drop & Rangliste</span></td>
+                    <td><span class="cross">✖ Ein Messwert nach dem anderen, kein Raumvergleich</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Funkloch-Scanner für die Abdeckung</strong></td>
+                    <td><span class="check">✔ Grün / Blinkend Grün / Gelb / Rot + Simulation schwachen Signals</span></td>
+                    <td><span class="cross">✖ Nur Signalbalken</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Woher die Daten kommen</strong></td>
+                    <td><span class="check">✔ Deine eigenen Live-Messwerte, keine Crowd-Sourcing-Mastkarten</span></td>
+                    <td><span class="cross">✖ Oft eine Crowd-Sourcing-Mastkarte</span></td>
+                </tr>
+                <tr>
+                    <td><strong>HF-Barriere-Matrix</strong></td>
+                    <td><span class="check">✔ Materialdämpfung (Beton, Glas, Folie, Bewehrungsstahl)</span></td>
+                    <td><span class="cross">✖ Nicht verfügbar</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Akustisches 32-Band-FFT-Spektrum</strong></td>
+                    <td><span class="check">✔ Resonanz-Echo-Detektor von 20 Hz bis 20 kHz</span></td>
+                    <td><span class="cross">✖ Nicht verfügbar</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Datenschutz</strong></td>
+                    <td><span class="check">✔ Messwerte nur auf deinem Handy gespeichert (nie an eine Mastdatenbank gesendet)</span></td>
+                    <td><span class="cross">✖ Unterschiedlich: Lies die Datenschutzerklärung jeder App</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 100% Word-for-Word In-App User Manual -->
+    <div class="section-card">
+        <h2>📖 Offizieller Schritt-für-Schritt-Feldführer & Benutzerhandbuch</h2>
+        <p><em>(100 % wortgleich mit dem Feldführer in der App Cell Tower Finder)</em></p>
+
+        <h3>📖 Cell Tower Finder Field Guide</h3>
+        <p>Vollständige Schritt-für-Schritt-Anleitungen für die kostenlose Edition &amp; die Pro Indoor Suite</p>
+
+        <h3>ℹ️ SO FUNKTIONIERT DIESE APP</h3>
+        <p>🌍 Internationale Version</p>
+        <p>Cell Tower Finder verlässt sich nicht auf Crowd-Sourcing-Datenbanken für Funkmasten, die ungefähr oder veraltet sein können. Die App arbeitet mit dem, was dein eigenes Handy gerade jetzt misst: deine Live-Signalstärke, die Zelle, mit der du verbunden bist, die Entfernungsmessung des Netzes, wenn dein Handy sie meldet, und GPS.</p>
+        <p>Geh um dein Haus herum, vorn und hinten. Die App zeigt, in welcher Richtung dein Signal stärker wird, und markiert einen ⭐ starken Platz. Sie platziert den Funkmast, sobald deine Messwerte es erlauben. Wände und Reflexionen können die Richtung beeinflussen, und die App sagt dir immer, wenn der Funkmast noch nicht geortet ist.</p>
+
+        <h3>🌟 TEIL 1: ABLAUF DER KOSTENLOSEN EDITION (SCHRITTE 1 &amp; 2)</h3>
+        <h4>• Step 1 (🗼 Cell Tower Map - Outdoor Alignment):</h4>
+        <ol>
+            <li>Öffne die App und tippe auf den Tab '🗼 Cell Tower'. Erlaube den Standort: Android verlangt den genauen Standort, bevor Apps Zelldetails lesen können.</li>
+            <li>Die Karte öffnet sich hineingezoomt auf dein Zuhause. Geh langsam um das Haus und den Garten: Jeder Messwert deines Handys wird zu einem farbigen Kreis auf der Karte (🟢 stark, 🟡 mittel, 🔴 schwach) und baut eine Live-Signal-Heatmap auf (EXPERIMENTAL: GPS in Gebäuden ist nur auf etwa 5-15 m (15-50 ft) genau, nimm sie also als Richtschnur). Der Kreis, an dem du stehst, pulsiert mit dem Live-Signal.</li>
+            <li>⭐ markiert eine bisher gemessene starke Stelle, und der große Kompass auf der Karte zeigt darauf. Sein Ring zeigt das Signal an deinem Standort, in derselben Farbe wie der pulsierende Kreis auf der Karte. Bei Wi-Fi nutzt er dieselben Farben wie 📶 Coverage: GRÜN = ausgezeichnet (-55 dBm oder besser), GELB-ORANGE = gut (bis -70 dBm), ROT = schwach, grau = nicht verbunden. Beim Mobilfunksignal folgt er den Signalbalken deines Handys (wie das Symbol in der Statusleiste): GRÜN = 4 Balken, HELLGRÜN = 3, ORANGE = 2, ROT = 0-1. Wenn du innerhalb der GPS-Genauigkeit des ⭐ bist (in Gebäuden etwa 10-20 m oder 30-65 ft), steht im Label '⭐ On strong spot', und der Pfeil bleibt ruhig und abgedunkelt, weil die Richtung dort nur GPS-Rauschen ist. Das ⭐ wandert nur zu einer neuen Stelle, wenn diese deutlich stärker ist (3 dB oder mehr), damit es nicht bei jeder Messung springt. Der Kompass funktioniert flach gehalten, zu dir geneigt oder aufrecht. Wenn das Label '🧲 Compass disturbed' zeigt, geh weg von Metall, Geräten oder Lautsprechern; '🧭 Calibrate' heißt: Bewege das Handy in einer 8. Wenn du draußen gleichmäßig gehst und das Handy in deine Gehrichtung zeigt, kann die App den Kompassfehler messen und aus deiner GPS-Bewegungsrichtung herausrechnen. Der kleine Zeigerpfeil oben zeigt zum Funkmast, sobald er gefunden ist. Bis dahin zeigt er, nachdem du außen um dein Haus gegangen bist, vorne und hinten, in die Richtung, in der dein Mobilfunksignal stärker wird ('📶 Signal stronger towards…', EXPERIMENTELL: aus deinen eigenen Messungen berechnet; meist die Seite zum Mast hin, aber Wände und Reflexionen können täuschen, es ist also eine Signalrichtung, kein gefundener Mast). Er bleibt ausgegraut (Aim '—'), bis deine Messungen eine echte Tendenz zeigen: Jede 3-m-Stelle (etwa 10 ft) zählt einmal, egal wie lange du dort stehst, ein paar Schritte in einem kleinen Garten reichen also meist nicht; du brauchst Messungen von verschiedenen Seiten des Hauses. Die 🎯 Aim-Leiste unter der Signal-Leiste füllt sich, wenn du dich zum Ziel des Zeigers drehst: 100 % = du schaust genau hin, rot = du schaust weg, orange = fast, GRÜN = erfasst (innerhalb von ±10°). Die Aim-Leiste zeigt deine Ausrichtung, nicht die Signalstärke; die Signal-Leiste darüber zeigt die Signalbalken deines Handys (0-4). Die Line-of-Sight-Zeile zeigt '➔ Turn Right X°' / '⬅ Turn Left X°'. Die ⭐-Stelle ist ein guter Platz für dein Handy oder deinen 5G/4G-Router. Das ⭐ ist ein Ort, zu dem du gehen kannst, nicht die Richtung zum Mast. 💡 Tipp: Der Ring hilft drinnen: Seine Farbe zeigt, wie gut das Signal im Raum ist. Der Pfeil hilft draußen: Sobald du weiter vom ⭐ entfernt bist, als GPS auflösen kann (etwa 10-20 m oder 30-65 ft), zeigt er dir den Weg dorthin. Drinnen bist du meist innerhalb dieser Grenze, daher steht dort '⭐ On strong spot'.<br>Tippe auf das Label unter dem großen Kompass, um die Heatmap zwischen Mobilfunksignal und Wi-Fi umzuschalten (jede behält ihre eigenen Messungen). Im Wi-Fi-Modus markiert das ⭐ eine starke Wi-Fi-Stelle, meist in Richtung deines Routers. Um einen neuen Rundgang zu beginnen, tippe unten auf der Karte auf '🔄 Start again' (das löscht die Messungen der Heatmap, die du gerade ansiehst).</li>
+            <li>Signal und Entfernung auf diesem Bildschirm kommen direkt von deinem Handy und dem Netz. Der Signalbalken und die Zeile 'Signal Power' zeigen die gemessenen dBm und die eigenen Signalbalken deines Handys, wie in seiner Statusleiste (z. B. '📶 Moderate (phone: 2/4 bars)'). Funkmast: Das Netz sagt deinem Handy, wie weit der Funkmast entfernt ist (Timing Advance, solange mobile Daten genutzt werden). Das erscheint als 'Distance: ≈… (network-measured)' und als gestrichelter Ring auf der Karte: Der Funkmast liegt auf diesem Ring. Geh um dein Haus und deinen Garten: Die App misst weiter, und sobald sie Messwerte von weit genug auseinanderliegenden Orten hat (zum Beispiel bei geöffneter App auf einem Spaziergang deine Straße entlang), berechnet sie, wo der Funkmast ist ('located from your readings'), und zieht die Linie dorthin. Die vom Netz gemessene Entfernung wird weiterhin zuerst angezeigt; die geortete Position liefert die Peilung (geschätzt).</li>
+            <li>Speed &amp; Terrain Test: Tippe unten auf '⚡ Test Tower Speed' für einen echten Download-/Upload-Test (höchstens etwa 30 MB Daten). Schalte WLAN aus, um den Mobilfunkmast selbst zu testen. 'Terrain' zeigt den Streckenverlust und die Fresnel-Zone, berechnet aus der Entfernung (vom Netz gemessen, wenn verfügbar) und der Frequenz (die App hat keine Gelände- oder Gebäudedaten). 'Best Tower' listet die Zellen auf, die dein Handy hören kann.</li>
+        </ol>
+        <h4>• Step 2 (📷 Camera AR - Indoor Router AR Placement Mode):</h4>
+        <ol>
+            <li>Tippe auf '📷 Camera AR' und erlaube die Kamera, wenn du gefragt wirst. Die Ansicht Indoor Router AR öffnet sich.</li>
+            <li>Richte deine Kamera durch den Raum und bewege dich langsam von Platz zu Platz. Das Fadenkreuz folgt deinem Live-WLAN-Signal, bewertet mit demselben Coverage-Score wie 📶 Cellular Coverage; die Anker-Box zeigt ihn, z. B. '• From Wi-Fi -59 dBm: score 68%'. In Gebäuden nutzt die App nur WLAN: Das Mobilfunksignal lässt sich Raum für Raum schwer genau bestimmen, während sich WLAN von Platz zu Platz deutlich ändert. Wenn WLAN aus ist, zeigt sie '⚪ WI-FI NOT CONNECTED'.</li>
+            <li>Der Score reicht von -100 dBm oder schwächer (niedrig) bis -40 dBm oder stärker (hoch), angezeigt zwischen 10 % und 98 %, sodass jede 3 dB ihn um 5 % verschieben. Das Fadenkreuz BLINKT GRÜN ab 75 % ('🎯 OPTIMAL ROUTER SPOT!'), wird ab 50 % gelb ('🟡 GOOD AREA - STABLE SIGNAL') und unter 50 % rot ('🔴 WEAK SIGNAL HERE' von -71 bis -80 dBm, '🔴 AVOID - WEAK SIGNAL HERE' schwächer als -80 dBm). Das Handy aktualisiert seine Messwerte alle paar Sekunden, gib also jedem Platz einen Moment.</li>
+            <li>Die schwebende Anker-Box zeigt außerdem 120 cm (etwa 4 ft) Höhe und Hinweise zu Wandbarrieren. Stelle deinen Router oder dein Gateway dort auf, wo das Fadenkreuz grün blinkt. '💡 Router Spot Guide' unten zeigt diese Tipps noch einmal.</li>
+        </ol>
+
+        <h3>💎 TEIL 2: CELL TOWER FINDER PRO INDOOR SUITE (SCHRITTE 3 &amp; 4)</h3>
+        <h4>• Step 3 (📐 Room Selection &amp; Blueprint Modeler):</h4>
+        <ol>
+            <li>Tippe auf '📐 Blueprint'. Wähle oben Room A, Room B oder Room C (halte einen Tab gedrückt, um ihn umzubenennen oder Räume hinzuzufügen).</li>
+            <li>Geh in diesen Raum. Berühre und ziehe das gelbe Router-Symbol (📡) dorthin, wo du stehst, und lass los: Ein echter WLAN-Messwert wird für diesen Raum aufgezeichnet (WLAN muss verbunden sein). Mache mindestens 3 Messungen pro Raum.</li>
+            <li>Die Kopfzeile zeigt die Bewertung des Raums mit demselben Coverage-Score wie 📶 Coverage, aus seinem mittleren WLAN-Messwert: 🟢 Excellent (75 % oder mehr), 🟡 Good (50 % oder mehr), 🔴 Weak (unter 50 %, -71 bis -80 dBm) oder 🔴 Avoid (schwächer als -80 dBm). Wenn erst ein Raum gemessen ist, gibt es noch nichts zu vergleichen.</li>
+            <li>Tippe auf '🏆 Compare All Rooms', um die Rangliste zu sehen. Die Räume werden nach ihrem mittleren WLAN-Messwert und seinem Coverage-Score gereiht; Räume ohne Messwerte werden als nicht gemessen aufgeführt. Wenn die obersten Räume innerhalb von 2 dB voneinander liegen, steht dort, dass sie zu nah beieinander sind, um sie zu unterscheiden (Messwerte schwanken von selbst um ein paar dB).</li>
+            <li>Physical Motion Warning: Wenn du die Raum-Tabs wechselst, ohne zu gehen (weniger als 3 m oder etwa 10 ft bewegt, laut GPS), erinnert dich eine Warnung, in diesen Raum zu gehen, damit der Messwert genau ist. Sie stützt sich auf GPS, das in Gebäuden um 5-15 m (15-50 ft) oder mehr danebenliegen kann, daher erscheint sie nicht immer, und sie kann erscheinen, wenn du gar nicht den Raum wechseln wolltest.</li>
+        </ol>
+        <h4>• Step 4 (📶 Cellular Signal Coverage &amp; Extension Map):</h4>
+        <ol>
+            <li>Tippe auf '📶 Cellular Coverage'. Geh in den Raum oder Bereich, der am weitesten von deinem Hauptrouter entfernt ist.</li>
+            <li>Das Diagramm und die Farben folgen deinem Live-WLAN-Messwert; die Zeile unter der Überschrift zeigt ihn, z. B. 'From Wi-Fi -59 dBm (68%)'. Grün bei einem Score von 75 % oder mehr (-55 dBm oder besser), gelb ab 50 % (bis -70 dBm), darunter rot. Wenn WLAN aus ist, zeigt sie 'WI-FI NOT CONNECTED'. Tippe auf '📶 Test Room Reception' für die Diagnose:
+                <ul>
+                    <li>Grün = starkes Signal (Score 75-89 %): '🟢 STRONG SIGNAL (No extension nodes needed)'; der Bildschirm zeigt '🟢 GREEN — STRONG SIGNAL'.</li>
+                    <li>Blinkendes Grün = ausgezeichnet (90 % oder mehr, -46 dBm oder besser, meist direkt neben deinem Router): '🔥 EXCELLENT SIGNAL (No extension nodes needed)'; der Bildschirm BLINKT grün, der Hintergrund pulsiert, und er zeigt '🌟 FLASHING GREEN — EXCELLENT SIGNAL!'.</li>
+                    <li>Gelb: '⚡ GOOD RECEPTION (Move router 30 cm or about 1 ft closer to window)'.</li>
+                    <li>Rot, -71 bis -80 dBm: '⚠️ WEAK SIGNAL. A WI-FI EXTENDER / MESH NODE MAY HELP HERE.'</li>
+                    <li>Rot, schwächer als -80 dBm: '⚠️ WEAK SIGNAL DEAD-ZONE! FITMENT OF A WI-FI EXTENDER / MESH NODE RECOMMENDED HERE.'</li>
+                </ul>
+            </li>
+            <li>'🧪 Test Weak Signal' zeigt, wie die Funkloch-Anzeige aussieht (Simulation mit -95 dBm, deutlich gekennzeichnet); schalte danach wieder auf live um.</li>
+            <li>'📶 Extender Node Guide': Stelle den Verstärkerknoten etwa auf halber Strecke zwischen deinem Router und dem Funkloch auf.</li>
+        </ol>
+
+        <h3>🛠 TEIL 3: EXTRA-WERKZEUGE (ERWEITERTE PRO-DIAGNOSE)</h3>
+        <p>Tippe in der oberen Menüleiste auf '🛠 Extra Tools':</p>
+        <h4>1. 🗺 3D Room Heatmap Matrix (EXPERIMENTAL):</h4>
+        <ul>
+            <li>So nutzt du es: Tippe auf das Rasterfeld, auf dem du stehst, dann auf '🗺 Scan Interference Grid', um dort einen echten WLAN-Messwert aufzuzeichnen (WLAN muss verbunden sein). Wiederhole das quer durch den Raum.</li>
+            <li>Farbskala des Rasters: derselbe Coverage-Score wie bei 📶 Coverage: grün 75 % oder mehr, gelb 50 % oder mehr, darunter rot. Felder, die du nicht gemessen hast, zeigen animierte Farben nur zur Darstellung (keine Messwerte). Der gelbe Punkt markiert ein starkes Feld.</li>
+            <li>'🧱 Barrier Material Guide' listet typische veröffentlichte Verluste auf (Beton, Folien-Dämmung, Glas…).</li>
+        </ul>
+        <h4>2. 🔊 32-Band FFT Microphone Spectrum Analyzer:</h4>
+        <ul>
+            <li>Mikrofonanalyse in Echtzeit über 32 Frequenzbänder. Zeigt die Spitzenresonanz (Hz) und den Schallpegel im Verhältnis zum Maximum des Mikrofons (Handy-Mikrofone sind keine kalibrierten Schallpegelmesser).</li>
+            <li>Das Mikrofon wird nur genutzt, solange dieser Bildschirm offen ist.</li>
+        </ul>
+
+        <h3>📄 TEIL 4: BERICHTE EXPORTIEREN &amp; PRO-SUITE FREISCHALTEN</h3>
+        <ul>
+            <li>Tippe in der unteren Aktionsleiste auf 'Export Report', um PDF- oder JSON-Feldberichte deiner Messungen zu erstellen und zu teilen (Pro).</li>
+            <li>Pro ist eine Einmalzahlung über Google Play, für immer, ohne Abo. Den Preis zeigt Google Play beim Bezahlen an. Käufe werden bei einer Neuinstallation automatisch wiederhergestellt. Wenn du früher ein Abo abgeschlossen hast, kannst du es in Google Play › Payments &amp; subscriptions verwalten oder kündigen.</li>
+            <li>'📄 Paper: A4 (change)', die letzte Zeile der Exportliste: das Papier für jedes PDF (die Berichte und dieses Handbuch), A4 oder Letter. Es wird nach deiner Region eingestellt; tippe darauf, um es zu ändern. Die Wahl bleibt erhalten.</li>
+        </ul>
+
+        <h3>📊 TEIL 5: REFERENZ ZUR SIGNALSTÄRKE IN DBM</h3>
+        <p>4G/5G RSRP:</p>
+        <ul>
+            <li>-80 dBm oder besser: 🟢 EXCELLENT SIGNAL (maximaler Durchsatz &amp; minimale Latenz)</li>
+            <li>-80 bis -90 dBm: 🟡 GOOD SIGNAL (stabiles Streaming, wenig Pufferung)</li>
+            <li>-90 bis -100 dBm: 🟠 FAIR SIGNAL (Antenne näher ans Fenster bringen)</li>
+            <li>Unter -100 dBm: 🔴 POOR / DEAD ZONE (externe Antenne, Verstärker oder WLAN-Telefonie empfohlen)</li>
+        </ul>
+        <p>WLAN (der Coverage-Score, der überall in der App verwendet wird): -55 dBm oder besser 🟢 EXCELLENT (75 % oder mehr), bis -70 dBm 🟡 GOOD (50 % oder mehr), unter -70 dBm 🔴 WEAK (ein WLAN-Verstärker oder Mesh-Knoten kann helfen).</p>
+        <p>Wie die App diese Werte nutzt:</p>
+        <ul>
+            <li>🗼 Cell Tower (Step 1): Mobilfunksignal direkt von deinem Handy: die gemessenen dBm, die eigenen Signalbalken deines Handys (0-4, wie in seiner Statusleiste) und die vom Netz gemessene Entfernung. Die obigen Bereiche sind eine allgemeine Richtschnur.</li>
+            <li>In Gebäuden (📷 Camera AR, 📶 Coverage, 📐 Blueprint und die 🗺 Heatmap): nur WLAN, mit dem Coverage-Score: -100 dBm oder schwächer = 10 %, -40 dBm oder stärker = 98 %; grün 75 % oder mehr (-55 dBm oder besser), gelb 50 % oder mehr (bis -70 dBm), darunter rot. Das Mobilfunksignal lässt sich Raum für Raum schwer genau bestimmen, während sich WLAN von Platz zu Platz deutlich ändert.</li>
+        </ul>
+
+        <h3>⚠️ WICHTIGER HINWEIS - FAQ ZU SIGNALABWEICHUNGEN</h3>
+        <p>Die ankommenden Funkwellen sind zwar dieselben, aber die Hardware und Software des Handys verändern, wie diese Daten gedeutet werden.</p>
+        <h4>1. Signal Quality Differences (The Hardware Factor):</h4>
+        <p>Derselbe Funkmast kann auf zwei Marken, die nebeneinander liegen, wegen der Bauteile im Inneren völlig unterschiedlich angezeigt werden:</p>
+        <ul>
+            <li>Das Modem und die Antenne: Premium-Marken nutzen hochwertige Modems mit präzise konstruierten Antennenbändern, die in den Rahmen des Handys eingearbeitet sind. Günstige Marken nutzen oft andere Modems und weniger effiziente interne Antennen. Das heißt, ein Premium-Handy kann eine saubere, starke Verbindung halten, während ein günstiges Handy vom selben Funkmast ein schlechteres, verrauschtes Signal sieht.</li>
+            <li>Signalglättung (Software): Was du auf deinem Bildschirm siehst, wird stark von Software beeinflusst. Manche Hersteller wenden eine aggressive Software-Filterung an, um Signaleinbrüche zu glätten, damit der Nutzer seine Signalbalken nicht wild springen sieht. Eine Marke meldet ein Signal vielleicht als stabil, aber schwach, während eine andere es als stark schwankend meldet.</li>
+        </ul>
+        <h4>2. Bearing and Directional Data:</h4>
+        <ul>
+            <li>Das Handy kennt die Richtung des Funkmasts nicht von selbst; es weiß nur, dass es ein Signal empfängt. Diese App ortet den Funkmast aus deinen eigenen Messwerten (vom Netz gemessene Entfernung und Signal an verschiedenen Orten) zusammen mit GPS und dem Kompass des Handys. Ohne eine Position des Funkmasts kann sie die Richtung zeigen, in der dein Signal stärker wird, gemessen aus deinen Messwerten; das ist ein Anhaltspunkt, nicht die genaue Richtung des Funkmasts.</li>
+            <li>GPS in Gebäuden ist ungefähr auf 5-15 m (15-50 ft) genau, daher zeigt die Heatmap, welche Seite oder welches Ende des Hauses am besten ist, und nicht, welches Regal. Für den Vergleich Raum für Raum nutze 📐 Blueprint.</li>
+            <li>Das Problem der Sensorkalibrierung: Hochwertige Handys kalibrieren ihren Kompass laufend; andere können abdriften. Auch Metall, Autos und Geräte stören Kompasse. Wenn der Kompass falsch zeigt, bewege das Handy in einer 8, weit weg von Metall.</li>
+        </ul>
+        <p>Bitte nutze die Funktionen und die verschiedenen Messwerte in dieser App nur als Richtschnur.</p>
+
+        <h3>⚖️ DIENSTE VON DRITTEN &amp; HAFTUNGSAUSSCHLUSS</h3>
+        <ul>
+            <li>Signalmesswerte, die Heatmap und Funkmastpositionen werden nur auf deinem Handy gemessen und gespeichert; es werden keine Zell- oder Standortdaten an eine Funkmast-Datenbank gesendet.</li>
+            <li>Die Karten stammen von OpenStreetMap (© OpenStreetMap contributors). Die Geschwindigkeitstests nutzen den öffentlichen Speedtest-Dienst von Cloudflare. Keiner von beiden ist mit dieser App verbunden.</li>
+            <li>Die Signal-Heatmaps (Cell Tower map und 3D Room Heatmap Matrix) und die Signalrichtung sind experimentelle Funktionen. Sie zeigen echte Messwerte deines Handys und sind nur eine visuelle Richtschnur, keine professionelle Vor-Ort-Vermessung.</li>
+            <li>Messungen und Berechnungen werden nur zur Orientierung und ohne Gewähr bereitgestellt. Dein Mobilfunkanbieter ist die maßgebliche Stelle für sein eigenes Netz und seine Abdeckung.</li>
+        </ul>
+
+        <h3>ℹ️ ÜBER &amp; APP-INFO (VERSION 2.11)</h3>
+        <ul>
+            <li>App-Name: Cell Tower Finder</li>
+            <li>Version: 2.11 (Build 23)</li>
+            <li>Target SDK: Android 36 (Edge-to-Edge &amp; Full Debug Symbols)</li>
+            <li>Kernmodule: Outdoor Cell Tower Azimuth Alignment, Indoor Router AR Camera Overlay, Indoor Blueprint Modeler, Cellular Coverage &amp; Extension Map, Room Heatmap Matrix und 32-Band Acoustic Spectrum Analyzer.</li>
+            <li>Karten © OpenStreetMap contributors.</li>
+            <li>Herausgeber: Appstack Studio</li>
+            <li>Support: Support über die Website des Entwicklers</li>
+        </ul>
+
+        <h3>📚 ARTICLES &amp; GUIDES</h3>
+        <ul style="list-style: none; padding: 0;">
+        <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/which-phone-mast-am-i-connected-to.html" style="color: var(--accent-green); font-weight: bold; text-decoration: none;">Mit welchem Funkmast ist mein Handy verbunden? So findest du es unter Android heraus</a></li>
+        <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/rsrp-rsrq-sinr-explained.html" style="color: var(--accent-green); font-weight: bold; text-decoration: none;">RSRP, RSRQ und SINR erklärt: Was die Zahlen deines 4G/5G-Signals bedeuten</a></li>
+        <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/best-spot-for-4g-5g-router.html" style="color: var(--accent-green); font-weight: bold; text-decoration: none;">So findest du den besten Platz für deinen 4G- oder 5G-Router zu Hause</a></li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; AppStack Studio. Cell Tower Finder (<code>com.celltowerfinder.app</code>).</p>
+    <p>Support kontaktieren: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/privacy.html">Datenschutzerklärung (Englisch)</a> | <a href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/support.html">App-Support (Englisch)</a> | <a href="https://daverimmeruk.github.io/appstack-studio/index.html">Studio-Startseite</a></p>
+</footer>
+
+</body>
+</html>

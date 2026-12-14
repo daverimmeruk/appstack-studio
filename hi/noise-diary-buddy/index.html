@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>यूज़र मैनुअल &amp; स्क्रीनशॉट — Noise Diary Buddy: Noise Log &amp; dB Meter</title>
+    <meta name="description" content="Noise Diary Buddy आपको अपने मकान मालिक या स्थानीय प्रशासन के लिए शोर की डायरी रखने में मदद करता है: एक साउंड लेवल मीटर, एक नाइट लॉग जो हर शोर को उसके समय, अवधि, स्तर और छोटी आवाज़ क्लिप के साथ सेव करता है, आपकी अपनी एंट्री, और एक PDF रिपोर्ट (Pro में UK काउंसिल और जर्मन Lärmprotokoll लेआउट)। कोई विज्ञापन नहीं, सब कुछ आपके फ़ोन में रहता है। एक बार का भुगतान, कोई सब्सक्रिप्शन नहीं।">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0F0A1F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #C4B5FD; }
+        h2 { color: #DDD6FE; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #1E1338; border: 1px solid #3B2A63; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #1E1338; border: 1px solid #3B2A63; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #3B2A63; padding-top: 20px; text-align: center; }
+        a { color: #C4B5FD; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0F0A1F; color: #DDD6FE; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #3B2A63; }
+        .btn { display: inline-block; background-color: #1E1338; color: #C4B5FD; border: 1px solid #C4B5FD; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #C4B5FD; color: #0F0A1F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/noise-diary-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/hi/noise-diary-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 हिन्दी ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../noise-diary-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/noise-diary-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/noise-diary-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/noise-diary-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/noise-diary-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/noise-diary-buddy/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="../../tr/noise-diary-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/noise-diary-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/noise-diary-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/noise-diary-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi" aria-current="true">हिन्दी</a></li>
+                <li><a href="../../ja/noise-diary-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/noise-diary-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/noise-diary-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "hi";
+        var pages = {"en": "../../noise-diary-buddy/index.html", "es": "../../es/noise-diary-buddy/index.html", "pt": "../../pt/noise-diary-buddy/index.html", "fr": "../../fr/noise-diary-buddy/index.html", "de": "../../de/noise-diary-buddy/index.html", "it": "../../it/noise-diary-buddy/index.html", "tr": "../../tr/noise-diary-buddy/index.html", "id": "../../id/noise-diary-buddy/index.html", "ar": "../../ar/noise-diary-buddy/index.html", "hi": "../../hi/noise-diary-buddy/index.html", "ja": "../../ja/noise-diary-buddy/index.html", "ko": "../../ko/noise-diary-buddy/index.html", "zh": "../../zh/noise-diary-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>📒 Noise Diary Buddy — यूज़र मैनुअल</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 अंतरराष्ट्रीय संस्करण</p>
+    <p class="app-lang-note">ऐप अंग्रेज़ी में है। बटन और टैब के नाम यहाँ अंग्रेज़ी में दिखाए गए हैं, ठीक वैसे ही जैसे आप उन्हें ऐप में देखेंगे।</p>
+    <img src="../../noise-diary-buddy/noise-diary-buddy-feature-banner.png" alt="Noise Diary Buddy: साउंड लेवल मीटर, नाइट लॉग और शोर की डायरी" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; AppStack Studio पर वापस जाएँ</a></p>
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.noisediarybuddy&amp;hl=hi" class="btn">▶️ Google Play पर पाएँ</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/privacy.html" class="btn">🔒 गोपनीयता नीति (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/support.html" class="btn">🛟 ऐप सहायता (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 सेवा की शर्तें (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Noise Diary Buddy Manual</h2>
+        <p>नीचे का सारा पाठ ऐप के मैनुअल (📖 Manual टैब) जैसा ही है, अनुवाद के साथ।</p>
+
+
+        <h3>👋 Noise Diary Buddy क्या करता है</h3>
+        <p>Noise Diary Buddy आपको शोर की डायरी रखने में मदद करता है: घर पर आपको परेशान करने वाले शोर का तारीख वाला रिकॉर्ड। मकान मालिक, हाउसिंग प्रदाता, स्थानीय प्रशासन और अदालतें कार्रवाई करने से पहले अक्सर इसे माँगते हैं।</p>
+        <p>फ़ोन रात में शोर आपके लिए नापता है (समय, अवधि और स्तर, छोटी आवाज़ क्लिप के साथ), और आप वह जोड़ते हैं जो सिर्फ़ आप जानते हैं: शोर क्या था, आपने उसे किस कमरे में सुना, उसका आप पर क्या असर हुआ और और किसने सुना। फिर आप डायरी को PDF के रूप में शेयर करते हैं।</p>
+        <p>कोई साइन-इन नहीं और कोई विज्ञापन नहीं। सब कुछ इस फ़ोन में रहता है जब तक आप उसे खुद शेयर न करें।</p>
+
+        <h3>🎚️ मीटर</h3>
+        <p>Meter टैब अभी कितनी तेज़ आवाज़ है यह बड़ी संख्याओं, एक रंगीन बार और पिछले 60 सेकंड के ग्राफ़ में दिखाता है। पीली रेखा आपका trigger level है।</p>
+        <p>संख्या अनुमानित dB में है। फ़ोन के माइक्रोफ़ोन कैलिब्रेटेड साउंड लेवल मीटर नहीं होते, और हर फ़ोन थोड़ा अलग सुनता है, इसलिए संख्या को एक मार्गदर्शक मानें। डायरी में सबसे ज़रूरी यह है कि हर रात वही फ़ोन नापे, ताकि रातों की तुलना हो सके।</p>
+        <p>मीटर के नीचे लिखा होता है कि फ़ोन कौन सी माइक्रोफ़ोन सेटिंग इस्तेमाल करता है: "unfiltered" (सबसे अच्छी: धीमी धमक और बास नहीं हटते), "low filtering" या "standard"। ऐप आपके फ़ोन में उपलब्ध सबसे अच्छी चुनता है।</p>
+        <p>मीटर तभी सुनता है जब Meter टैब स्क्रीन पर खुला हो, या जब नाइट लॉग चल रहा हो।</p>
+
+        <h3>🌙 नाइट लॉग</h3>
+        <p>सोने के समय 🌙 Start night log पर टैप करें। फ़ोन स्क्रीन बंद रहते भी सुनता रहता है और ■ Stop बटन वाला एक नोटिफ़िकेशन दिखाता है।</p>
+        <p>आपके trigger level पर या उससे ऊपर का हर शोर जो कम से कम तय समय (शुरू में 1 सेकंड) तक चले, एक एंट्री के रूप में सेव होता है: शुरू और खत्म होने का समय, अवधि, चरम (सबसे तेज़) स्तर और औसत स्तर। trigger level से नीचे 5 सेकंड रहने पर शोर खत्म माना जाता है। बहुत लंबा शोर 30 मिनट के हिस्सों में सेव होता है।</p>
+        <p>अगर sound clips चालू हैं, तो हर एंट्री को शोर से 2 सेकंड पहले शुरू होने वाली एक छोटी आवाज़ क्लिप भी मिलती है, ताकि आप सुन सकें कि वह क्या था।</p>
+        <p>सुझाव:</p>
+        <ul>
+            <li>फ़ोन को वहाँ रखें जहाँ आपको शोर सुनाई देता है, जैसे बिस्तर के पास की मेज़ या बगल वाली दीवार के पास, माइक्रोफ़ोन को किसी चीज़ से ढके बिना।</li>
+            <li>उसे चार्ज पर रखें: रात भर सुनने में बैटरी लगती है।</li>
+            <li>फ़ोन के सुनते समय उस पर संगीत या वीडियो न चलाएँ।</li>
+            <li>सुबह ऐप में या नोटिफ़िकेशन में ■ Stop पर टैप करें।</li>
+        </ul>
+        <p>डायरी यह भी दिखाती है कि फ़ोन कब सुन रहा था, इसलिए शांत रात भी रिकॉर्ड का हिस्सा है।</p>
+
+        <h3>🔔 Trigger level</h3>
+        <p>trigger level तय करता है कि शोर सेव होने के लिए कितना तेज़ होना चाहिए (⚙️ Settings › 🔔 Trigger level)। यह 55 dB से शुरू होता है।</p>
+        <ul>
+            <li>बहुत ज़्यादा एंट्री (फ़्रिज, ट्रैफ़िक, आपके अपने खर्राटे)? इसे बढ़ाएँ।</li>
+            <li>जो शोर आप सुनते हैं वह सेव नहीं हो रहा? इसे घटाएँ।</li>
+        </ul>
+        <p>स्तर चुनने के लिए, शांत शाम को और शोर होने के समय Meter देखें, और trigger को दोनों के बीच रखें।</p>
+        <p>⏱️ "Count noise lasting at least" छोटी क्लिक और टकराहट को अनदेखा करता है (0.5, 1, 2 या 5 सेकंड)।</p>
+
+        <h3>🎧 Sound clips</h3>
+        <p>Sound clips हर शोर की घटना की छोटी WAV रिकॉर्डिंग हैं (⚙️ Settings › 🎧 Sound clips: off, 5, 10, 15 या 30 सेकंड; शुरू में 15)। हर क्लिप शोर से 2 सेकंड पहले शुरू होती है। सुनने के लिए Diary में किसी एंट्री पर ▶ Play clip पर टैप करें।</p>
+        <p>सिर्फ़ trigger level पर या उससे ऊपर का शोर रिकॉर्ड होता है। बाकी समय कुछ रिकॉर्ड नहीं होता। क्लिप इसी फ़ोन में रहती हैं और तभी भेजी जाती हैं जब आप उन्हें खुद शेयर करें।</p>
+        <p>नाइट लॉग का इस्तेमाल उस शोर के लिए करें जो आपके घर तक पहुँचता है। दूसरे लोगों की बातचीत रिकॉर्ड करना आपके यहाँ मना हो सकता है; अगर यह चिंता है, तो क्लिप बंद कर दें और सिर्फ़ समय और स्तर रखें।</p>
+
+        <h3>✏️ खुद एंट्री लिखना</h3>
+        <p>किसी भी शोर के लिए ✏️ Add an entry पर टैप करें, ऐप लेने से पहले के शोर के लिए भी। दिन और शुरू और बंद होने का समय चुनें, फिर:</p>
+        <ul>
+            <li>🔊 शोर का प्रकार (संगीत / बास, ठोकना / धमक, कदमों की आहट, कुत्ते का भौंकना और भी)</li>
+            <li>वह कमरा जहाँ आपने उसे सुना</li>
+            <li>😟 उसका आप पर असर (सो नहीं पाया, जगा दिया, मेरे बच्चे को जगा दिया और भी)</li>
+            <li>witnesses: कोई और जिसने उसे सुना</li>
+            <li>notes: आपने क्या सुना और क्या किया</li>
+            <li>📷 फ़ोटो, जैसे नुकसान या पड़ोसी का कोई नोट (Android के फ़ोटो पिकर से)</li>
+        </ul>
+        <p>ये ब्योरे जोड़ने के लिए किसी भी एंट्री पर ✏️ Change पर टैप करें। फ़ोन से मिली एंट्री में समय और स्तर नापे गए थे और बदले नहीं जा सकते।</p>
+        <p>एंट्री जितनी जल्दी हो सके लिखें, जब तक आपको ब्योरे याद हों।</p>
+
+        <h3>📒 डायरी</h3>
+        <p>Diary टैब हर एंट्री को, सबसे नई पहले, दिन के हिसाब से दिखाता है। ऊपर यह दिखता है कि आपकी डायरी कितने दिनों को कवर करती है। स्थानीय प्रशासन और मकान मालिक अक्सर लगभग 2 हफ़्ते की एंट्री माँगते हैं।</p>
+        <p>🎚️ Found by the phone = नाइट लॉग ने नापा। ✏️ Written by you = आपने डाला।</p>
+        <p>किसी एंट्री को मिटाने के लिए ✏️ Change पर टैप करें, फिर Delete (उसकी आवाज़ क्लिप और फ़ोटो भी मिट जाती हैं)।</p>
+        <p>📊 Patterns (Pro) दिखाता है कि शोर किन घंटों और हफ़्ते के किन दिनों में सबसे ज़्यादा होता है।</p>
+
+        <h3>📄 रिपोर्ट</h3>
+        <p>Report टैब आपकी डायरी को ईमेल, प्रिंट या सेव करने के लिए PDF तालिका में बदलता है, और स्प्रेडशीट के लिए CSV भी।</p>
+        <ul>
+            <li>📋 Layout: Noise diary (कोई भी देश); UK council noise diary या German Lärmprotokoll (Pro)। UK और जर्मन लेआउट वही कॉलम इस्तेमाल करते हैं जो वहाँ के स्थानीय प्रशासन और मकान मालिक माँगते हैं, और हस्ताक्षर और तारीख की एक पंक्ति के साथ खत्म होते हैं।</li>
+            <li>📅 Period: पिछले 14, 30 या 90 दिन, या सब कुछ।</li>
+            <li>👤 Your details (वैकल्पिक): आपका नाम, वह पता जहाँ आप शोर सुनते हैं, और वह कहाँ से आता है।</li>
+            <li>📄 Paper: A4 या Letter, डायरी PDF और मैनुअल PDF के लिए। यह आपके क्षेत्र से तय होता है; बदलने के लिए उस पर टैप करें।</li>
+        </ul>
+        <p>हर पंक्ति बताती है कि उसे फ़ोन ने नापा या आपने लिखा, और PDF में यह सूची होती है कि नाइट लॉग कब सुन रहा था। PDF बताती है कि स्तर अनुमानित हैं (फ़ोन का माइक्रोफ़ोन)।</p>
+        <p>🎧 Share the sound clips and photos (Pro) उन्हें एक ZIP फ़ाइल में रखता है, जिसे PDF के साथ भेजा जा सके।</p>
+
+        <h3>🎯 Calibrate</h3>
+        <p>अगर आप कोई असली साउंड लेवल मीटर उधार ले सकें, तो उसे किसी स्थिर शोर (जैसे संगीत या पंखा) में फ़ोन के बगल में रखें, फिर ⚙️ Settings › 🎯 Calibrate खोलें और − 1 dB या + 1 dB पर तब तक टैप करें जब तक Meter वही संख्या न दिखाए। Save पर टैप करें।</p>
+        <p>सुधार हर नई रीडिंग में जुड़ता है (मीटर और नाइट लॉग में)। पहले से सेव रीडिंग नहीं बदलतीं।</p>
+
+        <h3>⭐ Free और Pro</h3>
+        <p>Free: मीटर, आपकी खुद लिखी डायरी, आवाज़ क्लिप के साथ 3 नाइट लॉग, और noise diary PDF और CSV।</p>
+        <p>Pro (एक बार का भुगतान, जीवन भर के लिए, कोई सब्सक्रिप्शन नहीं):</p>
+        <ul>
+            <li>🌙 असीमित नाइट लॉग</li>
+            <li>📋 UK council noise diary और German Lärmprotokoll लेआउट</li>
+            <li>🎧 आवाज़ क्लिप और फ़ोटो शेयर करें (ZIP)</li>
+            <li>📊 Patterns</li>
+        </ul>
+        <p>ऊपर GO PRO पर टैप करें। पहले Pro खरीदा था, या नया फ़ोन है? GO PRO खोलें और Restore purchase पर टैप करें (वही Google अकाउंट)।</p>
+
+        <h3>🔒 निजता और स्टोरेज</h3>
+        <p>सब कुछ (एंट्री, आवाज़ क्लिप, फ़ोटो और सेटिंग) इस फ़ोन में ऐप की अपनी स्टोरेज में रहता है। कोई अकाउंट नहीं है और कुछ अपलोड नहीं होता। बैकअप बंद हैं, इसलिए डायरी Google में कॉपी नहीं होती।</p>
+        <p>यह जो अनुमतियाँ माँगता है:</p>
+        <ul>
+            <li>🎙️ Microphone: शोर नापने और क्लिप रिकॉर्ड करने के लिए।</li>
+            <li>🔔 Notifications: Stop बटन वाला नाइट लॉग नोटिफ़िकेशन दिखाने के लिए।</li>
+        </ul>
+        <p>⚙️ Settings दिखाता है कि क्लिप और फ़ोटो कितनी जगह लेती हैं। 🗑️ Delete everything सारी एंट्री, क्लिप, फ़ोटो और नाइट लॉग के समय मिटा देता है। ऐप अनइंस्टॉल करने से भी वे मिट जाते हैं, इसलिए ज़रूरत हो तो पहले रिपोर्ट शेयर कर लें।</p>
+
+        <h3>❓ सवाल</h3>
+        <p>क्या dB की संख्या सटीक है? नहीं। यह फ़ोन के माइक्रोफ़ोन से नापी जाती है, जो कैलिब्रेटेड नहीं होता। अगर आपके पास साउंड लेवल मीटर है तो 🎯 Calibrate इस्तेमाल करें।</p>
+        <p>क्या अदालत इसे मानेगी? यह उन पर निर्भर है। तारीख, समय, अवधि, असर और गवाहों वाली डायरी वही है जो वे आम तौर पर माँगते हैं; स्तर और आवाज़ क्लिप उसे सहारा देते हैं। कई स्थानीय प्रशासन अपने रिकॉर्डिंग उपकरण भी उधार देते हैं।</p>
+        <p>नाइट लॉग अपने आप रुक गया? कुछ फ़ोन बैटरी बचाने के लिए ऐप बंद कर देते हैं। फ़ोन को चार्ज पर रखें, और फ़ोन की Settings › Apps › Noise Diary Buddy › Battery में Unrestricted चुनें।</p>
+        <p>लाइव स्तर नहीं दिख रहा? फ़ोन की Settings › Apps › Noise Diary Buddy › Permissions में माइक्रोफ़ोन की इजाज़त दें। माइक्रोफ़ोन इस्तेमाल करता दूसरा ऐप (कॉल या वॉइस रिकॉर्डर) उसे रोक सकता है।</p>
+
+        <h3>ऐप के बारे में</h3>
+        <p>Noise Diary Buddy v1.6 (Build 8)</p>
+        <p>प्रकाशक: AppStack Studio</p>
+
+
+        <h3>⚡ WHY NOISE DIARY BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>सवाल</th><th>कई शोर और डेसिबल ऐप</th><th>Noise Diary Buddy</th></tr>
+            <tr><td>विज्ञापन?</td><td>कई विज्ञापनों से चलते हैं</td><td><strong>कोई विज्ञापन नहीं, कभी नहीं</strong></td></tr>
+            <tr><td>कीमत</td><td>अक्सर सब्सक्रिप्शन</td><td><strong>शुरू करना मुफ़्त; Pro जीवन भर के लिए एक बार का भुगतान है (कोई सब्सक्रिप्शन नहीं)</strong></td></tr>
+            <tr><td>डायरी कहाँ रहती है?</td><td>कुछ को अकाउंट चाहिए या वे रिकॉर्डिंग अपलोड करते हैं</td><td><strong>सिर्फ़ आपके फ़ोन में, कोई अकाउंट नहीं</strong></td></tr>
+        </table>
+        <ul>
+            <li>🌙 नाइट लॉग स्क्रीन बंद रहते सुनता है और सिर्फ़ आपके trigger level से ऊपर का शोर सेव करता है, उसके समय, अवधि, चरम और औसत स्तर और एक छोटी आवाज़ क्लिप के साथ।</li>
+            <li>✏️ वह जो सिर्फ़ आप जानते हैं, उसके लिए आपकी अपनी एंट्री: शोर का प्रकार, कमरा, उसका आप पर असर, गवाह और फ़ोटो।</li>
+            <li>📄 उन कॉलम में PDF डायरी जो स्थानीय प्रशासन और मकान मालिक माँगते हैं, यह दिखाते हुए कि कौन सी पंक्तियाँ फ़ोन ने नापीं और कौन सी आपने लिखीं।</li>
+            <li>⭐ Pro: UK council noise diary और German Lärmprotokoll लेआउट, एक ZIP में आवाज़ क्लिप और फ़ोटो, और घंटे और दिन के हिसाब से patterns।</li>
+        </ul>
+        <h3>⚠️ जानने लायक बातें</h3>
+        <ul>
+            <li>स्तर अनुमानित हैं: फ़ोन का माइक्रोफ़ोन कैलिब्रेटेड साउंड लेवल मीटर नहीं है। अगर कोई उधार मिल सके तो 🎯 Calibrate इस्तेमाल करें।</li>
+            <li>फ़ोन को चार्ज पर रखें और नाइट लॉग के सुनते समय उस पर संगीत न चलाएँ।</li>
+            <li>नाइट लॉग का इस्तेमाल उस शोर के लिए करें जो आपके घर तक पहुँचता है। दूसरे लोगों की बातचीत रिकॉर्ड करना आपके यहाँ मना हो सकता है; आप आवाज़ क्लिप बंद कर सकते हैं।</li>
+        </ul>
+    </div>
+    <h2>ऐप स्क्रीनशॉट गैलरी</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../noise-diary-buddy/noise-diary-buddy-meter.jpg" alt="Meter"><p><strong>1. Meter</strong><br>अभी कितनी तेज़ आवाज़ है (अनुमानित dB), आपके trigger level और पिछले 60 सेकंड के साथ।</p></div>
+        <div class="screenshot-card"><img src="../../noise-diary-buddy/noise-diary-buddy-night-log.jpg" alt="Night log"><p><strong>2. Night log</strong><br>स्क्रीन बंद रहते सुनता है और trigger से ऊपर का हर शोर सेव करता है।</p></div>
+        <div class="screenshot-card"><img src="../../noise-diary-buddy/noise-diary-buddy-diary.jpg" alt="Diary"><p><strong>3. Diary</strong><br>हर एंट्री अपने समय और अवधि के साथ, और जो आप खुद जोड़ते हैं: कमरा, असर, गवाह और नोट।</p></div>
+        <div class="screenshot-card"><img src="../../noise-diary-buddy/noise-diary-buddy-entry.jpg" alt="Your details"><p><strong>4. Your details</strong><br>शोर का प्रकार, कमरा, उसका आप पर असर, गवाह, नोट और फ़ोटो।</p></div>
+        <div class="screenshot-card"><img src="../../noise-diary-buddy/noise-diary-buddy-report.jpg" alt="Report"><p><strong>5. Report</strong><br>लेआउट और अवधि चुनें, अपने ब्योरे जोड़ें, PDF या CSV शेयर करें।</p></div>
+        <div class="screenshot-card"><img src="../../noise-diary-buddy/noise-diary-buddy-pdf.jpg" alt="PDF noise diary"><p><strong>6. PDF noise diary</strong><br>हर पंक्ति बताती है कि उसे फ़ोन ने नापा या आपने लिखा।</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">स्क्रीनशॉट: Samsung Galaxy S24 और S20 फ़ोन पर Noise Diary Buddy 1.0 और 1.6, नमूना ब्योरे टाइप किए हुए।</p>
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 लेख &amp; गाइड</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-keep-a-noise-diary-noisy-neighbours.html" style="color: inherit; font-weight: bold; text-decoration: none;">शोर मचाने वाले पड़ोसियों के लिए शोर की डायरी कैसे रखें</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>

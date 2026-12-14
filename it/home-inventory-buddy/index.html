@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuale utente e schermate — Home Inventory Buddy</title>
+    <meta name="description" content="Home Inventory Buddy tiene un elenco di tutto ciò che possiedi, stanza per stanza, con foto, valori, numeri di serie e scontrini, e crea un PDF per una richiesta di risarcimento all&#x27;assicurazione della casa dopo un furto, un incendio o un&#x27;alluvione. ZIP di backup che sopravvive a un telefono rubato. Niente pubblicità, un solo pagamento, nessun abbonamento.">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #A5B4FC; }
+        h2 { color: #C7D2FE; margin-top: 30px; }
+        h3 { color: #FDE68A; }
+        p, li { color: #CBD5E1; }
+        .section-box { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 20px; }
+        .screenshot-card { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 12px; text-align: center; }
+        .screenshot-card img { width: 100%; border-radius: 8px; border: 1px solid #475569; }
+        .footer { margin-top: 50px; font-size: 13px; color: #94A3B8; border-top: 1px solid #233554; padding-top: 20px; text-align: center; }
+        a { color: #A5B4FC; text-decoration: none; }
+        .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
+        .rival-table th { background: #0A192F; color: #C7D2FE; }
+        .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
+        .btn { display: inline-block; background-color: #112240; color: #A5B4FC; border: 1px solid #A5B4FC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
+        .btn:hover { background-color: #A5B4FC; color: #0A192F; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/home-inventory-buddy/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/home-inventory-buddy/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/home-inventory-buddy/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/home-inventory-buddy/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/home-inventory-buddy/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/home-inventory-buddy/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/home-inventory-buddy/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/home-inventory-buddy/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/home-inventory-buddy/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/home-inventory-buddy/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/home-inventory-buddy/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/home-inventory-buddy/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/home-inventory-buddy/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/home-inventory-buddy/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/it/home-inventory-buddy/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Italiano ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="../../home-inventory-buddy/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="../../es/home-inventory-buddy/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="../../pt/home-inventory-buddy/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="../../fr/home-inventory-buddy/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="../../de/home-inventory-buddy/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="../../it/home-inventory-buddy/index.html" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li>
+                <li><a href="../../tr/home-inventory-buddy/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="../../id/home-inventory-buddy/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="../../ar/home-inventory-buddy/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="../../hi/home-inventory-buddy/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="../../ja/home-inventory-buddy/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="../../ko/home-inventory-buddy/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="../../zh/home-inventory-buddy/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "it";
+        var pages = {"en": "../../home-inventory-buddy/index.html", "es": "../../es/home-inventory-buddy/index.html", "pt": "../../pt/home-inventory-buddy/index.html", "fr": "../../fr/home-inventory-buddy/index.html", "de": "../../de/home-inventory-buddy/index.html", "it": "../../it/home-inventory-buddy/index.html", "tr": "../../tr/home-inventory-buddy/index.html", "id": "../../id/home-inventory-buddy/index.html", "ar": "../../ar/home-inventory-buddy/index.html", "hi": "../../hi/home-inventory-buddy/index.html", "ja": "../../ja/home-inventory-buddy/index.html", "ko": "../../ko/home-inventory-buddy/index.html", "zh": "../../zh/home-inventory-buddy/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <h1>🏠 Home Inventory Buddy — Manuale utente</h1>
+    <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versione internazionale</p>
+    <p class="app-lang-note">L'app è in inglese. I nomi dei pulsanti e delle schede sono mostrati qui in inglese, come li vedrai nell'app.</p>
+    <img src="../../home-inventory-buddy/home-inventory-buddy-feature-banner.png" alt="Home Inventory Buddy: tutto ciò che possiedi, pronto per una richiesta di risarcimento" class="banner-img">
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/index.html">&larr; Torna a AppStack Studio</a></p>
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.homeinventorybuddy&amp;hl=it" class="btn">▶️ Scaricalo su Google Play</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/home-inventory-buddy/privacy.html" class="btn">🔒 Informativa sulla privacy (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/home-inventory-buddy/support.html" class="btn">🛟 Assistenza app (English)</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/terms.html" class="btn">📄 Termini di servizio (English)</a>
+    </div>
+
+    <div class="section-box">
+        <h2>📖 Manuale di Home Inventory Buddy</h2>
+        <p>Tutto quello che segue è il testo del Manuale dell'app (scheda 📖 Manual), tradotto.</p>
+
+
+        <h3>👋 Cosa fa Home Inventory Buddy</h3>
+        <p>Home Inventory Buddy tiene un elenco delle cose che possiedi, stanza per stanza, con foto, quanto vale ciascuna, quando e dove l'hai comprata, numeri di serie, garanzie e scontrini. Dopo un furto, un incendio o un'alluvione, le assicurazioni chiedono cosa avevi e quanto valeva: l'elenco in PDF risponde a questo, con le foto come prova.</p>
+        <p>Home Inventory Buddy è un elenco dei tuoi beni. Non vende né organizza assicurazioni e non contatta la tua assicurazione: sei tu a decidere a chi inviare il PDF.</p>
+
+        <h3>🏠 Stanze</h3>
+        <p>Inizia con 🏠 Rooms › ＋ Add a room, e scegli una stanza (Soggiorno, Cucina, Garage e così via) o scrivi la tua. Ogni stanza mostra quanti oggetti ha e quanto valgono. Tocca una stanza per vedere i suoi oggetti; ✏️ la rinomina, 🗑 la elimina con tutto ciò che contiene.</p>
+
+        <h3>📦 Aggiungere un oggetto</h3>
+        <p>In una stanza, tocca ＋ Add an item. Serve solo il nome; il resto aiuta una richiesta di risarcimento:</p>
+        <ul>
+            <li>Tipo (elettronica, mobili, gioielli e così via)</li>
+            <li>Valore: quanto costerebbe sostituirlo (o quanto hai pagato), per uno, e quanti ne hai</li>
+            <li>Marca / modello e numero di serie (su un'etichetta sul retro o sotto; la polizia lo usa per restituire i beni rubati)</li>
+            <li>Quando e dove l'hai comprato, e quando finisce la garanzia</li>
+            <li>Note</li>
+        </ul>
+        <p>Poi aggiungi 📷 foto dell'oggetto e 🧾 scontrini: scatta una foto ora, o scegline che hai già. Le foto vengono salvate fino a 1600 pixel di larghezza, che bastano per una richiesta di risarcimento e fanno risparmiare spazio.</p>
+
+        <h3>💡 Consigli per un buon inventario</h3>
+        <ul>
+            <li>Fotografa prima tutta la stanza, poi ogni cosa di valore.</li>
+            <li>Fotografa i numeri di serie e le etichette.</li>
+            <li>Gioielli, orologi e arte: aggiungi foto ravvicinate ed eventuali certificati di valutazione come scontrino.</li>
+            <li>Fai una stanza alla volta; è più veloce di quanto sembri.</li>
+            <li>Aggiornalo quando compri qualcosa di costoso e fai un nuovo backup.</li>
+        </ul>
+
+        <h3>🔎 Oggetti</h3>
+        <p>La scheda 🔎 Items elenca tutto in ogni stanza, con una casella di ricerca. Tocca un oggetto per vederlo o modificarlo. ⏳ Warranty ending mostra gli oggetti la cui garanzia finisce nei prossimi 30 giorni.</p>
+
+        <h3>📄 Report</h3>
+        <ul>
+            <li>📄 Inventory PDF: ogni stanza con una tabella dei totali, poi ogni oggetto con la sua prima foto e i dettagli (gratis).</li>
+            <li>🧾 Claim pack (Pro): spunta gli oggetti per cui chiedi il risarcimento, per esempio tutto ciò che è stato rubato dal soggiorno. Il PDF li elenca con il loro totale, poi ogni foto e scontrino di ogni oggetto, in grande.</li>
+            <li>📊 Spreadsheet (Pro): ogni oggetto come file CSV per Excel o Google Sheets, con la valuta in una colonna propria.</li>
+        </ul>
+        <p>Il tuo nome, indirizzo e numero di polizza (✏️ Your details) vengono stampati in cima ai PDF se li inserisci. Restano su questo telefono.</p>
+        <p>📄 Paper: A4 o Letter, in 📄 Reports e nella scheda Manual. Viene impostato in base alla tua regione; toccalo per cambiarlo. Ogni PDF usa il formato carta mostrato.</p>
+
+        <h3>🌍 Qualsiasi valuta</h3>
+        <p>I valori sono nella valuta del tuo telefono, scritti come il tuo telefono scrive il denaro (per esempio £1,299.99, 1.299,99 € o ¥150,000). Per usare un'altra valuta, tocca Change the currency in 📄 Reports. L'app non converte mai gli importi: i numeri che hai scritto restano così come sono.</p>
+
+        <h3>💾 Backup e ripristino</h3>
+        <p>Il tuo elenco è conservato solo su questo telefono. Se il telefono viene rubato nello stesso furto, o si rompe, l'elenco va con esso, quindi tieni un backup altrove.</p>
+        <ul>
+            <li>💾 Make a backup (Pro) crea un unico file ZIP con l'elenco e ogni foto. Salvalo su Google Drive o su un altro cloud che usi, invialo a te stesso per email o copialo su un computer. Ne crei uno nuovo dopo aver aggiunto cose.</li>
+            <li>♻️ Restore from a backup (gratis) legge uno ZIP di backup, per esempio su un telefono nuovo, e sostituisce con esso ciò che c'è nell'app. Chiede prima e controlla il file prima di cambiare qualsiasi cosa. Il backup conserva anche la valuta dei tuoi valori, e un ripristino la rimette a posto.</li>
+        </ul>
+
+        <h3>🔔 Promemoria di garanzia (Pro)</h3>
+        <p>Attiva 🔔 Warranty reminders in 📄 Reports. Circa una volta al giorno Android lascia che l'app controlli, e per ogni oggetto la cui garanzia finisce nei prossimi 30 giorni ricevi una notifica, così c'è ancora tempo per far riparare un difetto. Se cambi la data di garanzia, ricevi di nuovo un promemoria per la nuova data. Android può chiederti di consentire le notifiche.</p>
+        <p>Se Android blocca le notifiche dell'app, 📄 Reports mostra 🔕 Notifications are blocked: toccalo per consentirle.</p>
+
+        <h3>⭐ Free e Pro</h3>
+        <p>Gratis: fino a 2 stanze e 25 oggetti, con foto, scontrini, valori e totali, il PDF dell'inventario e il ripristino di un backup. Niente pubblicità.</p>
+        <p>Pro (un solo pagamento, nessun abbonamento): stanze e oggetti illimitati, il backup ZIP, il claim pack, il foglio di calcolo e i promemoria di garanzia.</p>
+        <p>Tocca GO PRO in alto. Restore purchase ti ridà Pro su un telefono nuovo con lo stesso account Google.</p>
+
+        <h3>🔒 Privacy</h3>
+        <p>Nessun account, nessun accesso e nessuna pubblicità. Il tuo elenco, le foto e i dettagli sono conservati solo nella memoria dell'app su questo telefono, e non sono inclusi nei backup di Android. Home Inventory Buddy non ha server. Un PDF, un foglio di calcolo o un backup lascia il telefono solo quando lo condividi tu.</p>
+        <p>Google Play gestisce l'acquisto di Pro.</p>
+
+        <h3>About</h3>
+        <p>Home Inventory Buddy v1.9 (Build 10)</p>
+        <p>Editore: AppStack Studio</p>
+
+        <h3>⚡ PERCHÉ HOME INVENTORY BUDDY</h3>
+        <table class="rival-table">
+            <tr><th>Domanda</th><th>Molte app di inventario della casa</th><th>Home Inventory Buddy</th></tr>
+            <tr><td>Prezzo</td><td>Abbonamenti mensili o annuali</td><td><strong>Gratis per 2 stanze e 25 oggetti; Pro è un unico pagamento per sempre (nessun abbonamento)</strong></td></tr>
+            <tr><td>Dov'è il mio elenco?</td><td>Spesso nel cloud di chi ha fatto l'app, dietro un account</td><td><strong>Sul tuo telefono, nessun account; tieni tu il tuo ZIP di backup dove preferisci</strong></td></tr>
+            <tr><td>Valuta</td><td>Spesso una sola valuta</td><td><strong>Qualsiasi valuta: quella del tuo telefono, o una che scegli, scritta come il tuo telefono scrive il denaro</strong></td></tr>
+            <tr><td>Pubblicità?</td><td>Alcune hanno pubblicità</td><td><strong>Mai pubblicità</strong></td></tr>
+        </table>
+        <ul>
+            <li>📄 Un elenco PDF stanza per stanza, con i totali e una foto di ogni oggetto, pronto da inviare con una richiesta di risarcimento.</li>
+            <li>🧾 Un claim pack solo per gli oggetti per cui chiedi il risarcimento, con ogni foto e scontrino in grande.</li>
+            <li>💾 Un backup che sopravvive a un telefono rubato o rotto, e ♻️ ripristino su uno nuovo.</li>
+            <li>🔔 Promemoria di garanzia 30 giorni prima che una garanzia finisca.</li>
+        </ul>
+        <h3>⚠️ DA SAPERE</h3>
+        <ul>
+            <li>Home Inventory Buddy è un elenco dei tuoi beni. Non vende né organizza assicurazioni e non contatta nessuna assicurazione.</li>
+            <li>I valori sono quelli che scrivi tu. È la tua assicurazione a decidere cosa paga una richiesta di risarcimento.</li>
+            <li>Gli importi non vengono mai convertiti tra valute: i numeri che scrivi restano così come sono.</li>
+            <li>L'elenco è solo sul tuo telefono finché non fai un backup: tienine uno altrove.</li>
+        </ul>
+    </div>
+    <h2>Galleria degli screenshot</h2>
+    <div class="screenshot-grid">
+        <div class="screenshot-card"><img src="../../home-inventory-buddy/home-inventory-buddy-rooms.jpg" alt="Stanze con il numero di oggetti e i valori"><p><strong>1. Rooms</strong><br>Ogni stanza con i suoi oggetti e il valore, qui in euro: qualsiasi valuta, mai convertita.</p></div>
+        <div class="screenshot-card"><img src="../../home-inventory-buddy/home-inventory-buddy-room.jpg" alt="Oggetti del soggiorno con le foto"><p><strong>2. Una stanza</strong><br>Ogni oggetto con la sua foto, il valore e la garanzia.</p></div>
+        <div class="screenshot-card"><img src="../../home-inventory-buddy/home-inventory-buddy-item.jpg" alt="Un oggetto con i suoi dettagli e le sue foto"><p><strong>3. Un oggetto</strong><br>Dettagli, foto e scontrini.</p></div>
+        <div class="screenshot-card"><img src="../../home-inventory-buddy/home-inventory-buddy-reports.jpg" alt="Reports: inventory PDF, claim pack, foglio di calcolo, backup"><p><strong>4. Reports</strong><br>Inventory PDF, claim pack, foglio di calcolo, backup e 🌍 valuta.</p></div>
+    </div>
+    <p style="font-size: 13px; color: #94A3B8;">Schermate: Home Inventory Buddy 1.5 (Rooms, Room, Item) e 1.9 (Reports) su telefoni Samsung Galaxy, con oggetti di esempio (foto da Pexels).</p>
+    <div class="section-box" style="margin-top: 20px;">
+        <h3>📚 Articoli e guide</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/articles/home-inventory-for-insurance-claims.html" style="color: inherit; font-weight: bold; text-decoration: none;">Come fare un inventario della casa per le richieste di risarcimento (prima di averne bisogno)</a></p>
+    </div>
+
+    
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio. All rights reserved. | Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>
+    </div>
+</body>
+</html>
