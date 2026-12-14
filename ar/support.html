@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدعم وأمان البيانات — AppStack Studio</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 24px 16px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: var(--accent-green);
+            margin: 0 0 8px 0;
+            font-size: 1.8rem;
+        }
+
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: var(--accent-green);
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 24px 16px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        h2 {
+            color: var(--accent-green);
+            font-size: 1.3rem;
+            margin-top: 20px;
+        }
+
+        p, li {
+            color: #DDDDDD;
+            font-size: 0.95rem;
+        }
+
+        a {
+            color: var(--accent-green);
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+            color: var(--subtext-color);
+            font-size: 0.85rem;
+        }
+
+        footer a {
+            color: var(--accent-green);
+        }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/support.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/support.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/support.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/support.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/support.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/support.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/support.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/support.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/support.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/support.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/support.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/support.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/support.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ar/support.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 العربية ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/support.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/support.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/support.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/support.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/support.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/support.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/support.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/support.html" hreflang="ar" lang="ar" data-lang="ar" aria-current="true">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/support.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/support.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/support.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/support.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ar";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/support.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/support.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/support.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/support.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/support.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/support.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/support.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/support.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/support.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/support.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/support.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/support.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/support.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+
+<header>
+    <h1>🛡️ دعم العملاء وأمان البيانات</h1>
+    <p>AppStack Studio</p>
+</header>
+
+<nav>
+    <a href="https://daverimmeruk.github.io/appstack-studio/ar/index.html">🏠 الصفحة الرئيسية للاستوديو</a>
+    <a href="https://daverimmeruk.github.io/appstack-studio/ar/privacy.html">🔒 سياسة الخصوصية الرئيسية</a>
+    <a href="https://daverimmeruk.github.io/appstack-studio/ar/support.html">🛡️ دعم الاستوديو</a>
+</nav>
+
+<div class="container">
+    <div class="card">
+        <h2>📬 دعم العملاء ومعلومات الاتصال</h2>
+        <p>إذا كنت تحتاج إلى مساعدة في أي تطبيق من AppStack Studio، أو لديك طلب ميزة أو سؤال عن الفواتير، فراسلنا بالبريد الإلكتروني. يفيدنا أن تذكر اسم التطبيق وطراز هاتفك وإصدار Android وإصدار التطبيق (يظهر في نهاية دليل كل تطبيق).</p>
+        <ul>
+            <li><strong>البريد الإلكتروني للدعم:</strong> <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></li>
+            <li><strong>الصفحة الرئيسية للاستوديو:</strong> <a href="https://daverimmeruk.github.io/appstack-studio/ar/index.html">https://daverimmeruk.github.io/appstack-studio/index.html</a></li>
+            <li><strong>المطوّر:</strong> AppStack Studio</li>
+        </ul>
+
+        <h2>❓ صفحة الدعم الخاصة بكل تطبيق</h2>
+        <p>لكل تطبيق صفحة دعم فيها إجابات عن أكثر أسئلته شيوعاً:</p>
+        <ul>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/cell-tower-finder/support.html">Cell Tower Finder</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/car-finder/carfinder-support.html">Car Finder</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/cellcoverage/cellcoverage-support.html">CellCoverage 5g</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/banking-buddy/banking-buddy-support.html">Banking Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/wifi-buddy/wifi-buddy-support.html">Wi-Fi Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/app-cleaner-buddy/app-cleaner-buddy-support.html">App-Cleaner Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/phone-check-buddy/support.html">Phone Check Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/game-ready-buddy/support.html">Game Ready Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/charger-check-buddy/support.html">Charger Check Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/scam-check-buddy/support.html">Scam Check Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/level-tilt-buddy/support.html">Level &amp; Tilt Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/noise-diary-buddy/support.html">Noise Diary Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/renter-evidence-buddy/support.html">Renter Evidence Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/light-meter-buddy/support.html">Light Meter Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/home-inventory-buddy/support.html">Home Inventory Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/fridge-temp-log-buddy/support.html">Fridge Temp Log Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/meter-reading-buddy/support.html">Meter Reading Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/moving-box-buddy/support.html">Moving Box Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/plant-care-buddy/support.html">Plant Care Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/car-care-buddy/support.html">Car Care Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/returns-buddy/support.html">Returns Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/stud-metal-finder-buddy/support.html">Stud &amp; Metal Finder Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/speed-gps-buddy/support.html">Speed &amp; GPS Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/doc-scan-buddy/support.html">Doc Scan Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/qr-buddy/support.html">QR Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/pantry-expiry-buddy/support.html">Pantry Expiry Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/appliance-cost-buddy/support.html">Appliance Cost Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/pet-care-buddy/support.html">Pet Care Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/barometer-altitude-buddy/support.html">Barometer &amp; Altitude Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/bluetooth-finder-buddy/support.html">Bluetooth Finder Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/area-measure-buddy/support.html">Area Measure Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/sun-position-buddy/support.html">Sun Position Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/vibration-meter-buddy/support.html">Vibration Meter Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/mileage-log-buddy/support.html">Mileage Log Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/shift-rota-buddy/support.html">Shift Rota Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/ev-charge-log-buddy/support.html">EV Charge Log Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/tune-tempo-buddy/support.html">Tune &amp; Tempo Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/fishing-log-buddy/support.html">Fishing Log Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/teleprompter-buddy/support.html">Teleprompter Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/golf-distance-buddy/support.html">Golf Distance Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/bike-care-buddy/support.html">Bike Care Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/kitchen-convert-buddy/support.html">Kitchen Convert Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/pool-spa-buddy/support.html">Pool &amp; Spa Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/sleep-sounds-buddy/support.html">Sleep Sounds Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/split-bill-buddy/support.html">Split Bill Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/invoice-buddy/support.html">Invoice Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/reading-log-buddy/support.html">Reading Log Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/journal-buddy/support.html">Journal Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/gym-log-buddy/support.html">Gym Log Buddy</a></li>
+            <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/business-card-buddy/support.html">Business Card Buddy</a></li>
+        </ul>
+
+        <h2>⭐ المشتريات</h2>
+        <p>يُشترى Pro (وأرصدة Phone Check Buddy) عبر Google Play، بدفعة واحدة وبلا اشتراك. يعود Pro تلقائياً على هاتف جديد بحساب Google نفسه. للحصول على استرداد، استخدم طلب الاسترداد في Google Play، أو راسلنا بالبريد الإلكتروني مع رقم طلبك (يبدأ بـ GPA.).</p>
+
+        <h2>🗑️ سياسة حذف الحساب والبيانات</h2>
+        <p>لا تستخدم تطبيقات AppStack Studio حسابات أو كلمات مرور، وليس لدينا خوادم تخزّن بياناتك. ما يحفظه التطبيق يبقى على هاتفك. والبيانات الوحيدة التي تمرّ عبر خدمة على الإنترنت هي تقرير Phone Check Buddy الذي تختار إرساله برمز فحص: يُقفَل بالرمز فلا نستطيع قراءته، ويُحذف فور استخدام الرمز، ولا يمكن فتحه بعد 7 أيام.</p>
+        <p>لمسح كل ما خزّنه التطبيق على هاتفك:</p>
+        <ol>
+            <li>افتح تطبيق <strong>Settings</strong> في هاتفك.</li>
+            <li>انتقل إلى <strong>Apps › [التطبيق]</strong>.</li>
+            <li>اضغط <strong>Storage › Clear storage</strong> (تقول بعض الهواتف Clear data)، أو ألغِ تثبيت التطبيق.</li>
+        </ol>
+
+        <h2>📊 أمان البيانات في Google Play</h2>
+        <p>في صفحة كل تطبيق على Google Play قسم Data safety، وتذكر سياسة الخصوصية الخاصة بكل تطبيق بالضبط ما يقرأه ويخزّنه ويرسله. انظر <a href="https://daverimmeruk.github.io/appstack-studio/ar/privacy.html">سياسة الخصوصية الرئيسية</a> لمعرفة ما تشترك فيه كل تطبيقاتنا.</p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; AppStack Studio. جميع الحقوق محفوظة.</p>
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/ar/index.html">الصفحة الرئيسية للاستوديو</a> | <a href="https://daverimmeruk.github.io/appstack-studio/ar/privacy.html">سياسة الخصوصية</a></p>
+</footer>
+
+
+</body>
+</html>

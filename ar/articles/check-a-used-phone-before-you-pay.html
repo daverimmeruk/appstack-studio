@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فحص هاتف مستعمل قبل أن تدفع: ماذا تختبر وكيف تعرف أن التقرير حقيقي — AppStack Studio</title>
+    <meta name="description" content="قد يبدو الهاتف المستعمل مثالياً وفيه سماعة أذن ميتة أو بطارية ضعيفة أو كاميرا لا تركّز. إليك ما يجب اختباره، وكيف يُظهر تقرير موقّع بشريحة الأمان في الهاتف نفسه أنه جاء فعلاً من ذلك الهاتف.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Checking a Used Phone Before You Pay: What to Test and How to Know the Report Is Real">
+    <meta property="og:description" content="A used phone can look perfect and still have a dead earpiece, a weak battery or a camera that won&#x27;t focus. Here is what to test, and how a report signed by the phone&#x27;s own security chip shows it really came from that phone.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/check-a-used-phone-before-you-pay.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Checking a Used Phone Before You Pay: What to Test and How to Know the Report Is Real",
+  "description": "A used phone can look perfect and still have a dead earpiece, a weak battery or a camera that won't focus. Here is what to test, and how a report signed by the phone's own security chip shows it really came from that phone.",
+  "datePublished": "2026-12-01",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/check-a-used-phone-before-you-pay.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Phone Check Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.phonecheckbuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/check-a-used-phone-before-you-pay.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/check-a-used-phone-before-you-pay.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 العربية ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/check-a-used-phone-before-you-pay.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/check-a-used-phone-before-you-pay.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/check-a-used-phone-before-you-pay.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/check-a-used-phone-before-you-pay.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/check-a-used-phone-before-you-pay.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/check-a-used-phone-before-you-pay.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/check-a-used-phone-before-you-pay.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/check-a-used-phone-before-you-pay.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/check-a-used-phone-before-you-pay.html" hreflang="ar" lang="ar" data-lang="ar" aria-current="true">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/check-a-used-phone-before-you-pay.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/check-a-used-phone-before-you-pay.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/check-a-used-phone-before-you-pay.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/check-a-used-phone-before-you-pay.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ar";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/check-a-used-phone-before-you-pay.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/check-a-used-phone-before-you-pay.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/check-a-used-phone-before-you-pay.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/check-a-used-phone-before-you-pay.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/check-a-used-phone-before-you-pay.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/check-a-used-phone-before-you-pay.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/check-a-used-phone-before-you-pay.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/check-a-used-phone-before-you-pay.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/check-a-used-phone-before-you-pay.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/check-a-used-phone-before-you-pay.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/check-a-used-phone-before-you-pay.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/check-a-used-phone-before-you-pay.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/check-a-used-phone-before-you-pay.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>فحص هاتف مستعمل قبل أن تدفع: ماذا تختبر وكيف تعرف أن التقرير حقيقي</h1>
+        <p>قد يبدو الهاتف المستعمل مثالياً وفيه سماعة أذن ميتة أو بطارية ضعيفة أو كاميرا لا تركّز. إليك ما يجب اختباره، وكيف يُظهر تقرير موقّع بشريحة الأمان في الهاتف نفسه أنه جاء فعلاً من ذلك الهاتف.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ar/index.html">🏠 الصفحة الرئيسية للاستوديو</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ar/phone-check-buddy/index.html">Phone Check Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.phonecheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>لماذا لا تكفي نظرة سريعة</h2>
+<p>قد يعمل الهاتف المستعمل ويبدو نظيفاً وفيه عطل لا تكتشفه إلا لاحقاً: سماعة مكالمات صوتها خافت، أو ميكروفون يطقطق، أو كاميرا لا تفتح، أو بطارية تفرغ عند الغداء. والصور في الإعلان لا تستطيع إظهار شيء من ذلك.</p>
+<h2>ما الذي تفحصه في هاتف مستعمل</h2>
+<ul>
+<li><strong>المواصفات:</strong> الطراز وإصدار Android والمعالج والذاكرة (RAM) والتخزين والشاشة والكاميرات وSIM، تُقرأ من الهاتف نفسه لا من الإعلان.</li>
+<li><strong>السماعة وسماعة المكالمات:</strong> نغمة تُشغَّل ويقيسها كل ميكروفون.</li>
+<li><strong>الاهتزاز:</strong> يُقاس بحسّاس الحركة بينما يستقر الهاتف ساكناً.</li>
+<li><strong>الكاميرات:</strong> تُفتح كل واحدة ويُفحص مشهدها.</li>
+<li><strong>GPS وBluetooth:</strong> موقع من الأقمار الصناعية خلال 60 ثانية، واكتشاف الأجهزة القريبة.</li>
+<li><strong>البطارية:</strong> شحنها وحرارتها وتقدير لصحتها.</li>
+<li><strong>الأجزاء التي تحتاج إلى يد:</strong> المصباح وحسّاس القرب وشاشة اللمس وألوان الشاشة والأزرار والشحن، وهذه تحتاج إلى شخص.</li>
+</ul>
+<h2>فحص هاتف ليس في يدك</h2>
+<p>مع Phone Check Buddy تضغط <strong>🛒 Check a phone</strong> وتحصل على رمز فحص مثل 7K4M-29QX-D3HZ. أرسله برسالة نصية أو WhatsApp أو البريد الإلكتروني أو رسالة في سوق إلكتروني. يثبّت صاحب الهاتف التطبيق (مجاناً)، ويكتب الرمز، فيختبر هاتفه نفسه في نحو دقيقتين ويرسل التقرير إليك.</p>
+<h2>كيف تعرف أن التقرير حقيقي</h2>
+<p>تُوقَّع النتائج داخل شريحة الأمان في الهاتف نفسه وتُفحص مقابل شهادات Google. ويبيّن التقرير هل هو تماماً كما أنتجه الاختبار، وهل بدأ الهاتف ببرمجيات الشركة المصنّعة غير المعدّلة ومحمّل إقلاع (bootloader) مقفل، وهل مفاتيحه في قائمة Google للمفاتيح المسحوبة. وإذا تغيّر التقرير أو لم توقّعه شريحة أمان هاتف حقيقي، فلا يُعرض إطلاقاً.</p>
+<h2>إثبات هاتفك أنت</h2>
+<p>تبيع هاتفك أو تبادله؟ اضغط <strong>🏷️ Prove my phone</strong>، وضعه مسطّحاً في غرفة هادئة ودعه يختبر نفسه. تحصل على رمز تضعه في إعلانك، ويمكن لأي شخص كتابته مجاناً ليرى التقرير الموثّق.</p>
+<p>كتابة الرمز مجانية دائماً. وإنشاء رمز فحص يستهلك رصيداً واحداً (1 credit)، أو يمنحك Pro رموزاً غير محدودة بدفعة واحدة وبلا اشتراك.</p>
+        <div class="cta">
+            <p><strong>Phone Check Buddy</strong> متوفر على Google Play.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.phonecheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">احصل عليه من Google Play</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ar/phone-check-buddy/index.html">اقرأ الدليل الميداني الكامل لـ Phone Check Buddy</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ar/index.html">الصفحة الرئيسية للاستوديو</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ar/phone-check-buddy/index.html">Phone Check Buddy</a>
+    </footer>
+
+</body>
+</html>

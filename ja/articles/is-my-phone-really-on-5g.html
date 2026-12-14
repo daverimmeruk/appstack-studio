@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>本当に 5G につながっている？ 5G アイコンの意味（NSA、SA、5G+） — AppStack Studio</title>
+    <meta name="description" content="5G アイコンは出ているのに 4G のように遅い？ スマホが実際に 5G として示しているものは何か、5G NSA、5G SA、5G+ の違い、そしてご自身のスマホで本当の 5G の状態と信号を確認する方法を紹介します。">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Is My Phone Really on 5G? What the 5G Icon Means (NSA, SA and 5G+)">
+    <meta property="og:description" content="The 5G icon is on but it feels like 4G? Here is what your phone actually means by 5G, the difference between 5G NSA, 5G SA and 5G+, and how to check your real 5G status and signal on your own phone.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-really-on-5g.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Is My Phone Really on 5G? What the 5G Icon Means (NSA, SA and 5G+)",
+  "description": "The 5G icon is on but it feels like 4G? Here is what your phone actually means by 5G, the difference between 5G NSA, 5G SA and 5G+, and how to check your real 5G status and signal on your own phone.",
+  "datePublished": "2026-11-26",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-really-on-5g.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "CellCoverage 5g",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.cellcoverage5g"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-really-on-5g.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/is-my-phone-really-on-5g.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/is-my-phone-really-on-5g.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/is-my-phone-really-on-5g.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/is-my-phone-really-on-5g.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/is-my-phone-really-on-5g.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/is-my-phone-really-on-5g.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/is-my-phone-really-on-5g.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/is-my-phone-really-on-5g.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/is-my-phone-really-on-5g.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/is-my-phone-really-on-5g.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/is-my-phone-really-on-5g.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/is-my-phone-really-on-5g.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-really-on-5g.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/is-my-phone-really-on-5g.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 日本語 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-really-on-5g.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/is-my-phone-really-on-5g.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/is-my-phone-really-on-5g.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/is-my-phone-really-on-5g.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/is-my-phone-really-on-5g.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/is-my-phone-really-on-5g.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/is-my-phone-really-on-5g.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/is-my-phone-really-on-5g.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/is-my-phone-really-on-5g.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/is-my-phone-really-on-5g.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/is-my-phone-really-on-5g.html" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/is-my-phone-really-on-5g.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/is-my-phone-really-on-5g.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ja";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-really-on-5g.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/is-my-phone-really-on-5g.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/is-my-phone-really-on-5g.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/is-my-phone-really-on-5g.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/is-my-phone-really-on-5g.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/is-my-phone-really-on-5g.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/is-my-phone-really-on-5g.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/is-my-phone-really-on-5g.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/is-my-phone-really-on-5g.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/is-my-phone-really-on-5g.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/is-my-phone-really-on-5g.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/is-my-phone-really-on-5g.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/is-my-phone-really-on-5g.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>本当に 5G につながっている？ 5G アイコンの意味（NSA、SA、5G+）</h1>
+        <p>5G アイコンは出ているのに 4G のように遅い？ スマホが実際に 5G として示しているものは何か、5G NSA、5G SA、5G+ の違い、そしてご自身のスマホで本当の 5G の状態と信号を確認する方法を紹介します。</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ja/index.html">🏠 スタジオホーム</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ja/cellcoverage/index.html">CellCoverage 5g</a>
+        <a href="https://play.google.com/store/apps/details?id=com.cellcoverage5g&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>5G アイコンは、思っているとおりの意味とは限らない</h2>
+<p>スマホのステータスバーに <strong>5G</strong> と表示されるのは、スマホが 5G 接続を使っているか、5G が接続の一部であることを意味します。その 5G の信号がどのくらい強いか、あるいはスマホが裏側で主に 4G に頼っているかどうかは、わかりません。そのため、アイコンは 5G なのに、ダウンロードが 4G と変わらない速さに感じることがあります。</p>
+<p>Android 自体は、アイコンが示す以上のことを知っています。スマホがどの種類の 5G に接続しているかを報告し、多くのスマホでは 5G の信号レベルも報告します。</p>
+<h2>スマホが報告できる 5G の種類</h2>
+<ul>
+<li><p><strong>5G NSA（ノンスタンドアロン）:</strong> 4G をアンカーとする 5G。スマホは制御のために 4G 接続を維持し、データ用に 5G を加えます。英国を含む多くのネットワークが、この種類の 5G を使っています。</p></li>
+<li><p><strong>5G SA（スタンドアロン）:</strong> 接続のすべてが 5G で、4G のアンカーはありません。</p></li>
+<li><p><strong>5G+:</strong> 一部のネットワークやスマホがプラス記号付きで表示する、大容量タイプの 5G。</p></li>
+<li><p><strong>5G を検出、スマホは 4G を使用中:</strong> スマホは 5G の信号を検出できますが、今は使っていません。近くに 5G があっても、アイコンは 4G と表示されることがあります。</p></li>
+<li><p><strong>ここでは 5G なし: 4G のみ:</strong> お客様のいる場所に 5G がないか、スマホが使える 5G がありません。</p></li>
+</ul>
+<h2>ご自身のスマホで本当の 5G の状態を確認する</h2>
+<p><strong>CellCoverage 5g</strong> を開いて、<strong>🗼 Step 1: Cell</strong> をタップします。画面には、スマホが測定した現在の接続が表示されます。通信会社、ネットワーク（4G または 5G）、バンド、信号レベル（RSRP）、RSRQ、SINR、セル ID です。</p>
+<p>その下の 5G の行には、スマホが報告している内容がそのまま表示されます。たとえば、<strong>「5G connected (NSA: 5G with a 4G anchor)」</strong>や<strong>「5G signal heard, phone using 4G」</strong>です。ステータスバーの 5G アイコンを動かしているのと同じ情報を読み取るため、推定されるものは何もありません。</p>
+<p>スマホが 5G の信号レベルも報告している場合は、その行に追加されます。たとえば、<strong>「5G signal -88 dBm · Good 5G」</strong>:</p>
+<ul>
+<li><p><strong>Excellent 5G:</strong> -80 dBm 以上。</p></li>
+<li><p><strong>Good 5G:</strong> -90 dBm まで。</p></li>
+<li><p><strong>Fair 5G:</strong> -100 dBm まで。</p></li>
+<li><p><strong>Weak 5G:</strong> -100 dBm 未満。</p></li>
+</ul>
+<p>すべてのスマホが 5G の信号レベルを報告するわけではありません。お使いのスマホが報告しない場合、アプリは推測せず、その旨を表示します。</p>
+<h2>屋内で 5G が弱くなる理由</h2>
+<p>高速な 5G の多くは、バンド <strong>n78（3,500 MHz）</strong>で動いています。周波数が高いほど多くのデータを運べますが、4G ほど壁を通り抜けられません。そのため、通りでは強い 5G が、数部屋奥に入ると弱くなったり、4G に切り替わったりすることがあります。</p>
+<ul>
+<li><p>基地局の方向を向いた窓で信号を確認してください。5G は、そこでずっと良い値を示すことがよくあります。</p></li>
+<li><p>壁、床、金属、省エネガラスは、いずれも信号を弱めます。</p></li>
+<li><p>4G や 5G の家庭用ルーターを使う場合は、5G の行が最も良い値を示す場所、通常は、基地局に面した側の窓に置いてください。</p></li>
+</ul>
+<h2>5G につながっていた場所を確認する</h2>
+<p>CellCoverage 5g の <strong>Map</strong> は、アプリを開いたまま歩いた場所に、ご自身の信号の測定値を色付きのリングで表示します。地図を <strong>5G Heatmap</strong> に切り替えると、信号が強かった場所だけでなく、スマホが実際に 5G につながっていた場所がわかります。</p>
+<p>5G の状態の行を含む Step 1 の画面は無料です。Pro は Google Play での一度きりの支払いで一生使えます。サブスクリプションはありません。</p>
+        <div class="cta">
+            <p><strong>CellCoverage 5g</strong> は Google Play で入手できます。</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.cellcoverage5g&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play で入手</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ja/cellcoverage/index.html">CellCoverage 5g のフィールドガイド全文を読む</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ja/index.html">スタジオホーム</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ja/cellcoverage/index.html">CellCoverage 5g</a>
+    </footer>
+
+</body>
+</html>

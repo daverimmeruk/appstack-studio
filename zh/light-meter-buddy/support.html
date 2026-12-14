@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>应用支持 — Light Meter Buddy | AppStack Studio</title>
+    <style>
+        :root { --bg-color: #0A192F; --card-bg: #112240; --primary-color: #FBBF24; --secondary-color: #FDE68A; --text-color: #F1F5F9; --text-muted: #94A3B8; --border-color: #233554; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; }
+        header { background-color: #020617; border-bottom: 1px solid var(--border-color); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+        .logo h1 { font-size: 1.4rem; color: var(--primary-color); }
+        nav a { color: var(--text-color); text-decoration: none; font-weight: 600; padding: 0.5rem 1rem; border-radius: 8px; background-color: #112240; border: 1px solid var(--border-color); }
+        .container { max-width: 900px; margin: 2.5rem auto; padding: 0 1.5rem; }
+        .card { background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem; margin-bottom: 1.5rem; }
+        h2 { color: var(--primary-color); font-size: 1.6rem; margin-bottom: 1rem; }
+        h3 { color: var(--secondary-color); margin: 1.4rem 0 0.5rem 0; font-size: 1.15rem; }
+        p, li { margin-bottom: 0.7rem; }
+        ul { margin-left: 1.5rem; }
+        a { color: var(--secondary-color); }
+        footer { background-color: #020617; border-top: 1px solid var(--border-color); text-align: center; padding: 2rem 1rem; margin-top: 3rem; color: var(--text-muted); font-size: 0.9rem; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/support.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/light-meter-buddy/support.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/light-meter-buddy/support.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/light-meter-buddy/support.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/light-meter-buddy/support.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/light-meter-buddy/support.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/light-meter-buddy/support.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/light-meter-buddy/support.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/light-meter-buddy/support.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/light-meter-buddy/support.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/light-meter-buddy/support.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/light-meter-buddy/support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/light-meter-buddy/support.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/support.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/zh/light-meter-buddy/support.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 中文（简体） ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/support.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/light-meter-buddy/support.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/light-meter-buddy/support.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/light-meter-buddy/support.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/light-meter-buddy/support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/light-meter-buddy/support.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/light-meter-buddy/support.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/light-meter-buddy/support.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/light-meter-buddy/support.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/light-meter-buddy/support.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/light-meter-buddy/support.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/light-meter-buddy/support.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/light-meter-buddy/support.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh" aria-current="true">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "zh";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/support.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/light-meter-buddy/support.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/light-meter-buddy/support.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/light-meter-buddy/support.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/light-meter-buddy/support.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/light-meter-buddy/support.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/light-meter-buddy/support.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/light-meter-buddy/support.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/light-meter-buddy/support.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/light-meter-buddy/support.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/light-meter-buddy/support.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/light-meter-buddy/support.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/light-meter-buddy/support.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <div class="logo"><h1>🛟 应用支持</h1></div>
+        <nav><a href="https://daverimmeruk.github.io/appstack-studio/zh/light-meter-buddy/index.html">🏠 Light Meter Buddy 主页</a></nav>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2>Light Meter Buddy — 问答</h2>
+
+            <h3>1. 它显示“Very dim”，但我看得很清楚。</h3>
+            <p>我们的眼睛在昏暗的光线下非常灵敏：黄昏时的房间可能低于 5 lux，看起来仍然很正常。手机光传感器以整数 lux 计数，并会把昏暗的光线向下取整，所以低于 5 lux 时，应用会显示“under 5 lux”和 🌑 Very dim，而不是一个它无法信任的数字。</p>
+
+            <h3>2. 我的另一部手机显示的数字不同。</h3>
+            <p>手机光传感器是为调节屏幕而做的，所以只是近似值：在我们的测试中，两部手机在同一盏灯下相差 15-30%。通俗文字的解答使用的是较宽的区间，所以这很少会改变答案。要比较各个测点，请用同一部手机测量所有测点。</p>
+
+            <h3>3. 光传感器在哪里？</h3>
+            <p>在屏幕顶部，前置摄像头旁边。让手机屏幕朝上，或朝向窗户或灯，并让您的手和影子远离它。</p>
+
+            <h3>4. 数字一直在变。</h3>
+            <p>光线在变化（闪烁的灯、云层），或者手机在移动。这个数字是最近 2 秒的中间值；请等待 🟢 Steady，或使用 ⏸ Hold 来冻结读数。</p>
+
+            <h3>5. 如何检查某个位置是否适合植物？</h3>
+            <p>打开 🪴 Plants，选择您的植物需要多少光照，白天把手机举到叶片的高度并朝向窗户。使用 Pro 时，📈 Light log 会整天记录该位置，并告诉您有多少小时的光线足够明亮。</p>
+
+            <h3>6. 光照日志停止了。</h3>
+            <p>日志只会在应用显示在屏幕上时记录。请把手机放在该位置并保持应用打开（长时间记录请接上电源）；屏幕会自己变暗以节省电量。如果您离开应用，日志会暂停，那段时间不会被计入。</p>
+
+            <h3>7. 我可以看英尺烛光而不是 lux 吗？</h3>
+            <p>可以：⚙️ Settings › Units。</p>
+
+            <h3>8. 我在另一部手机上购买了 Pro。如何找回？</h3>
+            <p>使用同一个 Google 账号，点击顶部的 GO PRO，然后点击 Restore purchase。</p>
+
+            <h3>9. Light Meter Buddy 需要任何权限吗？</h3>
+            <p>它从不向您请求任何权限。它读取光传感器（不需要权限），并把所有内容保存在您的手机上。（用于 Pro 购买的 Google Play 结算会自行添加互联网权限。）请参阅<a href="https://daverimmeruk.github.io/appstack-studio/zh/light-meter-buddy/privacy.html">隐私政策</a>。</p>
+        </div>
+
+        <div class="card">
+            <h2>联系方式</h2>
+            <p>📧 <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+            <p>请附上您的手机型号和 Android 版本。</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AppStack Studio。保留所有权利。 | 支持：<a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+    </footer>
+
+</body>
+</html>

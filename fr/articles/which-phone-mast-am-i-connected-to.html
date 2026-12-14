@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À quel pylône mon téléphone est-il connecté ? Comment le savoir sous Android — AppStack Studio</title>
+    <meta name="description" content="Votre téléphone parle à un seul pylône mobile à la fois. Voici comment voir sur quelle cellule vous êtes, à quelle distance se trouve le pylône et dans quelle direction votre signal devient plus fort, à partir des mesures de votre propre téléphone.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Which Phone Mast Is My Phone Connected To? How to Find Out on Android">
+    <meta property="og:description" content="Your phone talks to one mobile mast at a time. Here is how to see which cell you are on, how far away the mast is and which way your signal gets stronger, from your own phone&#x27;s readings.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/which-phone-mast-am-i-connected-to.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Which Phone Mast Is My Phone Connected To? How to Find Out on Android",
+  "description": "Your phone talks to one mobile mast at a time. Here is how to see which cell you are on, how far away the mast is and which way your signal gets stronger, from your own phone's readings.",
+  "datePublished": "2026-11-16",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/which-phone-mast-am-i-connected-to.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Cell Tower Finder",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.celltowerfinder.app"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/which-phone-mast-am-i-connected-to.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/which-phone-mast-am-i-connected-to.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Français ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/which-phone-mast-am-i-connected-to.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/which-phone-mast-am-i-connected-to.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/which-phone-mast-am-i-connected-to.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/which-phone-mast-am-i-connected-to.html" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/which-phone-mast-am-i-connected-to.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/which-phone-mast-am-i-connected-to.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/which-phone-mast-am-i-connected-to.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/which-phone-mast-am-i-connected-to.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/which-phone-mast-am-i-connected-to.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/which-phone-mast-am-i-connected-to.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/which-phone-mast-am-i-connected-to.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/which-phone-mast-am-i-connected-to.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/which-phone-mast-am-i-connected-to.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "fr";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/which-phone-mast-am-i-connected-to.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/which-phone-mast-am-i-connected-to.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/which-phone-mast-am-i-connected-to.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/which-phone-mast-am-i-connected-to.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/which-phone-mast-am-i-connected-to.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/which-phone-mast-am-i-connected-to.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/which-phone-mast-am-i-connected-to.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/which-phone-mast-am-i-connected-to.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/which-phone-mast-am-i-connected-to.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/which-phone-mast-am-i-connected-to.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/which-phone-mast-am-i-connected-to.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/which-phone-mast-am-i-connected-to.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/which-phone-mast-am-i-connected-to.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>À quel pylône mon téléphone est-il connecté ? Comment le savoir sous Android</h1>
+        <p>Votre téléphone parle à un seul pylône mobile à la fois. Voici comment voir sur quelle cellule vous êtes, à quelle distance se trouve le pylône et dans quelle direction votre signal devient plus fort, à partir des mesures de votre propre téléphone.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">🏠 Accueil du studio</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/fr/cell-tower-finder/index.html">Cell Tower Finder</a>
+        <a href="https://play.google.com/store/apps/details?id=com.celltowerfinder.app&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>Votre téléphone utilise une cellule à la fois</h2>
+<p>Un pylône de téléphonie porte généralement plusieurs cellules, chacune couvrant une direction sur une bande de fréquences. Votre téléphone
+se connecte à l'une d'elles (la cellule de service) et continue d'écouter les autres à proximité, prêt à changer si l'une
+devient plus forte. Savoir sur quelle cellule vous êtes, et à peu près où se trouve son pylône, aide à comprendre pourquoi le
+signal est bon dans une pièce et mauvais dans une autre.</p>
+<h2>Étape 1 : voyez la cellule à laquelle vous êtes connecté</h2>
+<p>Ouvrez <strong>Cell Tower Finder</strong> et touchez <strong>🗼 Cell Tower</strong>. Autorisez la localisation quand c'est demandé : Android exige la localisation
+précise avant qu'une application puisse lire les détails de la cellule.</p>
+<p>La carte sur la carte montre votre <strong>opérateur</strong>, le <strong>Cell ID</strong> de la cellule à laquelle vous êtes connecté et sa
+<strong>bande</strong> (la fréquence qu'elle utilise). La ligne du signal montre la puissance mesurée en dBm à côté des barres de signal
+propres à votre téléphone, comme l'icône de votre barre d'état.</p>
+<p><strong>Best Tower</strong> liste chaque cellule que votre téléphone entend en ce moment, avec sa bande et son signal, pour que vous voyiez
+si une cellule plus forte est à proximité.</p>
+<h2>Étape 2 : à quelle distance est le pylône ?</h2>
+<p>Pendant que les données mobiles sont utilisées, le réseau dit à votre téléphone à quelle distance se trouve le pylône (une mesure appelée
+avance de temporisation). Cell Tower Finder l'affiche sous la forme <strong>"Distance: ≈…m (network-measured)"</strong> et trace un anneau en pointillés
+sur la carte : le pylône est quelque part sur cet anneau.</p>
+<h2>Étape 3 : marchez pour trouver la direction</h2>
+<p>Votre téléphone ne sait pas dans quelle direction se trouve un pylône ; il sait seulement qu'il reçoit un signal. L'application
+le déduit donc de vos propres mesures. Marchez lentement autour de votre maison et de votre jardin, devant et derrière. Chaque mesure devient un
+cercle coloré sur la carte (🟢 fort, 🟡 moyen, 🔴 faible), et un <strong>⭐ endroit fort</strong> marque le meilleur signal
+mesuré jusqu'ici.</p>
+<p>Une fois que vous avez des mesures de différents côtés de la maison, la petite flèche montre dans quelle direction votre signal
+devient plus fort. C'est généralement le côté tourné vers le pylône, mais les murs et les reflets peuvent l'induire en erreur ; considérez-la donc comme un
+repère. Avec des mesures suffisamment espacées, par exemple avec l'application ouverte pendant une marche dans votre rue, l'application
+localise le pylône à partir de vos mesures et trace la ligne jusqu'à lui.</p>
+<p>Le GPS à l'intérieur n'est précis qu'à environ 5–15 m ; la carte vous dit donc quel côté ou quelle extrémité de la maison est la meilleure,
+pas quelle étagère.</p>
+<h2>Étape 4 : lisez les valeurs</h2>
+<p>Pour la 4G et la 5G, la puissance du signal (RSRP) se mesure en dBm : plus on est proche de zéro, mieux c'est.</p>
+<ul>
+<li><strong>-80 dBm ou mieux :</strong> excellent</li>
+<li><strong>-80 à -90 dBm :</strong> bon</li>
+<li><strong>-90 à -100 dBm :</strong> moyen, essayez donc plus près d'une fenêtre</li>
+<li><strong>Moins de -100 dBm :</strong> faible ; une antenne externe, un amplificateur ou les appels Wi-Fi peuvent aider</li>
+</ul>
+<p>Deux téléphones côte à côte peuvent afficher des valeurs différentes pour le même pylône, car leurs modems, leurs antennes et leurs
+logiciels diffèrent. Comparez les mesures prises avec le même téléphone.</p>
+<h2>Testez le débit du pylône</h2>
+<p>Touchez <strong>⚡ Test Tower Speed</strong> pour un vrai test de téléchargement et d'envoi (environ 30 Mo de données au maximum). Désactivez d'abord le Wi-Fi,
+sinon vous testez votre haut débit, pas le pylône.</p>
+<h2>Pourquoi ne pas utiliser un site de cartes de pylônes ?</h2>
+<p>Les cartes de pylônes issues du public peuvent être approximatives ou périmées, et elles ne peuvent pas vous dire quelle cellule votre propre téléphone
+utilise en ce moment. Cell Tower Finder fonctionne uniquement à partir de ce que votre téléphone mesure, et vos mesures et les positions des pylônes
+ne sont stockées que sur votre téléphone.</p>
+<p>Tout ce qui figure dans ce guide est dans la version gratuite. Pro est un seul paiement à vie via Google Play, sans
+abonnement.</p>
+        <div class="cta">
+            <p><strong>Cell Tower Finder</strong> est sur Google Play.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.celltowerfinder.app&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Disponible sur Google Play</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/fr/cell-tower-finder/index.html">Lire le guide complet de Cell Tower Finder</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">Accueil du studio</a> · <a href="https://daverimmeruk.github.io/appstack-studio/fr/cell-tower-finder/index.html">Cell Tower Finder</a>
+    </footer>
+
+</body>
+</html>

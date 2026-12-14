@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Des comptes en livres, en euros et en dollars ? Gardez toutes les alertes bancaires dans une seule liste — AppStack Studio</title>
+    <meta name="description" content="Vivre ou travailler entre plusieurs pays signifie souvent des applications bancaires dans plusieurs devises et langues. Voici comment garder toutes leurs alertes d&#x27;argent ensemble, avec des totaux séparés pour chaque devise.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Accounts in Pounds, Euros and Dollars? Keep Every Bank Alert in One List">
+    <meta property="og:description" content="Living or working across borders often means banking apps in more than one currency and language. Here is how to keep all their money alerts together, with totals kept apart for each currency.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/bank-alerts-in-several-currencies-one-list.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Accounts in Pounds, Euros and Dollars? Keep Every Bank Alert in One List",
+  "description": "Living or working across borders often means banking apps in more than one currency and language. Here is how to keep all their money alerts together, with totals kept apart for each currency.",
+  "datePublished": "2026-11-29",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/bank-alerts-in-several-currencies-one-list.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Banking Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "FinanceApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.bankingbuddy.app"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/bank-alerts-in-several-currencies-one-list.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/bank-alerts-in-several-currencies-one-list.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Français ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/bank-alerts-in-several-currencies-one-list.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/bank-alerts-in-several-currencies-one-list.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/bank-alerts-in-several-currencies-one-list.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/bank-alerts-in-several-currencies-one-list.html" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/bank-alerts-in-several-currencies-one-list.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/bank-alerts-in-several-currencies-one-list.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/bank-alerts-in-several-currencies-one-list.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/bank-alerts-in-several-currencies-one-list.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/bank-alerts-in-several-currencies-one-list.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/bank-alerts-in-several-currencies-one-list.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/bank-alerts-in-several-currencies-one-list.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/bank-alerts-in-several-currencies-one-list.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/bank-alerts-in-several-currencies-one-list.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "fr";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/bank-alerts-in-several-currencies-one-list.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/bank-alerts-in-several-currencies-one-list.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/bank-alerts-in-several-currencies-one-list.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/bank-alerts-in-several-currencies-one-list.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/bank-alerts-in-several-currencies-one-list.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/bank-alerts-in-several-currencies-one-list.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/bank-alerts-in-several-currencies-one-list.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/bank-alerts-in-several-currencies-one-list.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/bank-alerts-in-several-currencies-one-list.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/bank-alerts-in-several-currencies-one-list.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/bank-alerts-in-several-currencies-one-list.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/bank-alerts-in-several-currencies-one-list.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/bank-alerts-in-several-currencies-one-list.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>Des comptes en livres, en euros et en dollars ? Gardez toutes les alertes bancaires dans une seule liste</h1>
+        <p>Vivre ou travailler entre plusieurs pays signifie souvent des applications bancaires dans plusieurs devises et langues. Voici comment garder toutes leurs alertes d'argent ensemble, avec des totaux séparés pour chaque devise.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">🏠 Accueil du studio</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/fr/banking-buddy/index.html">Banking Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.bankingbuddy.app&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>Plusieurs pays, plusieurs banques</h2>
+<p>Un compte britannique pour votre salaire, un compte en euros d'un séjour en Espagne ou aux Pays-Bas, une carte en dollars pour voyager : chacun vient avec sa propre application bancaire, sa propre langue et sa propre façon d'écrire les montants (1,234.56 ici, 1.234,56 ou 1 234,56 ailleurs).</p>
+<p><strong>Banking Buddy</strong> garde les alertes d'entrée et de sortie d'argent de toutes les applications bancaires que vous activez dans une seule liste sur votre téléphone, et il détecte la devise de chaque alerte.</p>
+<h2>N'importe quelle devise, n'importe quel pays</h2>
+<p>Banking Buddy trouve le montant dans les alertes de votre banque, dans n'importe quelle devise : £, €, $, ¥, ₹, zł, kr, R$, CHF et les autres, ou un code de devise comme EUR ou JPY, avec le nombre écrit comme cette banque l'écrit.</p>
+<ul>
+<li><strong>Les totaux sont séparés pour chaque devise</strong>, et écrits comme votre téléphone écrit les montants. Les livres ne sont jamais additionnées aux euros.</li>
+<li>Un signe $, ¥, kr ou Rs seul est lu comme la devise de votre téléphone quand c'en est une (par exemple des dollars australiens sur un téléphone australien) ; sinon $ signifie dollars américains.</li>
+<li>Les entrées et sorties d'argent sont reconnues en <strong>anglais, allemand, français, espagnol, italien, néerlandais, portugais et polonais</strong>. Un « Pinbetaling € 4,50 » néerlandais est une sortie d'argent ; un « Gutschrift » allemand est une entrée d'argent.</li>
+<li>Les alertes dans d'autres langues sont quand même enregistrées. Quand Banking Buddy ne peut pas dire si de l'argent est entré ou sorti, l'alerte est gardée comme 🔔 Notice et n'est pas ajoutée aux totaux.</li>
+</ul>
+<h2>Retrouver un paiement vite</h2>
+<p>Dans <strong>Logs</strong>, choisissez <strong>All Banks</strong> ou une banque, puis recherchez par commerce, bénéficiaire, montant ou note. Chaque alerte montre la banque, la date et l'heure et le montant, et vous pouvez ajouter une note ou la ⭐ sauvegarder pour la conserver.</p>
+<h2>Bon à savoir</h2>
+<ul>
+<li>La version gratuite garde 2 applications bancaires et les 30 derniers jours ; Pro (un seul paiement à vie) ajoute des applications bancaires illimitées, tout l'historique, un export CSV et un résumé Week / Month / Year par banque et par devise.</li>
+<li>Tout reste sur votre téléphone. Banking Buddy ne lit que les alertes que vos applications bancaires affichent déjà ; il ne se connecte jamais à une banque.</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.bankingbuddy.app&amp;hl=fr">Obtenir Banking Buddy sur Google Play</a></p>
+        <div class="cta">
+            <p><strong>Banking Buddy</strong> est sur Google Play.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.bankingbuddy.app&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Disponible sur Google Play</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/fr/banking-buddy/index.html">Lire le guide complet de Banking Buddy</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">Accueil du studio</a> · <a href="https://daverimmeruk.github.io/appstack-studio/fr/banking-buddy/index.html">Banking Buddy</a>
+    </footer>
+
+</body>
+</html>

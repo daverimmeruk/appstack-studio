@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>アプリサポート — Level &amp; Tilt Buddy | AppStack Studio</title>
+    <style>
+        :root { --bg-color: #0A192F; --card-bg: #112240; --primary-color: #A3E635; --secondary-color: #FDE68A; --text-color: #F1F5F9; --text-muted: #94A3B8; --border-color: #233554; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; }
+        header { background-color: #020617; border-bottom: 1px solid var(--border-color); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+        .logo h1 { font-size: 1.4rem; color: var(--primary-color); }
+        nav a { color: var(--text-color); text-decoration: none; font-weight: 600; padding: 0.5rem 1rem; border-radius: 8px; background-color: #112240; border: 1px solid var(--border-color); }
+        .container { max-width: 900px; margin: 2.5rem auto; padding: 0 1.5rem; }
+        .card { background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem; margin-bottom: 1.5rem; }
+        h2 { color: var(--primary-color); font-size: 1.6rem; margin-bottom: 1rem; }
+        h3 { color: var(--secondary-color); margin: 1.4rem 0 0.5rem 0; font-size: 1.15rem; }
+        p, li { margin-bottom: 0.7rem; }
+        ul { margin-left: 1.5rem; }
+        a { color: var(--secondary-color); }
+        footer { background-color: #020617; border-top: 1px solid var(--border-color); text-align: center; padding: 2rem 1rem; margin-top: 3rem; color: var(--text-muted); font-size: 0.9rem; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/level-tilt-buddy/support.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/level-tilt-buddy/support.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/level-tilt-buddy/support.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/level-tilt-buddy/support.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/level-tilt-buddy/support.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/level-tilt-buddy/support.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/level-tilt-buddy/support.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/level-tilt-buddy/support.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/level-tilt-buddy/support.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/level-tilt-buddy/support.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/level-tilt-buddy/support.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/level-tilt-buddy/support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/level-tilt-buddy/support.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/level-tilt-buddy/support.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ja/level-tilt-buddy/support.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 日本語 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/level-tilt-buddy/support.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/level-tilt-buddy/support.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/level-tilt-buddy/support.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/level-tilt-buddy/support.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/level-tilt-buddy/support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/level-tilt-buddy/support.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/level-tilt-buddy/support.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/level-tilt-buddy/support.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/level-tilt-buddy/support.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/level-tilt-buddy/support.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/level-tilt-buddy/support.html" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/level-tilt-buddy/support.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/level-tilt-buddy/support.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ja";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/level-tilt-buddy/support.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/level-tilt-buddy/support.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/level-tilt-buddy/support.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/level-tilt-buddy/support.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/level-tilt-buddy/support.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/level-tilt-buddy/support.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/level-tilt-buddy/support.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/level-tilt-buddy/support.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/level-tilt-buddy/support.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/level-tilt-buddy/support.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/level-tilt-buddy/support.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/level-tilt-buddy/support.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/level-tilt-buddy/support.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <div class="logo"><h1>🛟 アプリサポート</h1></div>
+        <nav><a href="https://daverimmeruk.github.io/appstack-studio/ja/level-tilt-buddy/index.html">🏠 Level &amp; Tilt Buddy ホームページ</a></nav>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2>Level &amp; Tilt Buddy — Q&amp;A</h2>
+
+            <h3>1. 水平だと分かっている面なのに、測定値が 0 になりません。</h3>
+            <p>キャリブレーションしてください。「🎯 Calibrate」、Step 1、スマートフォンを同じ場所でぐるりと半回転、Step 2 の順です。平らに置いた場合と、立てた各向き（横向きまたは縦向き）のそれぞれで行い、スマートフォンのケースを替えた後にも、もう一度行ってください。このとき、面が水平である必要はありません。</p>
+
+            <h3>2. キャリブレーションで、スマートフォンが回されていないと表示されます。</h3>
+            <p>Step 1 と Step 2 の間に、スマートフォンを同じ場所で半回転させてください。平らに置いているときは、ターンテーブルのように、上の端が反対側を向くように回します。立てているときは、同じ辺を面につけたまま、回転ドアのように、画面が反対側を向くように回します（反対側の辺を下にしてひっくり返さないでください）。ジャイロスコープのあるスマートフォンでは、アプリがこれを確認します。</p>
+
+            <h3>3. 数字が変わり続けます。</h3>
+            <p>スマートフォンを安定した面に置いて、触れないでください。「🟢 Steady」になるまで待ちます。「⏸ Hold」で測定値を固定するか、ビープ音とバイブレーションを使えば、スマートフォンに触れなくても水平になったことが分かります。</p>
+
+            <h3>4. 気泡はどちらに動きますか？</h3>
+            <p>本物の水準器と同じく、気泡は高い側に動きます。数字の下には、どちらの側または端が低いかが表示されます。たとえば「Right side low」です。</p>
+
+            <h3>5. ドア枠のように、垂直な面を測るにはどうしますか？</h3>
+            <p>スマートフォンを面に立てかけます。ドア枠なら縦向き（垂直）、棚なら長い辺を下にした横向き（水平）にします。チューブ型の気泡が表示され、画面は上下が正しい向きに回転します。スマートフォンを前や後ろに傾けても、測定値は変わりません。</p>
+
+            <h3>6. キャラバンやモーターホームを水平にするにはどうしますか？</h3>
+            <p>Pro で「🚐 Caravan」を開き、「✏️ Enter your measurements」をタップします（車輪の間の幅、ジョッキーホイールから車軸まで、モーターホームなら前車軸から後車軸まで、そしてランプの段数）。そのあと、上の端を前に向けて、スマートフォンを床に平らに置きます。どの車輪を何 cm 上げるべきかが表示されます。</p>
+
+            <h3>7. ビープ音をオフにできますか？</h3>
+            <p>はい。「⚙️ Settings › Beep and buzz when level」です。</p>
+
+            <h3>8. 別のスマホで Pro を購入しました。どうすれば取り戻せますか？</h3>
+            <p>同じ Google アカウントを使い、上部の GO PRO をタップして、Restore purchase をタップします。</p>
+
+            <h3>9. Level &amp; Tilt Buddy には何か許可が必要ですか？</h3>
+            <p>許可を求めることは一切ありません。許可が不要なモーションセンサーを読み取り、すべてをスマートフォンの中に保管します。（Pro の購入に使う Google Play の課金には、独自のインターネット許可が加わります。）<a href="https://daverimmeruk.github.io/appstack-studio/ja/level-tilt-buddy/privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+        </div>
+
+        <div class="card">
+            <h2>お問い合わせ</h2>
+            <p>📧 <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+            <p>お使いのスマホの機種と Android のバージョンを添えてください。</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AppStack Studio. All rights reserved. | サポート: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Téléphone d'occasion : comment vérifier la batterie, l'écran et les boutons — AppStack Studio</title>
+    <meta name="description" content="Un téléphone d&#x27;occasion peut sembler parfait et avoir pourtant une batterie usée ou un écran tactile défectueux. Voici ce que couvre un contrôle manuel, et ce qu&#x27;aucune application ne peut vous dire.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Used Phone: How to Check the Battery, Screen and Buttons">
+    <meta property="og:description" content="A used phone can look perfect and still have a worn battery or a faulty touch screen. Here is what a hands-on check covers, and what no app can tell you.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Used Phone: How to Check the Battery, Screen and Buttons",
+  "description": "A used phone can look perfect and still have a worn battery or a faulty touch screen. Here is what a hands-on check covers, and what no app can tell you.",
+  "datePublished": "2026-12-12",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/used-phone-battery-screen-buttons-what-to-test.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Phone Check Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.phonecheckbuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/used-phone-battery-screen-buttons-what-to-test.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/used-phone-battery-screen-buttons-what-to-test.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Français ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/used-phone-battery-screen-buttons-what-to-test.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/used-phone-battery-screen-buttons-what-to-test.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/used-phone-battery-screen-buttons-what-to-test.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/used-phone-battery-screen-buttons-what-to-test.html" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/used-phone-battery-screen-buttons-what-to-test.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/used-phone-battery-screen-buttons-what-to-test.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/used-phone-battery-screen-buttons-what-to-test.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/used-phone-battery-screen-buttons-what-to-test.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/used-phone-battery-screen-buttons-what-to-test.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/used-phone-battery-screen-buttons-what-to-test.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/used-phone-battery-screen-buttons-what-to-test.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/used-phone-battery-screen-buttons-what-to-test.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/used-phone-battery-screen-buttons-what-to-test.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "fr";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/used-phone-battery-screen-buttons-what-to-test.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/used-phone-battery-screen-buttons-what-to-test.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/used-phone-battery-screen-buttons-what-to-test.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/used-phone-battery-screen-buttons-what-to-test.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/used-phone-battery-screen-buttons-what-to-test.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/used-phone-battery-screen-buttons-what-to-test.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/used-phone-battery-screen-buttons-what-to-test.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/used-phone-battery-screen-buttons-what-to-test.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/used-phone-battery-screen-buttons-what-to-test.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/used-phone-battery-screen-buttons-what-to-test.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/used-phone-battery-screen-buttons-what-to-test.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/used-phone-battery-screen-buttons-what-to-test.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/used-phone-battery-screen-buttons-what-to-test.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>Téléphone d'occasion : comment vérifier la batterie, l'écran et les boutons</h1>
+        <p>Un téléphone d'occasion peut sembler parfait et avoir pourtant une batterie usée ou un écran tactile défectueux. Voici ce que couvre un contrôle manuel, et ce qu'aucune application ne peut vous dire.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">🏠 Accueil du studio</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/fr/phone-check-buddy/index.html">Phone Check Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.phonecheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>L'apparence peut cacher beaucoup</h2>
+<p>Un écran propre et une coque lisse disent peu de choses sur la batterie, l'écran tactile ou les boutons d'un téléphone d'occasion. Ce sont les pièces qui s'usent, et elles valent la peine d'être vérifiées avant que de l'argent ne change de mains.</p>
+<h2>La batterie</h2>
+<p>Android ne dit pas aux applications la capacité d'origine de la batterie. Dans Phone Check Buddy, vous saisissez la capacité d'origine indiquée sur la boîte ou dans la fiche technique du fabricant (par exemple 4000 mAh), et l'état de la batterie est estimé à partir de celle-ci et des chiffres d'Android lui-même. C'est une estimation, pas une mesure de laboratoire, mais elle montre si une batterie a perdu beaucoup de capacité. La température de la batterie est affichée en °C et °F, par exemple 31,2°C (88,2°F), et l'application démarre avec l'unité utilisée là où votre téléphone est réglé.</p>
+<h2>Les tests manuels</h2>
+<p>Touchez ▶ Start full test sur le téléphone que vous examinez. Il exécute chaque étape, y compris celles qui demandent une personne :</p>
+<ul>
+<li><strong>Lampe torche</strong></li>
+<li><strong>Capteur de proximité</strong> (s'il ne réagit pas, touchez Didn't react et le capteur est enregistré comme défaillant)</li>
+<li><strong>Écran tactile</strong></li>
+<li><strong>Couleurs de l'écran</strong></li>
+<li><strong>Boutons</strong></li>
+<li><strong>Charge</strong></li>
+</ul>
+<p>Skip laisse une étape comme non testée. Les résultats indiquent comment ils ont été obtenus : mesurés par les capteurs du téléphone, lus sur le téléphone, ou confirmés par la personne qui teste, comme les couleurs de l'écran que seule une personne peut juger.</p>
+<h2>Les tests automatiques</h2>
+<p>L'application teste aussi toute seule le haut-parleur et l'écouteur d'appel, la vibration, chaque caméra, le GPS (en attendant jusqu'à 60 secondes une position satellite) et le Bluetooth (en écoutant jusqu'à 10 secondes). Si Android demande une autorisation comme le microphone ou la caméra, touchez Allow, sinon cette étape est affichée comme non testée.</p>
+<h2>Un rapport en lequel vous pouvez avoir confiance</h2>
+<p>Quand la personne qui vend le téléphone utilise 🏷️ Prove my phone, les résultats sont signés dans la puce de sécurité du téléphone et vérifiés avec les certificats de Google ; toute personne qui a le code peut donc voir que le rapport vient de ce téléphone et n'a pas été modifié. Saisir un code qu'on vous a envoyé est toujours gratuit.</p>
+<h2>Ce qu'elle ne peut pas vérifier</h2>
+<ul>
+<li>Android ne permet pas aux applications de lire l'IMEI ; elle ne peut donc pas dire si un téléphone est signalé perdu ou volé. Vérifiez l'IMEI auprès de l'opérateur ou d'un service de vérification.</li>
+<li>Elle ne peut pas voir à l'intérieur du téléphone ; les dégâts des eaux ou les pièces remplacées ne peuvent donc pas être détectés.</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.phonecheckbuddy&amp;hl=fr">Obtenir Phone Check Buddy sur Google Play</a></p>
+        <div class="cta">
+            <p><strong>Phone Check Buddy</strong> est sur Google Play.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.phonecheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Disponible sur Google Play</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/fr/phone-check-buddy/index.html">Lire le guide complet de Phone Check Buddy</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">Accueil du studio</a> · <a href="https://daverimmeruk.github.io/appstack-studio/fr/phone-check-buddy/index.html">Phone Check Buddy</a>
+    </footer>
+
+</body>
+</html>

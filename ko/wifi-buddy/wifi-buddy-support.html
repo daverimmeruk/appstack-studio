@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>고객 지원 — Wi-Fi Buddy | AppStack Studio</title>
+    <style>
+        :root {
+            --bg-color: #0A192F;
+            --card-bg: #112240;
+            --primary-color: #00B4D8;
+            --secondary-color: #48CAE4;
+            --text-color: #F1F5F9;
+            --text-muted: #94A3B8;
+            --border-color: #233554;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #020617;
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            background-color: #112240;
+            border: 1px solid var(--border-color);
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .support-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1rem;
+        }
+
+        .faq-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .faq-item h3 {
+            color: var(--secondary-color);
+            font-size: 1.15rem;
+            margin-bottom: 0.4rem;
+        }
+
+        p {
+            margin-bottom: 0.8rem;
+        }
+
+        a {
+            color: var(--secondary-color);
+        }
+
+        .btn-email {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background-color: var(--primary-color);
+            color: #0A192F;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 10px;
+            margin-top: 1rem;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-email:hover {
+            background-color: #0284C7;
+        }
+
+        footer {
+            background-color: #020617;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/wifi-buddy-support.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/wifi-buddy/wifi-buddy-support.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/wifi-buddy/wifi-buddy-support.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/wifi-buddy/wifi-buddy-support.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/wifi-buddy/wifi-buddy-support.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/wifi-buddy/wifi-buddy-support.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/wifi-buddy/wifi-buddy-support.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/wifi-buddy/wifi-buddy-support.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/wifi-buddy/wifi-buddy-support.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/wifi-buddy/wifi-buddy-support.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/wifi-buddy/wifi-buddy-support.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/wifi-buddy-support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/wifi-buddy/wifi-buddy-support.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/wifi-buddy-support.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/wifi-buddy-support.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/wifi-buddy-support.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/wifi-buddy/wifi-buddy-support.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/wifi-buddy/wifi-buddy-support.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/wifi-buddy/wifi-buddy-support.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/wifi-buddy/wifi-buddy-support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/wifi-buddy/wifi-buddy-support.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/wifi-buddy/wifi-buddy-support.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/wifi-buddy/wifi-buddy-support.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/wifi-buddy/wifi-buddy-support.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/wifi-buddy/wifi-buddy-support.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/wifi-buddy/wifi-buddy-support.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/wifi-buddy-support.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/wifi-buddy/wifi-buddy-support.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/wifi-buddy/wifi-buddy-support.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/wifi-buddy/wifi-buddy-support.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/wifi-buddy/wifi-buddy-support.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/wifi-buddy/wifi-buddy-support.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/wifi-buddy/wifi-buddy-support.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/wifi-buddy/wifi-buddy-support.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/wifi-buddy/wifi-buddy-support.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/wifi-buddy/wifi-buddy-support.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/wifi-buddy/wifi-buddy-support.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/wifi-buddy/wifi-buddy-support.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/wifi-buddy/wifi-buddy-support.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/wifi-buddy-support.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/wifi-buddy/wifi-buddy-support.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>🛡️ 고객 지원</h1>
+        </div>
+        <nav>
+            <a href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/index.html">🏠 Wi-Fi Buddy 홈페이지</a>
+        </nav>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Contact Banner -->
+        <article class="support-card">
+            <h2>Wi-Fi Buddy — 지원 센터</h2>
+            <p class="subtitle">AppStack Studio 지원</p>
+
+            <p><strong>Wi-Fi Buddy</strong>에 도움이 필요하거나 기능 요청 또는 결제 관련 문의가 있으시면 이메일을 보내 주세요.</p>
+            <p>휴대폰 모델, Android 버전, 앱 버전(앱의 Manual 탭 아래쪽 About에 표시됨)을 함께 알려 주시면 도움이 됩니다.</p>
+            <p>Wi-Fi 비밀번호는 절대 보내지 마세요.</p>
+
+            <p>📧 <strong>지원 이메일:</strong> <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+            <a href="mailto:appstack1966@gmail.com" class="btn-email">✉️ 지원팀에 문의</a>
+        </article>
+
+        <!-- FAQ Section -->
+        <article class="support-card">
+            <h2>❓ 자주 묻는 질문(FAQ)</h2>
+            <br>
+
+            <div class="faq-item">
+                <h3>Q1: Wi-Fi 앱에 위치 권한이 필요한 이유는 무엇인가요?</h3>
+                <p>Android는 정확한 위치 권한이 있는 앱에만, 그리고 위치가 켜져 있는 동안에만 주변 Wi-Fi 네트워크 목록을 제공합니다. 모든 Wi-Fi 앱에 적용되는 Android의 규칙입니다. Wi-Fi Buddy는 내 위치를 휴대폰의 지도에만 표시하며 위치를 저장하거나 전송하지 않습니다. <a href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/wifi-buddy-privacy.html">개인정보처리방침</a>을 확인해 주세요.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q2: 네트워크가 하나도 보이지 않습니다.</h3>
+                <p>앱 맨 위의 카드를 따라 하세요. 위치를 허용하고(Precise 선택), 위치를 켜고, Wi-Fi를 켜세요. 그런 다음 🔄 Scan을 누르세요. 약한 네트워크는 모든 스캔에 나타나지 않으므로 잠시 후 다시 스캔하세요.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q3: "Next scan in …s"라고 나오는 이유는 무엇인가요?</h3>
+                <p>Android는 앱이 2분마다 Wi-Fi 스캔을 4번까지 하도록 허용합니다. Wi-Fi Buddy는 Networks나 Channels가 열려 있는 동안 40초마다 스스로 스캔하며 결과가 언제의 것인지 표시하므로, 오래된 결과를 새 결과인 것처럼 보게 되는 일은 없습니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q4: Excellent, Strong, Good, Weak는 무슨 뜻인가요?</h3>
+                <p>Wi-Fi Buddy는 Cell Tower Finder, CellCoverage와 같은 Coverage 계산을 사용합니다. Coverage score = (dBm + 100)이며, 0에서 60까지를 0~100%로 계산합니다. 🌟 Excellent는 90% 이상(-46 dBm 이상)이며 Signal 탭에서 초록색으로 깜박입니다. 🟢 Strong은 75~89%, 🟡 Good은 50~74%, 🔴 Weak는 50% 미만입니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q5: Wi-Fi Buddy가 공유기 채널을 바꾸거나 Wi-Fi를 더 빠르게 만들 수 있나요?</h3>
+                <p>아니요. Wi-Fi Buddy는 측정만 합니다. 내가 있는 곳에서 어느 채널이 붐비는지, 신호가 어디서 약한지 보여 주므로, 공유기의 설정이나 앱에서 채널을 바꾸거나 공유기를 옮길 수 있습니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q6: 연결 속도가 곧 인터넷 속도인가요?</h3>
+                <p>아니요. 연결 속도는 휴대폰과 공유기 사이의 무선 연결 속도입니다. 인터넷 속도는 브로드밴드 회선에도 좌우됩니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q7: Pro에는 무엇이 포함되나요?</h3>
+                <p>무료에는 네트워크 목록, 채널 그래프, 내 연결, 실시간 신호 측정기, 지도, 데모가 포함됩니다. Pro에서는 방 비교, 저장한 스캔, CSV 내보내기, PDF 보고서가 추가됩니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q8: Pro는 어떻게 구매하거나 복원하나요?</h3>
+                <p>Pro는 Google Play를 통한 한 번의 결제로 평생 사용하며 구독이 없습니다. 가격은 결제 시 Google Play에 표시됩니다. 같은 Google 계정을 쓰는 새 휴대폰에서는 GO PRO를 탭한 다음 Restore purchase를 탭하세요.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q9: 지도가 빈 회색 격자로 나오는 이유는 무엇인가요?</h3>
+                <p>지도 이미지는 OpenStreetMap(tile.openstreetmap.org)에서 오므로 인터넷이 필요합니다. 내려받을 수 없으면 Wi-Fi Buddy가 지도 위에 메시지를 표시합니다. 인터넷 연결을 확인하세요. 광고 차단기, VPN, 프라이빗 DNS가 지도를 막을 수 있으니, 그곳에서 tile.openstreetmap.org를 허용하거나 Wi-Fi Buddy에 대해서는 끄세요. 지도 외의 Wi-Fi Buddy 기능은 모두 지도 없이도 작동합니다.</p>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 AppStack Studio. 모든 권리 보유. | 지원: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/index.html">Wi-Fi Buddy 홈페이지</a> | <a href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/wifi-buddy-privacy.html">개인정보처리방침</a></p>
+    </footer>
+
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soporte de la app — Game Ready Buddy | AppStack Studio</title>
+    <style>
+        :root { --bg-color: #0A192F; --card-bg: #112240; --primary-color: #A78BFA; --secondary-color: #86EFAC; --text-color: #F1F5F9; --text-muted: #94A3B8; --border-color: #233554; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; }
+        header { background-color: #020617; border-bottom: 1px solid var(--border-color); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+        .logo h1 { font-size: 1.4rem; color: var(--primary-color); }
+        nav a { color: var(--text-color); text-decoration: none; font-weight: 600; padding: 0.5rem 1rem; border-radius: 8px; background-color: #112240; border: 1px solid var(--border-color); }
+        .container { max-width: 900px; margin: 2.5rem auto; padding: 0 1.5rem; }
+        .card { background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem; margin-bottom: 1.5rem; }
+        h2 { color: var(--primary-color); font-size: 1.6rem; margin-bottom: 1rem; }
+        h3 { color: var(--secondary-color); margin: 1.4rem 0 0.5rem 0; font-size: 1.15rem; }
+        p, li { margin-bottom: 0.7rem; }
+        ul { margin-left: 1.5rem; }
+        a { color: var(--secondary-color); }
+        footer { background-color: #020617; border-top: 1px solid var(--border-color); text-align: center; padding: 2rem 1rem; margin-top: 3rem; color: var(--text-muted); font-size: 0.9rem; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/support.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/game-ready-buddy/support.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/game-ready-buddy/support.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/game-ready-buddy/support.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/game-ready-buddy/support.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/game-ready-buddy/support.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/game-ready-buddy/support.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/game-ready-buddy/support.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/game-ready-buddy/support.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/game-ready-buddy/support.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/game-ready-buddy/support.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/game-ready-buddy/support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/game-ready-buddy/support.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/support.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/es/game-ready-buddy/support.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Español ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/support.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/game-ready-buddy/support.html" hreflang="es" lang="es" data-lang="es" aria-current="true">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/game-ready-buddy/support.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/game-ready-buddy/support.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/game-ready-buddy/support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/game-ready-buddy/support.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/game-ready-buddy/support.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/game-ready-buddy/support.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/game-ready-buddy/support.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/game-ready-buddy/support.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/game-ready-buddy/support.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/game-ready-buddy/support.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/game-ready-buddy/support.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "es";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/support.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/game-ready-buddy/support.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/game-ready-buddy/support.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/game-ready-buddy/support.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/game-ready-buddy/support.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/game-ready-buddy/support.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/game-ready-buddy/support.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/game-ready-buddy/support.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/game-ready-buddy/support.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/game-ready-buddy/support.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/game-ready-buddy/support.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/game-ready-buddy/support.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/game-ready-buddy/support.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <div class="logo"><h1>🛡️ Soporte de la app</h1></div>
+        <nav><a href="https://daverimmeruk.github.io/appstack-studio/es/game-ready-buddy/index.html">🏠 Página de inicio de Game Ready Buddy</a></nav>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2>Game Ready Buddy — Preguntas y respuestas</h2>
+
+            <h3>1. Mi ping en un juego es distinto del de Game Ready Buddy. ¿Por qué?</h3>
+            <p>Game Ready Buddy mide el trayecto de ida y vuelta hasta el servidor de pruebas que elijas (Cloudflare o Google), que responde desde su sitio más cercano. El servidor propio de un juego puede estar en otra ciudad o país, así que el ping dentro de un juego puede ser mayor. El jitter, la pérdida de paquetes y los picos de latencia de tu propio Wi-Fi o conexión móvil afectan a todos los juegos, así que son los números que debes vigilar.</p>
+
+            <h3>2. ¿Qué es un buen resultado?</h3>
+            <p>Los límites de las calificaciones están en la pestaña Manual, en "Report tab and grades". Por ejemplo, un ping de hasta 60 ms, un jitter de hasta 15 ms y una pérdida de paquetes de hasta el 1% son Good para juegos en línea rápidos.</p>
+
+            <h3>3. Mi conexión está calificada como Fair o Poor. ¿Qué puedo hacer?</h3>
+            <ul>
+                <li>Juega más cerca de tu router, o coloca el router en un sitio más despejado.</li>
+                <li>Usa Wi-Fi de 5 GHz si tu router lo ofrece (la tarjeta de la pestaña Ping muestra la banda).</li>
+                <li>Detén las descargas, el vídeo y las actualizaciones en otros dispositivos mientras juegas.</li>
+                <li>Con Pro, ejecuta Wi-Fi vs mobile data para ver cuál es mejor ahora mismo.</li>
+            </ul>
+
+            <h3>4. Wi-Fi vs mobile data dice que no se pudieron probar los datos móviles.</h3>
+            <ul>
+                <li>Los datos móviles deben estar activados y el teléfono necesita una SIM con datos incluidos.</li>
+                <li>Si el resultado dice que Android quiere una página de inicio de sesión o de recarga, tu red móvil está bloqueando internet (por ejemplo, porque no te queda saldo).</li>
+                <li>Algunas redes no pueden llegar al principio a la dirección IPv4 del servidor de pruebas; entonces Game Ready Buddy usa IPv6 y dice "over IPv6".</li>
+            </ul>
+
+            <h3>5. ¿Por qué mi frecuencia de muestreo táctil es menor que la anunciada para mi teléfono?</h3>
+            <p>Algunos teléfonos solo usan su frecuencia táctil más rápida dentro de los juegos, por ejemplo mediante un potenciador de juegos o un modo juego. Game Ready Buddy muestra la frecuencia que el teléfono da a una app normal. Mantén un dedo moviéndose de forma constante durante unos segundos para obtener la mejor lectura.</p>
+
+            <h3>6. La prueba de pantalla muestra 60 fotogramas por segundo en un teléfono de 120 Hz.</h3>
+            <ul>
+                <li>Comprueba que en Ajustes › Pantalla (Fluidez de movimiento o Pantalla fluida) esté configurada la frecuencia alta o adaptable.</li>
+                <li>El ahorro de energía suele limitar la pantalla a 60 Hz: la tarjeta de la pestaña Screen te avisa cuando está activado.</li>
+            </ul>
+
+            <h3>7. La prueba de calor se detuvo antes de tiempo.</h3>
+            <p>Por la seguridad de tu teléfono, se detiene sola si la batería llega a 46 °C o Android informa de que el teléfono está muy caliente. También se detiene si sales de la app. Deja que el teléfono se enfríe, sácalo de una funda gruesa, desconecta el cargador y vuelve a intentarlo.</p>
+
+            <h3>8. ¿Game Ready Buddy hace que mi teléfono vaya más rápido?</h3>
+            <p>No. No cambia ningún ajuste y no se ejecuta en segundo plano. Mide, para que puedas ver dónde está el problema y qué cambiar.</p>
+
+            <h3>9. Compré Pro en otro teléfono. ¿Cómo lo recupero?</h3>
+            <p>Usa la misma cuenta de Google, toca GO PRO en la parte superior y después Restore purchase.</p>
+
+            <h3>10. ¿Dónde se guardan mis resultados?</h3>
+            <p>Solo en tu teléfono. No se copian ni se envían a ningún sitio. Consulta la <a href="https://daverimmeruk.github.io/appstack-studio/es/game-ready-buddy/privacy.html">Política de privacidad</a>.</p>
+        </div>
+
+        <div class="card">
+            <h2>Contacto</h2>
+            <p>📧 <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+            <p>Indica el modelo de tu teléfono y la versión de Android, y qué decía la tarjeta de resultado.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AppStack Studio. Todos los derechos reservados. | Soporte: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+    </footer>
+
+</body>
+</html>

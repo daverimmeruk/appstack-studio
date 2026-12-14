@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>सहायता और FAQ — Car Finder</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background: #121212; color: #e0e0e0; max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #00FF99; }
+        h2 { color: #64B5F6; margin-top: 30px; }
+        p, li { color: #ccc; }
+        a { color: #00FF99; }
+        .home-link { display: inline-block; margin-bottom: 20px; padding: 8px 16px; border: 1px solid #333; border-radius: 8px; background: #1E1E1E; color: #00FF99; font-weight: bold; text-decoration: none; }
+        .faq-box { background: #1E1E1E; padding: 16px; border-radius: 8px; margin-bottom: 16px; }
+        .faq-box h3 { color: #64B5F6; margin: 0 0 6px 0; font-size: 1.05em; }
+        .faq-box p { margin: 0; }
+        .footer { margin-top: 50px; font-size: 13px; color: #888; border-top: 1px solid #333; padding-top: 20px; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/car-finder/carfinder-support.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/car-finder/carfinder-support.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/car-finder/carfinder-support.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/car-finder/carfinder-support.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/car-finder/carfinder-support.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/car-finder/carfinder-support.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/car-finder/carfinder-support.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/car-finder/carfinder-support.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/car-finder/carfinder-support.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/car-finder/carfinder-support.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/car-finder/carfinder-support.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/car-finder/carfinder-support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/car-finder/carfinder-support.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/car-finder/carfinder-support.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/hi/car-finder/carfinder-support.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 हिन्दी ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/car-finder/carfinder-support.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/car-finder/carfinder-support.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/car-finder/carfinder-support.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/car-finder/carfinder-support.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/car-finder/carfinder-support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/car-finder/carfinder-support.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/car-finder/carfinder-support.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/car-finder/carfinder-support.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/car-finder/carfinder-support.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/car-finder/carfinder-support.html" hreflang="hi" lang="hi" data-lang="hi" aria-current="true">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/car-finder/carfinder-support.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/car-finder/carfinder-support.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/car-finder/carfinder-support.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "hi";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/car-finder/carfinder-support.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/car-finder/carfinder-support.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/car-finder/carfinder-support.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/car-finder/carfinder-support.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/car-finder/carfinder-support.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/car-finder/carfinder-support.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/car-finder/carfinder-support.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/car-finder/carfinder-support.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/car-finder/carfinder-support.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/car-finder/carfinder-support.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/car-finder/carfinder-support.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/car-finder/carfinder-support.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/car-finder/carfinder-support.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <a class="home-link" href="https://daverimmeruk.github.io/appstack-studio/hi/car-finder/index.html">🏠 Car Finder होम पेज</a>
+
+    <h1>सहायता और FAQ — Car Finder</h1>
+
+    <h2>सहायता से संपर्क करें</h2>
+    <p>अगर आपको कोई समस्या आती है या तकनीकी सहायता चाहिए, तो कृपया हमें सीधे ईमेल करें:<br>
+    <strong>ईमेल:</strong> <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+    <p>अपने फ़ोन का मॉडल, Android वर्शन और ऐप का वर्शन (ऐप के 📖 Manual, भाग 4 में दिखता है) बताएँ तो हमें आसानी होगी।</p>
+
+    <h2>अक्सर पूछे जाने वाले सवाल</h2>
+
+    <div class="faq-box">
+        <h3>मैं अपनी कार को कैसे मार्क करूँ?</h3>
+        <p>मुफ़्त '🗺️ Outside Map &amp; AR' टैब पर '📍 Mark Parked Car Here' पर टैप करें और 5 सेकंड की उलटी गिनती के दौरान फ़ोन को स्थिर पकड़े रखें। लौटने पर कम्पास के तीर और कार तक की लाइव दूरी का पालन करें।</p>
+    </div>
+
+    <div class="faq-box">
+        <h3>जब मैं अपनी कार के पास होता/होती हूँ तो तीर स्थिर क्यों रहता है?</h3>
+        <p>जब आप कार से 10 मीटर के भीतर होते हैं, तो तीर स्थिर रहता है और '🚶 Walk away to begin live tracking' दिखाता है। जब आप कार से 10 मीटर से ज़्यादा दूर चले जाते हैं, तब लाइव ट्रैकिंग शुरू होती है।</p>
+    </div>
+
+    <div class="faq-box">
+        <h3>ऐप '⚠️ Compass disturbed by metal' दिखा रहा है। मुझे क्या करना चाहिए?</h3>
+        <p>कारें, बिजली के खंभे और दूसरी धातुएँ फ़ोन के कम्पास को भटका सकती हैं। सामान्य गति से चलते रहें: ऐप आपके GPS की यात्रा-दिशा का इस्तेमाल करके कुछ ही सेकंड में तीर को ठीक कर लेता है। अगर फिर भी गड़बड़ लगे, तो फ़ोन को धातु से दूर 8 के आकार में घुमाएँ।</p>
+    </div>
+
+    <div class="faq-box">
+        <h3>Underground Parking Radar क्या करता है?</h3>
+        <p>बहु-मंज़िला और भूमिगत कार पार्किंग में GPS अक्सर काम नहीं करता। जब आप अपना बे मार्क करते हैं, तो Radar (Pro) वे Wi-Fi नेटवर्क सहेज लेता है जो आपका फ़ोन देख सकता है, हवा का दबाव (अगर आपके फ़ोन में बैरोमीटर है), और आपका लेवल व बे नोट। लौटने पर 'Start Radar Scan' बताता है कि आप अपनी कार से ऊपर हैं या नीचे, और Wi-Fi आपके बे से कितना मेल खाता है। अगर पार्किंग में Wi-Fi नहीं है या आपके फ़ोन में बैरोमीटर नहीं है, तो ऐप अंदाज़ा लगाने के बजाय यही बता देता है।</p>
+    </div>
+
+    <div class="faq-box">
+        <h3>मैं Pro कैसे खरीदूँ, रीस्टोर करूँ या रद्द करूँ?</h3>
+        <p>Pro Google Play के ज़रिए जीवनभर के लिए एक बार का भुगतान है, कोई सब्सक्रिप्शन नहीं। कीमत Google Play चेकआउट पर दिखाता है। दोबारा इंस्टॉल करने पर खरीदारी अपने-आप रीस्टोर हो जाती है, या Pro स्क्रीन पर Restore पर टैप करें। अगर आपने पहले सब्सक्राइब किया था, तो उसे Google Play › Payments &amp; subscriptions में मैनेज या रद्द कर सकते हैं।</p>
+    </div>
+
+    <div class="faq-box">
+        <h3>ऐप को लोकेशन की अनुमति क्यों चाहिए?</h3>
+        <p>यह दर्ज करने के लिए कि आपकी कार कहाँ है और आपको वापस उस तक पहुँचाने के लिए। Android में किसी ऐप को आस-पास के Wi-Fi नेटवर्क स्कैन करने से पहले भी लोकेशन की अनुमति ज़रूरी होती है, और Underground Radar यही स्कैन इस्तेमाल करता है। लोकेशन का इस्तेमाल सिर्फ़ तब होता है जब ऐप खुला हो।</p>
+    </div>
+
+    <div class="faq-box">
+        <h3>क्या मेरी लोकेशन कहीं अपलोड होती है?</h3>
+        <p>नहीं। आपकी कार की जगह और पार्किंग का डेटा आपके फ़ोन पर ही रहता है। हमारी <a href="https://daverimmeruk.github.io/appstack-studio/hi/car-finder/carfinder-privacy.html">गोपनीयता नीति</a> देखें।</p>
+    </div>
+
+    <p>पूरा यूज़र मैनुअल <a href="https://daverimmeruk.github.io/appstack-studio/hi/car-finder/index.html">Car Finder होम पेज</a> पर और ऐप के 📖 Manual टैब में है।</p>
+
+    <div class="footer">
+        &copy; 2026 AppStack Studio। सर्वाधिकार सुरक्षित।
+    </div>
+
+</body>
+</html>

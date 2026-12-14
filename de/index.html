@@ -1,0 +1,1476 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AppStack Studio — Zentrale für mobile Innovationen</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 40px 16px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: var(--accent-green);
+            margin: 0 0 12px 0;
+            font-size: 2.2rem;
+        }
+
+        header p {
+            color: var(--subtext-color);
+            margin: 0;
+            font-size: 1.1rem;
+        }
+
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: var(--accent-green);
+            text-decoration: none;
+            margin: 0 16px;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 32px 16px;
+        }
+
+        .apps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            margin-top: 24px;
+        }
+
+        .app-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .app-card:hover {
+            border-color: var(--accent-green);
+            transform: translateY(-4px);
+        }
+
+        .app-card h3 {
+            color: var(--accent-green);
+            margin-top: 0;
+            font-size: 1.3rem;
+        }
+
+        .app-card p {
+            color: var(--subtext-color);
+            font-size: 0.95rem;
+            flex-grow: 1;
+        }
+
+        .app-card .btn-group {
+            margin-top: 16px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #2A2A2A;
+            color: var(--accent-green);
+            border: 1px solid var(--accent-green);
+            padding: 8px 14px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-green);
+            color: #000000;
+        }
+
+        .support-card {
+            background-color: #1A2621;
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin-top: 32px;
+            text-align: center;
+        }
+
+        .support-card h3 {
+            color: var(--accent-green);
+            margin-top: 0;
+        }
+
+        .support-card a {
+            color: var(--accent-green);
+            font-weight: bold;
+            font-size: 1.1rem;
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 32px 16px;
+            border-top: 1px solid var(--border-color);
+            color: var(--subtext-color);
+            font-size: 0.85rem;
+        }
+
+        footer a {
+            color: var(--accent-green);
+        }
+
+        .banner-img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            border: 1px solid #333;
+        }
+
+        /* Banking Buddy card: blue theme */
+        .app-card.bb:hover { border-color: #0EA5E9; }
+        .app-card.bb h3 { color: #0EA5E9; }
+        .app-card.bb .btn { color: #0EA5E9; border-color: #0EA5E9; }
+        .app-card.bb .btn:hover { background-color: #0EA5E9; color: #000000; }
+        /* Wi-Fi Buddy card: cyan theme */
+        .app-card.wb:hover { border-color: #00B4D8; }
+        .app-card.wb h3 { color: #00B4D8; }
+        .app-card.wb .btn { color: #00B4D8; border-color: #00B4D8; }
+        .app-card.wb .btn:hover { background-color: #00B4D8; color: #000000; }
+        /* App-Cleaner Buddy card: blue theme (icon colours) */
+        .app-card.acb:hover { border-color: #2E8BFF; }
+        .app-card.acb h3 { color: #2E8BFF; }
+        .app-card.acb .btn { color: #2E8BFF; border-color: #2E8BFF; }
+        .app-card.acb .btn:hover { background-color: #2E8BFF; color: #000000; }
+        /* Phone Check Buddy card: cyan theme (icon colours) */
+        .app-card.pcb:hover { border-color: #00E5FF; }
+        .app-card.pcb h3 { color: #00E5FF; }
+        .app-card.pcb .btn { color: #00E5FF; border-color: #00E5FF; }
+        .app-card.pcb .btn:hover { background-color: #00E5FF; color: #000000; }
+        /* Game Ready Buddy card: violet theme (icon colours) */
+        .app-card.grb:hover { border-color: #A78BFA; }
+        .app-card.grb h3 { color: #A78BFA; }
+        .app-card.grb .btn { color: #A78BFA; border-color: #A78BFA; }
+        .app-card.grb .btn:hover { background-color: #A78BFA; color: #000000; }
+        /* Charger Check Buddy card: green theme (icon colours) */
+        .app-card.ccb:hover { border-color: #34D399; }
+        .app-card.ccb h3 { color: #34D399; }
+        .app-card.ccb .btn { color: #34D399; border-color: #34D399; }
+        .app-card.ccb .btn:hover { background-color: #34D399; color: #000000; }
+        /* Scam Check Buddy card: red theme (icon colours) */
+        .app-card.scb:hover { border-color: #F87171; }
+        .app-card.scb h3 { color: #F87171; }
+        .app-card.scb .btn { color: #F87171; border-color: #F87171; }
+        .app-card.scb .btn:hover { background-color: #F87171; color: #000000; }
+
+        .app-card.prb:hover { border-color: #5EEAD4; }
+        .app-card.prb h3 { color: #5EEAD4; }
+        .app-card.prb .btn { color: #5EEAD4; border-color: #5EEAD4; }
+        .app-card.prb .btn:hover { background-color: #5EEAD4; color: #000000; }
+
+        .app-card.ltb:hover { border-color: #A3E635; }
+        .app-card.ltb h3 { color: #A3E635; }
+        .app-card.ltb .btn { color: #A3E635; border-color: #A3E635; }
+        .app-card.ltb .btn:hover { background-color: #A3E635; color: #000000; }
+
+        .app-card.ndb:hover { border-color: #C4B5FD; }
+        .app-card.ndb h3 { color: #C4B5FD; }
+        .app-card.ndb .btn { color: #C4B5FD; border-color: #C4B5FD; }
+        .app-card.ndb .btn:hover { background-color: #C4B5FD; color: #000000; }
+
+        .app-card.reb:hover { border-color: #67E8F9; }
+        .app-card.reb h3 { color: #67E8F9; }
+        .app-card.reb .btn { color: #67E8F9; border-color: #67E8F9; }
+        .app-card.reb .btn:hover { background-color: #67E8F9; color: #000000; }
+        .app-card.pcb2:hover { border-color: #86EFAC; }
+        .app-card.pcb2 h3 { color: #86EFAC; }
+        .app-card.pcb2 .btn { color: #86EFAC; border-color: #86EFAC; }
+        .app-card.pcb2 .btn:hover { background-color: #86EFAC; color: #000000; }
+        .app-card.mbb:hover { border-color: #5EEAD4; }
+        .app-card.mbb h3 { color: #5EEAD4; }
+        .app-card.mbb .btn { color: #5EEAD4; border-color: #5EEAD4; }
+        .app-card.mbb .btn:hover { background-color: #5EEAD4; color: #000000; }
+        .app-card.hib:hover { border-color: #A5B4FC; }
+        .app-card.hib h3 { color: #A5B4FC; }
+        .app-card.hib .btn { color: #A5B4FC; border-color: #A5B4FC; }
+        .app-card.hib .btn:hover { background-color: #A5B4FC; color: #000000; }
+        .app-card.ftl:hover { border-color: #7DD3FC; }
+        .app-card.ftl h3 { color: #7DD3FC; }
+        .app-card.ftl .btn { color: #7DD3FC; border-color: #7DD3FC; }
+        .app-card.ftl .btn:hover { background-color: #7DD3FC; color: #000000; }
+        .app-card.mrb:hover { border-color: #6EE7B7; }
+        .app-card.mrb h3 { color: #6EE7B7; }
+        .app-card.mrb .btn { color: #6EE7B7; border-color: #6EE7B7; }
+        .app-card.mrb .btn:hover { background-color: #6EE7B7; color: #000000; }
+        .app-card.ccb2:hover { border-color: #FDBA74; }
+        .app-card.ccb2 h3 { color: #FDBA74; }
+        .app-card.ccb2 .btn { color: #FDBA74; border-color: #FDBA74; }
+        .app-card.ccb2 .btn:hover { background-color: #FDBA74; color: #000000; }
+        .app-card.rb:hover { border-color: #FDA4AF; }
+        .app-card.rb h3 { color: #FDA4AF; }
+        .app-card.rb .btn { color: #FDA4AF; border-color: #FDA4AF; }
+        .app-card.rb .btn:hover { background-color: #FDA4AF; color: #000000; }
+        .app-card.lmb:hover { border-color: #FBBF24; }
+        .app-card.lmb h3 { color: #FBBF24; }
+        .app-card.lmb .btn { color: #FBBF24; border-color: #FBBF24; }
+        .app-card.lmb .btn:hover { background-color: #FBBF24; color: #000000; }
+        .app-card.smf:hover { border-color: #D8B4FE; }
+        .app-card.smf h3 { color: #D8B4FE; }
+        .app-card.smf .btn { color: #D8B4FE; border-color: #D8B4FE; }
+        .app-card.smf .btn:hover { background-color: #D8B4FE; color: #000000; }
+        .app-card.sgb:hover { border-color: #93C5FD; }
+        .app-card.sgb h3 { color: #93C5FD; }
+        .app-card.sgb .btn { color: #93C5FD; border-color: #93C5FD; }
+        .app-card.sgb .btn:hover { background-color: #93C5FD; color: #000000; }
+        .app-card.dsb:hover { border-color: #60A5FA; }
+        .app-card.dsb h3 { color: #60A5FA; }
+        .app-card.dsb .btn { color: #60A5FA; border-color: #60A5FA; }
+        .app-card.dsb .btn:hover { background-color: #60A5FA; color: #000000; }
+        .app-card.qrb:hover { border-color: #818CF8; }
+        .app-card.qrb h3 { color: #818CF8; }
+        .app-card.qrb .btn { color: #818CF8; border-color: #818CF8; }
+        .app-card.qrb .btn:hover { background-color: #818CF8; color: #000000; }
+        .app-card.peb:hover { border-color: #FB923C; }
+        .app-card.peb h3 { color: #FB923C; }
+        .app-card.peb .btn { color: #FB923C; border-color: #FB923C; }
+        .app-card.peb .btn:hover { background-color: #FB923C; color: #000000; }
+        .app-card.apc:hover { border-color: #E879F9; }
+        .app-card.apc h3 { color: #E879F9; }
+        .app-card.apc .btn { color: #E879F9; border-color: #E879F9; }
+        .app-card.apc .btn:hover { background-color: #E879F9; color: #000000; }
+        .app-card.pet:hover { border-color: #F472B6; }
+        .app-card.pet h3 { color: #F472B6; }
+        .app-card.pet .btn { color: #F472B6; border-color: #F472B6; }
+        .app-card.pet .btn:hover { background-color: #F472B6; color: #000000; }
+        .app-card.baro:hover { border-color: #38BDF8; }
+        .app-card.baro h3 { color: #38BDF8; }
+        .app-card.baro .btn { color: #38BDF8; border-color: #38BDF8; }
+        .app-card.baro .btn:hover { background-color: #38BDF8; color: #000000; }
+        .app-card.btf:hover { border-color: #A5B4FC; }
+        .app-card.btf h3 { color: #A5B4FC; }
+        .app-card.btf .btn { color: #A5B4FC; border-color: #A5B4FC; }
+        .app-card.btf .btn:hover { background-color: #A5B4FC; color: #000000; }
+        .app-card.amb:hover { border-color: #86EFAC; }
+        .app-card.amb h3 { color: #86EFAC; }
+        .app-card.amb .btn { color: #86EFAC; border-color: #86EFAC; }
+        .app-card.amb .btn:hover { background-color: #86EFAC; color: #000000; }
+        .app-card.spb:hover { border-color: #FCD34D; }
+        .app-card.spb h3 { color: #FCD34D; }
+        .app-card.spb .btn { color: #FCD34D; border-color: #FCD34D; }
+        .app-card.spb .btn:hover { background-color: #FCD34D; color: #000000; }
+        .app-card.vmb:hover { border-color: #C4B5FD; }
+        .app-card.vmb h3 { color: #C4B5FD; }
+        .app-card.vmb .btn { color: #C4B5FD; border-color: #C4B5FD; }
+        .app-card.vmb .btn:hover { background-color: #C4B5FD; color: #000000; }
+        .app-card.mlb:hover { border-color: #5EEAD4; }
+        .app-card.mlb h3 { color: #5EEAD4; }
+        .app-card.mlb .btn { color: #5EEAD4; border-color: #5EEAD4; }
+        .app-card.mlb .btn:hover { background-color: #5EEAD4; color: #000000; }
+        .app-card.srb:hover { border-color: #A5B4FC; }
+        .app-card.srb h3 { color: #A5B4FC; }
+        .app-card.srb .btn { color: #A5B4FC; border-color: #A5B4FC; }
+        .app-card.srb .btn:hover { background-color: #A5B4FC; color: #000000; }
+        .app-card.evb:hover { border-color: #86EFAC; }
+        .app-card.evb h3 { color: #86EFAC; }
+        .app-card.evb .btn { color: #86EFAC; border-color: #86EFAC; }
+        .app-card.evb .btn:hover { background-color: #86EFAC; color: #000000; }
+        .app-card.ttb:hover { border-color: #F9A8D4; }
+        .app-card.ttb h3 { color: #F9A8D4; }
+        .app-card.ttb .btn { color: #F9A8D4; border-color: #F9A8D4; }
+        .app-card.ttb .btn:hover { background-color: #F9A8D4; color: #000000; }
+        .app-card.flb:hover { border-color: #7DD3FC; }
+        .app-card.flb h3 { color: #7DD3FC; }
+        .app-card.flb .btn { color: #7DD3FC; border-color: #7DD3FC; }
+        .app-card.flb .btn:hover { background-color: #7DD3FC; color: #000000; }
+        .app-card.tpb:hover { border-color: #FF8566; }
+        .app-card.tpb h3 { color: #FF8566; }
+        .app-card.tpb .btn { color: #FF8566; border-color: #FF8566; }
+        .app-card.tpb .btn:hover { background-color: #FF8566; color: #000000; }
+        .app-card.gdb:hover { border-color: #FDE047; }
+        .app-card.gdb h3 { color: #FDE047; }
+        .app-card.gdb .btn { color: #FDE047; border-color: #FDE047; }
+        .app-card.gdb .btn:hover { background-color: #FDE047; color: #000000; }
+        .app-card.bcb:hover { border-color: #E0A97A; }
+        .app-card.bcb h3 { color: #E0A97A; }
+        .app-card.bcb .btn { color: #E0A97A; border-color: #E0A97A; }
+        .app-card.bcb .btn:hover { background-color: #E0A97A; color: #000000; }
+        .app-card.kcb:hover { border-color: #BFCF8F; }
+        .app-card.kcb h3 { color: #BFCF8F; }
+        .app-card.kcb .btn { color: #BFCF8F; border-color: #BFCF8F; }
+        .app-card.kcb .btn:hover { background-color: #BFCF8F; color: #000000; }
+        .app-card.psb:hover { border-color: #A8BCD0; }
+        .app-card.psb h3 { color: #A8BCD0; }
+        .app-card.psb .btn { color: #A8BCD0; border-color: #A8BCD0; }
+        .app-card.psb .btn:hover { background-color: #A8BCD0; color: #000000; }
+        .app-card.ssb:hover { border-color: #EADFB4; }
+        .app-card.ssb h3 { color: #EADFB4; }
+        .app-card.ssb .btn { color: #EADFB4; border-color: #EADFB4; }
+        .app-card.ssb .btn:hover { background-color: #EADFB4; color: #000000; }
+        .app-card.sbb:hover { border-color: #E5E7EB; }
+        .app-card.sbb h3 { color: #E5E7EB; }
+        .app-card.sbb .btn { color: #E5E7EB; border-color: #E5E7EB; }
+        .app-card.sbb .btn:hover { background-color: #E5E7EB; color: #000000; }
+        .app-card.ivb:hover { border-color: #E3A6B8; }
+        .app-card.ivb h3 { color: #E3A6B8; }
+        .app-card.ivb .btn { color: #E3A6B8; border-color: #E3A6B8; }
+        .app-card.ivb .btn:hover { background-color: #E3A6B8; color: #000000; }
+        .app-card.rlb:hover { border-color: #9FBFB0; }
+        .app-card.rlb h3 { color: #9FBFB0; }
+        .app-card.rlb .btn { color: #9FBFB0; border-color: #9FBFB0; }
+        .app-card.rlb .btn:hover { background-color: #9FBFB0; color: #000000; }
+        .app-card.jnb:hover { border-color: #C9B79C; }
+        .app-card.jnb h3 { color: #C9B79C; }
+        .app-card.jnb .btn { color: #C9B79C; border-color: #C9B79C; }
+        .app-card.jnb .btn:hover { background-color: #C9B79C; color: #000000; }
+        .app-card.glb:hover { border-color: #B08968; }
+        .app-card.glb h3 { color: #B08968; }
+        .app-card.glb .btn { color: #B08968; border-color: #B08968; }
+        .app-card.glb .btn:hover { background-color: #B08968; color: #000000; }
+        .app-card.bcd:hover { border-color: #C0675A; }
+        .app-card.bcd h3 { color: #C0675A; }
+        .app-card.bcd .btn { color: #C0675A; border-color: #C0675A; }
+        .app-card.bcd .btn:hover { background-color: #C0675A; color: #000000; }
+    </style>
+    <link rel="alternate" type="application/rss+xml" title="AppStack Studio articles" href="https://daverimmeruk.github.io/appstack-studio/articles/feed.xml">
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/de/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Deutsch ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/index.html" hreflang="de" lang="de" data-lang="de" aria-current="true">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/index.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "de";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/index.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/index.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/index.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/index.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/index.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/index.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/index.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/index.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/index.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/index.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/index.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/index.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+
+<header>
+    <h1>🚀 AppStack Studio</h1>
+    <p>Innovative Android-Hilfsprogramme und Pro-Telemetrie-Apps</p>
+</header>
+
+<nav>
+    <a href="https://daverimmeruk.github.io/appstack-studio/de/index.html">🏠 Studio-Startseite</a>
+    <a href="https://daverimmeruk.github.io/appstack-studio/de/privacy.html">🔒 Allgemeine Datenschutzerklärung</a>
+    <a href="https://daverimmeruk.github.io/appstack-studio/de/support.html">🛡️ Studio-Support</a>
+    <a href="https://daverimmeruk.github.io/appstack-studio/articles/index.html">📚 Artikel</a>
+    <a href="https://daverimmeruk.github.io/appstack-studio/de/terms.html">📄 Nutzungsbedingungen</a>
+    <a href="https://www.youtube.com/@AppstackStudio" style="color: #FF0000; font-weight: bold;">▶ Besuche uns auf YouTube</a>
+</nav>
+
+<div class="container">
+    <h2 style="border-bottom: 1px solid var(--border-color); padding-bottom: 8px; color: var(--accent-green);">📱 Unsere veröffentlichten Apps</h2>
+
+    <div class="apps-grid">
+        <!-- App 1: Cell Tower Finder 4G/5G Signal -->
+        <div class="app-card">
+            <div>
+                <!-- Inline Feature Banner (same as Play feature graphic) -->
+                <svg width="1024" height="500" viewBox="0 0 1024 500" xmlns="http://www.w3.org/2000/svg" class="banner-img">
+                    <defs>
+                        <linearGradient id="bgGradAr" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#0A1118"/>
+                            <stop offset="100%" stop-color="#121D28"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="1024" height="500" fill="url(#bgGradAr)"/>
+                    <g transform="translate(0, 0)">
+                        <path d="M 60 90 H 120 V 150" fill="none" stroke="#00A8FF" stroke-width="5" stroke-linecap="round"/>
+                        <path d="M 420 90 H 360 V 150" fill="none" stroke="#00A8FF" stroke-width="5" stroke-linecap="round"/>
+                        <path d="M 60 410 H 120 V 350" fill="none" stroke="#00A8FF" stroke-width="5" stroke-linecap="round"/>
+                        <path d="M 420 410 H 360 V 350" fill="none" stroke="#00A8FF" stroke-width="5" stroke-linecap="round"/>
+                        <circle cx="240" cy="250" r="140" fill="none" stroke="#00A8FF" stroke-width="2" stroke-dasharray="8 6" opacity="0.6"/>
+                        <circle cx="240" cy="250" r="85" fill="none" stroke="#00FF99" stroke-width="3" opacity="0.8"/>
+                        <circle cx="240" cy="250" r="25" fill="none" stroke="#FFD700" stroke-width="4"/>
+                        <line x1="240" y1="70" x2="240" y2="430" stroke="#00A8FF" stroke-width="1.5" opacity="0.4"/>
+                        <line x1="60" y1="250" x2="420" y2="250" stroke="#00A8FF" stroke-width="1.5" opacity="0.4"/>
+                        <path d="M 240 140 L 270 230 L 240 215 L 210 230 Z" fill="#FFD700" stroke="#FFFFFF" stroke-width="2"/>
+                        <circle cx="240" cy="250" r="6" fill="#00FF99"/>
+                    </g>
+                    <text x="480" y="180" font-family="Arial, sans-serif" font-size="52" font-weight="bold" fill="#00A8FF">Cell Tower Finder</text>
+                    <text x="480" y="230" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFD700">4G/5G-Signal- &amp; Router-Standortfinder</text>
+                    <text x="480" y="290" font-family="Arial, sans-serif" font-size="20" fill="#CCCCCC">• Live-4G/5G-Signal &amp; Kompass zu einer starken Stelle</text>
+                    <text x="480" y="330" font-family="Arial, sans-serif" font-size="20" fill="#CCCCCC">• AR-Kamera für den Router-Standort (kostenlos) &amp; echter Speedtest</text>
+                    <text x="480" y="370" font-family="Arial, sans-serif" font-size="20" fill="#CCCCCC">• WLAN-Blueprint Raum für Raum (Pro)</text>
+                </svg>
+
+                <h3>🗼 Cell Tower Finder 4G/5G Signal</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Finde eine Stelle mit starkem 4G/5G-Signal, indem du deinem eigenen Live-Signal folgst (keine Funkmast-Karten aus der Community), platziere deinen Router mit der kostenlosen AR-Kamera, mache einen echten Speedtest und bewerte mit Pro dein WLAN Raum für Raum.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.celltowerfinder.app</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #00FF99;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.celltowerfinder.app&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/cell-tower-finder/index.html" class="btn">📖 Benutzerhandbuch & Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/cell-tower-finder/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/cell-tower-finder/support.html" class="btn">🛡️ App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 2: Car Finder (100% Untouched) -->
+        <div class="app-card">
+            <div>
+                <!-- Inline Feature Banner -->
+                <svg width="1024" height="500" viewBox="0 0 1024 500" xmlns="http://www.w3.org/2000/svg" class="banner-img">
+                    <defs>
+                        <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#121212"/>
+                            <stop offset="100%" stop-color="#1F1F1F"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="1024" height="500" fill="url(#bgGrad)"/>
+                    <circle cx="820" cy="250" r="200" fill="none" stroke="#00E676" stroke-width="3" opacity="0.2"/>
+                    <circle cx="820" cy="250" r="130" fill="none" stroke="#00E676" stroke-width="4" opacity="0.4"/>
+                    <circle cx="820" cy="250" r="60" fill="none" stroke="#00E676" stroke-width="5" opacity="0.7"/>
+                    <line x1="600" y1="250" x2="1040" y2="250" stroke="#00E676" stroke-width="2" opacity="0.3"/>
+                    <line x1="820" y1="30" x2="820" y2="470" stroke="#00E676" stroke-width="2" opacity="0.3"/>
+                    <g transform="translate(140, 140) scale(2.2)">
+                        <path fill="#FFC107" d="M54,16 L96,88 L12,88 Z"/>
+                        <path fill="#FFA000" d="M54,24 L88,82 L20,82 Z"/>
+                        <path fill="#212121" d="M36,52 L40,42 C41,40 43,39 45,39 L63,39 C65,39 67,40 68,42 L72,52 C74,53 75,55 75,58 L75,68 C75,69.1 74.1,70 73,70 L71,70 C69.9,70 69,69.1 69,68 L69,66 L39,66 L39,68 C39,69.1 38.1,70 37,70 L35,70 C33.9,70 33,69.1 33,68 L33,58 C33,55 34,53 36,52 Z"/>
+                        <circle cx="40" cy="54" r="4" fill="#FFFFFF"/>
+                        <circle cx="68" cy="54" r="4" fill="#FFFFFF"/>
+                        <rect x="34" y="56" width="2" height="2" fill="#00FF99"/>
+                        <rect x="72" y="56" width="2" height="2" fill="#00FF99"/>
+                    </g>
+                    <text x="360" y="220" font-family="Arial, sans-serif" font-size="64" font-weight="bold" fill="#00FF99">Car Finder</text>
+                    <text x="360" y="280" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF">AR-Kompass &amp; Tiefgaragen-Radar</text>
+                    <text x="360" y="325" font-family="Arial, sans-serif" font-size="20" fill="#81C784">Verliere nie wieder dein Fahrzeug.</text>
+                </svg>
+
+                <h3>🚗 Car Finder</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Markiere, wo du geparkt hast, und gehe mit dem Live-OpenStreetMap-AR-Kompass zurück (GPS-korrigiert, mit Warnung bei magnetischen Störungen). Dazu gibt es ein Tiefgaragen-Radar für mehrstöckige Parkhäuser mit WLAN-Fingerabdrücken und einer Stockwerkprüfung per Barometer.</p>
+                <p><small style="color: #888;">Paket-ID:  <code>com.appstackstudio.carfinder</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #00FF99;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.carfinder&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/car-finder/index.html" class="btn">📖 Benutzerhandbuch & Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/car-finder/carfinder-privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/car-finder/carfinder-support.html" class="btn">🛡️ App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 3: CellCoverage 5g (Correct Package ID: com.cellcoverage5g) -->
+        <div class="app-card">
+            <div>
+                <!-- Inline Feature Banner -->
+                <svg width="1024" height="500" viewBox="0 0 1024 500" xmlns="http://www.w3.org/2000/svg" class="banner-img">
+                    <defs>
+                        <linearGradient id="bgGrad5g" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#0D1117"/>
+                            <stop offset="100%" stop-color="#161B22"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="1024" height="500" fill="url(#bgGrad5g)"/>
+                    <circle cx="820" cy="250" r="200" fill="none" stroke="#00FF99" stroke-width="3" opacity="0.2"/>
+                    <circle cx="820" cy="250" r="130" fill="none" stroke="#00FF99" stroke-width="4" opacity="0.4"/>
+                    <circle cx="820" cy="250" r="60" fill="none" stroke="#00FF99" stroke-width="5" opacity="0.7"/>
+                    <line x1="600" y1="250" x2="1040" y2="250" stroke="#00FF99" stroke-width="2" opacity="0.3"/>
+                    <line x1="820" y1="30" x2="820" y2="470" stroke="#00FF99" stroke-width="2" opacity="0.3"/>
+                    <g transform="translate(100, 100) scale(1.6)">
+                        <line x1="80" y1="30" x2="80" y2="190" stroke="#F0F6FC" stroke-width="5" stroke-linecap="round"/>
+                        <line x1="80" y1="30" x2="30" y2="190" stroke="#F0F6FC" stroke-width="5" stroke-linecap="round"/>
+                        <line x1="80" y1="30" x2="130" y2="190" stroke="#F0F6FC" stroke-width="5" stroke-linecap="round"/>
+                        <line x1="50" y1="90" x2="110" y2="90" stroke="#F0F6FC" stroke-width="3"/>
+                        <line x1="40" y1="140" x2="120" y2="140" stroke="#F0F6FC" stroke-width="3"/>
+                        <circle cx="80" cy="20" r="6" fill="#FF3300"/>
+                    </g>
+                    <text x="360" y="210" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#00FF99">CellCoverage 5g</text>
+                    <text x="360" y="265" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">Live-4G-/5G-Signal, Raum für Raum</text>
+                    <text x="360" y="315" font-family="Arial, sans-serif" font-size="20" fill="#29B6F6">• Signal-Heatmap • Raumabdeckung • Blueprint • PDF-Export</text>
+                </svg>
+
+                <h3>📡 CellCoverage 5g</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Live-3GPP-4G-/5G-Signalwerte (RSRP, RSRQ, SINR, Band), eine OpenStreetMap-Karte deiner eigenen Messwerte mit 5G-Heatmap, ein Raum-für-Raum-Leitfaden zu Empfang und Repeatern sowie ein Pro-Blueprint für mehrere Räume mit PDF-Berichten per E-Mail und WhatsApp.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.cellcoverage5g</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #00FF99;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.cellcoverage5g&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/cellcoverage/index.html" class="btn">📖 Benutzerhandbuch & Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/cellcoverage/cellcoverage-policy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/cellcoverage/cellcoverage-support.html" class="btn">🛡️ App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 4: Banking Buddy (blue theme) -->
+        <div class="app-card bb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/banking-buddy-feature-banner.png" alt="Banking Buddy Funktionsbanner" class="banner-img">
+
+                <h3>🏦 Banking Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Alle deine Bank-Benachrichtigungen an einem Ort: die Geldeingang- und Geldausgang-Meldungen der Banking-Apps, die du auswählst, gespeichert auf deinem Handy, mit Notizen, Teilen, benannten Daueraufträgen (wie Gehalt oder Autokredit) und den Tagessummen. Keine Bank-Logins nötig.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.bankingbuddy.app</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #0EA5E9;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.bankingbuddy.app&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/banking-buddy/index.html" class="btn">📖 Benutzerhandbuch & Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/banking-buddy/banking-buddy-privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/banking-buddy/banking-buddy-support.html" class="btn">🛡️ App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 5: Wi-Fi Buddy (cyan theme) -->
+        <div class="app-card wb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/wifi-buddy-feature-banner.png" alt="Wi-Fi Buddy Funktionsbanner" class="banner-img">
+
+                <h3>📶 Wi-Fi Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>WLAN-Analyse: jedes Netzwerk, das dein Handy empfängt, mit gemessenem Signal, Band und Kanal, ein Kanaldiagramm, das zeigt, welche Kanäle überfüllt sind, das Signal deiner aktuellen Verbindung (grün blinkend bei Excellent) und ein Pro-Raumvergleich mit PDF-Bericht.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.wifibuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #00B4D8;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/wifi-buddy/index.html" class="btn">📖 Benutzerhandbuch & Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/wifi-buddy/wifi-buddy-privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/wifi-buddy/wifi-buddy-support.html" class="btn">🛡️ App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 6: App-Cleaner Buddy (blue theme) -->
+        <div class="app-card acb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/app-cleaner-buddy/app-cleaner-buddy-feature-banner.png" alt="App-Cleaner Buddy Funktionsbanner" class="banner-img">
+
+                <h3>🧹 App-Cleaner Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Sieh, wohin dein Speicherplatz geht, anhand der eigenen Zahlen von Android: die Apps, die du seit Monaten nicht geöffnet hast, die, die am meisten Platz für die geringste Nutzung belegen, und die größten Apps mit ihren Daten und ihrem Cache. Archiviere Apps ab Android 15+, um Platz zu schaffen und ihre Daten zu behalten. Pro bietet „I need space for…“, eine geführte Cache-Bereinigung, die Apps, die immer größer werden, eine Prognose, wann dein Handy voll ist, Benachrichtigungen und ein Startbildschirm-Widget. Keine Werbung und keine Panik-Pop-ups.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.appcleanerbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #2E8BFF;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.appcleanerbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/app-cleaner-buddy/index.html" class="btn">📖 Benutzerhandbuch & Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/app-cleaner-buddy/app-cleaner-buddy-privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/app-cleaner-buddy/app-cleaner-buddy-support.html" class="btn">🛡️ App-Support</a>
+            </div>
+        </div>
+        <!-- App 7: Phone Check Buddy (cyan theme) -->
+        <div class="app-card pcb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/phone-check-buddy-feature-banner.png" alt="Phone Check Buddy Funktionsbanner" class="banner-img">
+
+                <h3>📱 Phone Check Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Du prüfst ein gebrauchtes Handy? Phone Check Buddy liest die genauen Daten des Handys aus und testet seine Teile (Lautsprecher, Hörmuschel, Mikrofone, Kameras, Sensoren, Akku, GPS, Bluetooth). Dann signiert es den Bericht im eigenen Sicherheitschip des Handys, sodass er nicht gefälscht oder verändert werden kann. Sende einen Prüfcode an die Person mit dem Handy: Ihr Handy testet sich selbst und schickt dir den geprüften Bericht. Einen Code einzugeben ist kostenlos; wer einen Code erstellt, bezahlt mit 1 Guthaben, oder mit Pro für unbegrenzt viele Codes. Keine Werbung und kein Konto.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.phonecheckbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #00E5FF;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.phonecheckbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/phone-check-buddy/index.html" class="btn">📖 Benutzerhandbuch & Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/phone-check-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/phone-check-buddy/support.html" class="btn">🛡️ App-Support</a>
+            </div>
+        </div>
+        <!-- App 8: Game Ready Buddy (violet theme) -->
+        <div class="app-card grb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/game-ready-buddy-feature-banner.png" alt="Game Ready Buddy Feature-Banner" class="banner-img">
+
+                <h3>🎮 Game Ready Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Lag in Online-Spielen? Game Ready Buddy misst deine Verbindung (Ping, Jitter, Paketverlust und Lag-Spitzen), deine Touch-Abtastrate, die echten Bilder pro Sekunde deines Bildschirms und wie stark dein Handy langsamer wird, wenn es heiß wird, und bewertet dann jeden Wert. Pro bietet WLAN und mobile Daten im direkten Vergleich, längere Tests, History und einen PDF-Bericht, mit einer einmaligen Zahlung für immer. Kein Booster, kein Overlay, keine Werbung und kein Konto.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.gamereadybuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #A78BFA;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.gamereadybuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/game-ready-buddy/index.html" class="btn">📖 Benutzerhandbuch & Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/game-ready-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/game-ready-buddy/support.html" class="btn">🛡️ App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 9: Charger Check Buddy (green theme) -->
+        <div class="app-card ccb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/charger-check-buddy-feature-banner.png" alt="Charger Check Buddy Feature-Banner" class="banner-img">
+
+                <h3>🔋 Charger Check Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Dein Handy lädt langsam, oder der Akku ist bis zum Morgen leer? Charger Check Buddy misst, wie viel Strom wirklich von jedem Ladegerät und jedem Kabel in deinen Akku fließt, schätzt den Zustand deines Akkus und listet die Apps auf, die im Hintergrund weiterlaufen. Pro bietet jedes Ladegerät nach Geschwindigkeit sortiert (das schnellste zuerst), einen Entladetest und einen PDF-Bericht, mit einer einmaligen Zahlung für immer. Keine Werbung, kein Konto und keine eigene Internetnutzung.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.chargercheckbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #34D399;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/charger-check-buddy/index.html" class="btn">📖 Benutzerhandbuch & Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/charger-check-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/charger-check-buddy/support.html" class="btn">🛡️ App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 10: Scam Check Buddy (red theme) -->
+        <div class="app-card scb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/scam-check-buddy/scam-check-buddy-feature-banner.png" alt="Scam Check Buddy Feature-Banner" class="banner-img">
+
+                <h3>🛡️ Scam Check Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Du bist dir bei einer SMS, E-Mail, einem Link oder QR-Code unsicher? Scam Check Buddy listet die Warnzeichen auf, die es findet: gefälschte Firmen-Webadressen, Kurzlinks, kleine Gebühren, Rückerstattungen, „neue Nummer“-Nachrichten und mehr. Es zeigt, wie alt eine Website wirklich ist und wohin ein Kurzlink führt, ohne ihn zu öffnen. Pro bietet unbegrenzte Online-Prüfungen, gespeicherte Prüfungen und ein PDF, mit einer einmaligen Zahlung für immer. Kein SMS-Zugriff, keine Werbung und kein Konto.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.scamcheckbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #F87171;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.scamcheckbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/scam-check-buddy/index.html" class="btn">📖 Benutzerhandbuch & Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/scam-check-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/scam-check-buddy/support.html" class="btn">🛡️ App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 11: Pill Reminder Buddy (teal theme) -->
+        <div class="app-card prb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/pill-reminder-buddy/pill-reminder-buddy-feature-banner.png" alt="Pill Reminder Buddy Feature-Banner" class="banner-img">
+
+                <h3>💊 Pill Reminder Buddy</h3>
+                <p>Ein einfacher Medikamentenwecker für ältere Menschen: große, fette Weckzeiten mit Ein-/Aus-Schalter, ein lauter Weckerton oder eine Stimme, die „Time to take your“ und den Namen des Medikaments sagt, und ein großer roter STOP ALARM-Button. Er klingelt etwa eine Minute lang, dann alle 30 Sekunden, bis du ihn stoppst, kann für Schwerhörige die Lautstärke erhöhen und behält alles auf dem Handy. Kostenlos für bis zu 3 Alarme; Pro ist eine einmalige Zahlung für immer. Keine Werbung und kein Konto.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.pillreminderbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #5EEAD4;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/pill-reminder-buddy/index.html" class="btn">📖 Benutzerhandbuch & Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/pill-reminder-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/pill-reminder-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 12: Level & Tilt Buddy (lime theme) -->
+        <div class="app-card ltb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/level-tilt-buddy/level-tilt-buddy-feature-banner.png" alt="Level &amp; Tilt Buddy Feature-Banner" class="banner-img">
+
+                <h3>📐 Level &amp; Tilt Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Eine Wasserwaage und ein Winkelmesser ohne Werbung: eine runde Libelle, wenn das Handy flach liegt, eine Röhrenlibelle im Stehen (quer oder hoch) und Messwerte auf 0,1° genau. Eine Kalibrierung in zwei Schritten funktioniert auf jeder festen Fläche, auch auf einer, die nicht waagerecht ist, und ein Steady-Hinweis zeigt, wann du ablesen kannst. Pro bietet das Ausrichten von Wohnwagen und Wohnmobilen (welches Rad angehoben werden muss und um wie viele cm), den Winkel zwischen zwei Flächen, weitere Einheiten und gespeicherte Messwerte mit PDF. Eine einmalige Zahlung für immer, kein Abo, und es fragt nie nach Berechtigungen.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.leveltiltbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #A3E635;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.leveltiltbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/level-tilt-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/level-tilt-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/level-tilt-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 13: Noise Diary Buddy (purple theme) -->
+        <div class="app-card ndb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/noise-diary-buddy-feature-banner.png" alt="Noise Diary Buddy Feature-Banner" class="banner-img">
+
+                <h3>📒 Noise Diary Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Laute Nachbarn? Führe das Lärmprotokoll, das dein Vermieter oder das Ordnungsamt verlangt. Das Nachtprotokoll hört bei ausgeschaltetem Bildschirm zu und speichert jedes Geräusch über deinem Pegel mit Uhrzeit, Dauer, ungefähren dB und einem kurzen Tonclip. Du ergänzt den Raum, wie es dich beeinträchtigt hat, Zeugen und Fotos. Teile es als PDF oder CSV. Pro bietet unbegrenzte Nachtprotokolle, britische Council- und deutsche Lärmprotokoll-Layouts, die Clips als ZIP und Muster nach Stunde und Tag. Eine einmalige Zahlung für immer, keine Werbung, und alles bleibt auf deinem Handy.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.noisediarybuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #C4B5FD;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.noisediarybuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/noise-diary-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/noise-diary-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/noise-diary-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 14: Renter Evidence Buddy (teal theme) -->
+        <div class="app-card reb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/renter-evidence-buddy-feature-banner.png" alt="Renter Evidence Buddy Feature-Banner" class="banner-img">
+
+                <h3>🏠 Renter Evidence Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Feuchtigkeit, Schimmel, Lecks oder eine zu heiße Wohnung? Führe die datierte Dokumentation, die dein Vermieter, das Amt oder dein Berater verlangt: Fotos, die zeigen, woher ihr Datum stammt, deine Temperatur- und Luftfeuchtigkeitswerte mit dem Taupunkt, Notizen und ein Protokoll jeder Meldung und Antwort, alles in einem PDF-Beweispaket. Pro bietet unbegrenzte Mängel, Ein- und Auszugsprüfungen mit Unterschriften, Foto-Erinnerungen und alle Fotos in einem ZIP. Eine einmalige Zahlung für immer, keine Werbung, und alles bleibt auf deinem Handy.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.renterevidencebuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #67E8F9;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.renterevidencebuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/renter-evidence-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/renter-evidence-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/renter-evidence-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 21: Moving Box Buddy (teal theme) -->
+        <div class="app-card mbb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/moving-box-buddy/moving-box-buddy-feature-banner.png" alt="Moving Box Buddy Feature-Banner" class="banner-img">
+
+                <h3>📦 Moving Box Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Umzug? Moving Box Buddy nummeriert jeden Karton, hält den Inhalt mit einem Foto fest und druckt farbcodierte Etiketten mit dem Raum, Fragile und Open first. Nach dem Umzug tippst du „Wasserkocher“ ein und siehst, in welchem Karton er ist. Kostenlos für 30 Kartons; Pro bietet unbegrenzt viele Kartons, die Inhaltsliste als PDF mit Fotos und eine Tabelle. Eine einmalige Zahlung für immer, keine Werbung.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.movingboxbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #5EEAD4;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.movingboxbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/moving-box-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/moving-box-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/moving-box-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 22: Plant Care Buddy (green theme) -->
+        <div class="app-card pcb2">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/plant-care-buddy/plant-care-buddy-feature-banner.png" alt="Plant Care Buddy Feature-Banner" class="banner-img">
+
+                <h3>🪴 Plant Care Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Nie wieder das Gießen vergessen: Plant Care Buddy zeigt, welche Pflanzen heute Wasser oder Dünger brauchen, mit einer Meldung jeden Morgen. Führe ein Foto-Tagebuch für jede Pflanze und erstelle ein Pflegeblatt für alle, die sich um sie kümmern, während du weg bist. Kostenlos für 8 Pflanzen; Pro bietet unbegrenzt viele Pflanzen, das Foto-Tagebuch als PDF und eine Tabelle. Eine einmalige Zahlung für immer, keine Werbung.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.plantcarebuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #86EFAC;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.plantcarebuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/plant-care-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/plant-care-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/plant-care-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 16: Home Inventory Buddy (indigo theme) -->
+        <div class="app-card hib">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/home-inventory-buddy/home-inventory-buddy-feature-banner.png" alt="Home Inventory Buddy Feature-Banner" class="banner-img">
+
+                <h3>🏠 Home Inventory Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Eine Liste von allem, was du besitzt, Raum für Raum, mit Fotos, Werten, Seriennummern und Belegen, bereit für einen Hausratversicherungsschaden nach Einbruch, Brand oder Wasserschaden. Die PDF-Liste zeigt die Summen und ein Foto jedes Gegenstands. Pro bietet ein Backup-ZIP, das ein gestohlenes Handy überlebt, ein Schadenspaket für ausgewählte Gegenstände, eine Tabelle und Garantie-Erinnerungen. Eine einmalige Zahlung für immer, kein Abo, keine Werbung, und alles bleibt auf deinem Handy.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.homeinventorybuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #A5B4FC;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.homeinventorybuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/home-inventory-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/home-inventory-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/home-inventory-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 17: Fridge Temp Log Buddy (sky-blue theme) -->
+        <div class="app-card ftl">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fridge-temp-log-buddy-feature-banner.png" alt="Fridge Temp Log Buddy Feature-Banner" class="banner-img">
+
+                <h3>🌡️ Fridge Temp Log Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Führe die Temperaturprotokolle für Kühlschrank, Gefrierschrank und Warmhaltung, die ein Lebensmittelkontrolleur sehen möchte, ohne das Papierblatt. Lies das Thermometer jedes Geräts ab, tippe die Temperatur und die prüfende Person ein; Werte außerhalb des Bereichs sagen dir, was zu prüfen ist, und halten fest, was du getan hast. Protokollblatt als PDF und Morgen-Erinnerung sind kostenlos; Pro bietet unbegrenzt viele Geräte, die Abend-Erinnerung, Monatsblätter mit deinem Firmennamen und eine Tabelle. Eine einmalige Zahlung für immer, keine Werbung.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.fridgetemplogbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #7DD3FC;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.fridgetemplogbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/fridge-temp-log-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/fridge-temp-log-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/fridge-temp-log-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 18: Meter Reading Buddy (emerald theme) -->
+        <div class="app-card mrb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-feature-banner.png" alt="Meter Reading Buddy Feature-Banner" class="banner-img">
+
+                <h3>⚡ Meter Reading Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Halte deine Gas-, Strom- und Wasserzählerstände mit einem datierten Foto des Zählers als Nachweis fest. Sieh deinen Verbrauch pro Tag zwischen den Ablesungen und erhalte ein PDF, das du deinem Versorger schickst, wenn eine Rechnung geschätzt oder falsch ist. Kostenlos für 3 Zähler mit einer monatlichen Erinnerung; Pro bietet unbegrenzt viele Zähler, Kostenschätzungen nach deinem Tarif (mit britischer Gas-kWh-Umrechnung), das PDF mit dem gesamten Verlauf und eine Tabelle. Eine einmalige Zahlung für immer, keine Werbung.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.meterreadingbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #6EE7B7;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.meterreadingbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/meter-reading-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/meter-reading-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/meter-reading-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 19: Car Care Buddy (orange theme) -->
+        <div class="app-card ccb2">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/car-care-buddy-feature-banner.png" alt="Car Care Buddy Feature-Banner" class="banner-img">
+
+                <h3>🚗 Car Care Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Verpasse nie die Hauptuntersuchung deines Autos (MOT, NCT, TÜV…), Kfz-Steuer oder Zulassung, Versicherungsverlängerung oder Inspektion: Car Care Buddy erinnert dich 30 Tage, 7 Tage und 1 Tag vorher und am Tag selbst. Erfasse Tanken, Wartungen und Reparaturen mit einem Foto des Belegs, sieh deinen Verbrauch (l/100 km oder mpg) und was das Auto dich kostet, und erstelle ein Fahrzeug-Historie-PDF. Kostenlos für 1 Auto; Pro bietet unbegrenzt viele Autos, das Historie-PDF mit Belegfotos und eine Tabelle. Eine einmalige Zahlung für immer, keine Werbung.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.carcarebuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #FDBA74;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.carcarebuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/car-care-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/car-care-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/car-care-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 20: Returns Buddy (rose theme) -->
+        <div class="app-card rb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/returns-buddy/returns-buddy-feature-banner.png" alt="Returns Buddy Feature-Banner" class="banner-img">
+
+                <h3>📦 Returns Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Verpasse nie eine Rückgabefrist: Returns Buddy erinnert dich 3 Tage und 1 Tag vorher und am Tag selbst. Bewahre Fotos von Beleg, Artikel und Abgabebeleg als Nachweis auf, verfolge jede Rückgabe, bis die Erstattung eintrifft, und sende dem Geschäft ein Nachweis-PDF. Kostenlos für 5 Rückgaben gleichzeitig; Pro bietet unbegrenzt viele Rückgaben, das PDF mit allen Rückgaben und eine Tabelle. Eine einmalige Zahlung für immer, keine Werbung.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.returnsbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #FDA4AF;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.returnsbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/returns-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/returns-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/returns-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 23: Light Meter Buddy (amber theme) -->
+        <div class="app-card lmb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/light-meter-buddy-feature-banner.png" alt="Light Meter Buddy Feature-Banner" class="banner-img">
+
+                <h3>💡 Light Meter Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Ist diese Stelle hell genug? Light Meter Buddy misst das Licht in Lux mit dem eigenen Lichtsensor deines Handys und sagt dir in einfachen Worten, was das bedeutet, von schwach bis Tageslicht. Ein Pflanzen-Check sagt, ob sich eine Zimmerpflanze dort wohlfühlt, und ein Schreibtisch-Check, ob dein Schreibtisch hell genug zum Lesen und für Bildschirmarbeit ist. Pro bietet gespeicherte Orte, nach Helligkeit sortiert, ganztägige Lichtprotokolle mit der hellsten Zeit, Fotohilfe und PDF-Berichte. Eine einmalige Zahlung für immer, keine Werbung, und es fragt nie nach Berechtigungen.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.lightmeterbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #FBBF24;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.lightmeterbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/light-meter-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/light-meter-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/light-meter-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 24: Stud & Metal Finder Buddy (purple theme) -->
+        <div class="app-card smf">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/stud-metal-finder-buddy/stud-metal-finder-buddy-feature-banner.png" alt="Stud &amp; Metal Finder Buddy Feature-Banner" class="banner-img">
+
+                <h3>🧲 Stud &amp; Metal Finder Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Finde versteckte Schrauben, Nägel und anderes Eisen in Wänden mit dem Magnetsensor deines Handys: ein Live-Messwert in Mikrotesla, eine Stärkeanzeige und Pieptöne, die schneller werden, je näher du kommst. Eine Reihe von Befestigungen markiert einen Ständer. Klare Sicherheitshinweise zu Kabeln. Pro bietet ein Wandscan-Diagramm mit Spitzen, gespeicherte Scans und eine Tabelle. Eine einmalige Zahlung für immer, keine Werbung.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.studfinderbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #D8B4FE;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.studfinderbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/stud-metal-finder-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/stud-metal-finder-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/stud-metal-finder-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 25: Speed & GPS Buddy (blue theme) -->
+        <div class="app-card sgb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-feature-banner.png" alt="Speed &amp; GPS Buddy Feature-Banner" class="banner-img">
+
+                <h3>🚀 Speed &amp; GPS Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Ein klarer GPS-Tacho in mph oder km/h, mit der Genauigkeit der Ortung und den verwendeten Satelliten (GPS, Galileo, GLONASS, BeiDou). Zeichne Fahrten mit Strecke, Zeit und Höchstgeschwindigkeit auf und stelle einen Tempo-Alarm ein. Standort nur, solange die App geöffnet ist, und nie irgendwohin gesendet. Pro bietet alle gespeicherten Fahrten, ein gespiegeltes Windschutzscheiben-HUD und GPX/CSV-Fahrtdateien. Eine einmalige Zahlung für immer, keine Werbung.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.speedgpsbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #93C5FD;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.speedgpsbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/speed-gps-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/speed-gps-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/speed-gps-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 26: Doc Scan Buddy (sky blue theme) -->
+        <div class="app-card dsb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/doc-scan-buddy/doc-scan-buddy-feature-banner.png" alt="Doc Scan Buddy Feature-Banner" class="banner-img">
+
+                <h3>📄 Doc Scan Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Scanne Briefe, Belege und Formulare mit dem Dokumentenscanner von Google zu sauberen PDFs: Er findet die Kanten, richtet die Seite gerade und entfernt Schatten. Viele Seiten in einem PDF, bereit zum Mailen, Drucken oder Speichern. Keine Kameraberechtigung, kein Konto, kein Wasserzeichen, und deine Dokumente bleiben auf deinem Handy. Pro liest den Text auf dem Handy, findet Wörter in Dokumenten, teilt Seiten als Bilder und führt Dokumente zusammen. Eine einmalige Zahlung für immer, keine Werbung.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.docscanbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #60A5FA;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.docscanbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/doc-scan-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/doc-scan-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/doc-scan-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 27: QR Buddy (indigo theme) -->
+        <div class="app-card qrb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/qr-buddy/qr-buddy-feature-banner.png" alt="QR Buddy Feature-Banner" class="banner-img">
+
+                <h3>🔳 QR Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Scanne QR-Codes und Barcodes und sieh zuerst, was darin steckt: Jeder Link wird vollständig angezeigt und auf Warnzeichen geprüft und öffnet sich erst, wenn du auf Open tippst. Tritt einem WLAN über einen Code bei, füge Kontakte hinzu und erstelle eigene QR-Codes für Links, WLAN, Kontakte und mehr. Keine Werbung, keine Kameraberechtigung, kein Konto, und dein Verlauf bleibt auf deinem Handy. Pro behält den gesamten Verlauf mit Suche und einer Tabelle, unbegrenzt gespeicherte Codes und druckbare QR-Karten. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.qrbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #818CF8;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.qrbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/qr-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/qr-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/qr-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 28: Pantry Expiry Buddy (tomato orange theme) -->
+        <div class="app-card peb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/pantry-expiry-buddy-feature-banner.png" alt="Pantry Expiry Buddy Feature-Banner" class="banner-img">
+
+                <h3>🥫 Pantry Expiry Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Führe eine Liste der Lebensmittel in deinem Kühlschrank, Gefrierschrank und in den Schränken, mit dem Datum auf jeder Packung, und sieh, was du zuerst essen solltest. Verbrauchsdatum und Mindesthaltbarkeitsdatum getrennt, Barcodes auf deinem Handy gemerkt, eine Morgen-Erinnerung mit dem, was heute verbraucht werden soll, und eine Einkaufsliste zum Teilen. Keine Werbung, keine Kameraberechtigung, kein Konto. Pro behält beliebig viele Lebensmittel, mit einem Bericht über Verbrauchtes und Weggeworfenes, einer druckbaren Liste und einer Tabelle. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.pantryexpirybuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #FB923C;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.pantryexpirybuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/pantry-expiry-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/pantry-expiry-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/pantry-expiry-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+
+        <!-- App 29: Appliance Cost Buddy (fuchsia theme) -->
+        <div class="app-card apc">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/appliance-cost-buddy-feature-banner.png" alt="Appliance Cost Buddy Feature-Banner" class="banner-img">
+
+                <h3>⚡ Appliance Cost Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Sieh, was jedes Gerät in deinem Zuhause im Betrieb kostet: pro Nutzung, pro Tag, pro Monat und pro Jahr, aus seinen Watt und deinem eigenen Preis, in deiner Währung. Standby-Kosten, die teuersten zuerst, typische Startwerte als typisch gekennzeichnet und keine geschätzten Preise. Keine Werbung, kein Konto. Pro behält beliebig viele Geräte, mit Economy 7, What if, einem PDF-Bericht und einer Tabelle. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.appliancecostbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #E879F9;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.appliancecostbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/appliance-cost-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/appliance-cost-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/appliance-cost-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 30: Pet Care Buddy (pink theme) -->
+        <div class="app-card pet">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/pet-care-buddy/pet-care-buddy-feature-banner.png" alt="Pet Care Buddy Feature-Banner" class="banner-img">
+
+                <h3>🐾 Pet Care Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Erinnerungen für Floh- und Wurmbehandlungen, Impfauffrischungen, Tierarzttermine, Fellpflege und mehr für jedes Haustier, jeweils nach eigenem Zeitplan: Tippe auf Done, und das nächste Datum ist gesetzt. Gewicht in kg oder lb, Kosten in jeder Währung, Fotos und ein Blatt für deinen Tiersitter. Keine Werbung, kein Konto. Pro behält beliebig viele Haustiere, mit einem vollständigen Haustier-Akte-PDF und einer Tabelle. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.petcarebuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #F472B6;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.petcarebuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/pet-care-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/pet-care-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/pet-care-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 31: Barometer & Altitude Buddy (sky theme) -->
+        <div class="app-card baro">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/barometer-altitude-buddy-feature-banner.png" alt="Barometer &amp; Altitude Buddy Feature-Banner" class="banner-img">
+
+                <h3>🌡️ Barometer &amp; Altitude Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Lies den Luftdruck mit dem eigenen Sensor deines Handys ab: steigt er oder fällt er in den letzten 3 Stunden, der Luftdruck auf Meereshöhe aus deiner Höhe, und wie weit du nach oben oder unten gegangen bist, in Metern oder Fuß und Stockwerken. hPa, mbar, inHg, mmHg oder kPa. Keine Werbung, kein Konto, keine Berechtigungen. Pro bietet 7-Tage- und 30-Tage-Diagramme, einen PDF-Bericht und eine Tabelle. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.barometerbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #38BDF8;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.barometerbuddy&amp;hl=de" class="btn">▶️ Jetzt bei Google Play</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/barometer-altitude-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/barometer-altitude-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/barometer-altitude-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 32: Bluetooth Finder Buddy (indigo theme) -->
+        <div class="app-card btf">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/bluetooth-finder-buddy-feature-banner.png" alt="Bluetooth Finder Buddy Feature-Banner" class="banner-img">
+
+                <h3>📡 Bluetooth Finder Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Finde verlorene Ohrhörer, eine Uhr, einen Lautsprecher oder einen Tracker über sein Bluetooth-Signal: eine Live-Liste der Geräte, die dein Handy empfängt, Hot oder Cold und wärmer oder kälter, während du gehst, mit einem 60-Sekunden-Diagramm, und wann dieses Handy deine eigenen Geräte zuletzt gehört hat. Keine erfundenen Entfernungen, keine Werbung, kein Konto. Pro bietet einen Klang-Guide, unbegrenzt gemerkte Geräte und einen Verlauf der gesehenen Geräte. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.bluetoothfinderbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #A5B4FC;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/bluetooth-finder-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/bluetooth-finder-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/bluetooth-finder-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 33: Area Measure Buddy (green theme) -->
+        <div class="app-card amb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/area-measure-buddy-feature-banner.png" alt="Area Measure Buddy Feature-Banner" class="banner-img">
+
+                <h3>📐 Area Measure Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Miss die Fläche und den Umfang eines Gartens, eines Felds oder eines Grundstücks: Gehe mit dem GPS deines Handys außen herum oder tippe die Ecken auf einer Karte an. Jedes abgelaufene Ergebnis zeigt, um wie viel es ungefähr danebenliegen könnte. Quadratmeter und Hektar oder Quadratfuß und Acres, du hast die Wahl. Keine Werbung, kein Konto. Pro behält unbegrenzt viele Formen und teilt sie als KML oder Tabelle. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.areameasurebuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #86EFAC;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/area-measure-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/area-measure-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/area-measure-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 34: Sun Position Buddy (amber theme) -->
+        <div class="app-card spb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/sun-position-buddy/sun-position-buddy-feature-banner.png" alt="Sun Position Buddy Feature-Banner" class="banner-img">
+
+                <h3>☀️ Sun Position Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Sieh, wo die Sonne gerade steht und welchen Weg sie über den Himmel nimmt, mit einer Scheibe, die sich mit dem Kompass deines Handys dreht. Sonnenaufgang, Sonnenuntergang, goldene Stunde und wie lang Schatten sind, für jeden Ort und Tag: für Gärten, Solaranlagen, Fotos und die Haussuche. Meter oder Fuß, die 12- oder 24-Stunden-Uhr deines Handys. Keine Werbung, kein Konto. Pro bietet jedes Datum und Tages- oder Jahrestabellen. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.sunpositionbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #FDE68A;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/sun-position-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/sun-position-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/sun-position-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 35: Vibration Meter Buddy (purple theme) -->
+        <div class="app-card vmb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/vibration-meter-buddy-feature-banner.png" alt="Vibration Meter Buddy Feature-Banner" class="banner-img">
+
+                <h3>📳 Vibration Meter Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Miss mit dem Bewegungssensor deines Handys, wie stark etwas vibriert: eine Waschmaschine, ein Boden, ein Auto oder eine Maschine. Live-RMS und Spitzenwert, ein 30-Sekunden-Diagramm, die stärkste Frequenz in Hz und U/min und ein Komfort-Leitfaden. m/s² oder g, im Zahlenformat deines Handys. Keine Werbung, kein Konto. Pro behält unbegrenzt viele Messwerte und teilt sie als Tabellen. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.vibrationmeterbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #DDD6FE;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/vibration-meter-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/vibration-meter-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/vibration-meter-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 36: Mileage Log Buddy (teal theme) -->
+        <div class="app-card mlb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/mileage-log-buddy/mileage-log-buddy-feature-banner.png" alt="Mileage Log Buddy Feature-Banner" class="banner-img">
+
+                <h3>🚗 Mileage Log Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Ein Fahrtenbuch für Beruf und Steuer. Zeichne eine Fahrt mit GPS auf, solange die App geöffnet ist, oder trage sie mit der Strecke oder deinen Kilometerstand-Werten nach. Dienstfahrten, Arbeitsweg, private und andere Fahrten, dein eigener Satz pro Meile oder km, Steuerjahr-Summen nach Fahrzeug und Monat. Meilen oder km, jede Währung. Kein Tracking im Hintergrund, keine Werbung, kein Konto. Pro: unbegrenzt Fahrten und Fahrzeuge, ein Fahrtenbuch als PDF und eine Tabelle. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.mileagelogbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #99F6E4;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/mileage-log-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/mileage-log-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/mileage-log-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 37: Shift Rota Buddy (indigo theme) -->
+        <div class="app-card srb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/shift-rota-buddy-feature-banner.png" alt="Shift Rota Buddy Feature-Banner" class="banner-img">
+
+                <h3>🗓 Shift Rota Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Deine Schichten Monate im Voraus, aus deinem Dienstplanmuster: 5 an 2 frei, 4 an 4 frei, Tage und Nächte, 3 an 3 frei, 2-2-3 oder dein eigenes. Tausche einen Tag, nimm Urlaub, trage Überstunden oder eine Notiz ein, sieh bezahlte Stunden nach Woche und Monat und übergib den Wecker deiner nächsten Schicht an die Uhr-App. Keine Werbung, kein Konto. Pro: mehr Schichtarten, Bezahlung nach deinen Sätzen, ein Monats-PDF und eine Kalenderdatei. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.shiftrotabuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #A5B4FC;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/shift-rota-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/shift-rota-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/shift-rota-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 38: EV Charge Log Buddy (green theme) -->
+        <div class="app-card evb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/ev-charge-log-buddy-feature-banner.png" alt="EV Charge Log Buddy Feature-Banner" class="banner-img">
+
+                <h3>⚡ EV Charge Log Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Ein Protokoll jedes Ladevorgangs deines Elektroautos: die kWh, wann, wo und was es gekostet hat. Ladevorgänge zu Hause werden nach deinem eigenen Tarif berechnet, günstigere Zeiten eingeschlossen; sieh die Kosten des Monats, den durchschnittlichen Preis pro kWh und, aus deinem Kilometerstand, die Kosten pro Meile oder km. Keine Werbung, kein Konto. Pro: jeden Ladevorgang behalten, mit einem Verbrenner vergleichen, einen Monatsbericht als PDF und eine Tabelle. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.evchargelogbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #86EFAC;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/ev-charge-log-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/ev-charge-log-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/ev-charge-log-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+        <!-- App 39: Tune & Tempo Buddy (pink theme) -->
+        <div class="app-card ttb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/tune-tempo-buddy/tune-tempo-buddy-feature-banner.png" alt="Tune &amp; Tempo Buddy Feature-Banner" class="banner-img">
+
+                <h3>🎸 Tune &amp; Tempo Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Ein Stimmgerät, ein Metronom und ein Übungsprotokoll in einer App. Stimme eine Gitarre, einen Bass, eine Ukulele oder eine Geige oder einen beliebigen Ton mit dem chromatischen Stimmgerät: der Ton, seine Hz und um wie viele Cent er daneben liegt. Ein Metronom mit Tap-Tempo und ein Übungstimer mit deinem Tagesziel. Keine Werbung, kein Konto, nichts wird aufgenommen. Pro: 10 weitere Stimmungen, deine eigene Referenztonhöhe, Unterteilungen, unbegrenzt Übungseinheiten, ein PDF-Bericht und eine Tabelle. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.tunetempobuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #F9A8D4;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/tune-tempo-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/tune-tempo-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/tune-tempo-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+        <!-- App 40: Fishing Log Buddy (sky blue theme) -->
+        <div class="app-card flb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/fishing-log-buddy/fishing-log-buddy-feature-banner.png" alt="Fishing Log Buddy Feature-Banner" class="banner-img">
+
+                <h3>🎣 Fishing Log Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Ein privates Fangtagebuch, das auf deinem Handy bleibt: die Art, Gewicht und Länge, Köder, ein Foto und die GPS-Stelle. Der Luftdruck und sein 3-Stunden-Trend, vom Handy gemessen (Handys mit Barometer), dazu Mondphase, Sonnenaufgang und Sonnenuntergang berechnet. Dein größter Fisch kostenlos; Pro: unbegrenzt Fänge, beste Bedingungen nach Mond, Luftdruck, Tageszeit, Köder und Stelle, ein Fangprotokoll als PDF mit Fotos und eine Tabelle. Keine Werbung, kein Konto. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.fishinglogbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #7DD3FC;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/fishing-log-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/fishing-log-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/fishing-log-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+        <!-- App 41: Teleprompter Buddy (vermilion theme) -->
+        <div class="app-card tpb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/teleprompter-buddy/teleprompter-buddy-feature-banner.png" alt="Teleprompter Buddy Feature-Banner" class="banner-img">
+
+                <h3>🎬 Teleprompter Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Dein Skript scrollt auf dem Bildschirm nach oben, während du sprichst, mit einer Geschwindigkeit in Wörtern pro Minute und mit der Zeit, die es dauern wird. Textgröße, Ränder, Farben, Spiegelung für ein Glas-Setup, ein Countdown und eine Blicklinie nahe der Kamera; Pedale und Tastaturen funktionieren auch. Kostenlos ohne Längenbegrenzung; Pro: Nimm ein Video mit der Frontkamera auf, während das Skript auf dem Bildschirm scrollt, und unbegrenzt Skripte. Keine Werbung, kein Konto. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.teleprompterbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #FF8566;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/teleprompter-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/teleprompter-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/teleprompter-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+        <!-- App 42: Golf Distance Buddy (golden yellow theme) -->
+        <div class="app-card gdb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/golf-distance-buddy/golf-distance-buddy-feature-banner.png" alt="Golf Distance Buddy Feature-Banner" class="banner-img">
+
+                <h3>⛳ Golf Distance Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Miss mit dem GPS deines Handys, wie weit deine Golfschläge gehen: Markiere den Ball, gehe hin und sieh die Entfernung in Yards oder Metern mit ihrer Genauigkeit. Eine Scorekarte Loch für Loch (Par, Schläge, Putts). Pro: Durchschnitt, weitester und kürzester Schlag mit jedem Schläger, ein Runden-PDF und eine Tabelle der Schläge. Keine Platzkarten, kein Konto, keine Werbung. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.golfdistancebuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #FDE047;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/golf-distance-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/golf-distance-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/golf-distance-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+        <!-- App 43: Bike Care Buddy (copper theme) -->
+        <div class="app-card bcb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/bike-care-buddy/bike-care-buddy-feature-banner.png" alt="Bike Care Buddy Feature-Banner" class="banner-img">
+
+                <h3>🚲 Bike Care Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Ein Wartungsprotokoll für deine Fahrräder: Kette, Reifen, Bremsbeläge und mehr, mit der Strecke, die du seitdem gefahren bist, und Erinnerungen nach deiner eigenen Strecke oder deinem Datum. Messwerte des Kettenprüfers, Reifendrücke und Notizen. Pro: mehr Fahrräder, eigene Teile, ein Wartungsverlauf als PDF und eine Tabelle. Kein Konto, keine Werbung. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.bikecarebuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #E0A97A;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/bike-care-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/bike-care-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/bike-care-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+        <!-- App 44: Kitchen Convert Buddy (sage theme) -->
+        <div class="app-card kcb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/kitchen-convert-buddy/kitchen-convert-buddy-feature-banner.png" alt="Kitchen Convert Buddy Feature-Banner" class="banner-img">
+
+                <h3>⚖️ Kitchen Convert Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Tassen und Löffel in Gramm für jede Zutat, mit der Quelle jedes Gewichts; Ofentemperaturen in °C, °F und Gasstufen; und ein Rezeptrechner für mehr oder weniger Personen. US-, metrische und australische Tassen. Pro: eigene Zutaten, mehr gespeicherte Rezepte und ein Rezept-PDF. Kein Konto, keine Werbung. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.kitchenconvertbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #BFCF8F;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/kitchen-convert-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/kitchen-convert-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/kitchen-convert-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 45: Pool & Spa Buddy (steel theme) -->
+        <div class="app-card psb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/pool-spa-buddy-feature-banner.png" alt="Pool &amp; Spa Buddy Feature-Banner" class="banner-img">
+
+                <h3>💧 Pool &amp; Spa Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Ein Wassertest-Protokoll für deinen Pool oder Whirlpool, in dem zu niedrige und zu hohe Werte anhand von Bereichen aus genannten Quellen markiert sind, und ein Dosierrechner, der seine Formel mit deinen Zahlen und der Stärke auf dem Etikett deines Produkts zeigt. Liter oder US-Gallonen. Pro: mehr Pools, ein Wasserprotokoll als PDF und CSV. Kein Konto, keine Werbung. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.poolspabuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #A8BCD0;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/pool-spa-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/pool-spa-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/pool-spa-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 46: Sleep Sounds Buddy (moon cream theme) -->
+        <div class="app-card ssb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/sleep-sounds-buddy/sleep-sounds-buddy-feature-banner.png" alt="Sleep Sounds Buddy Feature-Banner" class="banner-img">
+
+                <h3>🌙 Sleep Sounds Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Gleichmäßige Hintergrundgeräusche, auf deinem Handy erzeugt: weißes, rosa und braunes Rauschen, mit Pro außerdem Ventilator-, Regen-, Wellen- und Bachgeräusche. Mische sie in deinen eigenen Lautstärken und stelle einen Schlaf-Timer ein, der ausblendet. Spielt bei ausgeschaltetem Bildschirm; ohne Pause, ohne Downloads. Kein Konto, keine Werbung. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.sleepsoundsbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #EADFB4;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/sleep-sounds-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/sleep-sounds-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/sleep-sounds-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 47: Split Bill Buddy (silver theme) -->
+        <div class="app-card sbb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/split-bill-buddy/split-bill-buddy-feature-banner.png" alt="Split Bill Buddy Feature-Banner" class="banner-img">
+
+                <h3>🧾 Split Bill Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Halte die gemeinsamen Kosten einer Gruppe auf einem Handy fest: Reisen, Wohngemeinschaften, Vereine und Essen gehen. Füge jede Ausgabe hinzu, mit wer bezahlt hat und wie sie aufgeteilt wird, und sieh jeden Saldo und die wenigsten Zahlungen, die alle ausgleichen. So viele Ausgaben, wie du willst, jede Währung. Pro: mehr Gruppen, andere Währungen mit deinem Kurs, Belegfotos, ein Zusammenfassungs-PDF und CSV. Kein Konto, keine Werbung. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.splitbillbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #E5E7EB;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/split-bill-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/split-bill-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/split-bill-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 48: Invoice Buddy (dusty wine theme) -->
+        <div class="app-card ivb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/invoice-buddy/invoice-buddy-feature-banner.png" alt="Invoice Buddy Feature-Banner" class="banner-img">
+
+                <h3>🧾 Invoice Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Erstelle Angebote und Rechnungen als PDFs und behalte im Blick, was bezahlt ist: deine Angaben und wie man dich bezahlt auf jeder Rechnung, Kunden, gespeicherte Positionen, deine eigene Steuer und dein eigener Satz, Nummern, die sich nie wiederholen, Teilzahlungen, überfällige Rechnungen und Summen nach Monat. So viele Rechnungen, wie du willst, jede Währung. Pro: mehr Kunden, dein Logo, zwei weitere Designs, Notizen und Bedingungen, CSV und Summen nach Jahr. Kein Konto, keine Werbung. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.invoicebuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #E3A6B8;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/invoice-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/invoice-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/invoice-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 49: Reading Log Buddy (grey-green theme) -->
+        <div class="app-card rlb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/reading-log-buddy/reading-log-buddy-feature-banner.png" alt="Reading Log Buddy Feature-Banner" class="banner-img">
+
+                <h3>📚 Reading Log Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Ordne deine Bücher in vier Regalen, miss deine Lesezeit und sieh dein Jahr: Füge ein Buch per Eintippen oder per Scan seiner ISBN hinzu, ein Lese-Timer, gelesene Seiten aus der erreichten Seite berechnet, Seiten pro Tag, um bis zu einem Datum fertig zu werden, ein Jahresziel, Bewertungen, Notizen und Zitate. Pro: so viele Bücher, wie du willst, Monat für Monat, ein Jahresrückblick als PDF, CSV und Bücher aus einem Goodreads-Export hinzufügen. Kein Konto, keine Werbung. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.readinglogbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #9FBFB0;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/reading-log-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/reading-log-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/reading-log-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 50: Journal Buddy (parchment theme) -->
+        <div class="app-card jnb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/journal-buddy/journal-buddy-feature-banner.png" alt="Journal Buddy Feature-Banner" class="banner-img">
+
+                <h3>📓 Journal Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Ein privates Tagebuch, das nur auf deinem Handy bleibt: Einträge mit Tag und Uhrzeit, Titel, Fotos, Ort und Tags, Suche nach jedem Wort, ein Kalender der Tage, an denen du geschrieben hast, „An diesem Tag“ und eine kostenlose Sicherungsdatei. Pro: mehr Tagebücher, bis zu 20 Fotos pro Eintrag, das Tagebuchbuch als PDF, eine App-Sperre und Vorlagen. Kein Konto, keine Werbung. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.journalbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #C9B79C;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/journal-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/journal-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/journal-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 51: Gym Log Buddy (mocha theme) -->
+        <div class="app-card glb">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/gym-log-buddy/gym-log-buddy-feature-banner.png" alt="Gym Log Buddy Feature-Banner" class="banner-img">
+
+                <h3>🏋️ Gym Log Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Ein Trainingsprotokoll, das nur auf deinem Handy bleibt: Sätze, Wiederholungen und Gewichte, Routinen, ein Pausentimer, persönliche Bestleistungen und wann du jede Übung zuletzt gemacht hast, kg oder lb und eine kostenlose Sicherungsdatei. Pro: so viele Routinen, wie du willst, Fortschrittsdiagramme, deine Workouts als PDF und Tabelle und ein Hantelscheiben-Rechner. Kein Konto, keine Werbung. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.gymlogbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #B08968;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/gym-log-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/gym-log-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/gym-log-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+
+        <!-- App 52: Business Card Buddy (brick theme) -->
+        <div class="app-card bcd">
+            <div>
+                <img src="https://daverimmeruk.github.io/appstack-studio/business-card-buddy/business-card-buddy-feature-banner.png" alt="Business Card Buddy Feature-Banner" class="banner-img">
+
+                <h3>📇 Business Card Buddy</h3>
+                <p class="intl" style="font-weight:bold; margin:4px 0;">🌍 Internationale Version</p>
+                <p>Scanne eine Visitenkarte aus Papier und behalte sie nur auf deinem Handy: Name, Position, Firma, Telefonnummern, E-Mails, Website und Adresse werden auf dem Handy gelesen und dann mit einem Tipp in deinen Kontakten gespeichert. Wo du dich getroffen hast, Suche, Firmen und eine kostenlose Sicherungsdatei. Pro: unbegrenzt Karten, Notizen und Tags, Kontaktdateien (.vcf), eine Tabelle und eine PDF-Liste. Kein Konto, keine Werbung. Eine einmalige Zahlung für immer.</p>
+                <p><small style="color: #888;">Paket-ID: <code>com.appstackstudio.businesscardbuddy</code> | Kontakt: <a href="mailto:appstack1966@gmail.com" style="color: #C0675A;">appstack1966@gmail.com</a></small></p>
+            </div>
+            <div class="btn-group">
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/business-card-buddy/index.html" class="btn">📖 Benutzerhandbuch &amp; Screenshots</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/business-card-buddy/privacy.html" class="btn">🔒 Datenschutzerklärung</a>
+                <a href="https://daverimmeruk.github.io/appstack-studio/de/business-card-buddy/support.html" class="btn">🛟 App-Support</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- LATEST-ARTICLES -->
+    <div style="margin: 30px 0;">
+        <h2 style="border-bottom: 1px solid var(--border-color); padding-bottom: 8px; color: var(--accent-green);">📚 Neueste Artikel</h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 8px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-get-a-clear-scan-without-shadows.html" style="color: inherit; font-weight: bold; text-decoration: none;">So gelingt ein klarer Handy-Scan ohne Schatten oder Unschärfe</a></li>
+            <li style="margin: 8px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/what-does-falling-barometric-pressure-mean.html" style="color: inherit; font-weight: bold; text-decoration: none;">Was bedeutet fallender Luftdruck für das Wetter?</a></li>
+            <li style="margin: 8px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/is-it-cheaper-to-run-appliances-at-night.html" style="color: inherit; font-weight: bold; text-decoration: none;">Ist es nachts günstiger, Geräte zu betreiben? Tag- und Nachttarife erklärt</a></li>
+            <li style="margin: 8px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-read-your-meter-and-track-usage.html" style="color: inherit; font-weight: bold; text-decoration: none;">So liest du deinen Gas-, Strom- oder Wasserzähler ab und behältst deinen Verbrauch im Blick</a></li>
+            <li style="margin: 8px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/measure-a-slope-or-angle-with-your-phone.html" style="color: inherit; font-weight: bold; text-decoration: none;">So misst du eine Neigung oder einen Winkel mit deinem Handy</a></li>
+            <li style="margin: 8px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/why-does-my-game-lag-ping-jitter-packet-loss.html" style="color: inherit; font-weight: bold; text-decoration: none;">Warum laggt mein Spiel? Ping, Jitter und Paketverlust erklärt</a></li>
+        </ul>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/articles/index.html" style="color: inherit;">Alle Artikel</a></p>
+    </div>
+    <!-- /LATEST-ARTICLES -->
+
+    <!-- Direct Contact & Support Box -->
+    <div class="support-card">
+        <h3>📬 Brauchst du Hilfe oder Kundensupport?</h3>
+        <p>Kontaktiere unser Support-Team direkt unter:</p>
+        <p><a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; AppStack Studio. Alle Rechte vorbehalten. | Offizieller Support: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/de/privacy.html">Datenschutzerklärung</a> | <a href="https://daverimmeruk.github.io/appstack-studio/de/support.html">Kontakt & Support</a> | <a href="https://daverimmeruk.github.io/appstack-studio/de/terms.html">Nutzungsbedingungen</a> | <a href="https://www.youtube.com/@AppstackStudio" style="color: #FF0000; font-weight: bold;">▶ YouTube</a></p>
+</footer>
+
+
+<style>svg.banner-img{direction:ltr}</style>
+<script>/* fit translated banner text inside its picture */
+(function(){document.querySelectorAll("svg.banner-img text").forEach(function(t){try{var vb=t.ownerSVGElement.viewBox.baseVal;var x=parseFloat(t.getAttribute("x")||0);var room=vb.width-x-16;if(t.getComputedTextLength()>room){t.setAttribute("textLength",room);t.setAttribute("lengthAdjust","spacingAndGlyphs");}}catch(e){}});})();
+</script>
+</body>
+</html>

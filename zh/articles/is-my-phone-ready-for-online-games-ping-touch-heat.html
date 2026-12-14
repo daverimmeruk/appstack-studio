@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>您的手机适合玩网游吗？延迟、触控、屏幕和发热详解 — AppStack Studio</title>
+    <meta name="description" content="延迟、卡顿，以及发热时会降速的手机，都会毁掉网游体验。这里介绍每一种的含义、如何测量，以及如何判断问题出在您的网络还是手机。">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Is Your Phone Ready for Online Games? Ping, Touch, Screen and Heat Explained">
+    <meta property="og:description" content="Lag, stutter and a phone that slows down when hot all spoil online games. Here is what each one means, how to measure it, and how to tell whether the problem is your connection or your phone.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Is Your Phone Ready for Online Games? Ping, Touch, Screen and Heat Explained",
+  "description": "Lag, stutter and a phone that slows down when hot all spoil online games. Here is what each one means, how to measure it, and how to tell whether the problem is your connection or your phone.",
+  "datePublished": "2026-12-06",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Game Ready Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.gamereadybuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 中文（简体） ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh" aria-current="true">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "zh";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>您的手机适合玩网游吗？延迟、触控、屏幕和发热详解</h1>
+        <p>延迟、卡顿，以及发热时会降速的手机，都会毁掉网游体验。这里介绍每一种的含义、如何测量，以及如何判断问题出在您的网络还是手机。</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/zh/index.html">🏠 工作室首页</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/zh/game-ready-buddy/index.html">Game Ready Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.gamereadybuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>为什么游戏会感觉卡</h2>
+<p>当网游感觉很糟时，很难知道原因。可能是您的网络、绘制不流畅的屏幕、漏掉手指的触摸屏，或是发热时自己降速的手机。每一种的解决方法都不同，所以分别测量会有帮助。</p>
+<h2>要测量什么</h2>
+<ul>
+<li><strong>延迟（Ping）：</strong>一条小消息得到回应需要多长时间。越低越好。</li>
+<li><strong>抖动（Jitter）：</strong>这个时间在相邻两次回应之间变化多少。抖动高会让动作感觉一卡一卡。</li>
+<li><strong>丢包（Packet loss）：</strong>没有得到回应的消息。丢包会让玩家看起来像在瞬移。</li>
+<li><strong>触控采样率：</strong>屏幕多久上报一次您手指的位置。</li>
+<li><strong>帧率：</strong>屏幕每秒真正显示多少帧，以及有多少帧迟到。</li>
+<li><strong>发热：</strong>手机发热后处理器会降速多少。</li>
+</ul>
+<h2>用 Game Ready Buddy 测量</h2>
+<p>Game Ready Buddy 为每一项都有一个标签页，每个数字都由您自己的手机测得。</p>
+<ul>
+<li><strong>Ping 标签页：</strong>一次 30 秒的测试，每秒向公共服务器（Cloudflare 或 Google）发送 10 个小数据包，并计时每次回应。它显示延迟、抖动、丢包和卡顿尖峰，并附带每次回应的图表。测试大约使用 40 KB 的数据。</li>
+<li><strong>Touch 标签页：</strong>屏幕变成网格。用手指滑过每个部分，每个方块在感受到触摸时会亮成绿色。始终不亮的方块可能是失灵区域。它还会显示每秒触控采样数和同时最多的手指数。</li>
+<li><strong>Screen 标签页：</strong>一段 10 秒的运动画面会记录每一帧的时间，并显示每秒帧数和按时到达的帧数。</li>
+<li><strong>Heat 标签页：</strong>一次 5 分钟的测试让每个处理器核心做同样的工作，并显示手机发热时速度如何下降，以及开始和结束时的电池温度。如果电池达到 46 °C（115 °F），它会自行停止。</li>
+<li><strong>Report 标签页：</strong>每项测试的最新结果及评级，并指出最薄弱的方面和几条通用建议。</li>
+</ul>
+<h2>须知</h2>
+<ul>
+<li>延迟测试只测量到该服务器的往返。游戏自己的服务器在别处，所以游戏内的延迟可能更高。</li>
+<li>发热测试只对处理器加压。游戏还会让图形芯片承受负载，所以它可能让手机更快发热。</li>
+<li>应用不会更改任何设置，也不在后台运行。它只是告诉您问题出在哪里。</li>
+<li>免费版涵盖以上所有测试。Pro 一次付费终身使用，无订阅，并增加 Wi-Fi 与移动数据对比测试、2 分钟连接测试、15 分钟发热测试、History 和 PDF 报告。</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.gamereadybuddy&amp;hl=zh-CN">在 Google Play 获取 Game Ready Buddy</a></p>
+        <div class="cta">
+            <p><strong>Game Ready Buddy</strong> 已在 Google Play 上架。</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.gamereadybuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">在 Google Play 获取</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/zh/game-ready-buddy/index.html">阅读 Game Ready Buddy 完整使用指南</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/zh/index.html">工作室首页</a> · <a href="https://daverimmeruk.github.io/appstack-studio/zh/game-ready-buddy/index.html">Game Ready Buddy</a>
+    </footer>
+
+</body>
+</html>

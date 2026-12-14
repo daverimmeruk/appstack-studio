@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uygulama Desteği ve Veri Güvenliği — Cell Tower Finder</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 24px 16px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: var(--accent-green);
+            margin: 0 0 8px 0;
+            font-size: 1.8rem;
+        }
+
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: var(--accent-green);
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 24px 16px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        h2 {
+            color: var(--accent-green);
+            font-size: 1.3rem;
+            margin-top: 20px;
+        }
+
+        p, li {
+            color: #DDDDDD;
+            font-size: 0.95rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+            color: var(--subtext-color);
+            font-size: 0.85rem;
+        }
+
+        footer a {
+            color: var(--accent-green);
+        }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/support.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/cell-tower-finder/support.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/cell-tower-finder/support.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/cell-tower-finder/support.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/cell-tower-finder/support.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/cell-tower-finder/support.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/cell-tower-finder/support.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/cell-tower-finder/support.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/cell-tower-finder/support.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/cell-tower-finder/support.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/cell-tower-finder/support.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/cell-tower-finder/support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/cell-tower-finder/support.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/support.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/tr/cell-tower-finder/support.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Türkçe ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/support.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/cell-tower-finder/support.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/cell-tower-finder/support.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/cell-tower-finder/support.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/cell-tower-finder/support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/cell-tower-finder/support.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/cell-tower-finder/support.html" hreflang="tr" lang="tr" data-lang="tr" aria-current="true">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/cell-tower-finder/support.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/cell-tower-finder/support.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/cell-tower-finder/support.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/cell-tower-finder/support.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/cell-tower-finder/support.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/cell-tower-finder/support.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "tr";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/support.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/cell-tower-finder/support.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/cell-tower-finder/support.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/cell-tower-finder/support.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/cell-tower-finder/support.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/cell-tower-finder/support.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/cell-tower-finder/support.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/cell-tower-finder/support.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/cell-tower-finder/support.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/cell-tower-finder/support.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/cell-tower-finder/support.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/cell-tower-finder/support.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/cell-tower-finder/support.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+
+<header>
+    <h1>🛡️ Uygulama Desteği ve Veri Güvenliği</h1>
+    <p>Cell Tower Finder (<code>com.celltowerfinder.app</code>)</p>
+</header>
+
+<nav>
+    <a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">🏠 Studio Ana Sayfa</a>
+    <a href="https://daverimmeruk.github.io/appstack-studio/tr/cell-tower-finder/index.html">📖 Kullanım Kılavuzu</a>
+    <a href="https://daverimmeruk.github.io/appstack-studio/tr/cell-tower-finder/privacy.html">🔒 Gizlilik Politikası</a>
+    <a href="https://daverimmeruk.github.io/appstack-studio/tr/cell-tower-finder/support.html">🛡️ Uygulama Desteği</a>
+</nav>
+
+<div class="container">
+    <div class="card">
+        <h2>📬 Müşteri Desteği ve İletişim Bilgileri</h2>
+        <p><strong>Cell Tower Finder</strong> ile ilgili bir sorun yaşarsanız veya yardıma ihtiyacınız olursa lütfen ekibimize ulaşın:</p>
+        <ul>
+            <li><strong>Destek E-postası:</strong> <a href="mailto:appstack1966@gmail.com" style="color: #00FF99; font-weight: bold;">appstack1966@gmail.com</a></li>
+            <li><strong>Uygulama Web Sitesi:</strong> <a href="https://daverimmeruk.github.io/appstack-studio/tr/cell-tower-finder/index.html" style="color: #00FF99;">https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/index.html</a></li>
+            <li><strong>Stüdyo Ana Sayfası:</strong> <a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html" style="color: #00FF99;">https://daverimmeruk.github.io/appstack-studio/index.html</a></li>
+            <li><strong>Geliştirici:</strong> AppStack Studio</li>
+        </ul>
+
+        <h2>🗑️ Hesap ve Veri Silme Politikası</h2>
+        <p><strong>Cell Tower Finder</strong> kullanıcı hesabı, parola veya bulut kaydı gerektirmediği için <strong>uzak sunucularda hiçbir kullanıcı verisi saklanmaz</strong>.</p>
+        <p>Uygulamanın kaydettikleri (kule konumları, alındıkları konumlarla birlikte ölçümleriniz, Blueprint odaları, Pro durumunuz ve ayarlarınız) telefonunuzdaki uygulamanın özel depolama alanında saklanır. Tüm uygulama verilerini cihazınızdan tamamen silmek için:</p>
+        <ol>
+            <li>Cihazınızın <strong>Settings</strong> uygulamasını açın.</li>
+            <li><strong>Apps &gt; Cell Tower Finder</strong> bölümüne gidin.</li>
+            <li><strong>Storage &gt; Clear storage</strong> seçeneğine dokunun (bazı telefonlarda Clear data yazar).</li>
+            <li>Ya da uygulamayı kaldırın.</li>
+        </ol>
+
+        <h2>📊 Google Play Veri Güvenliği Beyanları</h2>
+        <ul>
+            <li><strong>Toplanan Veriler:</strong> Yok. Ölçümleriniz, konumlarınız ve ayarlarınız telefonunuzda kalır ve bize gönderilmez.</li>
+            <li><strong>Paylaşılan Veriler:</strong> Yok. Uygulama yalnızca OpenStreetMap'ten harita görüntülerini ve çalıştırdığınızda Cloudflare'den hız testi verilerini indirir; her web sitesinde olduğu gibi bu sunucular IP adresinizi görür. <a href="https://daverimmeruk.github.io/appstack-studio/tr/cell-tower-finder/privacy.html" style="color: #00FF99;">Gizlilik Politikamıza</a> bakın.</li>
+            <li><strong>Veri Güvenliği:</strong> Veriler, Android'in korumalı alanı içinde uygulamanın özel depolama alanında tutulur; harita ve hız testi şifreli HTTPS bağlantıları kullanır.</li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; AppStack Studio. Cell Tower Finder (<code>com.celltowerfinder.app</code>).</p>
+    <p>Destek İletişimi: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+    <p><a href="https://daverimmeruk.github.io/appstack-studio/tr/cell-tower-finder/index.html">Kullanım Kılavuzu</a> | <a href="https://daverimmeruk.github.io/appstack-studio/tr/cell-tower-finder/privacy.html">Gizlilik Politikası</a> | <a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">Stüdyo Ana Sayfası</a></p>
+</footer>
+
+
+</body>
+</html>

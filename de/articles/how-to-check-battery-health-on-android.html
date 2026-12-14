@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>So prüfst du den Akkuzustand deines Handys unter Android (und was die Zahl bedeutet) — AppStack Studio</title>
+    <meta name="description" content="Android zeigt den meisten Menschen keinen Akkuzustand in Prozent. So kann eine App ihn aus den eigenen Messwerten des Handys schätzen, warum ein neuer Akku über 100 % zeigen kann und was Android nur für seine eigenen System-Apps aufbewahrt.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to Check Your Phone&#x27;s Battery Health on Android (and What the Number Means)">
+    <meta property="og:description" content="Android doesn&#x27;t show most people a battery health percentage. Here is how an app can estimate it from the phone&#x27;s own readings, why a new battery can show over 100%, and what Android keeps for its own system apps only.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-battery-health-on-android.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Check Your Phone's Battery Health on Android (and What the Number Means)",
+  "description": "Android doesn't show most people a battery health percentage. Here is how an app can estimate it from the phone's own readings, why a new battery can show over 100%, and what Android keeps for its own system apps only.",
+  "datePublished": "2026-12-09",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-battery-health-on-android.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Charger Check Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-battery-health-on-android.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-check-battery-health-on-android.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-check-battery-health-on-android.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-check-battery-health-on-android.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-check-battery-health-on-android.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-check-battery-health-on-android.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-check-battery-health-on-android.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-check-battery-health-on-android.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-check-battery-health-on-android.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-check-battery-health-on-android.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-check-battery-health-on-android.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-check-battery-health-on-android.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-check-battery-health-on-android.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-battery-health-on-android.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-check-battery-health-on-android.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Deutsch ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-battery-health-on-android.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-check-battery-health-on-android.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-check-battery-health-on-android.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-check-battery-health-on-android.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-check-battery-health-on-android.html" hreflang="de" lang="de" data-lang="de" aria-current="true">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-check-battery-health-on-android.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-check-battery-health-on-android.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-check-battery-health-on-android.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-check-battery-health-on-android.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-check-battery-health-on-android.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-check-battery-health-on-android.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-check-battery-health-on-android.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-check-battery-health-on-android.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "de";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-battery-health-on-android.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-check-battery-health-on-android.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-check-battery-health-on-android.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-check-battery-health-on-android.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-check-battery-health-on-android.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-check-battery-health-on-android.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-check-battery-health-on-android.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-check-battery-health-on-android.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-check-battery-health-on-android.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-check-battery-health-on-android.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-check-battery-health-on-android.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-check-battery-health-on-android.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-check-battery-health-on-android.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>So prüfst du den Akkuzustand deines Handys unter Android (und was die Zahl bedeutet)</h1>
+        <p>Android zeigt den meisten Menschen keinen Akkuzustand in Prozent. So kann eine App ihn aus den eigenen Messwerten des Handys schätzen, warum ein neuer Akku über 100 % zeigen kann und was Android nur für seine eigenen System-Apps aufbewahrt.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/de/index.html">🏠 Studio-Startseite</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/de/charger-check-buddy/index.html">Charger Check Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>Muss mein Akku ersetzt werden?</h2>
+<p>Akkus halten mit dem Alter weniger Ladung. Wenn dein Handy den Tag nicht mehr übersteht, lautet die erste Frage, wie viel Ladung der Akku im Vergleich zu seinem Neuzustand noch hält. Viele Android-Handys zeigen dir diesen Wert nicht, aber die Teile, die man zur Schätzung braucht, sind vorhanden.</p>
+<h2>Wie die Schätzung funktioniert</h2>
+<p>Der Tab Battery von Charger Check Buddy teilt den Ladezähler des Handys (die Ladung, die jetzt im Akku ist, in mAh) durch den Akku-Prozentwert. Das ergibt die Ladung, die der Akku im vollen Zustand hält. Dann vergleicht es sie mit der Nennkapazität des Akkus, die aus dem eigenen Power-Profil des Handys stammt: dem Wert, den der Hersteller Android angibt.</p>
+<p>Die Schätzung braucht 50 % Akku oder mehr und ist bei 95 % oder mehr am genauesten, lade also auf 100 % und sieh erneut nach, um den besten Wert zu bekommen.</p>
+<h2>Warum ein neuer Akku über 100 % zeigen kann</h2>
+<p>Die Nennkapazität ist meist das Minimum des Herstellers. Ein neuer Akku hält oft etwas mehr, daher ist ein Messwert leicht über 100 % normal.</p>
+<h2>Was die Bewertungen bedeuten</h2>
+<ul>
+<li>🌟 Like new: 90 % oder mehr</li>
+<li>🟢 Good: 80 % oder mehr</li>
+<li>🟡 Worn: 70 % oder mehr</li>
+<li>🔴 Very worn: unter 70 %</li>
+</ul>
+<h2>Alles andere, was das Handy Apps mitteilt</h2>
+<p>Derselbe Tab listet die Akku-Details auf, die Android Apps gibt: die Ladung, die jetzt im Akku ist, den Ladestand, den Zustandsstatus von Android, Spannung, Temperatur, Technologie, Ladezyklen (nur wo das Handy sie meldet) und die Stromquelle. Auch Handy-Details sind dabei: Modell, Android-Version und Sicherheitsupdate, Chip, Prozessorkerne, Arbeitsspeicher und Speicher. 📋 Copy legt alles in die Zwischenablage, bereit zum Einfügen in eine Nachricht, zum Beispiel wenn du eine Werkstatt nach einem Preis fragst.</p>
+<h2>Was keine App anzeigen kann</h2>
+<p>Android bewahrt die Seriennummer des Akkus, sein Herstellungsdatum, das Datum der ersten Nutzung und den eigenen Zustandsprozentwert von Android nur für seine System-Apps auf. Keine App aus Google Play kann sie anzeigen, sei also vorsichtig bei einer App, die das behauptet.</p>
+<h2>Liegt es am Akku oder an einer App?</h2>
+<p>Wenn der Akkuzustand gut ist, das Handy aber trotzdem schnell leerläuft, läuft vielleicht eine App im Hintergrund. Der Tab Drain listet die Apps auf, die in den letzten 24 Stunden einen Hintergrunddienst am Laufen hielten, aus dem eigenen Nutzungsprotokoll von Android, und ein Tippen öffnet die Einstellungen der App, um sie zu begrenzen.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&amp;hl=de">Charger Check Buddy bei Google Play holen</a></p>
+        <div class="cta">
+            <p><strong>Charger Check Buddy</strong> gibt es bei Google Play.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Hol es dir bei Google Play</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/de/charger-check-buddy/index.html">Lies den vollständigen Charger-Check-Buddy-Ratgeber</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/de/index.html">Studio-Startseite</a> · <a href="https://daverimmeruk.github.io/appstack-studio/de/charger-check-buddy/index.html">Charger Check Buddy</a>
+    </footer>
+
+</body>
+</html>

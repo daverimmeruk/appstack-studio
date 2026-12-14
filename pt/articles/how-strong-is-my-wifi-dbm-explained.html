@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qual a Força do Meu Wi-Fi? O Que Significa dBm e Qual É uma Boa Leitura — AppStack Studio</title>
+    <meta name="description" content="As barrinhas do Wi-Fi dão só uma ideia aproximada. O número real é o sinal em dBm. Veja o que o número significa, o que é excelente, bom ou fraco e como encontrar os pontos fracos da sua casa.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How Strong Is My Wi-Fi? What dBm Means and What a Good Reading Is">
+    <meta property="og:description" content="Wi-Fi bars only give a rough idea. The real number is the signal in dBm. Here is what the number means, what counts as excellent, good or weak, and how to find the weak spots in your home.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How Strong Is My Wi-Fi? What dBm Means and What a Good Reading Is",
+  "description": "Wi-Fi bars only give a rough idea. The real number is the signal in dBm. Here is what the number means, what counts as excellent, good or weak, and how to find the weak spots in your home.",
+  "datePublished": "2026-11-29",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/how-strong-is-my-wifi-dbm-explained.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Wi-Fi Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/how-strong-is-my-wifi-dbm-explained.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-strong-is-my-wifi-dbm-explained.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Português ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-strong-is-my-wifi-dbm-explained.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-strong-is-my-wifi-dbm-explained.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-strong-is-my-wifi-dbm-explained.html" hreflang="pt" lang="pt" data-lang="pt" aria-current="true">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-strong-is-my-wifi-dbm-explained.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-strong-is-my-wifi-dbm-explained.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-strong-is-my-wifi-dbm-explained.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-strong-is-my-wifi-dbm-explained.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-strong-is-my-wifi-dbm-explained.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-strong-is-my-wifi-dbm-explained.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-strong-is-my-wifi-dbm-explained.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-strong-is-my-wifi-dbm-explained.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-strong-is-my-wifi-dbm-explained.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-strong-is-my-wifi-dbm-explained.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "pt";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/how-strong-is-my-wifi-dbm-explained.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/how-strong-is-my-wifi-dbm-explained.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/how-strong-is-my-wifi-dbm-explained.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/how-strong-is-my-wifi-dbm-explained.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/how-strong-is-my-wifi-dbm-explained.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/how-strong-is-my-wifi-dbm-explained.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/how-strong-is-my-wifi-dbm-explained.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/how-strong-is-my-wifi-dbm-explained.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/how-strong-is-my-wifi-dbm-explained.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/how-strong-is-my-wifi-dbm-explained.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/how-strong-is-my-wifi-dbm-explained.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/how-strong-is-my-wifi-dbm-explained.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/how-strong-is-my-wifi-dbm-explained.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>Qual a Força do Meu Wi-Fi? O Que Significa dBm e Qual É uma Boa Leitura</h1>
+        <p>As barrinhas do Wi-Fi dão só uma ideia aproximada. O número real é o sinal em dBm. Veja o que o número significa, o que é excelente, bom ou fraco e como encontrar os pontos fracos da sua casa.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/pt/index.html">🏠 Início do Studio</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/pt/wifi-buddy/index.html">Wi-Fi Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>As barrinhas escondem o número</h2>
+<p>O ícone de Wi-Fi do seu celular mostra algumas barrinhas, mas por trás dele há um número medido: a intensidade do sinal em <strong>dBm</strong>. Ele é sempre negativo, e quanto mais perto de zero, mais forte: <strong>-50 dBm</strong> é um sinal forte, <strong>-80 dBm</strong> um sinal fraco.</p>
+<p>O <strong>Wi-Fi Buddy</strong> mostra esse número ao vivo na aba <strong>Signal</strong>, para a rede à qual você está conectado, com uma <strong>Coverage score</strong> e nível e um gráfico dos últimos 90 segundos.</p>
+<h2>O que conta como bom?</h2>
+<p>O Wi-Fi Buddy avalia o sinal com o mesmo cálculo de Coverage do Cell Tower Finder e do CellCoverage 5g:</p>
+<ul>
+<li><strong>-55 dBm ou melhor:</strong> 🌟 Excellent (Coverage de 75% ou mais)</li>
+<li><strong>até -70 dBm:</strong> 🟡 Good (50% ou mais)</li>
+<li><strong>abaixo de -70 dBm:</strong> 🔴 Weak: um repetidor de Wi-Fi ou um nó de malha pode ajudar, e o app mostra onde colocar um.</li>
+</ul>
+<h2>Encontre os pontos fracos</h2>
+<p>Abra a aba <strong>Signal</strong> e ande devagar pela casa, parando alguns segundos em cada lugar onde você usa Wi-Fi. O Android atualiza o sinal a cada poucos segundos, então observe o gráfico e não leituras isoladas. Onde a linha cai no vermelho, as paredes entre você e o roteador são o problema.</p>
+<h2>Sinal não é velocidade</h2>
+<p>Embaixo do gráfico, o Wi-Fi Buddy também mostra a banda (2,4, 5 ou 6 GHz), o canal e a <strong>link speed</strong>. A velocidade do link é o enlace de rádio entre o celular e o roteador, não a sua velocidade de internet: um sinal forte não deixa uma linha de banda larga lenta mais rápida. Se o sinal está bom mas o Wi-Fi continua lento à noite, um canal congestionado pode ser a causa: veja a aba <strong>Channels</strong>.</p>
+<h2>Compare cômodos</h2>
+<p>Com o Pro (um único pagamento para a vida toda), a aba <strong>Rooms</strong> mede cada cômodo por 10 segundos e os classifica, para você ver qual cômodo tem o melhor sinal e onde o roteador ou um nó de malha ajudaria mais.</p>
+<p>O Wi-Fi Buddy só lê o que o seu celular consegue ouvir. Ele não altera o seu roteador e nunca envia os dados do seu Wi-Fi a lugar nenhum.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy&amp;hl=pt-BR">Baixe o Wi-Fi Buddy no Google Play</a></p>
+        <div class="cta">
+            <p>O <strong>Wi-Fi Buddy</strong> está no Google Play.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Baixe no Google Play</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/pt/wifi-buddy/index.html">Leia o guia completo do Wi-Fi Buddy</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/pt/index.html">Início do Studio</a> · <a href="https://daverimmeruk.github.io/appstack-studio/pt/wifi-buddy/index.html">Wi-Fi Buddy</a>
+    </footer>
+
+</body>
+</html>

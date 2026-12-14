@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soporte de la app — Meter Reading Buddy | AppStack Studio</title>
+    <style>
+        :root { --bg-color: #0A192F; --card-bg: #112240; --primary-color: #6EE7B7; --secondary-color: #FDE68A; --text-color: #F1F5F9; --text-muted: #94A3B8; --border-color: #233554; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; }
+        header { background-color: #020617; border-bottom: 1px solid var(--border-color); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+        .logo h1 { font-size: 1.4rem; color: var(--primary-color); }
+        nav a { color: var(--text-color); text-decoration: none; font-weight: 600; padding: 0.5rem 1rem; border-radius: 8px; background-color: #112240; border: 1px solid var(--border-color); }
+        .container { max-width: 900px; margin: 2.5rem auto; padding: 0 1.5rem; }
+        .card { background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem; margin-bottom: 1.5rem; }
+        h2 { color: var(--primary-color); font-size: 1.6rem; margin-bottom: 1rem; }
+        h3 { color: var(--secondary-color); margin: 1.4rem 0 0.5rem 0; font-size: 1.15rem; }
+        p, li { margin-bottom: 0.7rem; }
+        ul { margin-left: 1.5rem; }
+        a { color: var(--secondary-color); }
+        footer { background-color: #020617; border-top: 1px solid var(--border-color); text-align: center; padding: 2rem 1rem; margin-top: 3rem; color: var(--text-muted); font-size: 0.9rem; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/support.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/meter-reading-buddy/support.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/meter-reading-buddy/support.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/meter-reading-buddy/support.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/meter-reading-buddy/support.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/meter-reading-buddy/support.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/meter-reading-buddy/support.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/meter-reading-buddy/support.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/meter-reading-buddy/support.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/meter-reading-buddy/support.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/meter-reading-buddy/support.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/meter-reading-buddy/support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/meter-reading-buddy/support.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/support.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/es/meter-reading-buddy/support.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Español ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/support.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/meter-reading-buddy/support.html" hreflang="es" lang="es" data-lang="es" aria-current="true">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/meter-reading-buddy/support.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/meter-reading-buddy/support.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/meter-reading-buddy/support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/meter-reading-buddy/support.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/meter-reading-buddy/support.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/meter-reading-buddy/support.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/meter-reading-buddy/support.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/meter-reading-buddy/support.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/meter-reading-buddy/support.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/meter-reading-buddy/support.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/meter-reading-buddy/support.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "es";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/support.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/meter-reading-buddy/support.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/meter-reading-buddy/support.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/meter-reading-buddy/support.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/meter-reading-buddy/support.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/meter-reading-buddy/support.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/meter-reading-buddy/support.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/meter-reading-buddy/support.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/meter-reading-buddy/support.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/meter-reading-buddy/support.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/meter-reading-buddy/support.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/meter-reading-buddy/support.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/meter-reading-buddy/support.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <div class="logo"><h1>🛟 Soporte de la app</h1></div>
+        <nav><a href="https://daverimmeruk.github.io/appstack-studio/es/meter-reading-buddy/index.html">🏠 Página de inicio de Meter Reading Buddy</a></nav>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2>Meter Reading Buddy — Preguntas y respuestas</h2>
+
+            <h3>1. ¿Qué números escribo?</h3>
+            <p>Los números del contador, de izquierda a derecha. En la mayoría de los contadores de electricidad y gas, ignora los dígitos rojos y todo lo que haya después de un punto decimal. En la pantalla de un contador inteligente, usa la lectura que te pide tu compañía (a menudo etiquetada como 1.8.0 o IMP).</p>
+
+            <h3>2. ¿Por qué una foto?</h3>
+            <p>Una foto con fecha del contador demuestra que tu lectura era correcta. Envíala con el PDF si una factura es estimada o no coincide con tu contador.</p>
+
+            <h3>3. Mi contador de gas muestra pies cúbicos.</h3>
+            <p>Cuando añadas el contador de gas, elige "Hundreds of cubic feet". La app convierte a m³ y kWh por ti.</p>
+
+            <h3>4. ¿Por qué el coste no coincide exactamente con mi factura?</h3>
+            <p>La estimación usa tu precio por unidad y tu término fijo, y un poder calorífico típico del gas (39,5). Tu factura usa el poder calorífico exacto y puede incluir cambios de precio, descuentos o diferencias de impuestos.</p>
+
+            <h3>5. Dice que mi lectura es menor que la anterior.</h3>
+            <p>Los contadores no retroceden a menos que se haya cambiado el contador. Revisa los dígitos; si se cambió el contador, añade el contador nuevo como uno nuevo.</p>
+
+            <h3>6. No recibí el recordatorio.</h3>
+            <p>Revisa el día del recordatorio en 📄 Reports. Si Android bloquea las notificaciones de la app, 📄 Reports muestra 🔕 Notifications are blocked: tócalo para permitirlas. Android puede mostrar el recordatorio un poco después de las 09:00.</p>
+
+            <h3>7. Mi factura da los precios en euros (u otra moneda), no en céntimos.</h3>
+            <p>Toca Change the currency en 📄 Reports si hace falta, luego el botón que hay debajo para escribir los precios en la propia moneda, y escribe los precios como los da tu factura, por ejemplo 0.30 por kWh. Donde las facturas usen peniques o céntimos, escríbelos así, por ejemplo 24.5. Si tu factura da el precio del gas por m³ o por cien pies cúbicos en lugar de por kWh, elígelo en ⚙️ Meter.</p>
+
+            <h3>8. Compré Pro en otro teléfono. ¿Cómo lo recupero?</h3>
+            <p>Usa la misma cuenta de Google, toca GO PRO en la parte superior y después Restore purchase.</p>
+        </div>
+
+        <div class="card">
+            <h2>Contacto</h2>
+            <p>📧 <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+            <p>Incluye el modelo de tu teléfono y tu versión de Android.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AppStack Studio. Todos los derechos reservados. | Soporte: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+    </footer>
+
+
+</body>
+</html>

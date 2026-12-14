@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RSRP、RSRQ、SINR の解説: 4G/5G の信号の数値の意味 — AppStack Studio</title>
+    <meta name="description" content="信号のバーは、全体の一部しか伝えません。RSRP、RSRQ、SINR の意味、どの数値が良いか、そして 4G や 5G ルーターに最適な場所を見つけるのにそれらを使う方法を紹介します。">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="RSRP, RSRQ and SINR Explained: What Your 4G/5G Signal Numbers Mean">
+    <meta property="og:description" content="Signal bars only tell part of the story. Here is what RSRP, RSRQ and SINR mean, which numbers are good, and how to use them to find the best spot for a 4G or 5G router.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/rsrp-rsrq-sinr-explained.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "RSRP, RSRQ and SINR Explained: What Your 4G/5G Signal Numbers Mean",
+  "description": "Signal bars only tell part of the story. Here is what RSRP, RSRQ and SINR mean, which numbers are good, and how to use them to find the best spot for a 4G or 5G router.",
+  "datePublished": "2026-11-23",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/rsrp-rsrq-sinr-explained.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Cell Tower Finder",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.celltowerfinder.app"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/rsrp-rsrq-sinr-explained.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/rsrp-rsrq-sinr-explained.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 日本語 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/rsrp-rsrq-sinr-explained.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/rsrp-rsrq-sinr-explained.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/rsrp-rsrq-sinr-explained.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/rsrp-rsrq-sinr-explained.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/rsrp-rsrq-sinr-explained.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/rsrp-rsrq-sinr-explained.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/rsrp-rsrq-sinr-explained.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/rsrp-rsrq-sinr-explained.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/rsrp-rsrq-sinr-explained.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/rsrp-rsrq-sinr-explained.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/rsrp-rsrq-sinr-explained.html" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/rsrp-rsrq-sinr-explained.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/rsrp-rsrq-sinr-explained.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ja";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/rsrp-rsrq-sinr-explained.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/rsrp-rsrq-sinr-explained.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/rsrp-rsrq-sinr-explained.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/rsrp-rsrq-sinr-explained.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/rsrp-rsrq-sinr-explained.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/rsrp-rsrq-sinr-explained.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/rsrp-rsrq-sinr-explained.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/rsrp-rsrq-sinr-explained.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/rsrp-rsrq-sinr-explained.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/rsrp-rsrq-sinr-explained.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/rsrp-rsrq-sinr-explained.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/rsrp-rsrq-sinr-explained.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/rsrp-rsrq-sinr-explained.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>RSRP、RSRQ、SINR の解説: 4G/5G の信号の数値の意味</h1>
+        <p>信号のバーは、全体の一部しか伝えません。RSRP、RSRQ、SINR の意味、どの数値が良いか、そして 4G や 5G ルーターに最適な場所を見つけるのにそれらを使う方法を紹介します。</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ja/index.html">🏠 スタジオホーム</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ja/cell-tower-finder/index.html">Cell Tower Finder</a>
+        <a href="https://play.google.com/store/apps/details?id=com.celltowerfinder.app&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>バーでは不十分な理由</h2>
+<p>スマホの信号のバーはおおまかな要約で、メーカーごとに描き方が異なります。技術者は代わりに 3 つの数値を見ます。<strong>RSRP</strong>（信号がどれだけ強いか）、<strong>RSRQ</strong>（どれだけクリーンか）、<strong>SINR</strong>（ノイズよりどれだけ際立っているか）です。これらを合わせると、バーの数が同じでも、ある場所では高速で安定した 4G や 5G が使え、別の場所では使えない理由がわかります。</p>
+<h2>RSRP: 信号強度</h2>
+<p>RSRP（Reference Signal Received Power）は、基地局からの信号の電力で、dBm で表します。数値はマイナスで、<strong>ゼロに近いほど強い</strong>ことを意味します。4G と 5G の経験則は次のとおりです:</p>
+<ul>
+<li><strong>-80 dBm 以上:</strong> 非常に良い</li>
+<li><strong>-80 〜 -90 dBm:</strong> 良い</li>
+<li><strong>-90 〜 -100 dBm:</strong> 普通。窓の近くで試しましょう</li>
+<li><strong>-100 dBm 未満:</strong> 弱い</li>
+</ul>
+<p>4G や 5G ルーターで高速な家庭用ブロードバンドを使うには、約 -85 dBm より良い値を目指してください。</p>
+<h2>RSRQ: 信号品質</h2>
+<p>RSRQ（Reference Signal Received Quality）は、有用な信号を、そのチャンネルでスマホが受信する他のすべて（他のセルや混雑したトラフィックを含む）と比べます。単位は dB で、これもマイナスです。<strong>-10 dB より良い</strong>値が良い目標です。RSRP が強いのに RSRQ が悪い場合は、他のセルからの干渉や混雑した基地局を意味することがよくあります。</p>
+<h2>SINR: 信号対雑音</h2>
+<p>SINR（Signal to Interference plus Noise Ratio）は、信号がノイズよりどれだけ際立っているかを dB で示し、ここでは<strong>高いほど良い</strong>です。速度に最も大きく影響し、<strong>約 15 dB を超える</strong>ことが良い目標です。SINR が高いと、通常、ダウンロードもアップロードも速くなります。</p>
+<h2>ご自身の数値を見る</h2>
+<p><strong>Cell Tower Finder</strong> を開いて、<strong>🗼 Cell Tower</strong> をタップします（求められたら位置情報を許可してください。Android では、どのアプリもセルの詳細を読み取る前にそれが必要です）。カードには、ネットワーク、接続中のセル、そのバンド、dBm での信号電力が、スマホ自身の信号のバーの横に表示されます。</p>
+<p><strong>Best Tower</strong> をタップすると、スマホが使っているセルの完全な測定値が表示されます。基地局の eNB 番号とセクター、バンド、そして <strong>RSRP、RSRQ、SINR</strong> がまとめて表示されます。スマホが検出できる他のセルも一覧にするため、より強いものが近くにないかも確認できます。</p>
+<h2>ルーターを置く場所を決めるのに使う</h2>
+<p>アプリを開いたまま、家の中をゆっくり歩いてください。すべての測定値が地図上の色付きの円になり、<strong>⭐ 強い場所</strong>が、これまでで最も良い信号を示します。<strong>💡 Tower Window Guide</strong> は、信号の値が最も高い窓、床から約 1.2 m の高さで、密なコンクリートやアルミ箔の断熱材から離れた場所に、ゲートウェイを置くよう提案します。</p>
+<p>2 台のスマホを並べると、モデム、アンテナ、ソフトウェアが異なるため、同じ基地局からでも違う数値が表示されることがあります。同じスマホで取った測定値を比べてください。</p>
+<p>このガイドのすべては、無料版に含まれています。Pro は Google Play での一度きりの支払いで一生使えます。サブスクリプションはありません。</p>
+        <div class="cta">
+            <p><strong>Cell Tower Finder</strong> は Google Play で入手できます。</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.celltowerfinder.app&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play で入手</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ja/cell-tower-finder/index.html">Cell Tower Finder のフィールドガイド全文を読む</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ja/index.html">スタジオホーム</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ja/cell-tower-finder/index.html">Cell Tower Finder</a>
+    </footer>
+
+</body>
+</html>

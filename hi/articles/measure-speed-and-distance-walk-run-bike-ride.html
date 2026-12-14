@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>सैर, दौड़ या साइकिल सवारी में अपनी दूरी, समय और अधिकतम गति कैसे मापें — AppStack Studio</title>
+    <meta name="description" content="आपके फ़ोन का GPS दर्ज कर सकता है कि आप कितनी दूर गए, कितना समय लगा और आपकी अधिकतम गति क्या थी। जानें यात्रा कैसे रिकॉर्ड करें, और यह केवल अच्छे GPS फ़िक्स ही क्यों गिनता है।">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to Measure Your Distance, Time and Top Speed on a Walk, Run or Bike Ride">
+    <meta property="og:description" content="Your phone&#x27;s GPS can record how far you went, how long it took and your top speed. Here is how to record a trip, and why it only counts good GPS fixes.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Measure Your Distance, Time and Top Speed on a Walk, Run or Bike Ride",
+  "description": "Your phone's GPS can record how far you went, how long it took and your top speed. Here is how to record a trip, and why it only counts good GPS fixes.",
+  "datePublished": "2026-12-08",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/measure-speed-and-distance-walk-run-bike-ride.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Speed & GPS Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "TravelApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.speedgpsbuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/measure-speed-and-distance-walk-run-bike-ride.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 हिन्दी ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/measure-speed-and-distance-walk-run-bike-ride.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/measure-speed-and-distance-walk-run-bike-ride.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/measure-speed-and-distance-walk-run-bike-ride.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/measure-speed-and-distance-walk-run-bike-ride.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/measure-speed-and-distance-walk-run-bike-ride.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/measure-speed-and-distance-walk-run-bike-ride.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/measure-speed-and-distance-walk-run-bike-ride.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/measure-speed-and-distance-walk-run-bike-ride.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/measure-speed-and-distance-walk-run-bike-ride.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/measure-speed-and-distance-walk-run-bike-ride.html" hreflang="hi" lang="hi" data-lang="hi" aria-current="true">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/measure-speed-and-distance-walk-run-bike-ride.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/measure-speed-and-distance-walk-run-bike-ride.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/measure-speed-and-distance-walk-run-bike-ride.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "hi";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/measure-speed-and-distance-walk-run-bike-ride.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/measure-speed-and-distance-walk-run-bike-ride.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/measure-speed-and-distance-walk-run-bike-ride.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/measure-speed-and-distance-walk-run-bike-ride.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/measure-speed-and-distance-walk-run-bike-ride.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/measure-speed-and-distance-walk-run-bike-ride.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/measure-speed-and-distance-walk-run-bike-ride.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/measure-speed-and-distance-walk-run-bike-ride.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/measure-speed-and-distance-walk-run-bike-ride.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/measure-speed-and-distance-walk-run-bike-ride.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/measure-speed-and-distance-walk-run-bike-ride.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/measure-speed-and-distance-walk-run-bike-ride.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/measure-speed-and-distance-walk-run-bike-ride.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>सैर, दौड़ या साइकिल सवारी में अपनी दूरी, समय और अधिकतम गति कैसे मापें</h1>
+        <p>आपके फ़ोन का GPS दर्ज कर सकता है कि आप कितनी दूर गए, कितना समय लगा और आपकी अधिकतम गति क्या थी। जानें यात्रा कैसे रिकॉर्ड करें, और यह केवल अच्छे GPS फ़िक्स ही क्यों गिनता है।</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/hi/index.html">🏠 स्टूडियो होम</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/hi/speed-gps-buddy/index.html">Speed &amp; GPS Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.speedgpsbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>आप क्या माप सकते हैं</h2>
+<p>सैर, दौड़ या साइकिल सवारी के लिए आप आमतौर पर चार संख्याएँ चाहते हैं: दूरी, कुल समय, चलने का समय और गति। GPS वाला फ़ोन बिना किसी अतिरिक्त सामान के ये सब दे सकता है।</p>
+<h2>अच्छा GPS फ़िक्स पाना</h2>
+<ul>
+<li>बाहर जाएँ, या खिड़की के पास खड़े हों। GPS को आसमान का दृश्य चाहिए।</li>
+<li>निकलने से पहले फ़िक्स का इंतज़ार करें। शुरुआती रीडिंग मोटी-मोटी हो सकती हैं।</li>
+<li>घर के अंदर, सुरंगों में और ऊँची इमारतों के बीच सिग्नल गिर सकता है, और गति का अपडेट रुक सकता है।</li>
+</ul>
+<p>साइकिल पर, शुरू करने से पहले फ़ोन को एक स्थिर होल्डर में लगाएँ और चलते समय उसे न छुएँ।</p>
+<h2>Speed &amp; GPS Buddy में यात्रा रिकॉर्ड करना</h2>
+<p>ऐप GPS बंद और गति 0 के साथ खुलता है, इसलिए जब तक आप न चुनें, कुछ नहीं मापा जाता।</p>
+<ol>
+<li><strong>Start</strong> दबाएँ। पहली बार, Android लोकेशन की अनुमति माँगता है। जब तक फ़ोन को फ़िक्स नहीं मिलता, गति -- और "Waiting for GPS" दिखाती है।</li>
+<li>रिकॉर्ड करने के लिए <strong>Start trip</strong> दबाएँ। यात्रा चलने के दौरान स्क्रीन चालू रहती है।</li>
+<li>जब आप खत्म करें, तो उसे सेव करने के लिए <strong>Stop trip</strong> दबाएँ। अगर आप चले नहीं, तो यात्रा सेव नहीं होती।</li>
+<li>GPS बंद करने और गति को 0 पर लौटाने के लिए <strong>Stop (GPS off)</strong> दबाएँ। चल रही यात्रा पहले सेव होती है।</li>
+</ol>
+<p>ऐप दूरी केवल अच्छे GPS फ़िक्स से जोड़ता है, इसलिए जब आप खड़े होते हैं तब GPS का बहाव नहीं गिनता। फिर <strong>Trips</strong> टैब हर यात्रा को दूरी, समय, चलने का समय, अधिकतम गति और चलने की औसत गति के साथ सूचीबद्ध करता है।</p>
+<h2>मीट्रिक या इम्पीरियल</h2>
+<p>गति km/h या mph में दिखाई जाती है, और आप इकाई बटन से बदल सकते हैं। ऐप उस इकाई से शुरू होता है जो आपके फ़ोन की जगह पर सड़क के संकेतों में इस्तेमाल होती है: UK और USA में mph, और ज़्यादातर दूसरे देशों में km/h। सटीकता मीटर में दिखाई जाती है, या फ़ुट में जब आप mph इस्तेमाल करते हैं।</p>
+<h2>जानने लायक बातें</h2>
+<ul>
+<li><strong>यात्रा केवल तब रिकॉर्ड होती है जब ऐप स्क्रीन पर खुला हो।</strong> अगर आप दूसरे ऐप पर जाते हैं, तो यात्रा आपके लौटने तक रुक जाती है, और इस बीच आपने जो दूरी तय की वह नहीं गिनी जाती।</li>
+<li>अगर सिग्नल खो जाए, तो ऐप अंदाज़ा लगाने के बजाय -- दिखाता है और यही बताता है।</li>
+<li><strong>GPS</strong> टैब दिखाता है कि कितने सैटेलाइट इस्तेमाल में हैं और फ़िक्स कितना सटीक है, जो तब मदद करता है जब कोई यात्रा गलत लगे।</li>
+<li>आप <strong>Speed alert</strong> सेट कर सकते हैं: जब आप उससे ऊपर जाते हैं तो फ़ोन एक बार बीप करता है और संख्या लाल हो जाती है।</li>
+<li>अगर आप गाड़ी चला रहे हैं, तो आपके वाहन का स्पीडोमीटर और सड़क के संकेत पहले आते हैं। GPS गति एक मार्गदर्शन है, और ऐप गति सीमा नहीं जान सकता।</li>
+</ul>
+<h2>प्राइवेसी</h2>
+<p>लोकेशन केवल तब इस्तेमाल होती है जब ऐप स्क्रीन पर खुला हो। कोई अकाउंट नहीं और कोई बैकग्राउंड ट्रैकिंग नहीं है, और कुछ कहीं नहीं भेजा जाता। यात्रा फ़ाइल केवल तब फ़ोन से बाहर जाती है जब आप उसे शेयर करते हैं।</p>
+<p>मुफ़्त संस्करण में स्पीडोमीटर, GPS सटीकता और सैटेलाइट, स्पीड अलर्ट और यात्राएँ शामिल हैं, आखिरी 3 रखते हुए। Pro एक भुगतान है, कोई सब्सक्रिप्शन नहीं। यह हर यात्रा रखता है, हेड-अप डिस्प्ले जोड़ता है और यात्राओं को GPX (नक्शा ऐप्स के लिए) और CSV के रूप में एक्सपोर्ट करता है।</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.speedgpsbuddy&amp;hl=hi">Speed &amp; GPS Buddy को Google Play पर पाएँ</a></p>
+        <div class="cta">
+            <p><strong>Speed &amp; GPS Buddy</strong> Google Play पर है।</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.speedgpsbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play पर पाएँ</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/hi/speed-gps-buddy/index.html">पूरी Speed &amp; GPS Buddy फ़ील्ड गाइड पढ़ें</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/hi/index.html">स्टूडियो होम</a> · <a href="https://daverimmeruk.github.io/appstack-studio/hi/speed-gps-buddy/index.html">Speed &amp; GPS Buddy</a>
+    </footer>
+
+</body>
+</html>

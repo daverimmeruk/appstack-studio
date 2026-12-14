@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>고객 지원 — Phone Check Buddy | AppStack Studio</title>
+    <style>
+        :root {
+            --bg-color: #0A192F;
+            --card-bg: #112240;
+            --primary-color: #00B4D8;
+            --secondary-color: #48CAE4;
+            --text-color: #F1F5F9;
+            --text-muted: #94A3B8;
+            --border-color: #233554;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #020617;
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            background-color: #112240;
+            border: 1px solid var(--border-color);
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .support-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1rem;
+        }
+
+        .faq-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .faq-item h3 {
+            color: var(--secondary-color);
+            font-size: 1.15rem;
+            margin-bottom: 0.4rem;
+        }
+
+        p {
+            margin-bottom: 0.8rem;
+        }
+
+        a {
+            color: var(--secondary-color);
+        }
+
+        .btn-email {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background-color: var(--primary-color);
+            color: #0A192F;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 10px;
+            margin-top: 1rem;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-email:hover {
+            background-color: #0284C7;
+        }
+
+        footer {
+            background-color: #020617;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/support.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/phone-check-buddy/support.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/phone-check-buddy/support.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/phone-check-buddy/support.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/phone-check-buddy/support.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/phone-check-buddy/support.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/phone-check-buddy/support.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/phone-check-buddy/support.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/phone-check-buddy/support.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/phone-check-buddy/support.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/phone-check-buddy/support.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/phone-check-buddy/support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/phone-check-buddy/support.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/support.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/phone-check-buddy/support.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/support.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/phone-check-buddy/support.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/phone-check-buddy/support.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/phone-check-buddy/support.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/phone-check-buddy/support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/phone-check-buddy/support.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/phone-check-buddy/support.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/phone-check-buddy/support.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/phone-check-buddy/support.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/phone-check-buddy/support.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/phone-check-buddy/support.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/phone-check-buddy/support.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/phone-check-buddy/support.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/support.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/phone-check-buddy/support.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/phone-check-buddy/support.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/phone-check-buddy/support.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/phone-check-buddy/support.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/phone-check-buddy/support.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/phone-check-buddy/support.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/phone-check-buddy/support.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/phone-check-buddy/support.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/phone-check-buddy/support.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/phone-check-buddy/support.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/phone-check-buddy/support.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/phone-check-buddy/support.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>🛡️ 고객 지원</h1>
+        </div>
+        <nav>
+            <a href="https://daverimmeruk.github.io/appstack-studio/ko/phone-check-buddy/index.html">🏠 Phone Check Buddy 홈페이지</a>
+        </nav>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Contact Banner -->
+        <article class="support-card">
+            <h2>Phone Check Buddy — 지원 센터</h2>
+            <p class="subtitle">AppStack Studio 지원</p>
+
+            <p><strong>Phone Check Buddy</strong>에 도움이 필요하거나 기능 요청 또는 결제 관련 문의가 있으시면 이메일을 보내 주세요.</p>
+            <p>휴대폰 모델, Android 버전, 앱 버전(앱의 📖 Manual 끝의 About에 표시됨)을 함께 알려 주시면 도움이 됩니다. 확인 코드는 보고서를 열 수 있으므로 보내지 마세요.</p>
+
+            <p>📧 <strong>지원 이메일:</strong> <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+            <a href="mailto:appstack1966@gmail.com" class="btn-email">✉️ 지원팀에 문의</a>
+        </article>
+
+        <!-- FAQ Section -->
+        <article class="support-card">
+            <h2>❓ 자주 묻는 질문(FAQ)</h2>
+            <br>
+
+            <div class="faq-item">
+                <h3>Q1: 확인 코드는 누가 비용을 내나요?</h3>
+                <p>코드를 만드는 사람이 비용을 냅니다. 크레딧 1개로 확인 코드 하나를 만들 수 있고, Pro에서는 크레딧이 무제한입니다. 받은 코드를 입력하는 것은 항상 무료이므로, 상대방은 무료 앱만 설치하면 됩니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q2: 코드에 응답이 왔는데 보고서가 보이지 않습니다.</h3>
+                <p>보고서는 앱을 열 때 수집됩니다. Phone Check Buddy를 열고 📨 My check codes를 확인하거나 🔄 Check for report를 누르세요. 휴대폰이 인터넷에 연결되어 있어야 합니다. 이전 코드와 보고서는 📜 History에 있으며, 거기서 📋 Open report를 누르세요. 📜 History에 코드가 만료되었다고 나오면 7일 안에 보고서가 도착하지 않은 것이므로 새 코드를 만드세요.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q3: "That code isn't right"라고 나옵니다.</h3>
+                <p>코드는 7K4M-29QX-D3HZ처럼 문자와 숫자 12자리입니다. 문자 O, I, L과 숫자 0, 1은 사용되지 않습니다. 마지막 문자가 나머지 문자를 검사하므로 잘못 입력하거나 바꿔 입력한 문자는 바로 걸러집니다. 대문자, 공백, 대시는 상관없습니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q4: "No check found"라고 나옵니다.</h3>
+                <p>코드가 이미 사용되었거나, 7일이 지났거나, 만들어진 적이 없는 코드입니다. 각 코드는 한 번만 사용할 수 있습니다. 새 코드를 요청하세요.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q5: 보고서가 진짜인지 어떻게 알 수 있나요?</h3>
+                <p>보고서는 휴대폰의 보안 칩 안에서 서명되며, Phone Check Buddy가 그 서명을 Google의 인증서와 대조합니다. 보고서가 변경되었거나, 실제 휴대폰의 보안 칩에서 온 것이 아니거나, 키가 Google에 의해 폐기되었다면 보고서는 아예 표시되지 않습니다. 소프트웨어가 수정되었거나 부트로더가 잠금 해제된 휴대폰은 보고서가 표시되지만 맨 위에 ⚠️ 또는 ❌ 경고가 나타납니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q6: 후면 카메라에 ✅ 대신 ℹ️가 표시되는 이유는 무엇인가요?</h3>
+                <p>자동 테스트 중에는 휴대폰이 뒷면으로 놓여 있어 후면 카메라가 탁자를 향합니다. 후면 카메라가 영상을 보내지만 어둠만 보인다면 실패가 아니라 작동하지만 판정하지 않음(ℹ️)으로 표시됩니다. 후면 카메라의 영상을 판정하려면 ▶ Start full test를 실행하고 디테일이 있는 대상에 휴대폰을 향하세요.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q7: 테스트에 "Not tested"라고 나옵니다.</h3>
+                <p>해당 단계를 건너뛰었거나, 권한이 허용되지 않았거나, 기능이 꺼져 있었습니다(예: Bluetooth). 테스트 전에 Bluetooth, Wi-Fi, 위치를 켜고, Android가 마이크, 카메라, 위치, 근처 기기를 물으면 Allow를 누르세요. 코드에 응답하거나 코드로 증명하여 만든 보고서에는 사람이 필요한 직접 테스트(손전등, 근접 센서, 터치스크린, 화면 색상, 버튼, 충전)가 항상 not tested로 표시됩니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q8: 도난당했거나 차단된 휴대폰인지 확인할 수 있나요?</h3>
+                <p>아니요. Android는 앱이 IMEI를 읽지 못하게 하므로, Phone Check Buddy는 휴대폰이 분실 또는 도난 신고되었거나 통신사에 의해 차단되었는지 확인할 수 없습니다. IMEI는 통신사나 확인 서비스를 통해 확인하세요.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q9: 배터리 상태는 어떻게 계산하나요?</h3>
+                <p>Android는 앱에 배터리의 원래 용량을 알려 주지 않습니다. 🔋로 입력하면(상자나 제조사 사양에서, 예: 4000 mAh) Phone Check Buddy가 Android가 보고하는 충전량으로 상태를 추정합니다. 이는 추정값입니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q10: 확인 코드를 사용하면 무엇이 전송되나요?</h3>
+                <p>보고서(사양서와 테스트 결과)와 그것이 진짜임을 증명하는 보안 인증서만, 다른 사람이 읽을 수 없도록 코드로 잠가 전송됩니다. 코드를 사용하면 즉시 삭제되며, 7일 후에는 열 수 없습니다. 사진, 메시지, 연락처, 계정, 파일, 위치는 읽거나 전송하지 않습니다. <a href="https://daverimmeruk.github.io/appstack-studio/ko/phone-check-buddy/privacy.html">개인정보처리방침</a>을 확인해 주세요.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q11: 크레딧이나 Pro는 어떻게 구매하고 되찾나요?</h3>
+                <p>앱 맨 위의 GO PRO를 누르거나, 코드를 만들 때 Buy 1 credit 또는 Buy Pro를 선택하세요. 둘 다 Google Play를 통한 1회 결제이며 구독이 아니고, 가격은 Google Play에 표시됩니다. Pro나, 결제했지만 아직 쓰지 않은 크레딧은 같은 Google 계정으로 이 휴대폰이나 다른 휴대폰에서 앱을 열면 저절로 돌아옵니다. 누를 Restore 버튼은 없습니다.</p>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 AppStack Studio. 모든 권리 보유. | 지원: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/phone-check-buddy/index.html">Phone Check Buddy 홈페이지</a> | <a href="https://daverimmeruk.github.io/appstack-studio/ko/phone-check-buddy/privacy.html">개인정보처리방침</a></p>
+    </footer>
+
+
+</body>
+</html>

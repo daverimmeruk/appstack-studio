@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warum lädt mein Handy langsam? So testest du ein Ladegerät und Kabel — AppStack Studio</title>
+    <meta name="description" content="Langsames Laden liegt meist am Kabel, am Netzteil, an der Hitze oder am Akkustand, nicht am Handy. Hier steht, wie du misst, was wirklich in den Akku fließt, und das schwache Glied in einer Minute findest.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Why Is My Phone Charging Slowly? How to Test a Charger and Cable">
+    <meta property="og:description" content="Slow charging is usually the cable, the plug, the heat or the battery level, not the phone. Here is how to measure what really goes into the battery and find the weak link in a minute.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Why Is My Phone Charging Slowly? How to Test a Charger and Cable",
+  "description": "Slow charging is usually the cable, the plug, the heat or the battery level, not the phone. Here is how to measure what really goes into the battery and find the weak link in a minute.",
+  "datePublished": "2026-12-10",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Charger Check Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/de/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Deutsch ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" hreflang="de" lang="de" data-lang="de" aria-current="true">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "de";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>Warum lädt mein Handy langsam? So testest du ein Ladegerät und Kabel</h1>
+        <p>Langsames Laden liegt meist am Kabel, am Netzteil, an der Hitze oder am Akkustand, nicht am Handy. Hier steht, wie du misst, was wirklich in den Akku fließt, und das schwache Glied in einer Minute findest.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/de/index.html">🏠 Studio-Startseite</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/de/charger-check-buddy/index.html">Charger Check Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>Die üblichen Gründe, warum ein Handy langsam lädt</h2>
+<ul>
+<li><strong>Das Kabel.</strong> Kabel verschleißen innen, besonders nahe den Steckern. Ein müdes oder dünnes Kabel kann die Ladegeschwindigkeit halbieren und dabei trotzdem gut aussehen.</li>
+<li><strong>Das Netzteil.</strong> Ein altes oder schwaches Netzteil oder der USB-Anschluss eines Computers liefert weit weniger als ein modernes Schnellladegerät.</li>
+<li><strong>Der Akku ist fast voll.</strong> Handys werden ab etwa 80 % absichtlich langsamer, um den Akku zu schonen. Ein langsames Laden der letzten 20 % ist normal.</li>
+<li><strong>Hitze.</strong> Ein warmes Handy lädt langsamer. Laden unter einem Kissen, in einem heißen Auto oder beim Spielen hält die Geschwindigkeit niedrig.</li>
+<li><strong>Akkuschutz.</strong> Viele Handys haben eine Einstellung, die das Laden bei 80 % oder 85 % stoppt. Das Handy steckt an, lädt aber gar nicht.</li>
+<li><strong>Das Handy während des Ladens benutzen.</strong> Der Bildschirm und Apps verbrauchen einen Teil der Leistung, sodass weniger in den Akku fließt.</li>
+</ul>
+<h2>Warum das Etikett des Ladegeräts nichts verrät</h2>
+<p>Ein Ladegerät kann 25 W oder 65 W angeben, aber <strong>das Handy entscheidet, wie schnell es lädt</strong>. Ein starkes Ladegerät kann ein Handy nicht schneller laden, als das Handy zulässt, und ein verschlissenes Kabel kann ein gutes Ladegerät ausbremsen. Der einzige verlässliche Weg ist, den Strom zu messen, der tatsächlich in den Akku fließt, mit deinem eigenen Ladegerät, Kabel und Handy.</p>
+<h2>So testest du ein Ladegerät und Kabel fair</h2>
+<ol>
+<li>Beginne <strong>unter 80 % Akku</strong>, damit das Handy nicht von selbst langsamer wird.</li>
+<li>Lass das Handy zuerst abkühlen, wenn es sich warm anfühlt.</li>
+<li>Stecke das Ladegerät und Kabel an, die du testen willst, halte das Handy still und den Bildschirm an.</li>
+<li>Miss etwa eine Minute lang und ignoriere die ersten Sekunden, während sich das Handy auf eine Geschwindigkeit einpendelt.</li>
+<li>Ändere <strong>jeweils nur eine Sache</strong>: Um ein schlechtes Kabel zu finden, teste zwei Kabel mit demselben Netzteil. Um Netzteile zu vergleichen, nutze dasselbe Kabel.</li>
+</ol>
+<h2>Mit Charger Check Buddy</h2>
+<p>Charger Check Buddy macht diesen Test für dich. Stecke an, tippe auf <strong>▶ Test this charger (1 minute)</strong> und gib ihm einen Namen, den du wiedererkennst, zum Beispiel „Küchensteckdose + weißes Kabel“.</p>
+<ul>
+<li>Es liest den Strom in den Akku 1 Minute lang einmal pro Sekunde und lässt die ersten 10 Sekunden weg.</li>
+<li>Es hält den Bildschirm während des Tests mit derselben Helligkeit an, sodass jedes Ladegerät auf dieselbe Weise getestet wird.</li>
+<li>Das Ergebnis zeigt den durchschnittlichen Strom und die durchschnittliche Leistung in den Akku, den niedrigsten und höchsten Strom sowie den Akku-Stand in % und die Temperatur.</li>
+<li>Es warnt dich, wenn der Test über 80 % Akku lag oder der Akku 40 °C (104 °F) oder wärmer war, weil beides das Laden verlangsamt.</li>
+<li>Wenn das Handy voll ist oder nicht lädt (zum Beispiel Akkuschutz bei 80 % oder 85 %), sagt es, dass das Ladegerät nicht bewertet werden kann, statt eine irreführende Zahl zu geben.</li>
+</ul>
+<p>Jedes Ergebnis bekommt eine Note nach der Leistung, die in den Akku fließt: <strong>🌟 Fast</strong> 15 W oder mehr, <strong>🟢 Good</strong> 7,5 W oder mehr, <strong>🟡 Slow</strong> 2,5 W oder mehr und <strong>🔴 Very slow</strong> unter 2,5 W, was etwa dem entspricht, was der USB-Anschluss eines Computers liefert.</p>
+<p>Gut zu wissen: Die App misst die Leistung, die in den Akku fließt. Das Ladegerät selbst liefert etwas mehr, weil das Handy beim Laden einen Teil davon selbst verbraucht.</p>
+<h2>Wenn jedes Ladegerät langsam ist: Prüfe den Akku</h2>
+<p>Wenn jedes Ladegerät und Kabel ein schlechtes Ergebnis liefert, sieh dir den Akku selbst an. Im Tab Battery schätzt Charger Check Buddy den Akkuzustand aus der Ladung, die er im vollen Zustand hält, im Vergleich zu seiner Nennkapazität. Es ist bei 95 % oder mehr am genauesten, lade also auf 100 % und sieh erneut nach. Es listet auch die Apps auf, die in den letzten 24 Stunden im Hintergrund weiterliefen, was hilft, wenn der Akku zu schnell leer wird.</p>
+<p>Die kostenlose Version hat den Ladegerät-Test, die Akku- und Handy-Details und die Liste der immer laufenden Apps. Pro ist eine einmalige Zahlung für immer, ohne Abo, und bietet zusätzlich jedes getestete Ladegerät nach Geschwindigkeit gereiht (das schnellste zuerst), einen Entladetest, der zeigt, wie schnell der Akku leer wird und welche Apps liefen, alle deine Ergebnisse gespeichert und einen PDF-Bericht.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&amp;hl=de">Charger Check Buddy bei Google Play holen</a></p>
+        <div class="cta">
+            <p><strong>Charger Check Buddy</strong> gibt es bei Google Play.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Hol es dir bei Google Play</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/de/charger-check-buddy/index.html">Lies den vollständigen Charger-Check-Buddy-Ratgeber</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/de/index.html">Studio-Startseite</a> · <a href="https://daverimmeruk.github.io/appstack-studio/de/charger-check-buddy/index.html">Charger Check Buddy</a>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>실내에서 이동통신 신호가 약한가요? 방마다 통신 범위 테스트하는 법 — AppStack Studio</title>
+    <meta name="description" content="밖에서는 신호가 가득한데 주방에서는 하나도 안 잡히나요? 실내에서 이동통신 신호가 떨어지는 이유, 실제 신호 수치로 방마다 통신 범위를 테스트하는 방법, 신호가 약한 방에서 할 일을 알려 드립니다.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Poor Mobile Signal Indoors? How to Test Coverage in Each Room">
+    <meta property="og:description" content="Full bars outside, nothing in the kitchen? Here is why mobile signal drops indoors, how to test the coverage in each room with real signal figures, and what to do about a weak room.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Poor Mobile Signal Indoors? How to Test Coverage in Each Room",
+  "description": "Full bars outside, nothing in the kitchen? Here is why mobile signal drops indoors, how to test the coverage in each room with real signal figures, and what to do about a weak room.",
+  "datePublished": "2026-12-10",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/poor-mobile-signal-indoors-test-each-room.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "CellCoverage 5g",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.cellcoverage5g"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/poor-mobile-signal-indoors-test-each-room.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/poor-mobile-signal-indoors-test-each-room.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/poor-mobile-signal-indoors-test-each-room.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/poor-mobile-signal-indoors-test-each-room.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/poor-mobile-signal-indoors-test-each-room.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/poor-mobile-signal-indoors-test-each-room.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/poor-mobile-signal-indoors-test-each-room.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/poor-mobile-signal-indoors-test-each-room.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/poor-mobile-signal-indoors-test-each-room.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/poor-mobile-signal-indoors-test-each-room.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/poor-mobile-signal-indoors-test-each-room.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/poor-mobile-signal-indoors-test-each-room.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/poor-mobile-signal-indoors-test-each-room.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/poor-mobile-signal-indoors-test-each-room.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/poor-mobile-signal-indoors-test-each-room.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/poor-mobile-signal-indoors-test-each-room.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/poor-mobile-signal-indoors-test-each-room.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/poor-mobile-signal-indoors-test-each-room.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/poor-mobile-signal-indoors-test-each-room.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/poor-mobile-signal-indoors-test-each-room.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/poor-mobile-signal-indoors-test-each-room.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/poor-mobile-signal-indoors-test-each-room.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/poor-mobile-signal-indoors-test-each-room.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/poor-mobile-signal-indoors-test-each-room.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/poor-mobile-signal-indoors-test-each-room.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/poor-mobile-signal-indoors-test-each-room.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/poor-mobile-signal-indoors-test-each-room.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/poor-mobile-signal-indoors-test-each-room.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>실내에서 이동통신 신호가 약한가요? 방마다 통신 범위 테스트하는 법</h1>
+        <p>밖에서는 신호가 가득한데 주방에서는 하나도 안 잡히나요? 실내에서 이동통신 신호가 떨어지는 이유, 실제 신호 수치로 방마다 통신 범위를 테스트하는 방법, 신호가 약한 방에서 할 일을 알려 드립니다.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">🏠 스튜디오 홈</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/index.html">CellCoverage 5g</a>
+        <a href="https://play.google.com/store/apps/details?id=com.cellcoverage5g&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>실내에서 이동통신 신호가 떨어지는 이유</h2>
+<p>이동통신 신호는 수백 미터 또는 수 킬로미터 떨어진 기지국에서 옵니다. 신호가 통과하는 모든 벽, 바닥, 창문이 그 일부를 앗아 갑니다. 실내에서는 몇 가지가 가장 큰 차이를 만듭니다.</p>
+<ul>
+<li><strong>두꺼운 벽과 콘크리트.</strong> 돌, 벽돌, 철근 콘크리트는 나무나 석고보드보다 훨씬 많이 차단합니다.</li>
+<li><strong>코팅 유리와 금속.</strong> 금속 코팅이 된 에너지 절약형 유리, 호일이 붙은 단열재, 금속 외장재는 신호를 거의 완전히 차단할 수 있습니다.</li>
+<li><strong>건물의 어느 쪽인지.</strong> 기지국을 향한 방이 보통 가장 좋게 나오며, 반대편 방은 건물의 "그림자" 속에 있습니다.</li>
+<li><strong>지하 층.</strong> 지하실과 낮은 층이 가장 약한 경우가 많습니다.</li>
+<li><strong>주파수.</strong> 3500 MHz 부근의 5G 같은 높은 밴드는 많은 데이터를 실어 나르지만 벽을 잘 통과하지 못합니다. 700~800 MHz 부근의 낮은 밴드는 실내에서 더 멀리 닿지만 느립니다.</li>
+</ul>
+<h2>막대로는 부족합니다. 신호 수치를 사용하세요</h2>
+<p>화면 위쪽의 막대는 대략적인 요약이며 제조사마다 다르게 그립니다. 방을 제대로 비교하려면 그 뒤의 수치를 보세요.</p>
+<ul>
+<li><strong>RSRP</strong>(신호 수준, dBm): 0에 가까울수록 좋습니다. -85 dBm보다 높으면 강하고 -105 dBm보다 낮으면 약합니다.</li>
+<li><strong>RSRQ</strong>(신호 품질, dB): -10 dB보다 높으면 좋습니다.</li>
+<li><strong>SINR</strong>(신호 대 잡음, dB): 15 dB보다 높으면 데이터가 빠릅니다. 신호가 강해도 SINR이 낮으면 느릴 수 있습니다.</li>
+</ul>
+<h2>방마다 통신 범위 테스트하는 방법</h2>
+<ol>
+<li>집에서 "좋은" 수치가 어떤지 알 수 있도록 밖이나 창가에서 시작하세요.</li>
+<li>신호 수치를 화면에 띄운 채 방에서 방으로 천천히 걸으세요. 각 방의 가운데에 서고, 그다음 창가에 서세요.</li>
+<li>각 위치에서 몇 초씩 기다리세요. 수치는 저절로 조금씩 움직이므로 한순간만 보고 판단하지 마세요.</li>
+<li>방마다 RSRP와 SINR을 적어 두세요. 몇 dB 차이는 정상적인 잡음이며 10 dB 이상이면 실제 차이입니다.</li>
+<li>네트워크(4G 또는 5G)와 밴드도 적으세요. 방에서 다른 밴드로 바뀔 수 있으며 그러면 모든 것이 달라집니다.</li>
+</ol>
+<p>매번 같은 휴대폰으로 테스트하세요. 나란히 놓은 두 휴대폰은 모뎀과 안테나가 달라 다르게 읽힐 수 있습니다(<a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/two-phones-same-place-different-signal.html">같은 곳에서 두 휴대폰의 신호가 다른 이유</a> 참조).</p>
+<h2>CellCoverage 5g 사용하기</h2>
+<p>CellCoverage 5g는 <strong>Step 1: Cell</strong> 화면에 내 휴대폰이 측정한 실시간 연결을 보여 줍니다. 통신사, 4G 또는 5G(NSA 또는 SA), 밴드, RSRP, RSRQ, SINR, RSSI와 목표 수치입니다. <strong>Signal Quality</strong>는 막대 수에서 나온 휴대폰 자체의 평가이며 녹색, 파란색, 주황색, 빨간색으로 표시됩니다. 앱을 연 채로 집 안을 걸어 다니세요. 신호 수준이 높을수록 좋은 위치입니다.</p>
+<p>야외에서는 <strong>Map</strong> 탭이 걸어 다닌 곳의 측정값을 색깔 있는 링으로 보관하며, 5G가 잡혔던 곳을 보여 주는 <strong>5G Heatmap</strong> 스위치가 있습니다. 실내에서는 GPS 위치가 5~15 m(15~50피트) 틀릴 수 있으므로 방별 작업에는 Step 1의 실시간 수치를 사용하세요.</p>
+<p>알아 둘 점: 앱의 <strong>📶 Coverage</strong>와 <strong>📐 Blueprint</strong> 화면은 이동통신 신호가 아니라 <strong>Wi-Fi</strong> 신호로 방을 비교합니다. Wi-Fi는 위치마다 뚜렷하게 달라지기 때문입니다. 문제가 이동통신 신호가 아니라 한 방의 Wi-Fi라면 <a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/weak-wifi-in-one-room-best-room-for-router.html">한 방의 Wi-Fi가 약한가요? 공유기를 둘 가장 좋은 방 찾기</a>를 참조하세요.</p>
+<h2>신호가 약한 방에서 할 일</h2>
+<ul>
+<li><strong>가장 좋은 위치를 사용하세요.</strong> 중요한 통화는 테스트에서 가장 좋은 수치가 나온 곳, 흔히 기지국을 향한 창가에서 하세요.</li>
+<li>통신사가 제공한다면 <strong>Wi-Fi 통화를 켜세요.</strong> 이동통신 신호가 약한 방에서는 통화와 문자가 집 Wi-Fi를 통해 전달됩니다.</li>
+<li>이동통신 광대역을 쓴다면 <strong>4G나 5G 가정용 공유기를 가장 좋은 창가에 두세요</strong>(<a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/best-spot-for-4g-5g-router.html">집에서 4G 또는 5G 공유기를 놓기 가장 좋은 위치 찾는 법</a> 참조).</li>
+<li>실내 통신 범위 옵션에 관해 <strong>통신사에 문의하세요.</strong> 신호 증폭기와 중계기는 모든 곳에서 허용되는 것이 아니므로 통신사와 내 나라의 규정이 허용하는 것만 사용하세요.</li>
+</ul>
+<p>무료 버전에는 Step 1의 실시간 신호, 5G 히트맵이 있는 통신 범위 지도, Wi-Fi 방 점검이 있습니다. Pro는 구독 없이 한 번의 결제로 평생 사용하며 방 비교와 PDF 보고서가 있는 다중 방 Wi-Fi Blueprint를 추가합니다.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.cellcoverage5g&amp;hl=ko">Google Play에서 CellCoverage 5g 받기</a></p>
+        <div class="cta">
+            <p><strong>CellCoverage 5g</strong>는 Google Play에 있습니다.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.cellcoverage5g&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play에서 받기</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/index.html">CellCoverage 5g 전체 사용 가이드 읽기</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">스튜디오 홈</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/index.html">CellCoverage 5g</a>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atención al cliente — App-Cleaner Buddy | AppStack Studio</title>
+    <style>
+        :root {
+            --bg-color: #0A192F;
+            --card-bg: #112240;
+            --primary-color: #00B4D8;
+            --secondary-color: #48CAE4;
+            --text-color: #F1F5F9;
+            --text-muted: #94A3B8;
+            --border-color: #233554;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #020617;
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            background-color: #112240;
+            border: 1px solid var(--border-color);
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .support-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1rem;
+        }
+
+        .faq-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .faq-item h3 {
+            color: var(--secondary-color);
+            font-size: 1.15rem;
+            margin-bottom: 0.4rem;
+        }
+
+        p {
+            margin-bottom: 0.8rem;
+        }
+
+        a {
+            color: var(--secondary-color);
+        }
+
+        .btn-email {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background-color: var(--primary-color);
+            color: #0A192F;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 10px;
+            margin-top: 1rem;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-email:hover {
+            background-color: #0284C7;
+        }
+
+        footer {
+            background-color: #020617;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/app-cleaner-buddy/app-cleaner-buddy-support.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/es/app-cleaner-buddy/app-cleaner-buddy-support.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Español ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/app-cleaner-buddy/app-cleaner-buddy-support.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/app-cleaner-buddy/app-cleaner-buddy-support.html" hreflang="es" lang="es" data-lang="es" aria-current="true">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/app-cleaner-buddy/app-cleaner-buddy-support.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/app-cleaner-buddy/app-cleaner-buddy-support.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/app-cleaner-buddy/app-cleaner-buddy-support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/app-cleaner-buddy/app-cleaner-buddy-support.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/app-cleaner-buddy/app-cleaner-buddy-support.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/app-cleaner-buddy/app-cleaner-buddy-support.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/app-cleaner-buddy/app-cleaner-buddy-support.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/app-cleaner-buddy/app-cleaner-buddy-support.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/app-cleaner-buddy/app-cleaner-buddy-support.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/app-cleaner-buddy/app-cleaner-buddy-support.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/app-cleaner-buddy/app-cleaner-buddy-support.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "es";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/app-cleaner-buddy/app-cleaner-buddy-support.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/app-cleaner-buddy/app-cleaner-buddy-support.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/app-cleaner-buddy/app-cleaner-buddy-support.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/app-cleaner-buddy/app-cleaner-buddy-support.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/app-cleaner-buddy/app-cleaner-buddy-support.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/app-cleaner-buddy/app-cleaner-buddy-support.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/app-cleaner-buddy/app-cleaner-buddy-support.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/app-cleaner-buddy/app-cleaner-buddy-support.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/app-cleaner-buddy/app-cleaner-buddy-support.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/app-cleaner-buddy/app-cleaner-buddy-support.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/app-cleaner-buddy/app-cleaner-buddy-support.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/app-cleaner-buddy/app-cleaner-buddy-support.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/app-cleaner-buddy/app-cleaner-buddy-support.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>🛡️ Atención al cliente</h1>
+        </div>
+        <nav>
+            <a href="https://daverimmeruk.github.io/appstack-studio/es/app-cleaner-buddy/index.html">🏠 Página de inicio de App-Cleaner Buddy</a>
+        </nav>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Contact Banner -->
+        <article class="support-card">
+            <h2>App-Cleaner Buddy — Centro de soporte</h2>
+            <p class="subtitle">Soporte de AppStack Studio</p>
+
+            <p>Si necesitas ayuda con <strong>App-Cleaner Buddy</strong>, quieres sugerir una función o tienes una pregunta sobre facturación, escríbenos por correo.</p>
+            <p>Nos ayuda que incluyas el modelo de tu teléfono, tu versión de Android y la versión de la app (aparece al final de la pestaña Manual de la app, en About).</p>
+
+            <p>📧 <strong>Correo de soporte:</strong> <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+            <a href="mailto:appstack1966@gmail.com" class="btn-email">✉️ Contactar con soporte</a>
+        </article>
+
+        <!-- FAQ Section -->
+        <article class="support-card">
+            <h2>❓ Preguntas frecuentes (FAQ)</h2>
+            <br>
+
+            <div class="faq-item">
+                <h3>P1: ¿Por qué pide acceso de uso?</h3>
+                <p>Android solo le dice a una app qué tamaño tienen las demás apps, y cuándo se usaron por última vez, si activas para ella el acceso de uso. App-Cleaner Buddy lo usa solo para leer los tamaños de las apps y las horas de último uso en tu teléfono; no se envía nada a ninguna parte. Consulta nuestra <a href="https://daverimmeruk.github.io/appstack-studio/es/app-cleaner-buddy/app-cleaner-buddy-privacy.html">Política de privacidad</a>.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>P2: ¿Por qué mi teléfono de 128 GB muestra 137 GB?</h3>
+                <p>Algunos teléfonos cuentan 1 GB = 1.024 MB. App-Cleaner Buddy usa 1 GB = 1.000 MB, así que 128 × 1.024 MB se muestra como 137 GB. La app lo indica bajo el espacio libre cuando es el caso.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>P3: ¿Puede borrar apps, fotos o archivos basura por mí?</h3>
+                <p>No. Uninstall abre la propia pantalla "Uninstall this app?" de Android, así que siempre confirmas tú. Para quitar varias apps, márcalas en la pestaña Unused o Apps y toca 🧹 Remove: Android te pregunta por cada una por turno. Google Play solo permite que las apps de galería y de gestión de archivos lean todas tus fotos y archivos, y Android solo te permite borrar tú mismo la caché de otra app en su App info (Storage › Clear cache).</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>P4: Una app dice "No use recorded by Android". ¿Qué significa?</h3>
+                <p>Android guarda registros de uso durante un tiempo limitado (a menudo hasta unos 2 años). Si no tiene ningún registro de que se usara una app en ese tiempo, App-Cleaner Buddy muestra en su lugar la fecha de instalación.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>P5: ¿Por qué están vacíos Growth y la previsión?</h3>
+                <p>Se calculan a partir de las lecturas diarias guardadas en tu teléfono. Growth aparece cuando hay al menos dos lecturas con 24 horas de diferencia; la previsión necesita al menos 4 lecturas en 7 días. Android decide exactamente cuándo se ejecuta la lectura diaria, así que algunos días pueden perderse.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>P6: No recibí una alerta de poco almacenamiento.</h3>
+                <p>La alerta (Pro) se comprueba una vez al día, y solo si el espacio libre está por debajo del nivel que elegiste en la pestaña Growth. En Android 13 y posteriores, las notificaciones deben estar permitidas para App-Cleaner Buddy (Ajustes › Apps › App-Cleaner Buddy › Notificaciones).</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>P7: ¿Qué hace Archive?</h3>
+                <p>En Android 15 y posteriores, Archive elimina la propia app y su caché pero conserva sus datos y sesiones. El icono se queda en tu pantalla de inicio; tócalo y Android recupera la app tal como estaba. Solo se pueden archivar las apps de una tienda de apps que admita el archivado (como Google Play).</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>P8: ¿Cómo añado el widget?</h3>
+                <p>El widget forma parte de Pro. Mantén pulsada tu pantalla de inicio, toca Widgets y añade App-Cleaner Buddy. Muestra el espacio libre y la previsión, y se actualiza con la lectura diaria y cada vez que abres la app.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>P9: ¿Qué incluye Pro?</h3>
+                <p>Lo gratuito incluye el desglose del almacenamiento, las apps sin usar, las apps apenas usadas, las apps más grandes, 🧹 quitar varias apps de una vez, Archive, el total liberado y la demo. Pro añade I need space for…, la limpieza de caché guiada, el crecimiento de las apps y las apps que crecen en segundo plano, la previsión de almacenamiento, la alerta de poco almacenamiento, el resumen semanal, el widget de la pantalla de inicio, el gráfico del historial de espacio libre, la exportación CSV y el informe en PDF.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>P10: ¿Cómo compro o restauro Pro?</h3>
+                <p>Pro es un único pago de por vida a través de Google Play, sin suscripción. Google Play muestra el precio al pagar. En un teléfono nuevo con la misma cuenta de Google, toca GO PRO y después Restore purchase.</p>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 AppStack Studio. Todos los derechos reservados. | Soporte: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/es/app-cleaner-buddy/index.html">Página de inicio de App-Cleaner Buddy</a> | <a href="https://daverimmeruk.github.io/appstack-studio/es/app-cleaner-buddy/app-cleaner-buddy-privacy.html">Política de privacidad</a></p>
+    </footer>
+
+
+</body>
+</html>

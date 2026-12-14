@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>अपनी कार की ईंधन अर्थव्यवस्था (mpg या L/100 km) कैसे निकालें — AppStack Studio</title>
+    <meta name="description" content="मील प्रति गैलन या लीटर प्रति 100 km में असली ईंधन अर्थव्यवस्था निकालने की फ़ुल-टैंक विधि, एक बार का फ़िल-अप क्यों भ्रमित कर सकता है, और समय के साथ इसे कैसे ट्रैक करें।">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to Calculate Your Car&#x27;s Fuel Economy (mpg or L/100 km)">
+    <meta property="og:description" content="The full-tank method for working out real fuel economy in miles per gallon or litres per 100 km, why one fill-up can mislead, and how to track it over time.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Calculate Your Car's Fuel Economy (mpg or L/100 km)",
+  "description": "The full-tank method for working out real fuel economy in miles per gallon or litres per 100 km, why one fill-up can mislead, and how to track it over time.",
+  "datePublished": "2026-12-12",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/how-to-calculate-fuel-economy-mpg-l-100km.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Car Care Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.carcarebuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-calculate-fuel-economy-mpg-l-100km.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 हिन्दी ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" hreflang="hi" lang="hi" data-lang="hi" aria-current="true">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "hi";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/how-to-calculate-fuel-economy-mpg-l-100km.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-calculate-fuel-economy-mpg-l-100km.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-calculate-fuel-economy-mpg-l-100km.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-calculate-fuel-economy-mpg-l-100km.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-calculate-fuel-economy-mpg-l-100km.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-calculate-fuel-economy-mpg-l-100km.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-calculate-fuel-economy-mpg-l-100km.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-calculate-fuel-economy-mpg-l-100km.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-calculate-fuel-economy-mpg-l-100km.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-calculate-fuel-economy-mpg-l-100km.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-calculate-fuel-economy-mpg-l-100km.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-calculate-fuel-economy-mpg-l-100km.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-calculate-fuel-economy-mpg-l-100km.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>अपनी कार की ईंधन अर्थव्यवस्था (mpg या L/100 km) कैसे निकालें</h1>
+        <p>मील प्रति गैलन या लीटर प्रति 100 km में असली ईंधन अर्थव्यवस्था निकालने की फ़ुल-टैंक विधि, एक बार का फ़िल-अप क्यों भ्रमित कर सकता है, और समय के साथ इसे कैसे ट्रैक करें।</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/hi/index.html">🏠 स्टूडियो होम</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/hi/car-care-buddy/index.html">Car Care Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.carcarebuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>खुद क्यों निकालें</h2>
+<p>कार के डैशबोर्ड पर दिखने वाली ईंधन अर्थव्यवस्था एक अनुमान है, और ब्रोशर का आँकड़ा लैब टेस्ट से आता है। अपने फ़िल-अप से निकालने पर पता चलता है कि आपकी कार आपकी सड़कों पर, आपकी ड्राइविंग के साथ असल में कितना इस्तेमाल करती है। इससे यह भी पता चलता है कि कब कुछ बदलता है, जैसे नरम टायर या ऐसी कार जिसे सर्विस की ज़रूरत है।</p>
+<h2>फ़ुल-टैंक विधि</h2>
+<p>यह सबसे सरल भरोसेमंद तरीका है, और इसके लिए केवल पंप की रसीद और आपकी माइलेज चाहिए।</p>
+<ol>
+<li><strong>टैंक पूरा भरें</strong> और माइलेज (ओडोमीटर रीडिंग) नोट करें।</li>
+<li><strong>सामान्य रूप से चलाएँ।</strong></li>
+<li><strong>फिर पूरा भरें</strong>, और नोट करें कि कितना ईंधन गया और नई माइलेज।</li>
+<li><strong>दूरी निकालें</strong>: नई माइलेज में से पुरानी माइलेज घटाएँ।</li>
+<li>आप जो इकाई इस्तेमाल करते हैं उसके लिए <strong>हिसाब लगाएँ।</strong></li>
+</ol>
+<h2>हिसाब</h2>
+<ul>
+<li><strong>लीटर प्रति 100 km</strong> (कम बेहतर): लीटर ÷ km × 100। उदाहरण के लिए, 500 km में 40 लीटर है 40 ÷ 500 × 100 = 8 L/100 km।</li>
+<li><strong>मील प्रति गैलन</strong> (ज़्यादा बेहतर): मील ÷ गैलन। अगर आपका पंप लीटर दिखाता है, तो पहले रूपांतरण करें। एक UK (इम्पीरियल) गैलन लगभग 4.546 लीटर और एक US गैलन लगभग 3.785 लीटर होता है, इसलिए वही कार US गैलन में कम mpg आँकड़ा देती है।</li>
+</ul>
+<p>हमेशा <strong>दूसरे</strong> फ़िल-अप का ईंधन इस्तेमाल करें: यही वह ईंधन है जो आपने पहले फ़िल-अप के बाद की दूरी चलाने में लगाया।</p>
+<h2>एक आँकड़ा भ्रमित क्यों कर सकता है</h2>
+<ul>
+<li><strong>पंप थोड़े अलग बिंदुओं पर रुकते हैं</strong>, इसलिए एक टैंक असल से बेहतर या बदतर दिख सकता है।</li>
+<li><strong>छूटा हुआ फ़िल-अप</strong> अगले आँकड़े को ज़रूरत से अच्छा दिखाता है, क्योंकि ईंधन गिना नहीं गया।</li>
+<li><strong>छोटी यात्राएँ, ठंडा मौसम, रूफ़ बॉक्स, भारी सामान और एयर कंडीशनिंग</strong> सब ज़्यादा ईंधन इस्तेमाल करते हैं।</li>
+</ul>
+<p>एक नतीजे के बजाय कई टैंकों का औसत देखें।</p>
+<h2>कम ईंधन इस्तेमाल करने के सरल तरीके</h2>
+<p>ये अच्छी तरह ज्ञात हैं और ज़्यादातर कारों के लिए सुरक्षित हैं:</p>
+<ul>
+<li>टायरों को अपनी कार की हैंडबुक में दिए दबाव पर रखें।</li>
+<li>जब ज़रूरत न हो तो रूफ़ बॉक्स या रैक हटा दें।</li>
+<li>सहजता से चलाएँ और ज़ोर की ब्रेक और तेज़ शुरुआत से बचें।</li>
+<li>भारी चीज़ें न ढोएँ जिनकी आपको ज़रूरत नहीं।</li>
+</ul>
+<h2>Car Care Buddy कैसे मदद करता है</h2>
+<p>Car Care Buddy आपके दर्ज किए फ़िल-अप से आपके लिए अर्थव्यवस्था निकालता है।</p>
+<ul>
+<li><strong>📒 Log</strong> पर ＋ Add fuel, a service or a repair दबाएँ और fuel चुनें। लागत, लीटर (USA में गैलन) और माइलेज टाइप करें, और बताएँ कि क्या आपने <strong>टैंक पूरा भरा</strong>।</li>
+<li>जब आप दो बार भरते हैं, तो ऐप <strong>दो पूरे टैंकों के बीच</strong> की अर्थव्यवस्था निकालता है: लीटर प्रति 100 km, या मील प्रति गैलन (USA में US गैलन, बाकी जगह UK गैलन)।</li>
+<li>बीच के <strong>आंशिक फ़िल</strong> अगले पूरे टैंक में जोड़े जाते हैं, इसलिए आपको हर बार ऊपर तक भरना नहीं पड़ता।</li>
+<li>अगर आप कोई भराई लॉग करना भूल जाते हैं, तो अगला आँकड़ा ज़रूरत से अच्छा दिखेगा: बस लॉग करते रहें और वह संतुलित हो जाता है। माइलेज के बिना लॉग की गई भराई को सही जगह नहीं रखा जा सकता, इसलिए खपत अगली माइलेज वाली भरी टंकी से फिर शुरू होती है।</li>
+<li>आप हर प्रविष्टि में <strong>रसीद की फ़ोटो</strong> जोड़ सकते हैं, और 📒 Log का ऊपरी हिस्सा दिखाता है कि आपने इस साल और पिछले 12 महीनों में कितना खर्च किया।</li>
+<li>हर कार अपनी माइलेज के लिए मील या km इस्तेमाल करती है, जो उसे जोड़ते समय चुना जाता है।</li>
+</ul>
+<h2>जानने लायक बातें</h2>
+<ul>
+<li>आँकड़े केवल उसी से आते हैं जो आप टाइप करते हैं। ऐप ऑनलाइन कुछ नहीं खोजता।</li>
+<li><strong>📄 Car history PDF</strong> (मुफ़्त) में ईंधन अर्थव्यवस्था और हर लॉग प्रविष्टि शामिल है। Pro के साथ, स्प्रेडशीट (CSV) में हर प्रविष्टि होती है, मुद्रा और ईंधन इकाई अपने-अपने कॉलम में।</li>
+<li>लागत आपके फ़ोन की मुद्रा में है, और ऐप राशियों का कभी रूपांतरण नहीं करता।</li>
+<li>कोई अकाउंट नहीं और कोई विज्ञापन नहीं। आपका लॉग और रसीद की फ़ोटो केवल आपके फ़ोन पर ऐप के अपने स्टोरेज में रहती हैं।</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.carcarebuddy&amp;hl=hi">Car Care Buddy को Google Play पर पाएँ</a></p>
+        <div class="cta">
+            <p><strong>Car Care Buddy</strong> Google Play पर है।</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.carcarebuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play पर पाएँ</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/hi/car-care-buddy/index.html">पूरी Car Care Buddy फ़ील्ड गाइड पढ़ें</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/hi/index.html">स्टूडियो होम</a> · <a href="https://daverimmeruk.github.io/appstack-studio/hi/car-care-buddy/index.html">Car Care Buddy</a>
+    </footer>
+
+</body>
+</html>

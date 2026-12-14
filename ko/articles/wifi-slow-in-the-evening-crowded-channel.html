@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>저녁에 Wi-Fi가 느린가요? Wi-Fi 채널이 혼잡한지 확인하는 법 — AppStack Studio</title>
+    <meta name="description" content="이웃이 집에 돌아오면 인터넷은 그대로인데도 Wi-Fi가 느려질 수 있습니다. 주변에서 어떤 Wi-Fi 채널이 혼잡한지 확인하고 공유기를 더 조용한 채널로 옮기는 방법을 알려 드립니다.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Wi-Fi Slow in the Evening? How to Check If Your Wi-Fi Channel Is Crowded">
+    <meta property="og:description" content="When the neighbours get home, your Wi-Fi can slow down even though your internet hasn&#x27;t changed. Here is how to see which Wi-Fi channels around you are crowded, and how to move your router to a quieter one.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Wi-Fi Slow in the Evening? How to Check If Your Wi-Fi Channel Is Crowded",
+  "description": "When the neighbours get home, your Wi-Fi can slow down even though your internet hasn't changed. Here is how to see which Wi-Fi channels around you are crowded, and how to move your router to a quieter one.",
+  "datePublished": "2026-11-28",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/wifi-slow-in-the-evening-crowded-channel.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Wi-Fi Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/wifi-slow-in-the-evening-crowded-channel.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/wifi-slow-in-the-evening-crowded-channel.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/wifi-slow-in-the-evening-crowded-channel.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/wifi-slow-in-the-evening-crowded-channel.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/wifi-slow-in-the-evening-crowded-channel.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/wifi-slow-in-the-evening-crowded-channel.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/wifi-slow-in-the-evening-crowded-channel.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/wifi-slow-in-the-evening-crowded-channel.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/wifi-slow-in-the-evening-crowded-channel.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/wifi-slow-in-the-evening-crowded-channel.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/wifi-slow-in-the-evening-crowded-channel.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/wifi-slow-in-the-evening-crowded-channel.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/wifi-slow-in-the-evening-crowded-channel.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/wifi-slow-in-the-evening-crowded-channel.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/wifi-slow-in-the-evening-crowded-channel.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/wifi-slow-in-the-evening-crowded-channel.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/wifi-slow-in-the-evening-crowded-channel.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/wifi-slow-in-the-evening-crowded-channel.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/wifi-slow-in-the-evening-crowded-channel.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/wifi-slow-in-the-evening-crowded-channel.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/wifi-slow-in-the-evening-crowded-channel.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/wifi-slow-in-the-evening-crowded-channel.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/wifi-slow-in-the-evening-crowded-channel.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/wifi-slow-in-the-evening-crowded-channel.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/wifi-slow-in-the-evening-crowded-channel.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/wifi-slow-in-the-evening-crowded-channel.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/wifi-slow-in-the-evening-crowded-channel.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/wifi-slow-in-the-evening-crowded-channel.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>저녁에 Wi-Fi가 느린가요? Wi-Fi 채널이 혼잡한지 확인하는 법</h1>
+        <p>이웃이 집에 돌아오면 인터넷은 그대로인데도 Wi-Fi가 느려질 수 있습니다. 주변에서 어떤 Wi-Fi 채널이 혼잡한지 확인하고 공유기를 더 조용한 채널로 옮기는 방법을 알려 드립니다.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">🏠 스튜디오 홈</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/index.html">Wi-Fi Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>아침엔 괜찮고 밤엔 느림</h2>
+<p>낮에는 Wi-Fi가 빠른데 저녁에 느려진다면 원인이 인터넷이 아닌 경우가 많습니다. 아파트나 연립 주택가에서는 수십 대의 공유기가 같은 몇 개의 Wi-Fi 채널을 나눠 씁니다. 모두 집에 돌아와 스트리밍을 시작하면 같은 채널의 공유기들이 번갈아 통신하며 각각 받는 시간이 줄어듭니다.</p>
+<p>휴대폰의 Wi-Fi 설정에서는 이것을 볼 수 없지만 측정할 수는 있습니다.</p>
+<h2>1단계: 어떤 채널이 혼잡한지 보기</h2>
+<p><strong>Wi-Fi Buddy</strong>를 열고 <strong>Channels</strong>를 탭하세요. 그래프는 휴대폰이 들을 수 있는 모든 네트워크를 사용하는 채널에 걸친 언덕 모양으로, 신호만큼의 높이로 그립니다. 내 네트워크는 진한 파란색으로 ★와 함께 그려집니다.</p>
+<p>그래프 아래에서 앱은 내 채널과 같은 채널을 쓰는 다른 네트워크가 몇 개인지, 어떤 채널에 네트워크가 가장 적은지 알려 줍니다.</p>
+<ul>
+<li><p><strong>2.4 GHz:</strong> <strong>1, 6, 11</strong>번 채널만 서로 겹치지 않으므로 앱은 이 셋을 비교합니다.</p></li>
+<li><p><strong>5 GHz와 6 GHz:</strong> 채널이 훨씬 많으므로 앱은 근처에서 사용 중인 채널을 나열합니다.</p></li>
+</ul>
+<h2>2단계: Wi-Fi를 실제로 쓰는 곳에서 확인하기</h2>
+<p>휴대폰은 지금 있는 곳에서 들리는 네트워크만 듣습니다. Wi-Fi가 느린 곳(소파, 침실, 책상)에 서서 다시 보세요. Android는 앱이 2분마다 4번 스캔하도록 허용하므로, Wi-Fi Buddy는 Networks나 Channels가 열려 있는 동안 40초마다 스스로 스캔하고 다음 스캔이 허용되는 시점을 보여 줍니다.</p>
+<h2>3단계: 공유기의 채널 바꾸기</h2>
+<p>내 채널을 강한 네트워크 여러 개가 함께 쓰고 다른 채널이 조용하다면 공유기 설정이나 앱에서 바꾸세요. <strong>Wireless</strong>, <strong>Wi-Fi settings</strong>, <strong>Channel</strong>을 찾아보세요. 많은 공유기가 <strong>Auto</strong>로 설정되어 있습니다. Auto가 계속 혼잡한 채널을 고른다면 조용한 채널을 직접 고르세요.</p>
+<p>공유기가 듣는 네트워크는 휴대폰과 조금 다를 수 있으므로 가장 조용한 채널은 보장이 아니라 강한 힌트입니다. 바꾼 후에 다시 확인하세요.</p>
+<h2>채널이 문제가 아니라면</h2>
+<p><strong>Signal</strong> 탭에서 dBm 단위의 실시간 신호와 Coverage 점수를 볼 수 있습니다. 앉은 곳의 신호가 약하다면 이웃이 아니라 벽이 문제입니다. 신호가 빨간색일 때 앱이 확장기와 메시 안내를 보여 줍니다. Pro(한 번의 결제로 평생 사용)에서는 <strong>Rooms</strong> 탭에서 방마다 측정해 어느 방의 신호가 가장 좋은지 볼 수 있습니다.</p>
+<h2>알아 두면 좋은 점</h2>
+<p>Wi-Fi Buddy는 휴대폰이 들을 수 있는 것만 읽습니다. 공유기를 바꾸지 않으며 Wi-Fi 정보를 어디로도 전송하지 않습니다. 스캔은 공유하지 않는 한 휴대폰에만 남습니다.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy&amp;hl=ko">Google Play에서 Wi-Fi Buddy 받기</a></p>
+        <div class="cta">
+            <p><strong>Wi-Fi Buddy</strong>는 Google Play에 있습니다.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play에서 받기</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/index.html">Wi-Fi Buddy 전체 사용 가이드 읽기</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">스튜디오 홈</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/index.html">Wi-Fi Buddy</a>
+    </footer>
+
+</body>
+</html>

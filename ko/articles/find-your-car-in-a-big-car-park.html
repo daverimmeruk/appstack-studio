@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>어디에 주차했는지 잊으셨나요? 큰 야외 주차장에서 내 차 찾는 법 — AppStack Studio</title>
+    <meta name="description" content="페스티벌, 경기장, 공항, 대형 쇼핑 단지에서는 모든 줄이 똑같아 보입니다. 몇 초 만에 차 위치를 표시하고 Car Finder(무료)의 화살표를 따라 돌아오는 방법을 알려 드립니다.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Forgot Where You Parked? How to Find Your Car in a Big Outdoor Car Park">
+    <meta property="og:description" content="At festivals, stadiums, airports and retail parks every row looks the same. Here is how to mark your car in seconds and follow an arrow back to it with Car Finder, free.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-in-a-big-car-park.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Forgot Where You Parked? How to Find Your Car in a Big Outdoor Car Park",
+  "description": "At festivals, stadiums, airports and retail parks every row looks the same. Here is how to mark your car in seconds and follow an arrow back to it with Car Finder, free.",
+  "datePublished": "2026-11-19",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-in-a-big-car-park.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Car Finder",
+    "operatingSystem": "Android",
+    "applicationCategory": "TravelApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.carfinder"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-in-a-big-car-park.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/find-your-car-in-a-big-car-park.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-in-a-big-car-park.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/find-your-car-in-a-big-car-park.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/find-your-car-in-a-big-car-park.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/find-your-car-in-a-big-car-park.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/find-your-car-in-a-big-car-park.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/find-your-car-in-a-big-car-park.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/find-your-car-in-a-big-car-park.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/find-your-car-in-a-big-car-park.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/find-your-car-in-a-big-car-park.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/find-your-car-in-a-big-car-park.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/find-your-car-in-a-big-car-park.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/find-your-car-in-a-big-car-park.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/find-your-car-in-a-big-car-park.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-in-a-big-car-park.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/find-your-car-in-a-big-car-park.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/find-your-car-in-a-big-car-park.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/find-your-car-in-a-big-car-park.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/find-your-car-in-a-big-car-park.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/find-your-car-in-a-big-car-park.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/find-your-car-in-a-big-car-park.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/find-your-car-in-a-big-car-park.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/find-your-car-in-a-big-car-park.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/find-your-car-in-a-big-car-park.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/find-your-car-in-a-big-car-park.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/find-your-car-in-a-big-car-park.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/find-your-car-in-a-big-car-park.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>어디에 주차했는지 잊으셨나요? 큰 야외 주차장에서 내 차 찾는 법</h1>
+        <p>페스티벌, 경기장, 공항, 대형 쇼핑 단지에서는 모든 줄이 똑같아 보입니다. 몇 초 만에 차 위치를 표시하고 Car Finder(무료)의 화살표를 따라 돌아오는 방법을 알려 드립니다.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">🏠 스튜디오 홈</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/car-finder/index.html">Car Finder</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.carfinder&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>야외에서 차를 잃어버리기 쉬운 이유</h2>
+<p>페스티벌, 축구장, 공항, 대형 쇼핑 단지에서는 모든 줄이 똑같아 보이고, 들어올 때 눈에 띄었던 표지판도 돌아올 때는 보이지 않습니다. 지도 앱은 내가 어디 있는지는 보여 줘도, 먼저 저장하지 않았다면 차를 어디에 두었는지는 보여 주지 못합니다.</p>
+<h2>1. 걸어가기 전에 위치 표시하기(무료)</h2>
+<p>Car Finder를 열고 <strong>📍 Mark Parked Car Here</strong>를 탭한 다음 위치를 고정하는 5초 카운트다운 동안 휴대폰을 흔들리지 않게 잡으세요. 옆에 표시되는 <strong>±m</strong>는 그 위치에 대해 휴대폰이 보고한 정확도입니다.</p>
+<p>두 가지 장치가 실수로 위치를 잃는 것을 막아 줍니다. 카운트다운 중 추가 탭은 무시되며, 이미 차가 저장되어 있고 그곳에서 멀리 떨어져 있으면 앱이 바꾸기 전에 물어봅니다.</p>
+<h2>2. 걸어가기</h2>
+<p>차에서 10미터 이내에 있는 동안 나침반은 움직이지 않고 <strong>🚶 Walk away to begin live tracking</strong>을 표시하므로, 차를 잠그고 출발하는 동안 화면이 조용합니다.</p>
+<h2>3. 화살표를 따라 돌아오기</h2>
+<p>돌아오면 앱을 여세요. 10미터 넘게 떨어지면 AR 나침반이 차까지의 실시간 거리(예: 🚗 35m)와 돌아야 할 방향을 보여 줍니다. 휴대폰을 평평하게 또는 몸 쪽으로 기울여 잡고, 윗부분이 걷는 방향을 향하게 하세요.</p>
+<ul>
+<li>바늘과 십자선이 녹색이 될 때까지 돌아보세요. <strong>🎯 Car is straight ahead: walk forward</strong>.</li>
+<li>3미터 이내가 되면 <strong>😊 Car's location found!</strong>가 표시됩니다.</li>
+<li>지도(OpenStreetMap)에는 주차한 곳에 차 마커가 표시됩니다.</li>
+</ul>
+<h2>화살표가 틀린 것 같을 때</h2>
+<p>휴대폰 나침반은 다른 차, 송전탑, 철골 구조물 같은 금속 때문에 틀어질 수 있습니다. Car Finder는 휴대폰이 측정한 자기장을 현재 위치에서 예상되는 자기장과 비교해 문제가 있으면 주황색 <strong>⚠️ Compass disturbed by metal</strong> 메시지를 표시합니다. 보통 속도로 계속 걸으세요. 화살표가 GPS 이동 방향을 이용해 몇 초 안에 스스로 바로잡습니다.</p>
+<p>그래도 이상하면 금속에서 떨어진 곳에서 휴대폰을 8자 모양으로 움직여 나침반을 다시 보정하세요.</p>
+<h2>팁</h2>
+<ul>
+<li>걸어가기 전에, 주차하자마자 차 위치를 표시하세요.</li>
+<li>GPS는 높은 건물 사이나 나무 아래에서는 덜 정확하며 휴대폰마다 GPS 성능이 다르므로, 몇 미터 이내로 가까워지면 주변을 둘러보세요.</li>
+<li>차로 돌아오면 <strong>🔄 Reset Car's Location</strong>을 탭하세요. 앱이 먼저 물어보므로 실수로 탭해서 차 위치를 잃을 일이 없습니다.</li>
+</ul>
+<h2>실내에 주차했나요?</h2>
+<p>다층 및 지하 주차장에서는 GPS가 약하거나 아예 잡히지 않습니다. 이런 경우를 위해 Car Finder Pro에는 Wi-Fi와 기압을 대신 사용하는 Underground Parking Radar가 있습니다. <a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/find-your-car-underground-car-park.html">지하 주차장에서 내 차 찾는 방법</a>을 참조하세요.</p>
+<p>야외에서 차 위치를 표시하고 지도와 AR 나침반을 따라 돌아오는 것은 무료입니다. Pro는 Google Play를 통한 한 번의 결제로 평생 사용하며 구독이 없습니다.</p>
+        <div class="cta">
+            <p><strong>Car Finder</strong>는 Google Play에 있습니다.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.carfinder&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play에서 받기</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/car-finder/index.html">Car Finder 전체 사용 가이드 읽기</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">스튜디오 홈</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ko/car-finder/index.html">Car Finder</a>
+    </footer>
+
+</body>
+</html>

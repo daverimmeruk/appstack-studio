@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistenza dell'app — Charger Check Buddy | AppStack Studio</title>
+    <style>
+        :root { --bg-color: #0A192F; --card-bg: #112240; --primary-color: #34D399; --secondary-color: #FCD34D; --text-color: #F1F5F9; --text-muted: #94A3B8; --border-color: #233554; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; }
+        header { background-color: #020617; border-bottom: 1px solid var(--border-color); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+        .logo h1 { font-size: 1.4rem; color: var(--primary-color); }
+        nav a { color: var(--text-color); text-decoration: none; font-weight: 600; padding: 0.5rem 1rem; border-radius: 8px; background-color: #112240; border: 1px solid var(--border-color); }
+        .container { max-width: 900px; margin: 2.5rem auto; padding: 0 1.5rem; }
+        .card { background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem; margin-bottom: 1.5rem; }
+        h2 { color: var(--primary-color); font-size: 1.6rem; margin-bottom: 1rem; }
+        h3 { color: var(--secondary-color); margin: 1.4rem 0 0.5rem 0; font-size: 1.15rem; }
+        p, li { margin-bottom: 0.7rem; }
+        ul { margin-left: 1.5rem; }
+        a { color: var(--secondary-color); }
+        footer { background-color: #020617; border-top: 1px solid var(--border-color); text-align: center; padding: 2rem 1rem; margin-top: 3rem; color: var(--text-muted); font-size: 0.9rem; }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/support.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/charger-check-buddy/support.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/charger-check-buddy/support.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/charger-check-buddy/support.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/charger-check-buddy/support.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/charger-check-buddy/support.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/charger-check-buddy/support.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/charger-check-buddy/support.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/charger-check-buddy/support.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/charger-check-buddy/support.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/charger-check-buddy/support.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/charger-check-buddy/support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/charger-check-buddy/support.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/support.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/it/charger-check-buddy/support.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Italiano ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/support.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/charger-check-buddy/support.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/charger-check-buddy/support.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/charger-check-buddy/support.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/charger-check-buddy/support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/charger-check-buddy/support.html" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/charger-check-buddy/support.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/charger-check-buddy/support.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/charger-check-buddy/support.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/charger-check-buddy/support.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/charger-check-buddy/support.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/charger-check-buddy/support.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/charger-check-buddy/support.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "it";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/support.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/charger-check-buddy/support.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/charger-check-buddy/support.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/charger-check-buddy/support.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/charger-check-buddy/support.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/charger-check-buddy/support.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/charger-check-buddy/support.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/charger-check-buddy/support.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/charger-check-buddy/support.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/charger-check-buddy/support.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/charger-check-buddy/support.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/charger-check-buddy/support.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/charger-check-buddy/support.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <div class="logo"><h1>🛡️ Supporto app</h1></div>
+        <nav><a href="https://daverimmeruk.github.io/appstack-studio/it/charger-check-buddy/index.html">🏠 Pagina iniziale di Charger Check Buddy</a></nav>
+    </header>
+
+
+    <main class="container">
+        <div class="card">
+            <h2>Charger Check Buddy — Domande e risposte</h2>
+
+            <h3>1. Perché la corrente di carica è più bassa di quella indicata sull'etichetta del mio caricabatterie?</h3>
+            <p>L'etichetta indica il massimo che il caricabatterie può dare. È il telefono a decidere quanta ne assorbe, e Charger Check Buddy misura ciò che entra nella batteria: il telefono stesso ne usa una parte, quindi il caricabatterie ne fornisce sempre un po' di più. I telefoni ne assorbono meno anche quando la batteria è sopra circa l'80% o è calda.</p>
+
+            <h3>2. Il test del mio caricabatterie dice "no grade". Perché?</h3>
+            <ul>
+                <li>La batteria era piena o quasi piena, quindi il telefono ha assorbito pochissima carica.</li>
+                <li>Il telefono era collegato ma non si caricava, ad esempio perché la protezione della batteria ferma la ricarica all'80% o all'85%.</li>
+                <li>Ripeti il test sotto l'80% per avere un risultato che permetta di dare un voto al caricabatterie.</li>
+            </ul>
+
+            <h3>3. Come capisco se un cavo è difettoso?</h3>
+            <p>Prova due cavi con lo stesso alimentatore, uno dopo l'altro, a un livello di batteria simile. Se uno dà molta meno corrente, quel cavo rallenta la tua ricarica. Con Pro, la scheda Results classifica tutti i test dal più veloce.</p>
+
+            <h3>4. Perché lo stato di salute della batteria supera il 100%?</h3>
+            <p>La capacità nominale nel profilo di alimentazione del telefono è di solito il minimo indicato dal produttore, quindi una batteria nuova può contenere un po' di più. La stima è più precisa al 95% o più, quindi carica fino al 100% e controlla di nuovo.</p>
+
+            <h3>5. La stima dello stato di salute dice "not available".</h3>
+            <ul>
+                <li>Serve la batteria al 50% o più.</li>
+                <li>Alcuni telefoni non forniscono alle app la capacità nominale o la carica nella batteria; in quel caso l'app lo dice.</li>
+            </ul>
+
+            <h3>6. Perché l'app non può mostrare il numero di serie o la data di produzione della mia batteria?</h3>
+            <p>Android li conserva, insieme alla propria percentuale di salute, solo per le sue app di sistema. Nessuna app di Google Play può leggerli. Alcuni telefoni mostrano di più nella loro app Impostazioni.</p>
+
+            <h3>7. L'elenco delle app sempre in esecuzione è vuoto o chiede Usage access.</h3>
+            <p>Tocca Allow usage access, trova Charger Check Buddy e attivalo. Android condividerà poi il suo registro d'uso con l'app; resta sul tuo telefono.</p>
+
+            <h3>8. Un'app è sempre in esecuzione in background. Cosa posso fare?</h3>
+            <p>Toccala nell'elenco per aprirne le impostazioni. L'opzione Battery lì ti permette di limitarne l'uso in background. Alcune app devono restare in esecuzione (ad esempio un fitness tracker o un'app di automazione), quindi limita solo quelle che non ti servono.</p>
+
+            <h3>9. Il mio test di consumo dice che non può essere misurato.</h3>
+            <ul>
+                <li>Serve almeno 1 ora.</li>
+                <li>Il telefono deve essere scollegato quando finisci e non deve essere stato caricato durante il test.</li>
+            </ul>
+
+            <h3>10. Ho acquistato Pro su un altro telefono. Come lo recupero?</h3>
+            <p>Usa lo stesso account Google, tocca GO PRO in alto, poi Restore purchase.</p>
+
+            <h3>11. Dove vengono conservati i miei risultati?</h3>
+            <p>Solo sul tuo telefono. Non ne viene fatto il backup né vengono inviati altrove. Leggi l'<a href="https://daverimmeruk.github.io/appstack-studio/it/charger-check-buddy/privacy.html">Informativa sulla privacy</a>.</p>
+        </div>
+
+        <div class="card">
+            <h2>Contatti</h2>
+            <p>📧 <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+            <p>Indica il modello del telefono, la versione di Android e cosa diceva il risultato.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AppStack Studio. Tutti i diritti riservati. | Assistenza: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+    </footer>
+
+</body>
+</html>

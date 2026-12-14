@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>고객 지원 — CellCoverage 5g | AppStack Studio</title>
+    <style>
+        :root {
+            --bg-color: #0D1117;
+            --card-bg: #161B22;
+            --primary-color: #00E676;
+            --secondary-color: #29B6F6;
+            --text-color: #F0F6FC;
+            --text-muted: #8B949E;
+            --border-color: #30363D;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #010409;
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            background-color: #21262D;
+            border: 1px solid var(--border-color);
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .support-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1rem;
+        }
+
+        .faq-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .faq-item h3 {
+            color: var(--secondary-color);
+            font-size: 1.15rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .btn-email {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background-color: var(--primary-color);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 10px;
+            margin-top: 1rem;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-email:hover {
+            background-color: #00C853;
+        }
+
+        footer {
+            background-color: #010409;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/cellcoverage/cellcoverage-support.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/cellcoverage/cellcoverage-support.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/cellcoverage/cellcoverage-support.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/cellcoverage/cellcoverage-support.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/cellcoverage/cellcoverage-support.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/cellcoverage/cellcoverage-support.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/cellcoverage/cellcoverage-support.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/cellcoverage/cellcoverage-support.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/cellcoverage/cellcoverage-support.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/cellcoverage/cellcoverage-support.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/cellcoverage/cellcoverage-support.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/cellcoverage-support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/cellcoverage/cellcoverage-support.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/cellcoverage/cellcoverage-support.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/cellcoverage-support.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/cellcoverage/cellcoverage-support.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/cellcoverage/cellcoverage-support.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/cellcoverage/cellcoverage-support.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/cellcoverage/cellcoverage-support.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/cellcoverage/cellcoverage-support.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/cellcoverage/cellcoverage-support.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/cellcoverage/cellcoverage-support.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/cellcoverage/cellcoverage-support.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/cellcoverage/cellcoverage-support.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/cellcoverage/cellcoverage-support.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/cellcoverage/cellcoverage-support.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/cellcoverage-support.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/cellcoverage/cellcoverage-support.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/cellcoverage/cellcoverage-support.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/cellcoverage/cellcoverage-support.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/cellcoverage/cellcoverage-support.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/cellcoverage/cellcoverage-support.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/cellcoverage/cellcoverage-support.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/cellcoverage/cellcoverage-support.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/cellcoverage/cellcoverage-support.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/cellcoverage/cellcoverage-support.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/cellcoverage/cellcoverage-support.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/cellcoverage/cellcoverage-support.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/cellcoverage/cellcoverage-support.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/cellcoverage-support.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/cellcoverage/cellcoverage-support.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>🛡️ 고객 지원</h1>
+        </div>
+        <nav>
+            <a href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/index.html">🏠 CellCoverage 홈페이지</a>
+        </nav>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Contact Banner -->
+        <article class="support-card">
+            <h2>CellCoverage 5g — 지원 센터</h2>
+            <p class="subtitle">AppStack Studio 지원</p>
+
+            <p><strong>CellCoverage 5g</strong>에 도움이 필요하거나 기능 요청 또는 결제 관련 문의가 있으시면 이메일을 보내 주세요.</p>
+            <p>휴대폰 모델, Android 버전, 앱 버전(앱의 📖 User Manual 9부에 표시됨)을 함께 알려 주시면 도움이 됩니다.</p>
+
+            <p>📧 <strong>지원 이메일:</strong> <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+            <a href="mailto:appstack1966@gmail.com" class="btn-email">✉️ 지원팀에 문의</a>
+        </article>
+
+        <!-- FAQ Section -->
+        <article class="support-card">
+            <h2>❓ 자주 묻는 질문(FAQ)</h2>
+            <br>
+
+            <div class="faq-item">
+                <h3>Q1: 5G/4G 공유기를 놓기에 가장 좋은 위치는 어떻게 찾나요?</h3>
+                <p>'Step 1: Cell' 화면을 열고 앱을 켠 채로 집 안을 걸어 다니며 신호 수준을 살펴보세요. 수치가 높을수록(0 dBm에 가까울수록) 좋습니다. 기지국 방향의 창가가 대개 가장 잘 나옵니다. 그다음 📶 Coverage와 📐 Blueprint로 방들을 비교해 보세요.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q2: 지도에 기지국이 표시되지 않는 이유는 무엇인가요?</h3>
+                <p>Android는 기지국의 위치를 알려 주지 않으므로 기지국은 그려지지 않습니다. 지도에는 앱을 켠 채로 걸어 다닌 곳마다 내 신호 측정값이 색으로 구분된 원으로 표시됩니다. '5G Heatmap'을 누르면 5G가 잡혔던 곳을 볼 수 있습니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q3: 5G Heatmap에서 보라색은 무엇을 뜻하나요?</h3>
+                <p>보라색은 5G에 연결되어 있었지만 휴대폰이 5G 신호 수준을 보고하지 않는다는 뜻입니다(예: Samsung 등 일부 휴대폰). 회색은 5G가 없음(4G만 사용)을 뜻합니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q4: 신호가 약한 방과 메시 노드를 놓을 위치는 어떻게 찾나요?</h3>
+                <p>'📶 Coverage'를 누르고 공유기에서 가장 먼 방으로 가서 '📶 Test Room Reception'을 누르세요. 결과가 빨간색이면 음영 지역이라는 뜻이며, 확장기나 메시 노드를 권장합니다. '📶 Extender Node Guide'는 공유기와 음영 지역의 중간쯤을 설치 위치로 안내합니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q5: Pro에는 무엇이 포함되나요?</h3>
+                <p>Step 1, Map, 📶 Coverage는 무료입니다. Pro에서는 📐 Blueprint(방별로 측정값을 기록하고 순위표에서 방을 비교)와 PDF 보고서 내보내기가 추가됩니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q6: Pro는 어떻게 구매하거나 복원하나요?</h3>
+                <p>Pro는 Google Play를 통한 평생 이용 1회 결제이며 구독이 아닙니다. 가격은 결제 시 Google Play에 표시됩니다. Blueprint 탭의 ⭐ Unlock Pro(또는 Coverage의 📄 Export Extender Report)를 누르고 Lifetime을 선택하세요. 앱을 다시 설치하면 구매가 자동으로 복원되며, Pro 팝업에서 Restore를 눌러도 됩니다.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q7: 앱에 위치 권한이 필요한 이유는 무엇인가요?</h3>
+                <p>Android는 앱이 대역, 신호 수준 같은 셀 정보를 읽으려면 위치 권한을 요구합니다. 앱은 또한 측정값을 지도에 표시하는 데에도 위치를 사용합니다. 측정값은 휴대폰에만 남습니다. <a href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/cellcoverage-policy.html">개인정보처리방침</a>을 확인해 주세요.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q8: 다른 휴대폰은 신호가 다르게 나오는 이유는 무엇인가요?</h3>
+                <p>전파는 같지만 휴대폰마다 모뎀, 안테나, 소프트웨어가 측정값을 다듬는 방식이 다릅니다. 나란히 놓은 두 휴대폰이 같은 기지국에서 서로 다른 값을 보여 줄 수 있습니다. 앱의 측정값은 참고용으로 사용해 주세요.</p>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 AppStack Studio. 모든 권리 보유. | 지원: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a></p>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/index.html">CellCoverage 홈페이지</a> | <a href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/cellcoverage-policy.html">개인정보처리방침</a></p>
+    </footer>
+
+
+</body>
+</html>

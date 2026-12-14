@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>콘서트, 경기, 페스티벌 후 내 차 찾기 — AppStack Studio</title>
+    <meta name="description" content="큰 행사에는 낯설고 거대한 주차장과 똑같은 줄이 늘어선 들판이 있고, 어두운 경우도 많습니다. 들어갈 때 한 번의 탭으로 차 위치를 표시하고 나중에 곧바로 걸어 돌아오는 방법을 알려 드립니다.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Find Your Car After a Concert, Match or Festival">
+    <meta property="og:description" content="Big events mean huge, unfamiliar car parks and fields full of identical rows, often in the dark. Here is how to mark your car in one tap on the way in and walk straight back to it afterwards.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Find Your Car After a Concert, Match or Festival",
+  "description": "Big events mean huge, unfamiliar car parks and fields full of identical rows, often in the dark. Here is how to mark your car in one tap on the way in and walk straight back to it afterwards.",
+  "datePublished": "2026-11-23",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-after-a-concert-match-or-festival.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Car Finder",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.carfinder"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-after-a-concert-match-or-festival.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/find-your-car-after-a-concert-match-or-festival.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-after-a-concert-match-or-festival.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/find-your-car-after-a-concert-match-or-festival.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/find-your-car-after-a-concert-match-or-festival.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/find-your-car-after-a-concert-match-or-festival.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/find-your-car-after-a-concert-match-or-festival.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/find-your-car-after-a-concert-match-or-festival.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/find-your-car-after-a-concert-match-or-festival.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/find-your-car-after-a-concert-match-or-festival.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/find-your-car-after-a-concert-match-or-festival.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/find-your-car-after-a-concert-match-or-festival.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/find-your-car-after-a-concert-match-or-festival.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/find-your-car-after-a-concert-match-or-festival.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/find-your-car-after-a-concert-match-or-festival.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/find-your-car-after-a-concert-match-or-festival.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/find-your-car-after-a-concert-match-or-festival.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/find-your-car-after-a-concert-match-or-festival.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/find-your-car-after-a-concert-match-or-festival.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/find-your-car-after-a-concert-match-or-festival.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/find-your-car-after-a-concert-match-or-festival.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/find-your-car-after-a-concert-match-or-festival.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/find-your-car-after-a-concert-match-or-festival.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/find-your-car-after-a-concert-match-or-festival.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/find-your-car-after-a-concert-match-or-festival.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/find-your-car-after-a-concert-match-or-festival.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/find-your-car-after-a-concert-match-or-festival.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/find-your-car-after-a-concert-match-or-festival.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>콘서트, 경기, 페스티벌 후 내 차 찾기</h1>
+        <p>큰 행사에는 낯설고 거대한 주차장과 똑같은 줄이 늘어선 들판이 있고, 어두운 경우도 많습니다. 들어갈 때 한 번의 탭으로 차 위치를 표시하고 나중에 곧바로 걸어 돌아오는 방법을 알려 드립니다.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">🏠 스튜디오 홈</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/car-finder/index.html">Car Finder</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.carfinder&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>행사 주차장에서 길을 잃기 쉬운 이유</h2>
+<p>경기장 주차장, 전시장 들판, 페스티벌 주차장에는 기억할 가게나 랜드마크가 없고, 줄이 모두 똑같아 보이며, 몇 시간 뒤 어두운 가운데 수천 명이 한꺼번에 빠져나갈 때 돌아오게 됩니다. 줄 표지판 사진은 표지판이 있을 때만 도움이 됩니다. 휴대폰에 저장한 위치는 야외라면 어디서든 통합니다.</p>
+<h2>1단계: 걸어가기 전에 차 위치 표시하기</h2>
+<p><strong>Car Finder</strong>의 <strong>Outside Map &amp; AR</strong> 탭을 열고 <strong>📍 Mark Parked Car Here</strong>를 탭하세요. 앱이 위치를 고정하는 5초 위성 카운트다운 동안 휴대폰을 흔들리지 않게 잡으세요. 카운트다운 중 추가로 탭한 것은 무시되며, 이미 다른 곳에 차가 저장되어 있으면 앱이 바꾸기 전에 물어보므로 실수로 탭해서 차 위치를 잃을 일이 없습니다.</p>
+<p>차가 지도에 나타납니다. 차에서 10미터 이내에 있는 동안은 화살표가 움직이지 않고 <strong>"🚶 Walk away to begin live tracking"</strong>이 표시되어, 멀어질 때까지 화면이 조용합니다.</p>
+<h2>2단계: 화살표와 실시간 거리를 따라 걸어 돌아오기</h2>
+<p>돌아오면 앱을 여세요. 10미터 넘게 떨어지면 나침반 화살표가 실시간 거리(예: 🚗 35 m)와 함께 안내합니다. 휴대폰을 평평하게 또는 몸 쪽으로 기울여 잡고, 윗부분이 걷는 방향을 향하게 하세요.</p>
+<ul>
+<li>화살표가 녹색으로 바뀔 때까지 돌아보세요. <strong>"🟢 Pointing at your car"</strong> 그리고 <strong>"🎯 Car is straight ahead: walk forward"</strong>.</li>
+<li>3미터 이내가 되면 <strong>"😊 Car's location found!"</strong>가 표시됩니다.</li>
+<li>주차된 차들이 줄지어 있으면 휴대폰 나침반이 틀어질 수 있습니다. 주황색 <strong>"⚠️ Compass disturbed by metal"</strong> 메시지가 보이면 보통 속도로 계속 걸으세요. 화살표가 GPS 이동 방향을 이용해 몇 초 안에 스스로 바로잡습니다.</li>
+</ul>
+<h2>큰 행사를 위한 팁</h2>
+<ul>
+<li>사람들 무리에 합류하기 전에 주차하자마자 차 위치를 표시하세요.</li>
+<li>야외에서는 GPS가 보통 몇 미터 이내로 정확하지만, 높은 관람석이나 나무 옆에서는 조금 덜 정확할 수 있으므로 거리가 가까워지면 주변을 둘러보세요.</li>
+<li>차를 찾았으면 <strong>🔄 Reset Car's Location</strong>을 탭해 다음에 쓸 수 있게 준비하세요. 앱이 먼저 물어보므로 실수로 지울 일이 없습니다.</li>
+</ul>
+<h2>대신 다층 주차장에 주차했나요?</h2>
+<p>지하 및 다층 주차장은 GPS를 차단합니다. Car Finder Pro의 <strong>Underground Parking Radar</strong>는 주차 칸의 Wi-Fi 네트워크와 기압, 그리고 층과 칸 번호 메모를 저장하고, 돌아왔을 때 올바른 층에 있는지와 Wi-Fi가 주차 칸과 얼마나 일치하는지 알려 줍니다.</p>
+<p>Outside Map &amp; AR은 무료입니다. Underground Parking Radar는 Pro에 포함되며 Google Play를 통한 한 번의 결제로 평생 사용하고 구독이 없습니다.</p>
+        <div class="cta">
+            <p><strong>Car Finder</strong>는 Google Play에 있습니다.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.carfinder&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play에서 받기</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/car-finder/index.html">Car Finder 전체 사용 가이드 읽기</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">스튜디오 홈</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ko/car-finder/index.html">Car Finder</a>
+    </footer>
+
+</body>
+</html>
