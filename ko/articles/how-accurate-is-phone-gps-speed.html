@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>휴대폰 GPS 속도는 얼마나 정확할까요? 영향을 주는 요인과 직접 확인하는 방법 — AppStack Studio</title>
+    <meta name="description" content="휴대폰은 GPS로 속도를 보여 줄 수 있지만, 하늘이 얼마나 보이는지와 신호 수신 상태에 따라 값이 달라집니다. 정확도에 영향을 주는 요인과 직접 확인하는 방법을 알려드립니다.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How Accurate Is Your Phone&#x27;s GPS Speed? What Affects It and How to Check">
+    <meta property="og:description" content="A phone can show your speed from GPS, but the reading depends on the sky view and the fix. Here is what affects accuracy and how to see it for yourself.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/how-accurate-is-phone-gps-speed.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How Accurate Is Your Phone's GPS Speed? What Affects It and How to Check",
+  "description": "A phone can show your speed from GPS, but the reading depends on the sky view and the fix. Here is what affects accuracy and how to see it for yourself.",
+  "datePublished": "2026-12-18",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/how-accurate-is-phone-gps-speed.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Speed & GPS Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "TravelApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.speedgpsbuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/how-accurate-is-phone-gps-speed.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-accurate-is-phone-gps-speed.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-accurate-is-phone-gps-speed.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-accurate-is-phone-gps-speed.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-accurate-is-phone-gps-speed.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-accurate-is-phone-gps-speed.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-accurate-is-phone-gps-speed.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-accurate-is-phone-gps-speed.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-accurate-is-phone-gps-speed.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-accurate-is-phone-gps-speed.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-accurate-is-phone-gps-speed.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-accurate-is-phone-gps-speed.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-accurate-is-phone-gps-speed.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-accurate-is-phone-gps-speed.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-accurate-is-phone-gps-speed.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/how-accurate-is-phone-gps-speed.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/how-accurate-is-phone-gps-speed.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/how-accurate-is-phone-gps-speed.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/how-accurate-is-phone-gps-speed.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/how-accurate-is-phone-gps-speed.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/how-accurate-is-phone-gps-speed.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/how-accurate-is-phone-gps-speed.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/how-accurate-is-phone-gps-speed.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/how-accurate-is-phone-gps-speed.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/how-accurate-is-phone-gps-speed.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/how-accurate-is-phone-gps-speed.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/how-accurate-is-phone-gps-speed.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/how-accurate-is-phone-gps-speed.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>휴대폰 GPS 속도는 얼마나 정확할까요? 영향을 주는 요인과 직접 확인하는 방법</h1>
+        <p>휴대폰은 GPS로 속도를 보여 줄 수 있지만, 하늘이 얼마나 보이는지와 신호 수신 상태에 따라 값이 달라집니다. 정확도에 영향을 주는 요인과 직접 확인하는 방법을 알려드립니다.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">🏠 스튜디오 홈</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/speed-gps-buddy/index.html">Speed &amp; GPS Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.speedgpsbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>휴대폰이 속도를 측정하는 방법</h2>
+<p>휴대폰은 위성으로 위치를 계산한 다음, 그 위치가 바뀌는 정도로 속도를 계산합니다. 바퀴를 읽는 것이 아니므로 차량 속도계와는 별개입니다. 둘 다 맞더라도 조금 다를 수 있습니다.</p>
+<h2>GPS 속도의 신뢰도를 떨어뜨리는 요인</h2>
+<ul>
+<li><strong>하늘이 보이지 않을 때.</strong> 터널, 주차장, 실내에서는 측정이 멈추거나 값이 튈 수 있습니다.</li>
+<li><strong>신호가 약할 때.</strong> 위성이 적거나 수신 상태가 나쁘면 위치와 속도가 덜 확실해집니다.</li>
+<li><strong>멈춰 있을 때의 흔들림.</strong> 위치가 조금씩 떠돌 수 있어, 모든 측정값을 반영하면 천천히 움직이는 것처럼 보일 수 있습니다.</li>
+</ul>
+<p>GPS 높이 역시 추정치일 뿐이며, 10~20 m(30~65 ft) 정도 틀리는 경우가 많습니다.</p>
+<h2>직접 확인하는 방법</h2>
+<ol>
+<li>하늘이 잘 보이는 야외나 창가로 가세요.</li>
+<li>신호를 잡을 때까지 기다린 다음, 사용 중인 위성 수와 정확도 수치를 확인하세요. 예: 플러스 마이너스 4 m (13 ft).</li>
+<li>안전하고 한적한 도로의 표시된 속도처럼 알려진 기준과 비교하세요. 움직이는 동안에는 휴대폰을 만지지 마세요.</li>
+</ol>
+<h2>안전이 먼저입니다</h2>
+<p>운전 중이라면 휴대폰을 고정 거치대에 놓고 출발하기 전에 설정해 두세요. GPS 속도는 참고용입니다. 차량 속도계와 도로 표지판이 우선이며, 앱은 제한 속도를 알 수 없습니다.</p>
+<h2>Speed &amp; GPS Buddy가 도와드리는 방법</h2>
+<p>Speed &amp; GPS Buddy는 휴대폰 GPS로 속도를 보여 주며, 신호가 얼마나 정확한지와 사용 중인 위성 수도 함께 표시합니다.</p>
+<ul>
+<li>GPS가 꺼지고 속도가 0인 상태로 열립니다. Start를 탭하고, Android가 물으면 위치를 허용한 뒤 신호를 잡을 때까지 기다리세요.</li>
+<li>신호가 끊기면 추측하지 않고 --를 표시하며 그렇다고 알려 줍니다.</li>
+<li>속도 단위는 휴대폰이 설정된 곳의 도로 표지판 단위로 시작합니다. 영국과 미국은 mph, 대부분의 다른 나라는 km/h입니다. 한 번 탭하면 바뀝니다.</li>
+<li>GPS 탭에는 휴대폰이 보고 사용할 수 있는 위성, 위성 시스템(GPS, Galileo, GLONASS, BeiDou 등), 정확도, 높이, 위치가 표시됩니다.</li>
+<li>Trips는 거리, 시간, 이동 시간, 최고 속도, 평균 속도를 기록하며, 정지해 있을 때의 흔들림이 계산에 들어가지 않도록 좋은 측정값만 사용합니다.</li>
+<li>속도 알림은 내가 정한 속도를 넘으면 한 번 울리고, 그 속도 아래로 내려갔다가 다시 넘을 때만 다시 울립니다.</li>
+</ul>
+<h2>알아 두면 좋은 점</h2>
+<ul>
+<li>위치는 앱이 화면에 열려 있는 동안에만 사용됩니다. 백그라운드 추적도, 계정도 없으며 어디로도 전송되지 않습니다.</li>
+<li>무료 버전에는 속도계, GPS 정확도와 위성, 속도 알림, 최근 3개의 이동 기록이 있습니다.</li>
+<li>Pro는 구독 없이 한 번 결제로 끝납니다. 모든 이동 기록 보관, 앞유리용 반전 헤드업 디스플레이, GPX와 CSV로 이동 기록 내보내기가 추가됩니다.</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.speedgpsbuddy&amp;hl=ko">Google Play에서 Speed &amp; GPS Buddy 받기</a></p>
+        <div class="cta">
+            <p><strong>Speed &amp; GPS Buddy</strong>는 Google Play에 있습니다.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.speedgpsbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play에서 받기</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/speed-gps-buddy/index.html">Speed &amp; GPS Buddy 전체 사용 가이드 읽기</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">스튜디오 홈</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ko/speed-gps-buddy/index.html">Speed &amp; GPS Buddy</a>
+    </footer>
+
+</body>
+</html>

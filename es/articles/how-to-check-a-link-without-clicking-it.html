@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cómo comprobar si un enlace es seguro sin hacer clic en él — AppStack Studio</title>
+    <meta name="description" content="Cómo leer una dirección web en un mensaje, detectar enlaces parecidos y enlaces cortos, y averiguar qué antigüedad tiene un sitio web y adónde lleva un enlace, todo sin abrirlo.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to Check if a Link Is Safe Without Clicking It">
+    <meta property="og:description" content="How to read a web address in a message, spot lookalike and short links, and find out how old a website is and where a link leads, all without opening it.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-a-link-without-clicking-it.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Check if a Link Is Safe Without Clicking It",
+  "description": "How to read a web address in a message, spot lookalike and short links, and find out how old a website is and where a link leads, all without opening it.",
+  "datePublished": "2026-12-20",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-a-link-without-clicking-it.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Scam Check Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.scamcheckbuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-a-link-without-clicking-it.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-check-a-link-without-clicking-it.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Español ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-a-link-without-clicking-it.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-check-a-link-without-clicking-it.html" hreflang="es" lang="es" data-lang="es" aria-current="true">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-check-a-link-without-clicking-it.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-check-a-link-without-clicking-it.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-check-a-link-without-clicking-it.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-check-a-link-without-clicking-it.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-check-a-link-without-clicking-it.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-check-a-link-without-clicking-it.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-check-a-link-without-clicking-it.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-check-a-link-without-clicking-it.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-check-a-link-without-clicking-it.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-check-a-link-without-clicking-it.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-check-a-link-without-clicking-it.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "es";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-a-link-without-clicking-it.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-check-a-link-without-clicking-it.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-check-a-link-without-clicking-it.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-check-a-link-without-clicking-it.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-check-a-link-without-clicking-it.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-check-a-link-without-clicking-it.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-check-a-link-without-clicking-it.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-check-a-link-without-clicking-it.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-check-a-link-without-clicking-it.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-check-a-link-without-clicking-it.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-check-a-link-without-clicking-it.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-check-a-link-without-clicking-it.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-check-a-link-without-clicking-it.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>Cómo comprobar si un enlace es seguro sin hacer clic en él</h1>
+        <p>Cómo leer una dirección web en un mensaje, detectar enlaces parecidos y enlaces cortos, y averiguar qué antigüedad tiene un sitio web y adónde lleva un enlace, todo sin abrirlo.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/es/index.html">🏠 Inicio del estudio</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/es/scam-check-buddy/index.html">Scam Check Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.scamcheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>¿Por qué no tocar y mirar?</h2>
+<p>Abrir un enlace fraudulento ya puede ayudar al estafador. La página puede parecer idéntica a tu banco, un servicio de mensajería o una tienda, y pedirte que inicies sesión o pagues. Algunos enlaces también le dicen al estafador que tu número o correo es real y que alguien lo lee, y entonces recibes más mensajes.</p>
+<p>Así que el orden más seguro es: comprueba primero, y abre un enlace solo si estás conforme con lo que encontraste. Mejor aún, acude tú mismo a la empresa, a través de su propia app o de un sitio web que escribas tú.</p>
+<h2>Cómo leer una dirección web</h2>
+<p>En la mayoría de los teléfonos puedes mantener pulsado un enlace para ver la dirección completa sin abrirlo. Luego fíjate en la parte principal de la dirección: la que va justo antes de la primera barra sola y, en particular, sus dos últimas piezas.</p>
+<ul>
+<li><code>www.paypal.com/account</code> es el sitio web de PayPal.</li>
+<li><code>paypal.com.account-check.top/login</code> <strong>no</strong> lo es. El sitio web real aquí es <code>account-check.top</code>; "paypal.com" es solo una palabra puesta delante.</li>
+<li><code>paypa1.com</code> usa el número 1 en lugar de la letra L.</li>
+</ul>
+<p>Señales de alerta en una dirección web:</p>
+<ul>
+<li><strong>El nombre de una empresa con palabras extra</strong>, como "-secure", "-refund", "-delivery" o "-verify", en un sitio web que no es el de la empresa.</li>
+<li><strong>Números o letras especiales</strong> que parecen normales.</li>
+<li><strong>Un signo @</strong> en la dirección. El navegador puede ignorar todo lo que va antes de la @, así que el nombre de una empresa real puesto ahí oculta el sitio web verdadero.</li>
+<li><strong>Un número suelto</strong> en lugar de un nombre.</li>
+<li><strong>Terminaciones baratas de registrar</strong> y que las empresas reales rara vez usan, por ejemplo .top o .xyz. Eso no es una prueba por sí solo, pero es un motivo para mirar con más atención.</li>
+</ul>
+<h2>Enlaces cortos y códigos QR</h2>
+<p>Los enlaces cortos, de servicios como bit.ly o tinyurl.com, ocultan adónde van. Las empresas reales también los usan, por eso gustan a los estafadores. Un enlace corto en un mensaje inesperado es un motivo para comprobar adónde lleva antes de tocarlo.</p>
+<p>Los códigos QR funcionan igual: un código en un cartel, un parquímetro o una carta es solo una dirección web que no puedes leer. A veces se pegan pegatinas con códigos falsos encima de los reales.</p>
+<h2>¿Qué antigüedad tiene el sitio web?</h2>
+<p>Los sitios web fraudulentos suelen ser nuevos. Se montan deprisa y se abandonan deprisa. El sitio web de una empresa real suele existir desde hace años. Cada dominio tiene un registro público que indica cuándo se registró, y consultarlo es una pista importante.</p>
+<h2>Cómo ayuda Scam Check Buddy</h2>
+<p>Scam Check Buddy comprueba direcciones web sin abrirlas.</p>
+<ul>
+<li><strong>Pega, comparte o selecciona</strong> un mensaje, o escribe o pega una sola dirección web. La comprobación se hace en el teléfono al instante, sin internet.</li>
+<li><strong>📷 Scan a QR code:</strong> muestra la dirección web de un código QR y la comprueba, sin abrirla. El escáner viene de los servicios de Google Play, así que la app no necesita el permiso de la cámara.</li>
+<li><strong>Qué busca en las direcciones:</strong> imitaciones que usan el nombre de una empresa pero no son su sitio web (también con números en lugar de letras), un mensaje que nombra a una empresa pero enlaza a otro sitio, enlaces cortos, letras especiales, números sueltos, el nombre de una empresa real antes de una @ y terminaciones baratas de registrar.</li>
+<li><strong>🌐 Check the links online:</strong> pregunta al registro oficial de dominios cuándo se registró cada sitio web (RDAP, el registro público que reemplazó a WHOIS). Menos de 90 días es una fuerte señal de alerta, menos de un año es motivo de precaución. Algunas terminaciones no tienen consulta pública, y la app lo indica.</li>
+<li><strong>Enlaces cortos:</strong> se pregunta al servicio de enlaces cortos adónde apunta su enlace. La app lee la respuesta pero no la sigue, así que el sitio web del destino nunca se abre y no puede saber que lo comprobaste. Esa dirección también se comprueba.</li>
+</ul>
+<p>Los resultados se marcan como 🔴 Strong warning signs, 🟡 Be careful, o No warning signs found, con líneas ℹ️ para información como el propio sitio web de una empresa o la antigüedad del sitio.</p>
+<p>La versión gratuita incluye 3 comprobaciones en línea al día. Pro es un único pago de por vida, sin suscripción, y añade comprobaciones en línea sin límite, resultados guardados y compartir un resultado como PDF.</p>
+<h2>Conviene saber</h2>
+<ul>
+<li>La app nunca dice que un enlace es seguro. "No warning signs found" no demuestra que un mensaje sea auténtico: si pide dinero, datos o un código, confírmalo con el remitente por otro medio.</li>
+<li>Para la comprobación en línea solo se envían las direcciones web: el nombre de dominio a su registro oficial, y un enlace corto a su servicio de enlaces cortos. Nunca el resto de tu mensaje.</li>
+<li>Sin cuenta y sin inicio de sesión. Los mensajes que compruebas se quedan en tu teléfono.</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.scamcheckbuddy&amp;hl=es">Consigue Scam Check Buddy en Google Play</a></p>
+        <div class="cta">
+            <p><strong>Scam Check Buddy</strong> está en Google Play.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.scamcheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Consíguelo en Google Play</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/es/scam-check-buddy/index.html">Lee la guía completa de Scam Check Buddy</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/es/index.html">Inicio del estudio</a> · <a href="https://daverimmeruk.github.io/appstack-studio/es/scam-check-buddy/index.html">Scam Check Buddy</a>
+    </footer>
+
+</body>
+</html>

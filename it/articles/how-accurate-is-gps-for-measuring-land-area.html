@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quanto è preciso il GPS per misurare l'area di un terreno? — AppStack Studio</title>
+    <meta name="description" content="Perché il GPS del telefono sbaglia di qualche metro, come questo errore influisce sulla misura di un&#x27;area e cosa puoi fare per ottenere un risultato affidabile.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How Accurate Is GPS for Measuring Land Area?">
+    <meta property="og:description" content="Why phone GPS is off by a few metres, how that error affects an area measurement, and what you can do to get a result you can rely on.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How Accurate Is GPS for Measuring Land Area?",
+  "description": "Why phone GPS is off by a few metres, how that error affects an area measurement, and what you can do to get a result you can rely on.",
+  "datePublished": "2026-12-15",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/how-accurate-is-gps-for-measuring-land-area.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Area Measure Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.areameasurebuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/how-accurate-is-gps-for-measuring-land-area.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-accurate-is-gps-for-measuring-land-area.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Italiano ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-accurate-is-gps-for-measuring-land-area.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-accurate-is-gps-for-measuring-land-area.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-accurate-is-gps-for-measuring-land-area.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-accurate-is-gps-for-measuring-land-area.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-accurate-is-gps-for-measuring-land-area.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-accurate-is-gps-for-measuring-land-area.html" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-accurate-is-gps-for-measuring-land-area.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-accurate-is-gps-for-measuring-land-area.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-accurate-is-gps-for-measuring-land-area.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-accurate-is-gps-for-measuring-land-area.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-accurate-is-gps-for-measuring-land-area.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-accurate-is-gps-for-measuring-land-area.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-accurate-is-gps-for-measuring-land-area.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "it";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/how-accurate-is-gps-for-measuring-land-area.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/how-accurate-is-gps-for-measuring-land-area.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/how-accurate-is-gps-for-measuring-land-area.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/how-accurate-is-gps-for-measuring-land-area.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/how-accurate-is-gps-for-measuring-land-area.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/how-accurate-is-gps-for-measuring-land-area.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/how-accurate-is-gps-for-measuring-land-area.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/how-accurate-is-gps-for-measuring-land-area.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/how-accurate-is-gps-for-measuring-land-area.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/how-accurate-is-gps-for-measuring-land-area.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/how-accurate-is-gps-for-measuring-land-area.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/how-accurate-is-gps-for-measuring-land-area.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/how-accurate-is-gps-for-measuring-land-area.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>Quanto è preciso il GPS per misurare l'area di un terreno?</h1>
+        <p>Perché il GPS del telefono sbaglia di qualche metro, come questo errore influisce sulla misura di un'area e cosa puoi fare per ottenere un risultato affidabile.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/it/index.html">🏠 Home dello studio</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/it/area-measure-buddy/index.html">Area Measure Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.areameasurebuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>La risposta breve</h2>
+<p>Il GPS del telefono di solito è preciso entro pochi metri all'aperto, con il cielo ben visibile. Per un grande giardino, un campo o un appezzamento, basta per ottenere un'area utile. Per un'area piccola, quegli stessi pochi metri fanno una grande differenza, ed è meglio un metro a nastro.</p>
+<h2>Perché il GPS non è mai esatto</h2>
+<p>Il telefono calcola la sua posizione dai segnali dei satelliti. Diverse cose spostano quella posizione di qualche metro:</p>
+<ul>
+<li><strong>Edifici e alberi</strong> bloccano e riflettono i segnali, che quindi arrivano per vie indirette.</li>
+<li><strong>Pochi satelliti in vista</strong> rendono la posizione meno certa, per esempio in una strada stretta o in una valle.</li>
+<li><strong>Appena avviato.</strong> Il telefono ha bisogno di un po' di tempo per trovare i satelliti e stabilizzarsi.</li>
+<li><strong>Il telefono stesso.</strong> I telefoni differiscono per chip GPS e antenne.</li>
+</ul>
+<p>I telefoni indicano la precisione di ogni posizione, spesso con un valore come ±4 m. Significa che la posizione reale è probabilmente entro circa quella distanza.</p>
+<h2>Come l'errore influisce sull'area</h2>
+<p>Un errore di qualche metro a ogni angolo sposta i bordi della tua figura verso l'interno o l'esterno. L'errore sull'area è all'incirca la lunghezza del bordo per quanto è spostato. Quindi:</p>
+<ul>
+<li><strong>Le aree grandi</strong> risentono meno dell'errore in percentuale sul totale. Qualche metro lungo il bordo di un grande campo è una piccola parte della sua area.</li>
+<li><strong>Le aree piccole</strong> ne risentono molto di più. Qualche metro lungo il bordo di un piccolo patio può essere una grande parte del totale.</li>
+</ul>
+<p>Ecco perché il GPS funziona meglio per giardini, campi e appezzamenti di qualche centinaio di metri quadrati o più.</p>
+<h2>Come ottenere un risultato migliore</h2>
+<ul>
+<li>Vai all'aperto, lontano da edifici alti e alberi.</li>
+<li>Aspetta che la precisione sia di circa ±5 m o migliore prima di iniziare.</li>
+<li>Cammina piano e con passo regolare, il più vicino possibile al bordo.</li>
+<li>Per appezzamenti con lati dritti, fermati un momento su ogni angolo e registra solo gli angoli.</li>
+<li>Misura due volte e confronta. Se i due risultati sono vicini, puoi fidarti di più.</li>
+<li>Per le aree piccole, usa invece un metro a nastro.</li>
+</ul>
+<h2>Come ti aiuta Area Measure Buddy</h2>
+<p>Area Measure Buddy ti mostra quanto è buono il GPS, così sai quanto fidarti di ogni risultato.</p>
+<ul>
+<li><strong>Ogni angolo percorso</strong> è una posizione GPS misurata dal telefono, con la precisione che ha indicato (per esempio ±4 m).</li>
+<li><strong>Adding corners as I walk</strong> aggiunge un angolo ogni pochi metri, ma solo quando il GPS è abbastanza buono (±20 m o meglio). Puoi disattivarlo e toccare invece 📍 Add corner here a ogni angolo, che di solito è più preciso per i bordi dritti.</li>
+<li><strong>About ±</strong> nel risultato indica di quanto potrebbe sbagliare l'area se ogni bordo fosse fuori della precisione del GPS. Una camminata lenta con un buon segnale (±3-5 m) lo mantiene piccolo.</li>
+<li><strong>Bordi che si incrociano:</strong> se due bordi si incrociano, l'app lo segnala, perché in quel caso l'area non ha significato. Annulla fino a prima dell'incrocio.</li>
+<li><strong>🗺️ Map</strong> ti permette di toccare gli angoli su una mappa. Gli angoli sulla mappa sono precisi quanto i tuoi tocchi e la mappa stessa, quindi per loro non viene mostrata alcuna precisione GPS.</li>
+</ul>
+<p>📐 Saved conserva ogni figura con la sua area, il perimetro e come è stata creata, così puoi confrontare due percorsi dello stesso appezzamento. Con Pro puoi tenere quante figure vuoi (la versione gratuita ne tiene 3) e condividerle come KML o foglio di calcolo (CSV).</p>
+<h2>Da sapere</h2>
+<ul>
+<li>La misura del telefono è una buona stima, non un rilievo legale. Per un confine, una vendita o una pratica edilizia, rivolgiti a un geometra.</li>
+<li>L'app si apre senza GPS e usa la tua posizione solo mentre misuri su 🚶 Walk, mai in background. Quando esci dall'app il GPS si spegne.</li>
+<li>Le immagini della mappa provengono da OpenStreetMap, che vede quale parte della mappa viene mostrata, come qualsiasi sito di mappe.</li>
+<li>Nessun account e nessuna pubblicità. Le tue figure sono salvate solo sul tuo telefono.</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.areameasurebuddy&amp;hl=it">Scarica Area Measure Buddy su Google Play</a></p>
+        <div class="cta">
+            <p><strong>Area Measure Buddy</strong> è su Google Play.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.areameasurebuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Scaricalo da Google Play</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/it/area-measure-buddy/index.html">Leggi la guida completa di Area Measure Buddy</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/it/index.html">Home dello studio</a> · <a href="https://daverimmeruk.github.io/appstack-studio/it/area-measure-buddy/index.html">Area Measure Buddy</a>
+    </footer>
+
+</body>
+</html>

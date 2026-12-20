@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR 코드를 스캔해도 안전할까요? 살펴볼 경고 신호 — AppStack Studio</title>
+    <meta name="description" content="QR 코드를 스캔하는 것 자체는 위험하지 않지만, 그 안의 링크는 위험할 수 있습니다. 가짜 코드의 경고 신호와, 링크를 열기 전에 확인하는 방법을 알려드립니다.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Is It Safe to Scan a QR Code? Warning Signs to Look For">
+    <meta property="og:description" content="Scanning a QR code is not dangerous by itself, but the link inside can be. Learn the warning signs of a fake code and how to check a link before you open it.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Is It Safe to Scan a QR Code? Warning Signs to Look For",
+  "description": "Scanning a QR code is not dangerous by itself, but the link inside can be. Learn the warning signs of a fake code and how to check a link before you open it.",
+  "datePublished": "2026-12-16",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "QR Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.qrbuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>QR 코드를 스캔해도 안전할까요? 살펴볼 경고 신호</h1>
+        <p>QR 코드를 스캔하는 것 자체는 위험하지 않지만, 그 안의 링크는 위험할 수 있습니다. 가짜 코드의 경고 신호와, 링크를 열기 전에 확인하는 방법을 알려드립니다.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">🏠 스튜디오 홈</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/qr-buddy/index.html">QR Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.qrbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>위험한 것은 스캔이 아닙니다</h2>
+<p>QR 코드는 사각형 무늬로 된 텍스트일 뿐입니다. 카메라를 비추는 것만으로 휴대폰이 해를 입지는 않습니다. 위험은 그다음에 일어나는 일입니다. 대부분의 코드에는 웹 링크가 들어 있고, 링크는 비밀번호, 카드 정보, 개인 정보를 요구하는 가짜 웹사이트로 연결될 수 있습니다. 이런 사기를 "quishing"(QR 피싱)이라고도 합니다.</p>
+<p>그래서 유용한 질문은 "스캔해도 안전할까?"가 아니라 "안에 든 것을 열어도 안전할까?"입니다.</p>
+<h2>가짜 코드가 나타나는 곳</h2>
+<ul>
+<li><strong>진짜 코드 위에 붙인 스티커.</strong> 예: 주차 요금 정산기, 포스터, 식당 테이블, 충전소. 코드를 보세요. 위에 붙인 것처럼 보이나요?</li>
+<li>돈을 내야 한다거나, 택배가 기다리고 있다거나, 계정을 "확인"해야 한다는 <strong>편지와 이메일</strong>.</li>
+<li>코드가 첨부된, <strong>모르는 번호에서 온 메시지</strong>.</li>
+<li>너무 좋아서 믿기 어려운 경품, 할인, 환불을 내세운 <strong>전단지</strong>.</li>
+</ul>
+<h2>링크에서 볼 수 있는 경고 신호</h2>
+<p>링크를 열기 전에 주소를 읽어 보세요. 무언가 잘못되었을 수 있다는 흔한 신호는 다음과 같습니다.</p>
+<ul>
+<li><strong>보안되지 않은 주소:</strong> https:// 대신 http://로 시작합니다.</li>
+<li>실제로 어디로 가는지 숨기는 <strong>단축 링크</strong>.</li>
+<li>웹사이트 이름 대신 숫자와 점으로 된 <strong>숫자열</strong>.</li>
+<li>다른 문자 체계에서 가져온 <strong>비슷하게 생긴 글자</strong>로, 가짜 이름을 진짜처럼 보이게 합니다.</li>
+<li>웹사이트 이름 앞의 <strong>"@"</strong>. @ 앞의 내용은 브라우저가 무시할 수 있습니다.</li>
+<li>진짜 이름이 가운데에 숨어 있는, <strong>여러 부분으로 된 웹사이트 이름</strong>.</li>
+<li>파일 이름처럼 보이는 <strong>.zip이나 .mov로 끝나는 이름</strong>.</li>
+</ul>
+<h2>좋은 습관</h2>
+<ul>
+<li>믿을 수 있는 사람과 곳에서 온 링크만 여세요.</li>
+<li>코드가 은행, 주차 업체, 택배 회사에서 왔다고 하더라도, 코드를 쓰지 말고 해당 웹사이트나 앱으로 직접 들어가세요.</li>
+<li>예상하지 못한 코드로 들어간 사이트에서는 비밀번호나 카드 정보를 절대 입력하지 마세요.</li>
+<li>가짜 사이트에 정보를 입력한 것 같다면 즉시 은행이나 해당 회사에 연락하세요.</li>
+</ul>
+<h2>QR Buddy가 도와드리는 방법</h2>
+<p>QR Buddy는 아무 일이 일어나기 전에 코드에 무엇이 들어 있는지 보여 줍니다.</p>
+<ul>
+<li><strong>링크는 저절로 열리지 않습니다.</strong> 웹사이트 이름이 굵게, 전체 주소와 함께 먼저 표시되고, 원하면 🌐 Open을 탭해 브라우저에서 엽니다.</li>
+<li><strong>경고 신호를 대신 확인해 줍니다.</strong> QR Buddy는 위 목록의 모든 경고 신호를 주소에서 확인합니다. https가 아님, 단축 링크, 이름 대신 숫자, 비슷하게 생긴 글자, 이름 앞의 "@", 여러 부분으로 된 이름, .zip이나 .mov로 끝나는 이름. 경고 신호가 있으면 열기 전에 한 번 더 물어봅니다.</li>
+<li><strong>다른 종류의 코드</strong>도 실행하기 전에 내용을 보여 줍니다. Wi-Fi 네트워크, 연락처, 전화번호, 이메일, 문자 메시지, 장소, 일정이 해당합니다. 전화, 이메일, 문자 코드는 내 앱을 바로 쓸 수 있는 상태로 열어 주며, 내가 보내기 전에는 아무것도 전송되지 않습니다.</li>
+<li><strong>🕘 History</strong>는 스캔한 기록을 보관하므로, 앞서 스캔한 코드를 다시 볼 수 있습니다.</li>
+</ul>
+<h2>알아 두면 좋은 점</h2>
+<p>확인은 주소만 보며 온라인으로 조회하지 않습니다. 그래서 경고가 없다고 사이트가 안전하다는 증거는 아닙니다. 사기 사이트도 깔끔한 주소를 가질 수 있습니다. 스스로의 판단도 함께 사용하세요.</p>
+<p>계정도 광고도 없습니다. 스캔과 링크 확인은 휴대폰에서 이루어지며, 카메라 화면은 Android에 내장된 Google 코드 스캐너이므로 앱에 카메라 권한이 필요하지 않습니다. 스캔한 내용은 내 휴대폰에만 저장됩니다.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.qrbuddy&amp;hl=ko">Google Play에서 QR Buddy 받기</a></p>
+        <div class="cta">
+            <p><strong>QR Buddy</strong>는 Google Play에 있습니다.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.qrbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play에서 받기</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/qr-buddy/index.html">QR Buddy 필드 가이드 전체 읽기</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">스튜디오 홈</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ko/qr-buddy/index.html">QR Buddy</a>
+    </footer>
+
+</body>
+</html>
