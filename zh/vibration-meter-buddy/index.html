@@ -127,7 +127,7 @@
         <ul>
             <li>大数字是最近一秒的 RMS：抖动的平均强度。</li>
             <li>Peak 是那一秒里最大的一次单次冲击。</li>
-            <li>Strongest frequency 是抖动的主要节拍，前提是有一个明显的主频。当抖动为 Barely any 时，不会给出频率：这么小的信号大多是传感器自身的噪声。</li>
+            <li>Strongest frequency 是抖动的主要节拍，前提是有一个明显的主频。当抖动为 Barely any 时，不会给出频率：这么小的信号大多是传感器自身的噪声。低于约 2 Hz 的频率从不给出。</li>
             <li>图表显示最近 30 秒，舒适度指南的各级别以彩色色带表示。</li>
         </ul>
         <p>重力和手机的倾斜方式已被扣除：静止放置的手机读数接近 0。</p>
@@ -140,7 +140,7 @@
         <p>手机会告诉你它每秒测量多少次（通常是 200 次或更多）。它只能看到最高为其一半的频率，所以每秒 200 次的手机最多能看到 100&nbsp;Hz。</p>
 
         <h3>🙂 舒适度指南</h3>
-        <p>这些级别（barely any、not uncomfortable、a little uncomfortable、fairly uncomfortable、uncomfortable、very uncomfortable、extremely uncomfortable）来自 ISO 2631-1 标准中全身振动的舒适度分级。该标准使用长时间的频率加权读数；本应用的读数没有加权，所以这些级别只是参考，不是标准测量，也不是健康评估。</p>
+        <p>从 not uncomfortable 到 extremely uncomfortable 的级别（not uncomfortable、a little uncomfortable、fairly uncomfortable、uncomfortable、very uncomfortable、extremely uncomfortable）来自 ISO 2631-1 标准中全身振动的舒适度分级。Barely any 是本应用自己的最低级别，低于 0.05 m/s²：低于这个值时，手机测到的大多是传感器自身的噪声。该标准使用长时间的频率加权读数；本应用的读数没有加权，所以这些级别只是参考，不是标准测量，也不是健康评估。</p>
 
         <h3>📏 单位</h3>
         <p>振动以 m⁠/⁠s²（米每二次方秒，全世界通用的单位）显示，括号里附 g，或者以 g 为先（1&nbsp;g = 重力的拉力，9.81 m⁠/⁠s²）。📳 Measure 上的 Show g first / Show m⁠/⁠s² first 可以切换。数字和时间遵循你手机的设置。</p>
@@ -170,7 +170,7 @@
         <p>点顶部的 GO PRO。Restore purchase 可在使用同一个 Google 账号的新手机上找回 Pro。</p>
 
         <h3>🔒 隐私</h3>
-        <p>无需账号，没有广告。应用自身不使用互联网，也不要求你允许任何东西。Android 为它列出了两项无需询问的权限：Google Play Billing，以及以全速读取运动传感器。运动传感器只在你测量时使用。你的读数留在这部手机上；只有当你分享时（电子表格或手册），内容才会离开手机。</p>
+        <p>无需账号，没有广告。应用自身不使用互联网，也不要求你允许任何东西。Android 为它列出了一些无需询问的权限：Google Play Billing 及其互联网访问（仅用于购买 Pro），以及以全速读取运动传感器。运动传感器只在你测量时使用。你的读数留在这部手机上；只有当你分享时（电子表格或手册），内容才会离开手机。</p>
 
         <h3>关于</h3>
         <p>Vibration Meter Buddy v1.5 (Build 6)</p>
