@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BBF7D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #86EFAC; border: 1px solid #86EFAC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #86EFAC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>📐 Area Measure Buddy — 用户手册</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国际版</p>
-    <p class="app-lang-note">应用是英文的。按钮和标签页的名称在这里保持英文，与你在应用中看到的一样。</p>
+    <p class="app-lang-note">本应用提供中文版：将手机或仅将本应用设为中文（设置 › 应用 › Area Measure Buddy › 语言）。这里的按钮和画面名称与您在应用中看到的一致（应用使用繁体字）。</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/area-measure-buddy-feature-banner.png" alt="Area Measure Buddy：花园、田地和地块" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/zh/index.html">&larr; 返回 AppStack Studio</a></p>
     <div>
@@ -117,63 +118,63 @@
 
     <div class="section-box">
         <h2>📖 Area Measure Buddy 手册</h2>
-        <p>以下内容是应用内手册（📖 Manual 标签页）的翻译，文字内容相同。</p>
-        <h3>👋 Area Measure Buddy 能做什么</h3>
-        <p>它根据你用手机 GPS 走到的角点，或在地图上点出的角点，算出图形内部的面积和边的长度（周长）。</p>
-        <p>每个走出来的角点都是手机测得的一个 GPS 位置，并附带它给出的精度（例如 ±4 m / ±13 ft）。面积根据这些角点算出，并附上因 GPS 而可能产生的大致误差。</p>
+        <p>以下内容是应用内手册（📖 说明书 标签页）的翻译，文字内容相同。</p>
+        <h3>👋 Area Measure Buddy 的功能</h3>
+        <p>它会根据您带着手机 GPS 走到的角点，或在地图上轻触的角点，算出形状内的面积和边界长度（周长）。</p>
+        <p>每个步行新增的角点都是手机测得的 GPS 位置，附有手机提供的精确度（例如 ±4 m / ±13 ft）。面积由角点算出，并附上因 GPS 而可能产生的大约误差。</p>
 
-        <h3>🚶 Walk the edge</h3>
-        <p>应用打开时不启用 GPS。点 ▶️ Start，Android 会询问是否允许获取你的位置。然后沿着边缘走一圈，尽量贴近边缘，手机拿在身前。走的时候屏幕会保持亮着。</p>
+        <h3>🚶 沿边界步行</h3>
+        <p>应用开启时 GPS 为关闭状态。轻触「▶️ 开始」，Android 会询问位置权限。接着将手机拿在身前，靠近边界，沿着边界走。步行时屏幕会保持开启。</p>
         <ul>
-            <li>Adding corners as I walk（一开始是开启的）：当 GPS 足够好（±20 m / ±66 ft 或更好）时，每隔几米（约 10 英尺）会自动添加一个角点。</li>
-            <li>📍 Add corner here：站在一个角上，稍等片刻再点它。对于边是直线的地块，请关闭边走边添加，只在每个角上点 📍：这样通常更准确。</li>
-            <li>↩️ Undo 会移除最后一个角点；✖ Cancel 会丢弃整个图形。</li>
-            <li>✓ Finish 会把图形闭合回第一个角点并显示结果。你至少需要 3 个角点。</li>
+            <li>边走边新增角点（预设开启）：当 GPS 够精确时（±20 m / ±66 ft 以内），每隔几公尺（约 10 英尺；GPS 较不精确时最多 10 m / 33 ft）会自动新增一个角点。</li>
+            <li>📍 在此新增角点：站在角点上，稍候片刻再轻触。如果是边界笔直的土地，请关闭边走边新增，只在每个角点轻触 📍：这样通常更精确。</li>
+            <li>「↩️ 复原」会移除最后一个角点；「✖ 取消」会舍弃形状。</li>
+            <li>「✓ 完成」会将形状封闭回第一个角点并显示结果。至少需要 3 个角点。</li>
         </ul>
-        <p>离开应用会关闭 GPS 并暂停行走；回来后，点 ▶️ Carry on 继续添加角点。</p>
+        <p>离开应用会关闭 GPS 并暂停步行；回来后，轻触「▶️ 继续」即可新增更多角点。</p>
 
-        <h3>🗺️ 在地图上点出角点</h3>
-        <p>在 🗺️ Map 上，移动并缩放地图，然后依次点每个角。面积和边长会随之更新。↩️ Undo 移除最后一个角点，✖ Clear 重新开始，💾 Save 保存图形。</p>
-        <p>地图上的角点的准确度取决于你点的位置和地图本身，所以不显示 GPS 精度。地图来自 OpenStreetMap，需要联网；📍 My position（在 🚶 Walk 上点 ▶️ Start 之后）会把地图居中到你所在的位置。</p>
+        <h3>🗺️ 在地图上轻触角点</h3>
+        <p>在「🗺️ 地图」上移动和缩放地图，然后依序轻触每个角点。面积和边界长度会随之更新。「↩️ 复原」会移除最后一个角点，「✖ 清除」会重新开始，「💾 储存此形状」会保留它。</p>
+        <p>地图角点的精确度取决于您的轻触和地图本身，因此不会显示 GPS 精确度。地图来自 OpenStreetMap，需要网际网络连线；「📍 我的位置」（在「🚶 步行」轻触「▶️ 开始」之后）会将地图移到您所在的位置。</p>
 
         <h3>📏 结果</h3>
         <ul>
-            <li>Area：以 m² 或公顷表示，括号里是平方英尺或英亩（在美国、利比里亚和缅甸则相反）。可在 📐 Saved 上用 Units 更改。</li>
-            <li>Perimeter：绕一整圈的边长。</li>
-            <li>About ±：对于走出来的图形，如果每条边都偏差一个 GPS 精度，面积大约可能有多大误差。缓慢行走并有良好的 GPS 定位（±3 到 5 m / ±10 到 16 ft）可以让误差保持较小。</li>
-            <li>如果两条边相互交叉，应用会提示：此时面积没有意义。请撤销到交叉之前。</li>
+            <li>面积：以 m² 或公顷显示，括号内为平方英尺或英亩（在美国、赖比瑞亚和缅甸则相反）。可在「📐 已储存」的「单位」中变更。</li>
+            <li>周长：边界绕一圈的长度。</li>
+            <li>约 ±：步行测量的形状中，如果每条边都偏移了 GPS 精确度的距离，面积大约可能有多少误差。在 GPS 定位良好（±3 到 5 m / ±10 到 16 ft）时慢慢走，可以让误差保持很小。</li>
+            <li>如果两条边互相交叉，应用会提示：这时面积没有意义。请复原到交叉之前。</li>
         </ul>
 
-        <h3>📐 已保存的图形</h3>
-        <p>每个已保存的图形会显示它的名称、面积、周长、生成方式（走出来的或地图上点的）以及时间。🗺️ Show on map 把它画在地图上，✏️ Rename 更改名称，🗑 Delete 将其移除。免费版可保存 3 个图形；Pro 可保存任意多个。</p>
+        <h3>📐 已储存的形状</h3>
+        <p>每个已储存的形状会显示名称、面积、周长、建立方式（步行或地图）和时间。「🗺️ 在地图上显示」会在地图上画出形状，「✏️ 重新命名」可变更名称，「🗑 删除」会移除形状。免费版可保留 3 个形状；Pro 版可保留任意数量。</p>
 
-        <h3>💡 获得良好结果的小提示</h3>
+        <h3>💡 测得准确的诀窍</h3>
         <ul>
-            <li>到户外去，远离高楼和大树，等精度达到 ±5 m（±16 ft）或更好再开始。</li>
-            <li>缓慢、平稳地走，尽量贴近边缘。</li>
-            <li>对于小面积（一个房间或一小块露台），GPS 不够准确：用卷尺更好。GPS 最适合花园、田地以及几百平方米（几千平方英尺）或更大的地块。</li>
-            <li>测量两次并比较。</li>
+            <li>到户外，远离高楼和树木，等精确度达到 ±5 m（±16 ft）以内再开始。</li>
+            <li>尽量靠近边界，缓慢而平稳地走。</li>
+            <li>小面积（房间或小露台）用 GPS 不够精确：用卷尺比较好。GPS 最适合几百平方公尺（几千平方英尺）以上的花园、田地和土地。</li>
+            <li>量两次并比较。</li>
         </ul>
 
-        <h3>📄 PDF 版手册</h3>
-        <p>📖 Manual 标签页顶部的 📤 Share the manual 会把这份手册做成 PDF，可保存、发邮件或打印。</p>
-        <p>📄 Paper：A4 或 Letter 是 Manual 标签页上本节下方的按钮。它根据你所在的地区设定；点一下即可更改。PDF 使用它所显示的纸张。</p>
+        <h3>📄 说明书 PDF</h3>
+        <p>「📤 分享说明书」位于「📖 说明书」分页顶端，可将本说明书制作成 PDF，以便储存、寄送电子邮件或列印。</p>
+        <p>「📄 纸张：A4 或 Letter」是说明书分页中此段落下方的按钮。它会依您的地区设定；轻触即可变更。PDF 会使用按钮上显示的纸张。</p>
 
         <h3>⭐ Pro</h3>
-        <p>Pro 一次付费，终身使用。没有订阅。</p>
+        <p>Pro 是终身单次付款，无需订阅。</p>
         <ul>
-            <li>可保存任意多个图形（免费版：3 个）</li>
-            <li>把图形分享为 KML，适用于 Google Earth 和大多数地图应用</li>
-            <li>把你所有的图形分享为电子表格（CSV）</li>
+            <li>保留任意数量的形状（免费版：3 个）</li>
+            <li>以 KML 分享形状，用于 Google Earth 和大多数地图应用</li>
+            <li>以试算表（CSV）分享所有形状</li>
         </ul>
-        <p>点顶部的 GO PRO。已经买过，或者在使用同一个 Google 账号的新手机上？请点 Restore purchase。</p>
+        <p>轻触顶端的「升级 Pro」。已经购买过，或在使用相同 Google 帐户的新手机上？轻触「恢复购买」。</p>
 
-        <h3>🔒 你的隐私</h3>
-        <p>无需账号，无需登录。你的图形只保存在这部手机上：不会被备份，应用也不会把它们发送到任何地方。只有在 🚶 Walk 上测量时，以及在 🗺️ Map 上让地图居中时，才会使用你的位置，绝不会在后台使用。地图图片从 OpenStreetMap 下载，与任何地图网站一样，它能看到显示的是地图的哪一部分。除非你自己分享图形、电子表格或手册，否则不会有其他内容离开你的手机。</p>
+        <h3>🔒 您的隐私</h3>
+        <p>不需帐户，也不需登入。您的形状只储存在这支手机上：不会备份，应用也绝不会传送到任何地方。只有在您于「🚶 步行」测量时，以及在「🗺️ 地图」将地图置中时，才会使用您的位置，绝不在背景使用。地图图片从 OpenStreetMap 下载，OpenStreetMap 会像任何地图网站一样，看到显示的是地图的哪个部分。除非您自己分享形状、试算表或说明书，否则不会有其他任何资料离开您的手机。</p>
 
         <h3>关于</h3>
-        <p>Area Measure Buddy v1.7 (Build 8)</p>
-        <p>发布者：AppStack Studio</p>
+        <p>Area Measure Buddy v1.8（建置 9）</p>
+        <p>发行者：AppStack Studio</p>
 
         <h3>📐 为什么选择 AREA MEASURE BUDDY</h3>
         <table class="rival-table">
@@ -193,11 +194,14 @@
         </ul>
     </div>
 
+    <h2>介绍视频</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/zh-area-measure-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/zh-area-measure-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>应用截图展示</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/zh-area-measure-buddy-walk.jpg" alt="沿边缘行走"><p><strong>1. Walk the edge</strong><br>角点来自手机的 GPS，并附带其精度。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/zh-area-measure-buddy-map.jpg" alt="在地图上点出各个角"><p><strong>2. Map</strong><br>点出各个角：边点边显示面积和周长。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/zh-area-measure-buddy-saved.jpg" alt="已保存的图形"><p><strong>3. Saved</strong><br>你的图形，使用你的单位。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/zh-area-measure-buddy-walk.jpg" alt="沿边缘行走"><p><strong>1. 沿边界步行</strong><br>角点来自手机的 GPS，并附带其精度。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/zh-area-measure-buddy-map.jpg" alt="在地图上点出各个角"><p><strong>2. 地图</strong><br>点出各个角：边点边显示面积和周长。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/zh-area-measure-buddy-saved.jpg" alt="已保存的图形"><p><strong>3. 已储存</strong><br>你的图形，使用你的单位。</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/zh-area-measure-buddy-manual.jpg" alt="手册"><p><strong>4. 手册</strong><br>一切都有说明，在应用里，也有 PDF 版。</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">截图：Samsung Galaxy 手机上的 Area Measure Buddy 1.0，使用真实的 GPS 定位和地图点击。</p>

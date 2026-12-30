@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BBF7D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #86EFAC; border: 1px solid #86EFAC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #86EFAC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>📐 Area Measure Buddy — Kullanım Kılavuzu</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Uluslararası sürüm</p>
-    <p class="app-lang-note">Uygulama İngilizcedir. Düğme ve sekme adları burada uygulamada göreceğiniz gibi İngilizce gösterilir.</p>
+    <p class="app-lang-note">Bu uygulama Türkçedir: telefonunuzu veya yalnızca bu uygulamayı Türkçeye ayarlayın (Ayarlar › Uygulamalar › Area Measure Buddy › Dil). Düğme ve ekran adları burada uygulamada gördüğünüz gibi gösterilir.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/area-measure-buddy-feature-banner.png" alt="Area Measure Buddy: bahçeler, tarlalar ve arsalar" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">&larr; AppStack Studio'ya geri dön</a></p>
     <div>
@@ -117,62 +118,62 @@
 
     <div class="section-box">
         <h2>📖 Area Measure Buddy Kılavuzu</h2>
-        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Manual sekmesi) çevrilmiş metnidir.</p>
-        <h3>👋 Area Measure Buddy ne yapar?</h3>
-        <p>Bir şeklin içindeki alanı ve kenarının uzunluğunu (çevre), telefonunuzun GPS'iyle yürüyerek ulaştığınız veya haritada dokunduğunuz köşelerden hesaplar.</p>
-        <p>Yürünen her köşe, telefonunuzun ölçtüğü bir GPS konumudur ve verdiği doğrulukla birlikte gelir (örneğin ±4 m / ±13 ft). Alan köşelerden hesaplanır ve GPS yüzünden yaklaşık ne kadar sapabileceğiyle birlikte verilir.</p>
+        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Kılavuz sekmesi) çevrilmiş metnidir.</p>
+        <h3>👋 Area Measure Buddy ne yapar</h3>
+        <p>Telefonunuzun GPS'iyle yürüyerek gittiğiniz ya da haritada dokunduğunuz köşelerden, bir şeklin içindeki alanı ve kenarının uzunluğunu (çevresini) hesaplar.</p>
+        <p>Yürünerek eklenen her köşe, telefonunuzun ölçtüğü bir GPS konumudur ve telefonun verdiği doğrulukla birlikte gelir (örneğin ±4 m / ±13 ft). Alan köşelerden hesaplanır ve GPS nedeniyle yaklaşık ne kadar sapabileceği de gösterilir.</p>
 
-        <h3>🚶 Kenarda yürüyün</h3>
-        <p>Uygulama GPS'siz açılır. ▶️ Start düğmesine dokunun; Android konumunuzu sorar. Sonra telefonu önünüzde tutarak kenarın yakınından çevresinde yürüyün. Yürürken ekran açık kalır.</p>
+        <h3>🚶 Kenar boyunca yürüyün</h3>
+        <p>Uygulama GPS kapalı olarak açılır. ▶️ Başlat'a dokunun; Android konumunuz için izin ister. Ardından telefonu önünüzde tutarak kenarın yakınından, etrafında yürüyün. Yürürken ekran açık kalır.</p>
         <ul>
-            <li>Adding corners as I walk (başlangıçta açık): GPS yeterince iyi olduğunda (±20 m / ±66 ft veya daha iyi) birkaç metrede (yaklaşık 10 fit) bir köşe kendiliğinden eklenir.</li>
-            <li>📍 Add corner here: bir köşede durun, biraz bekleyin ve dokunun. Kenarları düz arsalar için yürürken eklemeyi kapatın ve yalnızca her köşede 📍 düğmesine dokunun: bu çoğunlukla daha doğrudur.</li>
-            <li>↩️ Undo son köşeyi kaldırır; ✖ Cancel şekli çöpe atar.</li>
-            <li>✓ Finish şekli ilk köşeye kapatır ve sonucu gösterir. En az 3 köşe gerekir.</li>
+            <li>Yürürken köşe ekleme (başta açık): GPS yeterince iyi olduğunda (±20 m / ±66 ft veya daha iyi) birkaç metrede (yaklaşık 10 fitte, GPS daha az doğruysa en fazla 10 m / 33 ft'te) bir kendiliğinden köşe eklenir.</li>
+            <li>📍 Buraya köşe ekle: bir köşede durun, biraz bekleyin ve bu düğmeye dokunun. Düz kenarlı arsalarda yürürken eklemeyi kapatın ve yalnızca her köşede 📍 simgesine dokunun: bu genellikle daha doğrudur.</li>
+            <li>↩️ Geri al son köşeyi kaldırır; ✖ Bu şekli iptal et şekli tamamen siler.</li>
+            <li>✓ Bitir şekli ilk köşeye geri bağlayarak kapatır ve sonucu gösterir. En az 3 köşe gerekir.</li>
         </ul>
-        <p>Uygulamadan çıkmak GPS'i kapatır ve yürüyüşü duraklatır; geri döndüğünüzde daha fazla köşe eklemek için ▶️ Carry on düğmesine dokunun.</p>
+        <p>Uygulamadan çıkınca GPS kapanır ve yürüyüş duraklar; geri geldiğinizde daha fazla köşe eklemek için ▶️ Devam et'e dokunun.</p>
 
-        <h3>🗺️ Köşelere haritada dokunun</h3>
-        <p>🗺️ Map ekranında haritayı kaydırın ve yakınlaştırın, sonra her köşeye sırayla dokunun. Alan ve kenar uzunluğu ilerledikçe güncellenir. ↩️ Undo son köşeyi kaldırır, ✖ Clear yeniden başlatır ve 💾 Save şekli saklar.</p>
-        <p>Harita köşeleri dokunuşlarınız ve haritanın kendisi kadar doğrudur, bu yüzden bunlar için GPS doğruluğu gösterilmez. Harita OpenStreetMap'ten gelir ve internet gerektirir; 📍 My position (🚶 Walk ekranında ▶️ Start sonrası) haritayı bulunduğunuz yere ortalar.</p>
+        <h3>🗺️ Bir haritada köşelere dokunun</h3>
+        <p>🗺️ Harita sekmesinde haritayı kaydırıp yakınlaştırın, sonra sırayla her köşeye dokunun. Alan ve kenar uzunluğu siz ilerledikçe güncellenir. ↩️ Geri al son köşeyi kaldırır, ✖ Temizle baştan başlatır, 💾 Bu şekli kaydet ise onu saklar.</p>
+        <p>Harita köşeleri dokunuşlarınız ve haritanın kendisi kadar doğrudur, bu yüzden onlar için GPS doğruluğu gösterilmez. Harita OpenStreetMap'ten gelir ve internet gerektirir; 📍 Konumum (🚶 Yürü sekmesinde ▶️ Başlat'tan sonra) haritayı bulunduğunuz yere ortalar.</p>
 
         <h3>📏 Sonuç</h3>
         <ul>
-            <li>Area: m² veya hektar olarak, parantez içinde fit kare veya akre ile (ABD, Liberya ve Myanmar'da tersi). 📐 Saved ekranındaki Units ile değiştirin.</li>
-            <li>Perimeter: kenarın çevresinin tamamı boyunca uzunluğu.</li>
-            <li>About ±: yürünen şekiller için, her kenar GPS doğruluğu kadar sapsa alanın yaklaşık ne kadar sapabileceği. İyi bir GPS sinyaliyle (±3 ila 5 m / ±10 ila 16 ft) yavaş bir yürüyüş bunu küçük tutar.</li>
-            <li>İki kenar birbirini keserse uygulama bunu söyler: o zaman alanın bir anlamı yoktur. Kesişimin ötesine kadar Undo yapın.</li>
+            <li>Alan: m² veya hektar olarak, parantez içinde fit kare veya akre ile (ABD, Liberya ve Myanmar'da tersi). Bunu 📐 Kayıtlı sekmesindeki Birimler ile değiştirin.</li>
+            <li>Çevre: kenarın baştan sona toplam uzunluğu.</li>
+            <li>Yaklaşık ±: yürünen şekillerde, her kenar GPS doğruluğu kadar kaymış olsaydı alanın yaklaşık ne kadar sapabileceği. İyi bir GPS sinyaliyle (±3 ile 5 m / ±10 ile 16 ft) yavaş yürümek bunu küçük tutar.</li>
+            <li>İki kenar birbirini keserse uygulama bunu söyler: o zaman alan anlamlı değildir. Kesişmenin öncesine kadar geri alın.</li>
         </ul>
 
         <h3>📐 Kayıtlı şekiller</h3>
-        <p>Her kayıtlı şekil adını, alanını, çevresini, nasıl yapıldığını (yürünerek veya haritadan) ve ne zaman yapıldığını gösterir. 🗺️ Show on map onu haritaya çizer, ✏️ Rename adını değiştirir ve 🗑 Delete kaldırır. Ücretsiz sürüm 3 şekil saklar; Pro istediğiniz kadar saklar.</p>
+        <p>Her kayıtlı şekil adını, alanını, çevresini, nasıl oluşturulduğunu (yürünerek veya haritada) ve ne zaman oluşturulduğunu gösterir. 🗺️ Haritada gör şekli haritada çizer, ✏️ Adı değiştir adını değiştirir, 🗑 Sil ise şekli kaldırır. Ücretsiz sürüm 3 şekil saklar; Pro istediğiniz kadar saklar.</p>
 
         <h3>💡 İyi bir sonuç için ipuçları</h3>
         <ul>
-            <li>Dışarı çıkın, yüksek binalardan ve ağaçlardan uzaklaşın ve başlamadan önce doğruluk ±5 m (±16 ft) veya daha iyi olana kadar bekleyin.</li>
-            <li>Yavaş ve düzenli yürüyün, kenara olabildiğince yakın.</li>
-            <li>Küçük bir alan (bir oda veya küçük bir teras) için GPS yeterince doğru değildir: şerit metre daha iyidir. GPS en iyi bahçelerde, tarlalarda ve birkaç yüz metrekare (birkaç bin fit kare) veya daha büyük arsalarda çalışır.</li>
+            <li>Dışarı çıkın, yüksek binalardan ve ağaçlardan uzaklaşın ve başlamadan önce doğruluğun ±5 m (±16 ft) veya daha iyi olmasını bekleyin.</li>
+            <li>Kenara olabildiğince yakın, yavaş ve düzenli yürüyün.</li>
+            <li>Küçük bir alan (bir oda veya küçük bir veranda) için GPS yeterince doğru değildir: şerit metre daha iyidir. GPS en iyi birkaç yüz metrekare (birkaç bin fit kare) veya daha büyük bahçe, tarla ve arsalarda çalışır.</li>
             <li>İki kez ölçün ve karşılaştırın.</li>
         </ul>
 
         <h3>📄 PDF olarak kılavuz</h3>
-        <p>📖 Manual sekmesinin üstündeki 📤 Share the manual, bu kılavuzu kaydedebileceğiniz, e-postayla gönderebileceğiniz veya yazdırabileceğiniz bir PDF yapar.</p>
-        <p>📄 Paper: A4 veya Letter, Manual sekmesinde bu bölümün altındaki düğmedir. Bölgenize göre ayarlanır; değiştirmek için dokunun. PDF gösterdiği kağıdı kullanır.</p>
+        <p>📖 Kılavuz sekmesinin üstündeki 📤 Kılavuzu paylaş, bu kılavuzu kaydetmek, e-postayla göndermek veya yazdırmak için PDF olarak oluşturur.</p>
+        <p>📄 Kâğıt: A4 veya Letter, Kılavuz sekmesinde bu bölümün altındaki düğmedir. Bölgenize göre ayarlanır; değiştirmek için ona dokunun. PDF, düğmede gösterilen kâğıdı kullanır.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Pro, ömür boyu tek ödemedir. Abonelik yok.</p>
+        <p>Pro ömür boyu tek ödemedir. Abonelik yok.</p>
         <ul>
             <li>İstediğiniz kadar şekil saklayın (ücretsiz: 3)</li>
             <li>Bir şekli Google Earth ve çoğu harita uygulaması için KML olarak paylaşın</li>
-            <li>Tüm şekillerinizi elektronik tablo (CSV) olarak paylaşın</li>
+            <li>Tüm şekillerinizi elektronik tablo olarak paylaşın (CSV)</li>
         </ul>
-        <p>En üstteki GO PRO düğmesine dokunun. Zaten satın aldınız mı veya aynı Google hesabıyla yeni bir telefondasınız? Restore purchase'a dokunun.</p>
+        <p>Üstteki PRO'YA GEÇ'e dokunun. Zaten satın aldınız mı, ya da aynı Google hesabıyla yeni bir telefonda mısınız? Satın alımı geri yükle'ye dokunun.</p>
 
         <h3>🔒 Gizliliğiniz</h3>
-        <p>Hesap yok, oturum açma yok. Şekilleriniz yalnızca bu telefonda saklanır: yedeklenmez ve uygulama onları hiçbir yere göndermez. Konumunuz yalnızca 🚶 Walk ekranında ölçüm yaparken ve 🗺️ Map ekranında haritayı ortalamak için kullanılır, asla arka planda değil. Harita görüntüleri OpenStreetMap'ten indirilir; tıpkı herhangi bir harita sitesi gibi haritanın hangi bölümünün gösterildiğini görür. Bir şekli, elektronik tabloyu veya kılavuzu kendiniz paylaşmadıkça başka hiçbir şey telefonunuzdan çıkmaz.</p>
+        <p>Hesap yok, oturum açma yok. Şekilleriniz yalnızca bu telefonda saklanır: yedeklenmez ve uygulama onları hiçbir yere göndermez. Konumunuz yalnızca 🚶 Yürü sekmesinde ölçüm yaparken ve 🗺️ Harita sekmesinde haritayı ortalamak için kullanılır, asla arka planda kullanılmaz. Harita görüntüleri OpenStreetMap'ten indirilir; OpenStreetMap, her harita sitesi gibi haritanın hangi bölümünün gösterildiğini görür. Bir şekli, elektronik tabloyu veya kılavuzu kendiniz paylaşmadıkça telefonunuzdan başka hiçbir şey çıkmaz.</p>
 
         <h3>Hakkında</h3>
-        <p>Area Measure Buddy v1.7 (Build 8)</p>
+        <p>Area Measure Buddy v1.8 (Derleme 9)</p>
         <p>Yayıncı: AppStack Studio</p>
 
         <h3>📐 NEDEN AREA MEASURE BUDDY</h3>
@@ -193,12 +194,15 @@
         </ul>
     </div>
 
+    <h2>Tanıtım videosu</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/tr-area-measure-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/tr-area-measure-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Uygulama Ekran Görüntüleri Galerisi</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/tr-area-measure-buddy-walk.jpg" alt="Kenarda yürüyün"><p><strong>1. Walk the edge</strong><br>Telefonunuzun GPS'inden köşeler, doğruluğuyla birlikte.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/tr-area-measure-buddy-map.jpg" alt="Haritada köşelere dokunun"><p><strong>2. Map</strong><br>Köşelere dokunun: alan ve çevre siz ilerledikçe.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/tr-area-measure-buddy-saved.jpg" alt="Kayıtlı şekiller"><p><strong>3. Saved</strong><br>Şekilleriniz, kendi birimlerinizde.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/tr-area-measure-buddy-manual.jpg" alt="Kılavuz"><p><strong>4. The manual</strong><br>Her şey anlatılmış, uygulamada ve PDF olarak.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/tr-area-measure-buddy-walk.jpg" alt="Kenarda yürüyün"><p><strong>1. Kenar boyunca yürüyün</strong><br>Telefonunuzun GPS'inden köşeler, doğruluğuyla birlikte.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/tr-area-measure-buddy-map.jpg" alt="Haritada köşelere dokunun"><p><strong>2. Harita</strong><br>Köşelere dokunun: alan ve çevre siz ilerledikçe.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/tr-area-measure-buddy-saved.jpg" alt="Kayıtlı şekiller"><p><strong>3. Kayıtlı</strong><br>Şekilleriniz, kendi birimlerinizde.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/tr-area-measure-buddy-manual.jpg" alt="Kılavuz"><p><strong>4. Kılavuz</strong><br>Her şey anlatılmış, uygulamada ve PDF olarak.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Ekran görüntüleri: Samsung Galaxy telefonlarda Area Measure Buddy 1.0, gerçek GPS konumları ve harita dokunuşlarıyla.</p>
 

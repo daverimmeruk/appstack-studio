@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BBF7D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #86EFAC; border: 1px solid #86EFAC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #86EFAC; color: #0A192F; }
@@ -117,7 +118,7 @@
 
     <div class="section-box">
         <h2>📖 Area Measure Buddy मैनुअल</h2>
-        <p>नीचे का सारा पाठ ऐप के मैनुअल (📖 Manual टैब) जैसा ही है, अनुवाद के साथ।</p>
+        <p>नीचे का सारा पाठ ऐप के मैनुअल (📖 मैनुअल टैब) जैसा ही है, अनुवाद के साथ।</p>
         <h3>👋 Area Measure Buddy क्या करता है</h3>
         <p>यह किसी आकार के अंदर का क्षेत्रफल और उसके किनारे की लंबाई (परिधि) निकालता है, उन कोनों से जिन तक आप फ़ोन के GPS के साथ चलकर जाते हैं या जिन्हें मैप पर टैप करते हैं।</p>
         <p>चलकर बना हर कोना आपके फ़ोन की मापी हुई एक GPS जगह है, उस सटीकता के साथ जो फ़ोन ने दी (जैसे ±4 m / ±13 ft)। क्षेत्रफल कोनों से निकाला जाता है, और साथ में यह भी कि GPS की वजह से यह लगभग कितना गलत हो सकता है।</p>
@@ -125,7 +126,7 @@
         <h3>🚶 किनारे पर चलें</h3>
         <p>ऐप GPS के बिना खुलता है। ▶️ शुरू करें पर टैप करें, और Android आपकी लोकेशन की अनुमति माँगता है। फिर फ़ोन को अपने सामने पकड़कर, किनारे के पास-पास उसके चारों ओर चलें। चलते समय स्क्रीन चालू रहती है।</p>
         <ul>
-            <li>चलते-चलते कोने जोड़ना (शुरू में चालू): GPS काफ़ी अच्छा होने पर (±20 m / ±66 ft या बेहतर) हर कुछ मीटर (लगभग 10 फ़ुट) पर अपने-आप एक कोना जुड़ जाता है।</li>
+            <li>चलते-चलते कोने जोड़ना (शुरू में चालू): GPS काफ़ी अच्छा होने पर (±20 m / ±66 ft या बेहतर) हर कुछ मीटर (लगभग 10 फ़ुट, या GPS कम सटीक होने पर 10 m / 33 ft तक) पर अपने-आप एक कोना जुड़ जाता है।</li>
             <li>📍 यहाँ कोना जोड़ें: किसी कोने पर खड़े हों, थोड़ा रुकें और इस पर टैप करें। सीधे किनारों वाले प्लॉट के लिए, चलते-चलते जोड़ना बंद करें और सिर्फ़ हर कोने पर 📍 पर टैप करें: यह आमतौर पर ज़्यादा सटीक होता है।</li>
             <li>↩️ वापस लें आखिरी कोना हटाता है; ✖ रद्द करें पूरा आकार हटा देता है।</li>
             <li>✓ पूरा करें आकार को वापस पहले कोने तक बंद करता है और नतीजा दिखाता है। कम से कम 3 कोने चाहिए।</li>
@@ -133,12 +134,12 @@
         <p>ऐप से बाहर जाने पर GPS बंद हो जाता है और चलना रुक जाता है; वापस आकर, और कोने जोड़ने के लिए ▶️ जारी रखें पर टैप करें।</p>
 
         <h3>🗺️ मैप पर कोनों पर टैप करें</h3>
-        <p>🗺️ मैप पर, मैप को खिसकाएँ और ज़ूम करें, फिर एक-एक करके हर कोने पर टैप करें। क्षेत्रफल और किनारे की लंबाई साथ-साथ बदलती रहती है। ↩️ वापस लें आखिरी कोना हटाता है, ✖ साफ़ करें फिर से शुरू करता है, और 💾 सेव करें आकार को रख लेता है।</p>
+        <p>🗺️ मैप पर, मैप को खिसकाएँ और ज़ूम करें, फिर एक-एक करके हर कोने पर टैप करें। क्षेत्रफल और किनारे की लंबाई साथ-साथ बदलती रहती है। ↩️ वापस लें आखिरी कोना हटाता है, ✖ साफ़ करें फिर से शुरू करता है, और 💾 यह आकार सेव करें उसे रख लेता है।</p>
         <p>मैप के कोने उतने ही सटीक हैं जितने आपके टैप और खुद मैप, इसलिए उनके लिए कोई GPS सटीकता नहीं दिखाई जाती। मैप OpenStreetMap से आता है और इसके लिए इंटरनेट चाहिए; 📍 मेरी जगह (🚶 चलें पर ▶️ शुरू करें के बाद) मैप को वहाँ ले आता है जहाँ आप हैं।</p>
 
         <h3>📏 नतीजा</h3>
         <ul>
-            <li>क्षेत्रफल: m² या हेक्टेयर में, कोष्ठक में वर्ग फ़ुट या एकड़ के साथ (USA, लाइबेरिया और म्यांमार में इसका उल्टा)। इसे 📐 सेव किए पर इकाई से बदलें।</li>
+            <li>क्षेत्रफल: m² या हेक्टेयर में, कोष्ठक में वर्ग फ़ुट या एकड़ के साथ (अमेरिका, लाइबेरिया और म्यांमार में इसका उल्टा)। इसे 📐 सेव किए पर इकाई से बदलें।</li>
             <li>परिधि: पूरे किनारे की चारों ओर की लंबाई।</li>
             <li>लगभग ±: चलकर बने आकारों के लिए, अगर हर किनारा GPS सटीकता जितना हटा हो, तो क्षेत्रफल लगभग कितना गलत हो सकता है। अच्छे GPS फ़िक्स (±3 से 5 m / ±10 से 16 ft) के साथ धीरे चलने से यह कम रहता है।</li>
             <li>अगर दो किनारे एक-दूसरे को काटते हैं, तो ऐप यह बताता है: तब क्षेत्रफल का कोई मतलब नहीं होता। कटान से पहले तक के कोने वापस लें।</li>
@@ -168,11 +169,11 @@
         </ul>
         <p>ऊपर PRO लें पर टैप करें। पहले ही खरीद लिया है, या उसी Google खाते वाले नए फ़ोन पर हैं? खरीदारी वापस लाएँ पर टैप करें।</p>
 
-        <h3>🔒 आपकी गोपनीयता</h3>
+        <h3>🔒 आपकी निजता</h3>
         <p>न कोई खाता, न साइन-इन। आपके आकार सिर्फ़ इसी फ़ोन पर रखे जाते हैं: उनका बैकअप नहीं होता और ऐप उन्हें कभी कहीं नहीं भेजता। आपकी लोकेशन सिर्फ़ 🚶 चलें पर मापते समय और 🗺️ मैप पर मैप को आपकी जगह पर लाने के लिए इस्तेमाल होती है, कभी बैकग्राउंड में नहीं। मैप की तस्वीरें OpenStreetMap से डाउनलोड होती हैं, जो किसी भी मैप वेबसाइट की तरह देखता है कि मैप का कौन-सा हिस्सा दिखाया जा रहा है। जब तक आप खुद कोई आकार, स्प्रेडशीट या मैनुअल शेयर न करें, आपके फ़ोन से और कुछ बाहर नहीं जाता।</p>
 
         <h3>ऐप के बारे में</h3>
-        <p>Area Measure Buddy v1.7 (बिल्ड 8)</p>
+        <p>Area Measure Buddy v1.8 (बिल्ड 9)</p>
         <p>प्रकाशक: AppStack Studio</p>
 
         <h3>📐 AREA MEASURE BUDDY क्यों</h3>
@@ -193,11 +194,14 @@
         </ul>
     </div>
 
+    <h2>परिचय वीडियो</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/hi-area-measure-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/hi-area-measure-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>ऐप स्क्रीनशॉट गैलरी</h2>
     <div class="screenshot-grid">
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/hi-area-measure-buddy-walk.jpg" alt="किनारे पर चलें"><p><strong>1. किनारे पर चलें</strong><br>आपके फ़ोन के GPS से कोने, उसकी सटीकता के साथ।</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/hi-area-measure-buddy-map.jpg" alt="नक्शे पर कोने टैप करें"><p><strong>2. Map</strong><br>कोने टैप करें: क्षेत्रफल और परिमाप साथ-साथ दिखते हैं।</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/hi-area-measure-buddy-saved.jpg" alt="सहेजे गए आकार"><p><strong>3. Saved</strong><br>आपके आकार, आपकी इकाइयों में।</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/hi-area-measure-buddy-map.jpg" alt="नक्शे पर कोने टैप करें"><p><strong>2. मैप</strong><br>कोने टैप करें: क्षेत्रफल और परिमाप साथ-साथ दिखते हैं।</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/hi-area-measure-buddy-saved.jpg" alt="सहेजे गए आकार"><p><strong>3. सेव किए</strong><br>आपके आकार, आपकी इकाइयों में।</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/hi-area-measure-buddy-manual.jpg" alt="मैनुअल"><p><strong>4. मैनुअल</strong><br>सब कुछ समझाया गया, ऐप में और PDF के रूप में।</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">स्क्रीनशॉट: Samsung Galaxy फ़ोन पर Area Measure Buddy 1.0, असली GPS फ़िक्स और नक्शे के टैप के साथ।</p>

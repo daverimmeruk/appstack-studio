@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BBF7D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #86EFAC; border: 1px solid #86EFAC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #86EFAC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>📐 Area Measure Buddy — 사용 설명서</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 국제 버전</p>
-    <p class="app-lang-note">앱은 영어로 되어 있습니다. 버튼과 탭 이름은 앱에서 보이는 그대로 영어로 표시했습니다.</p>
+    <p class="app-lang-note">이 앱은 한국어를 지원해요. 휴대전화 또는 이 앱만 한국어로 설정하세요(설정 › 애플리케이션 › Area Measure Buddy › 언어). 버튼과 화면 이름은 앱에 표시되는 그대로 적었어요.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/area-measure-buddy-feature-banner.png" alt="Area Measure Buddy: 정원, 들판, 부지" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">&larr; AppStack Studio로 돌아가기</a></p>
     <div>
@@ -117,62 +118,62 @@
 
     <div class="section-box">
         <h2>📖 Area Measure Buddy 설명서</h2>
-        <p>아래 내용은 앱 안의 설명서(📖 Manual 탭)와 같은 글을 번역한 것입니다.</p>
-        <h3>👋 Area Measure Buddy가 하는 일</h3>
-        <p>휴대폰 GPS로 직접 걸어서 도착하거나 지도에서 누른 모서리로, 도형 안쪽의 면적과 가장자리의 길이(둘레)를 계산합니다.</p>
-        <p>걸어서 찍은 모든 모서리는 휴대폰이 측정한 GPS 위치이며, 휴대폰이 알려 준 정확도(예: ±4 m / ±13 ft)가 함께 기록됩니다. 면적은 모서리에서 계산하며, GPS로 인해 생길 수 있는 대략적인 오차도 함께 표시됩니다.</p>
+        <p>아래 내용은 앱 안의 설명서(📖 설명서 탭)와 같은 글을 번역한 것입니다.</p>
+        <h3>👋 Area Measure Buddy로 할 수 있는 일</h3>
+        <p>휴대폰 GPS를 들고 걸어간 꼭짓점이나 지도에서 누른 꼭짓점으로 도형 안의 면적과 경계 길이(둘레)를 계산해요.</p>
+        <p>걸어서 찍은 꼭짓점은 모두 휴대폰이 측정한 GPS 위치이고, 휴대폰이 알려 준 정확도(예: ±4 m / ±13 ft)가 함께 기록돼요. 면적은 꼭짓점으로 계산하고, GPS 때문에 대략 얼마나 틀릴 수 있는지도 함께 보여 줘요.</p>
 
-        <h3>🚶 가장자리 따라 걷기</h3>
-        <p>앱은 GPS가 꺼진 상태로 열립니다. ▶️ Start를 누르면 Android가 위치 권한을 묻습니다. 그런 다음 휴대폰을 앞에 들고 가장자리에 최대한 가깝게 붙어 한 바퀴 걸으세요. 걷는 동안 화면은 켜진 상태로 유지됩니다.</p>
+        <h3>🚶 경계를 따라 걷기</h3>
+        <p>앱은 GPS가 꺼진 상태로 열려요. ▶️ 시작을 누르면 Android가 위치 권한을 물어요. 그런 다음 휴대폰을 몸 앞에 들고 경계 가까이에서 경계를 따라 걸으세요. 걷는 동안 화면이 켜져 있어요.</p>
         <ul>
-            <li>Adding corners as I walk (처음에는 켜져 있음): GPS 상태가 충분히 좋을 때(±20 m / ±66 ft 이내) 몇 미터(약 10피트)마다 모서리가 자동으로 추가됩니다.</li>
-            <li>📍 Add corner here: 모서리에 서서 잠시 기다린 다음 누르세요. 직선 모양의 부지라면 걸으면서 추가하는 기능을 끄고 모서리마다 📍만 누르세요. 보통 그 쪽이 더 정확합니다.</li>
-            <li>↩️ Undo는 마지막 모서리를 지우고, ✖ Cancel은 도형을 버립니다.</li>
-            <li>✓ Finish를 누르면 도형이 첫 번째 모서리로 이어져 닫히고 결과가 표시됩니다. 모서리가 3개 이상 필요합니다.</li>
+            <li>걸으면서 꼭짓점 추가(처음에는 켜짐): GPS가 충분히 정확하면(±20 m / ±66 ft 이내) 몇 미터(약 10피트, GPS가 덜 정확할 때는 최대 10 m / 33 ft)마다 꼭짓점이 자동으로 추가돼요.</li>
+            <li>📍 여기에 꼭짓점 추가: 꼭짓점 위에 서서 잠시 기다린 뒤 누르세요. 변이 곧은 땅에서는 걸으면서 추가를 끄고 각 꼭짓점에서만 📍⁠를 누르세요. 보통 이쪽이 더 정확해요.</li>
+            <li>↩️ 되돌리기는 마지막 꼭짓점을 지우고, ✖ 취소는 도형을 버려요.</li>
+            <li>✓ 완료를 누르면 도형이 첫 꼭짓점까지 닫히고 결과가 표시돼요. 꼭짓점이 3개 이상 필요해요.</li>
         </ul>
-        <p>앱을 나가면 GPS가 꺼지고 걷기가 일시 중지됩니다. 돌아와서 ▶️ Carry on을 누르면 모서리를 더 추가할 수 있습니다.</p>
+        <p>앱을 벗어나면 GPS가 꺼지고 걷기 측정이 일시 중지돼요. 돌아와서 ▶️ 계속하기를 누르면 꼭짓점을 더 추가할 수 있어요.</p>
 
-        <h3>🗺️ 지도에서 모서리 누르기</h3>
-        <p>🗺️ Map에서 지도를 움직이고 확대한 다음 모서리를 차례로 누르세요. 누를 때마다 면적과 둘레 길이가 갱신됩니다. ↩️ Undo는 마지막 모서리를 지우고, ✖ Clear는 처음부터 다시 시작하며, 💾 Save는 도형을 저장합니다.</p>
-        <p>지도 모서리는 누른 위치와 지도 자체만큼만 정확하므로, 이 경우 GPS 정확도는 표시되지 않습니다. 지도는 OpenStreetMap에서 가져오며 인터넷이 필요합니다. 📍 My position(🚶 Walk에서 ▶️ Start를 누른 뒤)은 지도를 내 위치 중심으로 옮깁니다.</p>
+        <h3>🗺️ 지도에서 꼭짓점 누르기</h3>
+        <p>🗺️ 지도에서 지도를 움직이고 확대·축소한 뒤 각 꼭짓점을 차례로 누르세요. 면적과 둘레 길이가 바로바로 업데이트돼요. ↩️ 되돌리기는 마지막 꼭짓점을 지우고, ✖ 지우기는 처음부터 다시 시작하며, 💾 이 도형 저장은 도형을 보관해요.</p>
+        <p>지도 꼭짓점은 누른 위치와 지도 자체만큼만 정확하므로 GPS 정확도를 표시하지 않아요. 지도는 OpenStreetMap에서 가져오며 인터넷이 필요해요. 📍 내 위치(🚶 걷기에서 ▶️ 시작을 누른 뒤)는 지도를 내가 있는 곳으로 옮겨요.</p>
 
         <h3>📏 결과</h3>
         <ul>
-            <li>Area: m² 또는 헥타르로 표시되고, 괄호 안에 제곱피트나 에이커가 함께 나옵니다(미국, 라이베리아, 미얀마에서는 반대). 📐 Saved의 Units에서 바꿀 수 있습니다.</li>
-            <li>Perimeter: 가장자리를 한 바퀴 돈 길이입니다.</li>
-            <li>About ±: 걸어서 잰 도형에서, 모든 변이 GPS 정확도만큼 틀렸을 때 면적이 대략 얼마나 틀릴 수 있는지를 나타냅니다. GPS 신호가 좋은 상태(±3~5 m / ±10~16 ft)에서 천천히 걸으면 오차가 작아집니다.</li>
-            <li>두 변이 서로 교차하면 앱이 알려 드립니다. 이 경우 면적은 의미가 없습니다. 교차한 지점 이전까지 Undo로 되돌리세요.</li>
+            <li>면적: m² 또는 헥타르로 표시하고, 괄호 안에 제곱피트 또는 에이커를 표시해요(미국, 라이베리아, 미얀마에서는 반대). 📐 저장됨의 단위에서 바꿀 수 있어요.</li>
+            <li>둘레: 경계를 한 바퀴 돈 길이예요.</li>
+            <li>약 ±: 걸어서 만든 도형에서, 모든 변이 GPS 정확도만큼 어긋났을 때 면적이 대략 얼마나 틀릴 수 있는지예요. GPS 수신이 좋은 상태(±3~5 m / ±10~16 ft)에서 천천히 걸으면 작게 유지돼요.</li>
+            <li>두 변이 서로 교차하면 앱이 알려 줘요. 이때는 면적이 의미가 없어요. 교차하기 전까지 되돌리세요.</li>
         </ul>
 
-        <h3>📐 저장한 도형</h3>
-        <p>저장한 각 도형에는 이름, 면적, 둘레, 만든 방법(걷기 또는 지도), 시각이 표시됩니다. 🗺️ Show on map은 지도에 도형을 그려 주고, ✏️ Rename은 이름을 바꾸며, 🗑 Delete는 삭제합니다. 무료 버전은 도형을 3개까지 보관하고, Pro는 개수 제한이 없습니다.</p>
+        <h3>📐 저장된 도형</h3>
+        <p>저장된 도형마다 이름, 면적, 둘레, 만든 방법(걷기 또는 지도), 만든 시간이 표시돼요. 🗺️ 지도에 표시는 지도에 도형을 그리고, ✏️ 이름 바꾸기는 이름을 바꾸고, 🗑 삭제는 도형을 지워요. 무료 버전은 도형을 3개까지 보관하고, Pro는 원하는 만큼 보관해요.</p>
 
-        <h3>💡 좋은 결과를 얻는 팁</h3>
+        <h3>💡 정확하게 측정하는 요령</h3>
         <ul>
-            <li>높은 건물과 나무에서 떨어진 야외로 나가서, 정확도가 ±5 m(±16 ft) 이내가 될 때까지 기다린 다음 시작하세요.</li>
-            <li>천천히 일정하게, 가장자리에 최대한 가깝게 걸으세요.</li>
-            <li>방이나 작은 테라스처럼 좁은 면적에서는 GPS가 충분히 정확하지 않으므로 줄자가 더 낫습니다. GPS는 정원, 들판, 수백 제곱미터(수천 제곱피트) 이상의 부지에 가장 잘 맞습니다.</li>
-            <li>두 번 측정해서 비교해 보세요.</li>
+            <li>밖으로 나가 높은 건물과 나무에서 떨어진 곳에서, 정확도가 ±5 m(±16 ft) 이내가 될 때까지 기다린 뒤 시작하세요.</li>
+            <li>경계에 최대한 가깝게, 천천히 일정한 속도로 걸으세요.</li>
+            <li>좁은 곳(방이나 작은 테라스)에서는 GPS가 충분히 정확하지 않아요. 줄자가 더 나아요. GPS는 수백 제곱미터(수천 제곱피트) 이상의 정원, 밭, 땅에서 가장 잘 맞아요.</li>
+            <li>두 번 측정해서 비교하세요.</li>
         </ul>
 
-        <h3>📄 PDF로 보는 설명서</h3>
-        <p>📖 Manual 탭 맨 위의 📤 Share the manual을 누르면 이 설명서가 저장, 이메일 전송, 인쇄할 수 있는 PDF로 만들어집니다.</p>
-        <p>📄 Paper: A4 or Letter는 Manual 탭의 이 섹션 아래에 있는 버튼입니다. 지역에 맞춰 설정되어 있으며 누르면 바꿀 수 있습니다. PDF는 표시된 용지 크기를 사용합니다.</p>
+        <h3>📄 설명서 PDF</h3>
+        <p>📖 설명서 탭 맨 위의 📤 설명서 공유는 이 설명서를 PDF로 만들어 저장, 이메일, 인쇄할 수 있게 해요.</p>
+        <p>📄 용지: A4 또는 Letter는 설명서 탭에서 이 섹션 아래에 있는 버튼이에요. 지역에 맞춰 설정되며, 눌러서 바꿀 수 있어요. PDF는 버튼에 표시된 용지를 사용해요.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Pro는 한 번 결제로 평생 사용합니다. 구독이 아닙니다.</p>
+        <p>Pro는 평생 한 번 결제예요. 구독 없음.</p>
         <ul>
-            <li>도형을 원하는 만큼 보관(무료: 3개)</li>
-            <li>도형을 KML로 공유, Google Earth와 대부분의 지도 앱에서 사용 가능</li>
-            <li>저장한 모든 도형을 스프레드시트(CSV)로 공유</li>
+            <li>원하는 만큼 도형 보관(무료: 3개)</li>
+            <li>도형을 KML로 공유(Google Earth 및 대부분의 지도 앱용)</li>
+            <li>모든 도형을 스프레드시트(CSV)로 공유</li>
         </ul>
-        <p>맨 위의 GO PRO를 누르세요. 이미 구매했거나 같은 Google 계정으로 새 휴대폰을 쓰고 있나요? Restore purchase를 누르세요.</p>
+        <p>위쪽의 PRO 구매를 누르세요. 이미 구매했거나 같은 Google 계정으로 새 휴대폰을 쓰나요? 구매 복원을 누르세요.</p>
 
         <h3>🔒 개인정보 보호</h3>
-        <p>계정도 로그인도 없습니다. 도형은 이 휴대폰에만 저장되며, 백업되지 않고 앱이 어디로도 전송하지 않습니다. 위치는 🚶 Walk에서 측정하는 동안과 🗺️ Map에서 지도를 가운데에 맞출 때만 사용되고, 백그라운드에서는 사용되지 않습니다. 지도 이미지는 OpenStreetMap에서 내려받으며, 다른 지도 웹사이트와 마찬가지로 OpenStreetMap은 지도의 어느 부분이 표시되는지 알 수 있습니다. 도형, 스프레드시트, 설명서를 직접 공유하지 않는 한 그 밖의 정보는 휴대폰 밖으로 나가지 않습니다.</p>
+        <p>계정도 로그인도 없어요. 도형은 이 휴대폰에만 저장돼요: 백업되지 않으며 앱이 어디로도 보내지 않아요. 위치는 🚶 걷기에서 측정하는 동안과 🗺️ 지도에서 지도의 중심을 맞출 때만 사용하며 백그라운드에서는 절대 사용하지 않아요. 지도 이미지는 OpenStreetMap에서 내려받으며, 다른 지도 웹사이트처럼 OpenStreetMap은 지도의 어느 부분이 표시되는지 알 수 있어요. 직접 도형, 스프레드시트, 설명서를 공유하지 않는 한 그 밖의 어떤 것도 휴대폰 밖으로 나가지 않아요.</p>
 
-        <h3>앱 정보</h3>
-        <p>Area Measure Buddy v1.7 (Build 8)</p>
+        <h3>정보</h3>
+        <p>Area Measure Buddy v1.8 (빌드 9)</p>
         <p>게시자: AppStack Studio</p>
 
         <h3>📐 왜 AREA MEASURE BUDDY인가</h3>
@@ -193,12 +194,15 @@
         </ul>
     </div>
 
+    <h2>소개 영상</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ko-area-measure-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ko-area-measure-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>앱 스크린샷 갤러리</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ko-area-measure-buddy-walk.jpg" alt="가장자리 따라 걷기"><p><strong>1. Walk the edge</strong><br>휴대폰 GPS로 찍은 모서리와 그 정확도.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ko-area-measure-buddy-map.jpg" alt="지도에서 모서리 누르기"><p><strong>2. Map</strong><br>모서리를 누르면 면적과 둘레가 바로 계산됩니다.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ko-area-measure-buddy-saved.jpg" alt="저장한 도형"><p><strong>3. Saved</strong><br>저장한 도형을 내 단위로 보여 줍니다.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ko-area-measure-buddy-manual.jpg" alt="설명서"><p><strong>4. The manual</strong><br>앱 안에서도, PDF로도 모든 것을 설명합니다.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ko-area-measure-buddy-walk.jpg" alt="가장자리 따라 걷기"><p><strong>1. 경계를 따라 걷기</strong><br>휴대폰 GPS로 찍은 모서리와 그 정확도.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ko-area-measure-buddy-map.jpg" alt="지도에서 모서리 누르기"><p><strong>2. 지도</strong><br>모서리를 누르면 면적과 둘레가 바로 계산됩니다.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ko-area-measure-buddy-saved.jpg" alt="저장한 도형"><p><strong>3. 저장됨</strong><br>저장한 도형을 내 단위로 보여 줍니다.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ko-area-measure-buddy-manual.jpg" alt="설명서"><p><strong>4. 설명서</strong><br>앱 안에서도, PDF로도 모든 것을 설명합니다.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">스크린샷: Samsung Galaxy 휴대폰의 Area Measure Buddy 1.0, 실제 GPS 위치와 지도 터치로 찍은 것입니다.</p>
 

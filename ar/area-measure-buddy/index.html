@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BBF7D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #86EFAC; border: 1px solid #86EFAC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #86EFAC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>📐 Area Measure Buddy — دليل المستخدم</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 نسخة دولية</p>
-    <p class="app-lang-note">التطبيق باللغة الإنجليزية. تظهر أسماء الأزرار والتبويبات هنا بالإنجليزية كما سترونها في التطبيق.</p>
+    <p class="app-lang-note">هذا التطبيق متوفر باللغة العربية: اضبط هاتفك، أو هذا التطبيق فقط، على العربية (الإعدادات › التطبيقات › Area Measure Buddy › اللغة). تظهر أسماء الأزرار والشاشات هنا كما تراها في التطبيق.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/area-measure-buddy-feature-banner.png" alt="Area Measure Buddy: حدائق وحقول وقطع أراضٍ" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/ar/index.html">&larr; العودة إلى AppStack Studio</a></p>
     <div>
@@ -117,68 +118,68 @@
 
     <div class="section-box">
         <h2>📖 دليل Area Measure Buddy (Manual)</h2>
-        <p>كل ما يلي هو نص الدليل نفسه من التطبيق (تبويب 📖 Manual)، مترجماً.</p>
-        <h3>👋 ماذا يفعل Area Measure Buddy</h3>
-        <p>يحسب المساحة داخل شكل وطول حدّه (المحيط)، من زوايا إما تمشي إليها بـ GPS هاتفك أو تضغطها على خريطة.</p>
-        <p>كل زاوية ممشية هي موضع GPS قاسه هاتفك، مع الدقة التي أعطاها (مثل ±4 m / ±13 ft). تُحسب المساحة من الزوايا وتأتي مع مقدار الخطأ المحتمل تقريبًا بسبب GPS.</p>
+        <p>كل ما يلي هو نص الدليل نفسه من التطبيق (تبويب 📖 الدليل)، مترجماً.</p>
+        <h3>👋 ما الذي يفعله Area Measure Buddy</h3>
+        <p>يحسب المساحة داخل الشكل وطول حافته (المحيط)، من زوايا تمشي إليها مع GPS هاتفك أو تضغط عليها في الخريطة.</p>
+        <p>كل زاوية تُضاف بالمشي هي موقع GPS قاسه هاتفك، مع الدقة التي أعطاها (مثلًا ±4 m / ±13 ft). تُحسب المساحة من الزوايا وتأتي مع مقدار تقريبي للخطأ المحتمل بسبب GPS.</p>
 
-        <h3>🚶 امشِ على الحدّ</h3>
-        <p>يفتح التطبيق بدون GPS. اضغط ▶️ Start فيطلب Android موقعك. ثم امشِ حول الحدّ، قريبًا منه، وأنت تمسك الهاتف أمامك. تبقى الشاشة مضاءة أثناء المشي.</p>
+        <h3>🚶 المشي على الحافة</h3>
+        <p>يفتح التطبيق دون GPS. اضغط ▶️ ابدأ وسيطلب Android موقعك. ثم امشِ حول الحافة وبالقرب منها، ممسكًا الهاتف أمامك. تبقى الشاشة مضاءة أثناء المشي.</p>
         <ul>
-            <li>Adding corners as I walk (مفعّل في البداية): تُضاف زاوية تلقائيًا كل بضعة أمتار (نحو 10 أقدام)، عندما يكون GPS جيدًا بما يكفي (±20 m / ±66 ft أو أفضل).</li>
-            <li>📍 Add corner here: قف على زاوية، وانتظر لحظة ثم اضغطه. للقطع ذات الحواف المستقيمة، أطفئ الإضافة أثناء المشي واضغط 📍 عند كل زاوية فقط: هذا غالبًا أدق.</li>
-            <li>↩️ Undo يزيل آخر زاوية؛ ✖ Cancel يرمي الشكل.</li>
-            <li>✓ Finish يغلق الشكل عائدًا إلى الزاوية الأولى ويعرض النتيجة. تحتاج 3 زوايا على الأقل.</li>
+            <li>إضافة الزوايا أثناء المشي (مُفعَّلة في البداية): تُضاف زاوية تلقائيًا كل بضعة أمتار (نحو 10 أقدام، أو حتى 10 m / 33 ft عندما تكون دقة GPS أقل)، عندما تكون دقة GPS كافية (±20 m / ±66 ft أو أفضل).</li>
+            <li>📍 إضافة زاوية هنا: قف على الزاوية وانتظر لحظة ثم اضغطه. للقطع ذات الحواف المستقيمة، أوقف الإضافة أثناء المشي واضغط 📍 عند كل زاوية فقط: هذا عادةً أدق.</li>
+            <li>↩️ تراجع يزيل آخر زاوية؛ و⁠✖ إلغاء يتجاهل الشكل.</li>
+            <li>✓ إنهاء يُغلق الشكل بالعودة إلى الزاوية الأولى ويعرض النتيجة. تحتاج إلى 3 زوايا على الأقل.</li>
         </ul>
-        <p>مغادرة التطبيق تطفئ GPS وتوقف المشي مؤقتًا؛ وعند العودة، اضغط ▶️ Carry on لإضافة المزيد من الزوايا.</p>
+        <p>مغادرة التطبيق توقف GPS وتوقف المشي مؤقتًا؛ وعند العودة، اضغط ▶️ متابعة لإضافة المزيد من الزوايا.</p>
 
-        <h3>🗺️ اضغط الزوايا على خريطة</h3>
-        <p>في 🗺️ Map، حرّك الخريطة وكبّرها، ثم اضغط كل زاوية بالترتيب. تتحدث المساحة وطول الحدّ أثناء ذلك. ↩️ Undo يزيل آخر زاوية، و✖ Clear يبدأ من جديد، و💾 Save يحفظ الشكل.</p>
-        <p>دقة زوايا الخريطة بقدر دقة ضغطاتك والخريطة نفسها، لذا لا تُعرض دقة GPS لها. تأتي الخريطة من OpenStreetMap وتحتاج إلى الإنترنت؛ 📍 My position (بعد ▶️ Start في 🚶 Walk) يوسّطها حيث أنت.</p>
+        <h3>🗺️ اضغط على الزوايا في خريطة</h3>
+        <p>في 🗺️ الخريطة، حرّك الخريطة وكبّرها أو صغّرها، ثم اضغط على كل زاوية بالترتيب. تتحدّث المساحة وطول الحافة أولًا بأول. ↩️ تراجع يزيل آخر زاوية، و⁠✖ مسح يبدأ من جديد، و⁠💾 حفظ هذا الشكل يحتفظ به.</p>
+        <p>دقة زوايا الخريطة بقدر دقة ضغطاتك والخريطة نفسها، لذا لا تُعرض لها دقة GPS. تأتي الخريطة من OpenStreetMap وتحتاج إلى الإنترنت؛ و⁠📍 موقعي (بعد ▶️ ابدأ في 🚶 المشي) يضع مركزها حيث أنت.</p>
 
         <h3>📏 النتيجة</h3>
         <ul>
-            <li>Area: بالـ m² أو الهكتارات، مع الأقدام المربعة أو الأفدنة بين قوسين (أو العكس في الولايات المتحدة وليبيريا وميانمار). غيّرها بـ Units في 📐 Saved.</li>
-            <li>Perimeter: طول الحدّ على امتداده كله.</li>
-            <li>About ±: للأشكال الممشية، مقدار الخطأ المحتمل في المساحة تقريبًا لو انحرف كل ضلع بمقدار دقة GPS. المشي ببطء مع إشارة GPS جيدة (±3 إلى 5 m / ±10 إلى 16 ft) يُبقيه صغيرًا.</li>
-            <li>إذا تقاطع ضلعان، يخبرك التطبيق: لا معنى للمساحة حينها. تراجع بـ Undo إلى ما قبل التقاطع.</li>
+            <li>المساحة: بـ m² أو بالهكتار، مع القدم المربعة أو الأكر بين قوسين (أو العكس في الولايات المتحدة وليبيريا وميانمار). غيّرها من الوحدات في 📐 المحفوظة.</li>
+            <li>المحيط: طول الحافة كاملة من حول الشكل.</li>
+            <li>نحو ±: للأشكال المقيسة بالمشي، مقدار الخطأ التقريبي المحتمل في المساحة لو انحرف كل ضلع بمقدار دقة GPS. المشي ببطء مع إشارة GPS جيدة (±3 إلى 5 m، أو ±10 إلى 16 ft) يُبقيه صغيرًا.</li>
+            <li>إذا تقاطع ضلعان، يُنبّهك التطبيق: فلا معنى للمساحة حينها. تراجع إلى ما قبل التقاطع.</li>
         </ul>
 
         <h3>📐 الأشكال المحفوظة</h3>
-        <p>يعرض كل شكل محفوظ اسمه ومساحته ومحيطه وكيف صُنع (ممشي أو بالخريطة) ومتى. 🗺️ Show on map يرسمه على الخريطة، و✏️ Rename يغيّر اسمه، و🗑 Delete يزيله. تحتفظ النسخة المجانية بـ 3 أشكال؛ وPro بعدد غير محدود.</p>
+        <p>يعرض كل شكل محفوظ اسمه ومساحته ومحيطه وطريقة إنشائه (بالمشي أو الخريطة) ووقته. 🗺️ عرض على الخريطة يرسمه على الخريطة، و⁠✏️ إعادة التسمية يغيّر اسمه، و⁠🗑 حذف يزيله. تتيح النسخة المجانية حفظ 3 أشكال؛ ويحتفظ Pro بأي عدد تريده.</p>
 
         <h3>💡 نصائح لنتيجة جيدة</h3>
         <ul>
-            <li>اخرج إلى الخارج، بعيدًا عن المباني العالية والأشجار، وانتظر حتى تصبح الدقة ±5 m (±16 ft) أو أفضل قبل أن تبدأ.</li>
-            <li>امشِ ببطء وثبات، وأقرب ما يمكن إلى الحدّ.</li>
-            <li>للمساحات الصغيرة (غرفة أو فناء صغير) لا يكون GPS دقيقًا بما يكفي: شريط القياس أفضل. يعمل GPS بأفضل شكل للحدائق والحقول وقطع الأرض التي تبلغ بضع مئات من الأمتار المربعة (بضعة آلاف من الأقدام المربعة) أو أكثر.</li>
-            <li>قس مرتين وقارن.</li>
+            <li>اخرج إلى مكان بعيد عن المباني العالية والأشجار، وانتظر حتى تصبح الدقة ±5 m (±16 ft) أو أفضل قبل أن تبدأ.</li>
+            <li>امشِ ببطء وبخطى ثابتة، وأقرب ما يمكن إلى الحافة.</li>
+            <li>للمساحات الصغيرة (غرفة أو فناء صغير) لا تكفي دقة GPS: شريط القياس أفضل. يعمل GPS أفضل ما يكون للحدائق والحقول وقطع الأرض التي تبلغ بضع مئات من الأمتار المربعة (بضعة آلاف من الأقدام المربعة) أو أكثر.</li>
+            <li>قِس مرتين وقارن.</li>
         </ul>
 
         <h3>📄 الدليل بصيغة PDF</h3>
-        <p>📤 Share the manual، أعلى تبويب 📖 Manual، ينشئ هذا الدليل بصيغة PDF لتحفظه أو ترسله بالبريد أو تطبعه.</p>
-        <p>📄 Paper: A4 أو Letter هو الزر الموجود تحت هذا القسم في تبويب Manual. يُضبط من منطقتك؛ اضغط عليه لتغييره. يستخدم ملف PDF الورق الذي يعرضه.</p>
+        <p>📤 مشاركة الدليل، في أعلى تبويب 📖 الدليل، تنشئ هذا الدليل بصيغة PDF لحفظه أو إرساله بالبريد أو طباعته.</p>
+        <p>📄 الورق: A4 أو Letter هو الزر الموجود أسفل هذا القسم في تبويب الدليل. يُضبط حسب منطقتك؛ اضغطه لتغييره. يستخدم ملف PDF الورق الظاهر على الزر.</p>
 
-        <h3>⭐ Pro</h3>
-        <p>Pro دفعة واحدة مدى الحياة. بدون اشتراك.</p>
+        <h3>⭐ النسخة Pro</h3>
+        <p>‏Pro دفعة واحدة مدى الحياة. بلا اشتراك.</p>
         <ul>
-            <li>احتفظ بأي عدد من الأشكال (المجاني: 3)</li>
-            <li>شارك شكلًا بصيغة KML، لـ Google Earth ومعظم تطبيقات الخرائط</li>
-            <li>شارك كل أشكالك كجدول بيانات (CSV)</li>
+            <li>احتفظ بأي عدد تريده من الأشكال (المجانية: 3)</li>
+            <li>شارك شكلًا بصيغة KML، لـ Google Earth ومعظم تطبيقات الخرائط</li>
+            <li>شارك كل أشكالك في جدول بيانات (CSV)</li>
         </ul>
-        <p>اضغط GO PRO في الأعلى. هل اشتريته من قبل، أو أنت على هاتف جديد بنفس حساب Google؟ اضغط Restore purchase.</p>
+        <p>اضغط احصل على PRO في الأعلى. هل اشتريته من قبل، أو لديك هاتف جديد بحساب Google نفسه؟ اضغط استعادة الشراء.</p>
 
         <h3>🔒 خصوصيتك</h3>
-        <p>بدون حساب وبدون تسجيل دخول. تُحفظ أشكالك على هذا الهاتف فقط: لا يُنسخ منها احتياطيًا ولا يرسلها التطبيق إلى أي مكان. يُستخدم موقعك فقط أثناء القياس في 🚶 Walk ولتوسيط الخريطة في 🗺️ Map، وليس في الخلفية أبدًا. تُنزَّل صور الخريطة من OpenStreetMap، الذي يرى أي جزء من الخريطة معروض، كأي موقع خرائط. لا يغادر شيء آخر هاتفك إلا إذا شاركت شكلًا أو جدول البيانات أو الدليل بنفسك.</p>
+        <p>بلا حساب وبلا تسجيل دخول. تُخزَّن أشكالك على هذا الهاتف فقط: لا تُنسخ احتياطيًا ولا يرسلها التطبيق إلى أي مكان. يُستخدم موقعك فقط أثناء القياس في 🚶 المشي ولتوسيط الخريطة في 🗺️ الخريطة، ولا يُستخدم أبدًا في الخلفية. تُنزَّل صور الخريطة من OpenStreetMap، الذي يرى أي جزء من الخريطة معروض، مثل أي موقع خرائط. لا يغادر هاتفك أي شيء آخر ما لم تشارك بنفسك شكلًا أو جدول البيانات أو الدليل.</p>
 
         <h3>حول التطبيق</h3>
-        <p>Area Measure Buddy v1.7 (Build 8)</p>
+        <p>‏Area Measure Buddy v1.8 (رقم البناء 9)</p>
         <p>الناشر: AppStack Studio</p>
 
         <h3>📐 لماذا AREA MEASURE BUDDY</h3>
         <table class="rival-table">
             <tr><th>السؤال</th><th>كثير من تطبيقات قياس المساحة</th><th>Area Measure Buddy</th></tr>
-            <tr><td>ما مدى دقته؟</td><td>رقم بلا أي تحذير</td><td><strong>تذكر كل نتيجة ممشية مقدار الخطأ المحتمل تقريبًا ±، بحسب دقة GPS التي أعطاها هاتفك</strong></td></tr>
+            <tr><td>ما مدى دقته؟</td><td>رقم بلا أي تحذير</td><td><strong>تذكر كل نتيجة مقيسة سيرًا على الأقدام مقدار الخطأ المحتمل تقريبًا ±، بحسب دقة GPS التي أعطاها هاتفك</strong></td></tr>
             <tr><td>طريقتان للقياس</td><td>غالبًا واحدة فقط</td><td><strong>امشِ على الحدّ بـ GPS، أو اضغط الزوايا على خريطة</strong></td></tr>
             <tr><td>الوحدات</td><td>وحدات بلد واحد</td><td><strong>m² وهكتارات أو ft² وأفدنة، تُعرض معًا، وتبدأ بوحدات بلدك</strong></td></tr>
             <tr><td>الإعلانات والحساب</td><td>غالبًا إعلانات أو تسجيل دخول</td><td><strong>بدون إعلانات وبدون حساب: تبقى أشكالك على هاتفك</strong></td></tr>
@@ -193,12 +194,15 @@
         </ul>
     </div>
 
+    <h2>فيديو تعريفي</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ar-area-measure-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ar-area-measure-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>معرض لقطات الشاشة</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ar-area-measure-buddy-walk.jpg" alt="امشِ على الحدّ"><p><strong>1. Walk the edge</strong><br>زوايا من GPS هاتفك، مع دقته.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ar-area-measure-buddy-map.jpg" alt="اضغط الزوايا على خريطة"><p><strong>2. Map</strong><br>اضغط الزوايا: المساحة والمحيط أثناء ذلك.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ar-area-measure-buddy-saved.jpg" alt="الأشكال المحفوظة"><p><strong>3. Saved</strong><br>أشكالك، بوحداتك.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ar-area-measure-buddy-manual.jpg" alt="الدليل"><p><strong>4. The manual</strong><br>كل شيء مشروح، في التطبيق وبصيغة PDF.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ar-area-measure-buddy-walk.jpg" alt="امشِ على الحدّ"><p><strong>1. المشي على الحافة</strong><br>زوايا من GPS هاتفك، مع دقته.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ar-area-measure-buddy-map.jpg" alt="اضغط الزوايا على خريطة"><p><strong>2. الخريطة</strong><br>اضغط الزوايا: المساحة والمحيط أثناء ذلك.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ar-area-measure-buddy-saved.jpg" alt="الأشكال المحفوظة"><p><strong>3. المحفوظة</strong><br>أشكالك، بوحداتك.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ar-area-measure-buddy-manual.jpg" alt="الدليل"><p><strong>4. الدليل</strong><br>كل شيء مشروح، في التطبيق وبصيغة PDF.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">لقطات الشاشة: Area Measure Buddy 1.0 على هواتف Samsung Galaxy، مع إشارات GPS حقيقية وضغطات على الخريطة.</p>
 
@@ -207,7 +211,7 @@
     
 
     <div class="section-box" style="margin-top: 20px;">
-        <h3>📚 مقالات وأدلة &amp;</h3>
+        <h3>📚 مقالات وأدلة</h3>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-accurate-is-gps-for-measuring-land-area.html" style="color: inherit; font-weight: bold; text-decoration: none;">ما مدى دقة GPS في قياس مساحة الأرض؟</a></p>
     </div>
 

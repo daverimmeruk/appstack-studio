@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BBF7D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #86EFAC; border: 1px solid #86EFAC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #86EFAC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>📐 Area Measure Buddy — ユーザーマニュアル</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国際版</p>
-    <p class="app-lang-note">アプリは英語です。ボタン名とタブ名は、アプリで表示されるとおり英語のままで載せています。</p>
+    <p class="app-lang-note">このアプリは日本語に対応しています。スマートフォン、またはこのアプリだけを日本語に設定してください（設定 › アプリ › Area Measure Buddy › 言語）。ボタンや画面の名前は、アプリで表示されるとおりにここに記載しています。</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/area-measure-buddy-feature-banner.png" alt="Area Measure Buddy：庭、畑、土地の面積測定" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/ja/index.html">&larr; AppStack Studio に戻る</a></p>
     <div>
@@ -117,63 +118,63 @@
 
     <div class="section-box">
         <h2>📖 Area Measure Buddy マニュアル</h2>
-        <p>以下は、アプリ内のマニュアル（📖 Manual タブ）と同じ内容を翻訳したものです。</p>
-        <h3>👋 Area Measure Buddy でできること</h3>
-        <p>スマートフォンの GPS で歩いて回った角、または地図上でタップした角から、図形の内側の面積と、その外周（周囲の長さ）を計算します。</p>
-        <p>歩いて測った角は、どれもスマートフォンが測定した GPS の位置で、その精度（たとえば ±4 m / ±13 ft）も記録されます。面積は角から計算され、GPS による誤差のおおよその大きさが一緒に表示されます。</p>
+        <p>以下は、アプリ内のマニュアル（📖 マニュアル タブ）と同じ内容を翻訳したものです。</p>
+        <h3>👋 Area Measure Buddyで⁠で⁠き⁠る⁠こ⁠と</h3>
+        <p>スマホのGPSを持って歩いて回った角、または地図上でタップした角から、図形の内側の面積と境界の長さ (周長) を計算します。</p>
+        <p>歩いて追加した角は、それぞれスマホが測定したGPS位置で、スマホが示した精度 (例: ±4 m / ±13 ft) が付いています。面積は角から計算され、GPSによってどれくらいずれる可能性があるかの目安も表示されます。</p>
 
-        <h3>🚶 Walk the edge</h3>
-        <p>アプリは GPS をオフの状態で開きます。▶️ Start をタップすると、Android が位置情報の許可を求めます。その後、スマートフォンを前に持って、縁のすぐ近くを歩いて一周します。歩いている間、画面はオンのままです。</p>
+        <h3>🚶 境界に沿って歩く</h3>
+        <p>アプリはGPSオフの状態で開きます。▶️ 開始 をタップすると、Androidが位置情報の許可を求めます。その後、スマホを体の前に持ち、境界の近くを境界に沿って歩きます。歩いている間、画面はオンのままです。</p>
         <ul>
-            <li>Adding corners as I walk（初期状態ではオン）：GPS の状態が十分よい（±20 m / ±66 ft 以内）とき、数メートル（約 10 フィート）ごとに角が自動で追加されます。</li>
-            <li>📍 Add corner here：角に立ち、少し待ってからタップします。辺がまっすぐな土地では、歩きながらの追加をオフにして、角でだけ 📍 をタップしてください。そのほうが正確なことが多いです。</li>
-            <li>↩️ Undo は最後の角を削除します。✖ Cancel は図形を破棄します。</li>
-            <li>✓ Finish は、図形を最初の角に戻って閉じ、結果を表示します。角が少なくとも 3 つ必要です。</li>
+            <li>歩きながら角を追加 (最初はオン): GPSの精度が十分なとき (±20 m / ±66 ft以内)、数メートル (約10フィート、GPSの精度が低いときは最大10 m / 33 ft) ごとに角が自動で追加されます。</li>
+            <li>📍 ここに角を追加: 角の上に立ち、少し待ってからタップします。辺がまっすぐな土地では、歩きながらの追加をオフにして、各角で 📍 だけをタップしてください。通常はそのほうが正確です。</li>
+            <li>↩️ 元に戻す は最後の角を削除し、✖ キャンセル は図形を破棄します。</li>
+            <li>✓ 完了 で図形が最初の角まで閉じ、結果が表示されます。角は3つ以上必要です。</li>
         </ul>
-        <p>アプリを離れると GPS がオフになり、歩行は一時停止します。戻ったら ▶️ Carry on をタップして、角の追加を続けられます。</p>
+        <p>アプリを離れるとGPSがオフになり、歩行測定は一時停止します。戻ったら、▶️ 続ける をタップして角をさらに追加してください。</p>
 
-        <h3>🗺️ 地図上で角をタップする</h3>
-        <p>🗺️ Map で、地図を動かしたり拡大したりしてから、角を順番に 1 つずつタップします。面積と外周の長さは、タップするたびに更新されます。↩️ Undo は最後の角を削除し、✖ Clear はやり直し、💾 Save は図形を保存します。</p>
-        <p>地図上の角の精度は、タップの正確さと地図自体の精度によるので、GPS の精度は表示されません。地図は OpenStreetMap のもので、インターネット接続が必要です。📍 My position（🚶 Walk で ▶️ Start を押したあと）は、地図を現在地に合わせます。</p>
+        <h3>🗺️ 地図上で角をタップ</h3>
+        <p>🗺️ 地図 で、地図を動かしたりズームしたりしてから、各角を順にタップします。面積と周長はその都度更新されます。↩️ 元に戻す は最後の角を削除し、✖ クリア はやり直し、💾 この図形を保存 で保存します。</p>
+        <p>地図上の角の精度はタップと地図そのものの精度しだいなので、GPS精度は表示されません。地図はOpenStreetMapから取得するため、インターネット接続が必要です。📍 現在地 (🚶 歩く で ▶️ 開始 した後) で、地図の中心が現在地に移動します。</p>
 
         <h3>📏 結果</h3>
         <ul>
-            <li>Area：m² またはヘクタールで表示され、括弧内に平方フィートまたはエーカーが表示されます（米国、リベリア、ミャンマーではその逆）。📐 Saved の Units で変更できます。</li>
-            <li>Perimeter：縁をぐるりと一周した長さ。</li>
-            <li>About ±：歩いて測った図形で、すべての辺が GPS の精度ぶんずれていた場合に、面積がどれくらいずれる可能性があるかのおおよその値です。GPS の状態がよい（±3〜5 m / ±10〜16 ft）ときにゆっくり歩くと、小さく抑えられます。</li>
-            <li>2 つの辺が交差している場合、アプリがそれを知らせます。その場合、面積には意味がありません。交差する前まで Undo で戻ってください。</li>
+            <li>面積: m²またはヘクタールで表示し、括弧内に平方フィートまたはエーカーを表示します (米国、リベリア、ミャンマーではその逆)。📐 保存済み の 単位 で変更できます。</li>
+            <li>周長: 境界を一周した長さです。</li>
+            <li>約±: 歩いて測った図形で、すべての辺がGPS精度の分だけずれていた場合に、面積がどれくらいずれる可能性があるかの目安です。GPSの測位が良好な状態 (±3〜5 m / ±10〜16 ft) でゆっくり歩くと、小さく抑えられます。</li>
+            <li>2本の辺が交差していると、アプリがそれを知らせます。その場合、面積には意味がありません。交差する前の角まで元に戻してください。</li>
         </ul>
 
         <h3>📐 保存した図形</h3>
-        <p>保存した図形には、名前、面積、外周、作成方法（歩行または地図）、日時が表示されます。🗺️ Show on map は地図に図形を描き、✏️ Rename は名前を変更し、🗑 Delete は削除します。無料版では 3 つまで、Pro では好きなだけ保存できます。</p>
+        <p>保存した各図形には、名前、面積、周長、作成方法 (歩行または地図)、作成日時が表示されます。🗺️ 地図に表示 で地図上に描画し、✏️ 名前を変更 で名前を変え、🗑 削除 で削除します。無料版では図形を3個まで保存でき、Proなら好きなだけ保存できます。</p>
 
-        <h3>💡 よい結果を得るコツ</h3>
+        <h3>💡 うまく測るコツ</h3>
         <ul>
-            <li>高い建物や木から離れた屋外に出て、精度が ±5 m（±16 ft）以内になるまで待ってから始めてください。</li>
-            <li>できるだけ縁の近くを、ゆっくり安定して歩いてください。</li>
-            <li>小さな面積（部屋や小さなパティオ）では、GPS の精度が足りません。メジャーで測るほうがよいです。GPS が最も役立つのは、庭、畑、数百平方メートル（数千平方フィート）以上の土地です。</li>
-            <li>2 回測って、比べてみてください。</li>
+            <li>屋外の、高い建物や木から離れた場所に行き、精度が±5 m (±16 ft) 以内になるまで待ってから始めてください。</li>
+            <li>できるだけ境界の近くを、ゆっくり一定の速さで歩いてください。</li>
+            <li>狭い場所 (部屋や小さなテラス) ではGPSの精度が足りません。メジャーを使うほうが正確です。GPSは数百平方メートル (数千平方フィート) 以上の庭、畑、土地に最適です。</li>
+            <li>2回測って比べてください。</li>
         </ul>
 
-        <h3>📄 PDF のマニュアル</h3>
-        <p>📖 Manual タブの上部にある 📤 Share the manual は、このマニュアルを PDF にして、保存、メール送信、印刷ができるようにします。</p>
-        <p>📄 Paper：A4 または Letter は、Manual タブのこのセクションの下にあるボタンです。お住まいの地域に合わせて設定されていて、タップすると変更できます。PDF は、表示されている用紙サイズで作成されます。</p>
+        <h3>📄 マニュアルのPDF</h3>
+        <p>📖 マニュアル タブの一番上にある 📤 マニュアル共有 で、このマニュアルをPDFにして保存、メール、印刷できます。</p>
+        <p>📄 用紙: A4 または Letter は、マニュアル タブのこのセクションの下にあるボタンです。地域に合わせて設定されており、タップすると変更できます。PDFにはボタンに表示されている用紙が使われます。</p>
 
         <h3>⭐ Pro</h3>
-        <p>Pro は買い切りです。サブスクリプションはありません。</p>
+        <p>Proは買い切りの1回払いです。サブスクリプションではありません。</p>
         <ul>
-            <li>図形を好きなだけ保存（無料：3 つ）</li>
-            <li>図形を KML で共有（Google Earth とほとんどの地図アプリ用）</li>
-            <li>すべての図形をスプレッドシート（CSV）で共有</li>
+            <li>図形を好きなだけ保存 (無料版: 3個)</li>
+            <li>図形をKMLとして共有 (Google Earthやほとんどの地図アプリ用)</li>
+            <li>全図形をスプレッドシート (CSV) として共有</li>
         </ul>
-        <p>上部の GO PRO をタップしてください。すでに購入済みの場合や、同じ Google アカウントで新しいスマートフォンを使う場合は、Restore purchase をタップしてください。</p>
+        <p>上部の Pro版へ をタップしてください。すでに購入済みの場合や、同じGoogleアカウントの新しいスマホでは、購入を復元 をタップしてください。</p>
 
         <h3>🔒 プライバシー</h3>
-        <p>アカウントもサインインもありません。図形は、このスマートフォンの中だけに保存され、バックアップされず、アプリがどこかに送信することもありません。位置情報は、🚶 Walk で測っている間と、🗺️ Map の地図を中央に合わせるためだけに使われ、バックグラウンドでは使われません。地図の画像は OpenStreetMap からダウンロードされ、ほかの地図サイトと同じく、地図のどの部分が表示されているかが先方に伝わります。図形、スプレッドシート、マニュアルをご自身で共有しない限り、ほかには何もスマートフォンの外に出ません。</p>
+        <p>アカウントもサインインも不要です。図形はこのスマホの中だけに保存され、バックアップされず、アプリがどこかへ送信することもありません。位置情報は 🚶 歩く での測定中と、🗺️ 地図 で地図の中心を合わせるときだけ使われ、バックグラウンドでは使われません。地図の画像はOpenStreetMapからダウンロードされ、ほかの地図サイトと同じように、地図のどの部分が表示されているかがOpenStreetMapに伝わります。図形、スプレッドシート、マニュアルを自分で共有しない限り、それ以外のものがスマホの外に出ることはありません。</p>
 
-        <h3>アプリについて</h3>
-        <p>Area Measure Buddy v1.7 (Build 8)</p>
-        <p>発行元：AppStack Studio</p>
+        <h3>このアプリについて</h3>
+        <p>Area Measure Buddy v1.8 (ビルド 9)</p>
+        <p>発行元: AppStack Studio</p>
 
         <h3>📐 AREA MEASURE BUDDY が選ばれる理由</h3>
         <table class="rival-table">
@@ -193,12 +194,15 @@
         </ul>
     </div>
 
+    <h2>紹介動画</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ja-area-measure-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ja-area-measure-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>アプリのスクリーンショット ギャラリー</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ja-area-measure-buddy-walk.jpg" alt="縁を歩く"><p><strong>1. Walk the edge</strong><br>スマートフォンの GPS で角を取得し、精度も表示します。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ja-area-measure-buddy-map.jpg" alt="地図上で角をタップする"><p><strong>2. Map</strong><br>角をタップすると、面積と外周が随時表示されます。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ja-area-measure-buddy-saved.jpg" alt="保存した図形"><p><strong>3. Saved</strong><br>保存した図形を、お使いの単位で表示します。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ja-area-measure-buddy-manual.jpg" alt="マニュアル"><p><strong>4. The manual</strong><br>すべてを説明。アプリ内でも PDF でも読めます。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ja-area-measure-buddy-walk.jpg" alt="縁を歩く"><p><strong>1. 境界に沿って歩く</strong><br>スマートフォンの GPS で角を取得し、精度も表示します。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ja-area-measure-buddy-map.jpg" alt="地図上で角をタップする"><p><strong>2. 地図</strong><br>角をタップすると、面積と外周が随時表示されます。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ja-area-measure-buddy-saved.jpg" alt="保存した図形"><p><strong>3. 保存済み</strong><br>保存した図形を、お使いの単位で表示します。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/ja-area-measure-buddy-manual.jpg" alt="マニュアル"><p><strong>4. マニュアル</strong><br>すべてを説明。アプリ内でも PDF でも読めます。</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">スクリーンショット：Samsung Galaxy スマートフォン上の Area Measure Buddy 1.0。実際の GPS 測位と地図のタップで撮影しています。</p>
 

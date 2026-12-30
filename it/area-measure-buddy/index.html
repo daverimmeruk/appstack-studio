@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BBF7D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #86EFAC; border: 1px solid #86EFAC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #86EFAC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>📐 Area Measure Buddy — Manuale utente</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versione internazionale</p>
-    <p class="app-lang-note">L'app è in inglese. I nomi dei pulsanti e delle schede sono mostrati qui in inglese, come li vedrai nell'app.</p>
+    <p class="app-lang-note">Questa app è in italiano: imposta il telefono, o solo questa app, in italiano (Impostazioni › App › Area Measure Buddy › Lingua). I nomi dei pulsanti e delle schermate sono indicati qui come li vedi nell'app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/area-measure-buddy-feature-banner.png" alt="Area Measure Buddy: giardini, campi e terreni" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/it/index.html">&larr; Torna a AppStack Studio</a></p>
     <div>
@@ -117,62 +118,62 @@
 
     <div class="section-box">
         <h2>📖 Manuale di Area Measure Buddy</h2>
-        <p>Tutto quello che segue è il testo del Manuale dell'app (scheda 📖 Manual), tradotto.</p>
+        <p>Tutto quello che segue è il testo del Manuale dell'app (scheda 📖 Manuale), tradotto.</p>
         <h3>👋 Cosa fa Area Measure Buddy</h3>
-        <p>Calcola l'area all'interno di una forma e la lunghezza del suo bordo (il perimetro), a partire da angoli che raggiungi a piedi con il GPS del telefono o che tocchi su una mappa.</p>
-        <p>Ogni angolo camminato è una posizione GPS misurata dal tuo telefono, con la precisione che ha fornito (per esempio ±4 m / ±13 ft). L'area è calcolata dagli angoli e include di quanto potrebbe sbagliare a causa del GPS.</p>
+        <p>Calcola l'area dentro una forma e la lunghezza del suo bordo (il perimetro), dagli angoli che raggiungi camminando con il GPS del telefono o che tocchi su una mappa.</p>
+        <p>Ogni angolo percorso è una posizione GPS misurata dal telefono, con la precisione che ha indicato (per esempio ±4 m / ±13 ft). L'area è calcolata dagli angoli e viene indicata con il margine di errore approssimativo dovuto al GPS.</p>
 
-        <h3>🚶 Walk the edge</h3>
-        <p>L'app si apre senza GPS. Tocca ▶️ Start e Android ti chiede la posizione. Poi cammina lungo il bordo, il più vicino possibile, tenendo il telefono davanti a te. Lo schermo resta acceso mentre cammini.</p>
+        <h3>🚶 Percorri il bordo</h3>
+        <p>L'app si apre senza GPS. Tocca ▶️ Avvia e Android chiede la tua posizione. Poi percorri il bordo, vicino a esso, tenendo il telefono davanti a te. Lo schermo resta acceso mentre cammini.</p>
         <ul>
-            <li>Adding corners as I walk (attivo all'inizio): un angolo viene aggiunto da solo ogni pochi metri (circa 10 piedi), quando il GPS è abbastanza buono (±20 m / ±66 ft o meglio).</li>
-            <li>📍 Add corner here: fermati su un angolo, aspetta un momento e toccalo. Per terreni con lati dritti, disattiva l'aggiunta mentre cammini e tocca 📍 solo a ogni angolo: di solito è più preciso.</li>
-            <li>↩️ Undo rimuove l'ultimo angolo; ✖ Cancel scarta la forma.</li>
-            <li>✓ Finish chiude la forma tornando al primo angolo e mostra il risultato. Servono almeno 3 angoli.</li>
+            <li>Aggiungi angoli camminando (attivo all'inizio): un angolo si aggiunge da solo ogni pochi metri (circa 10 piedi, o fino a 10 m / 33 ft quando il GPS è meno preciso), quando il GPS è abbastanza buono (±20 m / ±66 ft o meglio).</li>
+            <li>📍 Aggiungi angolo qui: mettiti su un angolo, aspetta un momento e tocca il pulsante. Per terreni con lati dritti, disattiva l'aggiunta camminando e tocca 📍 solo a ogni angolo: di solito è più preciso.</li>
+            <li>↩️ Annulla toglie l'ultimo angolo; ✖ Scarta elimina la forma.</li>
+            <li>✓ Termina chiude la forma tornando al primo angolo e mostra il risultato. Servono almeno 3 angoli.</li>
         </ul>
-        <p>Uscendo dall'app il GPS si spegne e la camminata va in pausa; quando torni, tocca ▶️ Carry on per aggiungere altri angoli.</p>
+        <p>Uscendo dall'app il GPS si spegne e il percorso va in pausa; al ritorno, tocca ▶️ Continua per aggiungere altri angoli.</p>
 
         <h3>🗺️ Tocca gli angoli su una mappa</h3>
-        <p>In 🗺️ Map, sposta e ingrandisci la mappa, poi tocca ogni angolo a turno. L'area e la lunghezza del bordo si aggiornano man mano. ↩️ Undo rimuove l'ultimo angolo, ✖ Clear ricomincia e 💾 Save conserva la forma.</p>
-        <p>Gli angoli sulla mappa sono precisi quanto i tuoi tocchi e la mappa stessa, quindi per loro non viene mostrata alcuna precisione GPS. La mappa viene da OpenStreetMap e richiede internet; 📍 My position (dopo ▶️ Start in 🚶 Walk) la centra dove ti trovi.</p>
+        <p>In 🗺️ Mappa, sposta e ingrandisci la mappa, poi tocca un angolo alla volta. L'area e la lunghezza del bordo si aggiornano man mano. ↩️ Annulla toglie l'ultimo angolo, ✖ Svuota ricomincia da capo e 💾 Salva questa forma la conserva.</p>
+        <p>Gli angoli sulla mappa sono precisi quanto i tuoi tocchi e la mappa stessa, quindi per loro non viene mostrata la precisione GPS. La mappa arriva da OpenStreetMap e richiede internet; 📍 La mia posizione (dopo ▶️ Avvia in 🚶 Cammina) la centra dove ti trovi.</p>
 
         <h3>📏 Il risultato</h3>
         <ul>
-            <li>Area: in m² o ettari, con piedi quadrati o acri tra parentesi (o al contrario negli USA, in Liberia e in Myanmar). Cambiala con Units in 📐 Saved.</li>
-            <li>Perimeter: la lunghezza del bordo tutto intorno.</li>
-            <li>About ±: per le forme camminate, di quanto potrebbe sbagliare l'area se ogni lato fosse fuori della precisione del GPS. Una camminata lenta con un buon segnale GPS (±3 a 5 m / ±10 a 16 ft) lo mantiene piccolo.</li>
-            <li>Se due lati si incrociano, l'app lo segnala: in quel caso l'area non ha significato. Usa Undo per tornare prima dell'incrocio.</li>
+            <li>Area: in m² o ettari, con piedi quadrati o acri tra parentesi (o al contrario negli USA, in Liberia e in Myanmar). Cambiala con Unità in 📐 Salvate.</li>
+            <li>Perimetro: la lunghezza di tutto il bordo.</li>
+            <li>Circa ±: per le forme percorse, di quanto potrebbe sbagliare l'area se ogni lato fosse spostato quanto la precisione GPS. Camminando lentamente con un buon segnale GPS (da ±3 a 5 m / da ±10 a 16 ft) resta piccolo.</li>
+            <li>Se due lati si incrociano, l'app lo segnala: in quel caso l'area non ha senso. Annulla gli angoli fino a prima dell'incrocio.</li>
         </ul>
 
         <h3>📐 Forme salvate</h3>
-        <p>Ogni forma salvata mostra il nome, l'area, il perimetro, come è stata creata (camminata o mappa) e quando. 🗺️ Show on map la disegna sulla mappa, ✏️ Rename ne cambia il nome e 🗑 Delete la rimuove. La versione gratuita conserva 3 forme; Pro ne conserva quante vuoi.</p>
+        <p>Ogni forma salvata mostra nome, area, perimetro, come è stata creata (camminando o sulla mappa) e quando. 🗺️ Vedi su mappa la disegna sulla mappa, ✏️ Rinomina ne cambia il nome e 🗑 Elimina la rimuove. La versione gratuita conserva 3 forme; Pro conserva quante ne vuoi.</p>
 
         <h3>💡 Consigli per un buon risultato</h3>
         <ul>
-            <li>Vai all'aperto, lontano da edifici alti e alberi, e aspetta che la precisione sia ±5 m (±16 ft) o migliore prima di iniziare.</li>
-            <li>Cammina piano e con passo regolare, il più vicino possibile al bordo.</li>
+            <li>Vai all'aperto, lontano da edifici alti e alberi, e prima di iniziare aspetta che la precisione sia ±5 m (±16 ft) o meglio.</li>
+            <li>Cammina lentamente e con passo costante, il più vicino possibile al bordo.</li>
             <li>Per un'area piccola (una stanza o un piccolo patio) il GPS non è abbastanza preciso: meglio un metro a nastro. Il GPS funziona meglio per giardini, campi e terreni di qualche centinaio di metri quadrati (qualche migliaio di piedi quadrati) o più.</li>
             <li>Misura due volte e confronta.</li>
         </ul>
 
         <h3>📄 Il manuale in PDF</h3>
-        <p>📤 Share the manual, in alto nella scheda 📖 Manual, crea questo manuale in PDF da salvare, inviare per email o stampare.</p>
-        <p>📄 Paper: A4 o Letter è il pulsante sotto questa sezione nella scheda Manual. Viene impostato in base alla tua regione; toccalo per cambiarlo. Il PDF usa il formato carta mostrato.</p>
+        <p>📤 Condividi, in cima alla scheda 📖 Manuale, crea questo manuale in PDF da salvare, inviare per email o stampare.</p>
+        <p>📄 Carta: A4 o Letter è il pulsante sotto questa sezione nella scheda Manuale. È impostato in base alla tua regione; toccalo per cambiarlo. Il PDF usa la carta indicata sul pulsante.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Pro è un unico pagamento per sempre. Nessun abbonamento.</p>
+        <p>Pro è un unico pagamento a vita. Nessun abbonamento.</p>
         <ul>
-            <li>Conserva quante forme vuoi (gratis: 3)</li>
-            <li>Condividi una forma come KML, per Google Earth e per la maggior parte delle app di mappe</li>
-            <li>Condividi tutte le tue forme come foglio di calcolo (CSV)</li>
+            <li>Conserva tutte le forme che vuoi (gratis: 3)</li>
+            <li>Condividi una forma in KML, per Google Earth e la maggior parte delle app di mappe</li>
+            <li>Condividi tutte le tue forme in un foglio di calcolo (CSV)</li>
         </ul>
-        <p>Tocca GO PRO in alto. Lo hai già acquistato, o hai un telefono nuovo con lo stesso account Google? Tocca Restore purchase.</p>
+        <p>Tocca PASSA A PRO in alto. L'hai già acquistato, o hai un nuovo telefono con lo stesso account Google? Tocca Ripristina acquisto.</p>
 
         <h3>🔒 La tua privacy</h3>
-        <p>Nessun account e nessun accesso. Le tue forme sono salvate solo su questo telefono: non ne viene fatto il backup e l'app non le invia mai da nessuna parte. La tua posizione viene usata solo mentre misuri in 🚶 Walk e per centrare la mappa in 🗺️ Map, mai in background. Le immagini della mappa vengono scaricate da OpenStreetMap, che vede quale parte della mappa viene mostrata, come qualsiasi sito di mappe. Nient'altro lascia il telefono, a meno che tu non condivida una forma, il foglio di calcolo o il manuale.</p>
+        <p>Nessun account e nessun accesso. Le tue forme sono salvate solo su questo telefono: non vengono incluse nei backup e l'app non le invia mai da nessuna parte. La tua posizione viene usata solo mentre misuri in 🚶 Cammina e per centrare la mappa in 🗺️ Mappa, mai in background. Le immagini della mappa vengono scaricate da OpenStreetMap, che vede quale parte della mappa è mostrata, come qualsiasi sito di mappe. Nient'altro lascia il telefono, a meno che non sia tu a condividere una forma, il foglio di calcolo o il manuale.</p>
 
         <h3>Informazioni</h3>
-        <p>Area Measure Buddy v1.7 (Build 8)</p>
+        <p>Area Measure Buddy v1.8 (Build 9)</p>
         <p>Editore: AppStack Studio</p>
 
         <h3>📐 PERCHÉ AREA MEASURE BUDDY</h3>
@@ -193,11 +194,14 @@
         </ul>
     </div>
 
+    <h2>Video di presentazione</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/it-area-measure-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/it-area-measure-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galleria degli screenshot</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/it-area-measure-buddy-walk.jpg" alt="Cammina lungo il bordo"><p><strong>1. Walk the edge</strong><br>Angoli dal GPS del tuo telefono, con la sua precisione.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/it-area-measure-buddy-map.jpg" alt="Tocca gli angoli su una mappa"><p><strong>2. Map</strong><br>Tocca gli angoli: area e perimetro man mano.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/it-area-measure-buddy-saved.jpg" alt="Forme salvate"><p><strong>3. Saved</strong><br>Le tue forme, nelle tue unità.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/it-area-measure-buddy-walk.jpg" alt="Cammina lungo il bordo"><p><strong>1. Percorri il bordo</strong><br>Angoli dal GPS del tuo telefono, con la sua precisione.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/it-area-measure-buddy-map.jpg" alt="Tocca gli angoli su una mappa"><p><strong>2. Mappa</strong><br>Tocca gli angoli: area e perimetro man mano.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/it-area-measure-buddy-saved.jpg" alt="Forme salvate"><p><strong>3. Salvate</strong><br>Le tue forme, nelle tue unità.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/it-area-measure-buddy-manual.jpg" alt="Il manuale"><p><strong>4. Il manuale</strong><br>Tutto spiegato, nell'app e come PDF.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Schermate: Area Measure Buddy 1.0 su telefoni Samsung Galaxy, con veri rilevamenti GPS e tocchi sulla mappa.</p>

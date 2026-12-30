@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BBF7D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #86EFAC; border: 1px solid #86EFAC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #86EFAC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>📐 Area Measure Buddy — Benutzerhandbuch</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Internationale Version</p>
-    <p class="app-lang-note">Die App ist auf Englisch. Schaltflächen- und Tab-Namen stehen hier auf Englisch, so wie du sie in der App siehst.</p>
+    <p class="app-lang-note">Diese App ist auf Deutsch: Stellen Sie Ihr Telefon oder nur diese App auf Deutsch ein (Einstellungen › Apps › Area Measure Buddy › Sprache). Schaltflächen und Bildschirmnamen sind hier so gezeigt, wie Sie sie in der App sehen.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/area-measure-buddy-feature-banner.png" alt="Area Measure Buddy: Gärten, Felder und Grundstücke" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/de/index.html">&larr; Zurück zu AppStack Studio</a></p>
     <div>
@@ -117,62 +118,62 @@
 
     <div class="section-box">
         <h2>📖 Area Measure Buddy Handbuch</h2>
-        <p>Alles unten ist der Text der Anleitung aus der App (Tab 📖 Manual), übersetzt.</p>
+        <p>Alles unten ist der Text der Anleitung aus der App (Tab 📖 Anleitung), übersetzt.</p>
         <h3>👋 Was Area Measure Buddy macht</h3>
-        <p>Die App berechnet die Fläche innerhalb einer Form und die Länge ihres Rands (den Umfang), aus Ecken, zu denen du mit dem GPS deines Handys gehst oder die du auf einer Karte antippst.</p>
-        <p>Jede abgegangene Ecke ist eine GPS-Position, die dein Handy gemessen hat, mit der Genauigkeit, die es angegeben hat (zum Beispiel ±4 m / ±13 ft). Die Fläche wird aus den Ecken berechnet und kommt mit einer Angabe, wie weit sie wegen des GPS ungefähr danebenliegen könnte.</p>
+        <p>Es berechnet die Fläche innerhalb einer Form und die Länge ihres Randes (den Umfang) aus Ecken, die Sie entweder mit dem GPS Ihres Handys abgehen oder auf einer Karte antippen.</p>
+        <p>Jede abgegangene Ecke ist eine GPS-Position, die Ihr Handy gemessen hat, mit der angegebenen Genauigkeit (zum Beispiel ±4 m / ±13 ft). Die Fläche wird aus den Ecken berechnet und zeigt dazu, wie weit sie wegen des GPS etwa danebenliegen könnte.</p>
 
-        <h3>🚶 Den Rand abgehen</h3>
-        <p>Die App öffnet sich ohne GPS. Tippe auf ▶️ Start, und Android fragt nach deinem Standort. Geh dann den Rand ab, nah an ihm entlang, und halte das Handy vor dir. Der Bildschirm bleibt an, während du gehst.</p>
+        <h3>🚶 Am Rand entlanggehen</h3>
+        <p>Die App öffnet ohne GPS. Tippen Sie auf ▶️ Starten, dann fragt Android nach Ihrem Standort. Gehen Sie anschließend dicht am Rand entlang und halten Sie das Handy vor sich. Der Bildschirm bleibt beim Gehen an.</p>
         <ul>
-            <li>Adding corners as I walk (am Anfang an): Alle paar Meter (etwa 10 Fuß) wird von selbst eine Ecke hinzugefügt, wenn das GPS gut genug ist (±20 m / ±66 ft oder besser).</li>
-            <li>📍 Add corner here: Stell dich auf eine Ecke, warte einen Moment und tippe darauf. Bei Grundstücken mit geraden Kanten schalte das Hinzufügen beim Gehen aus und tippe nur an jeder Ecke auf 📍: Das ist meist genauer.</li>
-            <li>↩️ Undo entfernt die letzte Ecke; ✖ Cancel verwirft die Form.</li>
-            <li>✓ Finish schließt die Form zurück zur ersten Ecke und zeigt das Ergebnis. Du brauchst mindestens 3 Ecken.</li>
+            <li>Ecken beim Gehen hinzufügen (anfangs an): Alle paar Meter (etwa 10 Fuß, oder bis zu 10 m / 33 ft, wenn das GPS ungenauer ist) wird von selbst eine Ecke hinzugefügt, wenn das GPS gut genug ist (±20 m / ±66 ft oder besser).</li>
+            <li>📍 Ecke hier hinzufügen: Stellen Sie sich auf eine Ecke, warten Sie einen Moment und tippen Sie auf die Schaltfläche. Bei Grundstücken mit geraden Seiten schalten Sie das Hinzufügen beim Gehen aus und tippen nur an jeder Ecke auf 📍: Das ist meist genauer.</li>
+            <li>↩️ Rückgängig entfernt die letzte Ecke; ✖ Verwerfen löscht die ganze Form.</li>
+            <li>✓ Fertig schließt die Form zurück zur ersten Ecke und zeigt das Ergebnis. Sie brauchen mindestens 3 Ecken.</li>
         </ul>
-        <p>Wenn du die App verlässt, wird das GPS ausgeschaltet und der Gang pausiert; wenn du zurückkommst, tippe auf ▶️ Carry on, um weitere Ecken hinzuzufügen.</p>
+        <p>Wenn Sie die App verlassen, wird das GPS ausgeschaltet und das Gehen pausiert; tippen Sie nach der Rückkehr auf ▶️ Weiter, um weitere Ecken hinzuzufügen.</p>
 
-        <h3>🗺️ Die Ecken auf einer Karte antippen</h3>
-        <p>Verschiebe und zoome auf 🗺️ Map die Karte und tippe dann nacheinander jede Ecke an. Die Fläche und die Länge des Rands aktualisieren sich dabei. ↩️ Undo entfernt die letzte Ecke, ✖ Clear beginnt von vorn und 💾 Save speichert die Form.</p>
-        <p>Karten-Ecken sind so genau wie deine Tipps und die Karte selbst, daher wird für sie keine GPS-Genauigkeit angezeigt. Die Karte stammt von OpenStreetMap und braucht Internet; 📍 My position (nach ▶️ Start auf 🚶 Walk) zentriert sie auf deinen Standort.</p>
+        <h3>🗺️ Ecken auf einer Karte antippen</h3>
+        <p>Verschieben und zoomen Sie auf 🗺️ Karte die Karte und tippen Sie dann nacheinander jede Ecke an. Fläche und Randlänge werden laufend aktualisiert. ↩️ Rückgängig entfernt die letzte Ecke, ✖ Leeren beginnt neu, und 💾 Diese Form speichern behält sie.</p>
+        <p>Ecken auf der Karte sind so genau wie Ihr Tippen und die Karte selbst, daher wird für sie keine GPS-Genauigkeit angezeigt. Die Karte stammt von OpenStreetMap und braucht Internet; 📍 Meine Position (nach ▶️ Starten auf 🚶 Gehen) zentriert sie dort, wo Sie sind.</p>
 
         <h3>📏 Das Ergebnis</h3>
         <ul>
-            <li>Area: in m² oder Hektar, mit Quadratfuß oder Acres in Klammern (in den USA, Liberia und Myanmar umgekehrt). Ändere es mit Units auf 📐 Saved.</li>
-            <li>Perimeter: die Länge des gesamten Rands rundherum.</li>
-            <li>About ±: bei abgegangenen Formen, wie weit die Fläche ungefähr danebenliegen könnte, wenn jede Kante um die GPS-Genauigkeit abweicht. Ein langsamer Gang mit gutem GPS-Fix (±3 bis 5 m / ±10 bis 16 ft) hält den Wert klein.</li>
-            <li>Wenn sich zwei Kanten kreuzen, sagt die App das: Die Fläche ist dann nicht aussagekräftig. Gehe mit Undo hinter die Kreuzung zurück.</li>
+            <li>Fläche: in m² oder Hektar, mit Quadratfuß oder Acres in Klammern (in den USA, Liberia und Myanmar umgekehrt). Ändern Sie das mit Einheiten auf 📐 Formen.</li>
+            <li>Umfang: die Länge des Randes einmal ganz herum.</li>
+            <li>Etwa ±: bei abgegangenen Formen, wie weit die Fläche etwa danebenliegen könnte, wenn jede Seite um die GPS-Genauigkeit verschoben wäre. Langsames Gehen mit gutem GPS-Empfang (±3 bis 5 m / ±10 bis 16 ft) hält den Wert klein.</li>
+            <li>Wenn sich zwei Seiten kreuzen, meldet die App das: Die Fläche ist dann nicht aussagekräftig. Machen Sie die Ecken bis vor die Kreuzung rückgängig.</li>
         </ul>
 
         <h3>📐 Gespeicherte Formen</h3>
-        <p>Jede gespeicherte Form zeigt ihren Namen, ihre Fläche, ihren Umfang, wie sie erstellt wurde (abgegangen oder per Karte) und wann. 🗺️ Show on map zeichnet sie auf die Karte, ✏️ Rename ändert ihren Namen und 🗑 Delete entfernt sie. Die kostenlose Version speichert 3 Formen; Pro beliebig viele.</p>
+        <p>Jede gespeicherte Form zeigt Name, Fläche, Umfang, wie sie entstanden ist (abgegangen oder Karte) und wann. 🗺️ Karte zeigen zeichnet sie auf die Karte, ✏️ Umbenennen ändert ihren Namen und 🗑 Löschen entfernt sie. Die kostenlose Version speichert 3 Formen; Pro so viele, wie Sie möchten.</p>
 
         <h3>💡 Tipps für ein gutes Ergebnis</h3>
         <ul>
-            <li>Geh nach draußen, weg von hohen Gebäuden und Bäumen, und warte, bis die Genauigkeit ±5 m (±16 ft) oder besser ist, bevor du anfängst.</li>
-            <li>Geh langsam und gleichmäßig, so nah am Rand, wie du kannst.</li>
-            <li>Für eine kleine Fläche (ein Zimmer oder eine kleine Terrasse) ist GPS nicht genau genug: Ein Maßband ist besser. GPS funktioniert am besten bei Gärten, Feldern und Grundstücken von einigen hundert Quadratmetern (ein paar tausend Quadratfuß) oder mehr.</li>
-            <li>Miss zweimal und vergleiche.</li>
+            <li>Gehen Sie nach draußen, weg von hohen Gebäuden und Bäumen, und warten Sie vor dem Start, bis die Genauigkeit ±5 m (±16 ft) oder besser ist.</li>
+            <li>Gehen Sie langsam und gleichmäßig, so dicht am Rand wie möglich.</li>
+            <li>Für eine kleine Fläche (ein Zimmer oder eine kleine Terrasse) ist GPS nicht genau genug: Ein Maßband ist besser. GPS eignet sich am besten für Gärten, Felder und Grundstücke ab einigen hundert Quadratmetern (einigen tausend Quadratfuß).</li>
+            <li>Messen Sie zweimal und vergleichen Sie.</li>
         </ul>
 
-        <h3>📄 Das Handbuch als PDF</h3>
-        <p>📤 Share the manual oben auf dem Tab 📖 Manual macht dieses Handbuch zu einem PDF zum Speichern, Mailen oder Drucken.</p>
-        <p>📄 Paper: A4 oder Letter ist der Button unter diesem Abschnitt auf dem Tab Manual. Es wird nach deiner Region eingestellt; tippe darauf, um es zu ändern. Das PDF nutzt das Papier, das dort steht.</p>
+        <h3>📄 Die Anleitung als PDF</h3>
+        <p>📤 Anleitung teilen, oben im Tab 📖 Anleitung, erstellt diese Anleitung als PDF zum Speichern, Mailen oder Drucken.</p>
+        <p>📄 Papier: A4 oder Letter ist die Schaltfläche unter diesem Abschnitt im Tab Anleitung. Sie wird nach Ihrer Region eingestellt; tippen Sie darauf, um sie zu ändern. Das PDF verwendet das angezeigte Papier.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Pro ist eine Einmalzahlung, für immer. Kein Abo.</p>
+        <p>Pro ist eine einmalige Zahlung. Kein Abo.</p>
         <ul>
-            <li>Beliebig viele Formen speichern (kostenlos: 3)</li>
+            <li>So viele Formen speichern, wie Sie möchten (kostenlos: 3)</li>
             <li>Eine Form als KML teilen, für Google Earth und die meisten Karten-Apps</li>
-            <li>Alle deine Formen als Tabelle (CSV) teilen</li>
+            <li>Alle Ihre Formen als Tabelle (CSV) teilen</li>
         </ul>
-        <p>Tippe oben auf GO PRO. Hast du es schon gekauft oder bist du mit demselben Google-Konto auf einem neuen Handy? Tippe auf Restore purchase.</p>
+        <p>Tippen Sie oben auf PRO HOLEN. Schon gekauft oder ein neues Handy mit demselben Google-Konto? Tippen Sie auf Kauf wiederherstellen.</p>
 
-        <h3>🔒 Deine Privatsphäre</h3>
-        <p>Kein Konto und keine Anmeldung. Deine Formen werden nur auf diesem Handy gespeichert: Sie werden nicht gesichert, und die App sendet sie nie irgendwohin. Dein Standort wird nur genutzt, während du auf 🚶 Walk misst und um die Karte auf 🗺️ Map zu zentrieren, nie im Hintergrund. Die Kartenbilder werden von OpenStreetMap geladen, das wie jede Karten-Website sieht, welcher Teil der Karte angezeigt wird. Sonst verlässt nichts dein Handy, außer wenn du selbst eine Form, die Tabelle oder das Handbuch teilst.</p>
+        <h3>🔒 Ihre Privatsphäre</h3>
+        <p>Kein Konto und keine Anmeldung. Ihre Formen werden nur auf diesem Handy gespeichert: Sie werden nicht gesichert, und die App sendet sie nie irgendwohin. Ihr Standort wird nur verwendet, während Sie auf 🚶 Gehen messen, und um die Karte auf 🗺️ Karte zu zentrieren, nie im Hintergrund. Die Kartenbilder werden von OpenStreetMap geladen, das wie jede Karten-Website sieht, welcher Teil der Karte angezeigt wird. Sonst verlässt nichts Ihr Handy, außer Sie teilen selbst eine Form, die Tabelle oder die Anleitung.</p>
 
-        <h3>Über uns</h3>
-        <p>Area Measure Buddy v1.7 (Build 8)</p>
+        <h3>Über</h3>
+        <p>Area Measure Buddy v1.8 (Build 9)</p>
         <p>Herausgeber: AppStack Studio</p>
 
         <h3>📐 WARUM AREA MEASURE BUDDY</h3>
@@ -193,11 +194,14 @@
         </ul>
     </div>
 
+    <h2>Präsentationsvideo</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/de-area-measure-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/de-area-measure-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>App-Screenshots</h2>
     <div class="screenshot-grid">
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/de-area-measure-buddy-walk.jpg" alt="Den Rand abgehen"><p><strong>1. Den Rand abgehen</strong><br>Ecken vom GPS deines Handys, mit seiner Genauigkeit.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/de-area-measure-buddy-map.jpg" alt="Die Ecken auf einer Karte antippen"><p><strong>2. Map</strong><br>Tippe die Ecken an: Fläche und Umfang laufend.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/de-area-measure-buddy-saved.jpg" alt="Gespeicherte Formen"><p><strong>3. Saved</strong><br>Deine Formen, in deinen Einheiten.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/de-area-measure-buddy-map.jpg" alt="Die Ecken auf einer Karte antippen"><p><strong>2. Karte</strong><br>Tippe die Ecken an: Fläche und Umfang laufend.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/de-area-measure-buddy-saved.jpg" alt="Gespeicherte Formen"><p><strong>3. Formen</strong><br>Deine Formen, in deinen Einheiten.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/area-measure-buddy/de-area-measure-buddy-manual.jpg" alt="Das Handbuch"><p><strong>4. Das Handbuch</strong><br>Alles erklärt, in der App und als PDF.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Screenshots: Area Measure Buddy 1.0 auf Samsung-Galaxy-Handys, mit echten GPS-Fixes und Kartentipps.</p>
