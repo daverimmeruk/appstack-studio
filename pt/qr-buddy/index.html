@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manual do usuário e capturas de tela — QR Buddy</title>
-    <meta name="description" content="O QR Buddy lê QR codes e códigos de barras com o leitor do Google e mostra primeiro o que há neles: os links são verificados e só abrem quando você toca em Open. Crie QR codes para Wi-Fi, links e contatos. Sem anúncios, sem permissão de câmera, sem conta. Um único pagamento, sem assinatura.">
+    <meta name="description" content="O QR Buddy lê QR codes e códigos de barras com o leitor do Google e mostra primeiro o que há neles: os links são verificados e só abrem quando você toca em “Abrir no navegador”. Crie QR codes para Wi-Fi, links e contatos. Sem anúncios, sem permissão de câmera, sem conta. Um único pagamento, sem assinatura.">
     <style>
         body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
         h1 { color: #818CF8; }
@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #C7D2FE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #818CF8; border: 1px solid #818CF8; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #818CF8; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🔳 QR Buddy — Manual do usuário</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versão internacional</p>
-    <p class="app-lang-note">O app está em inglês. Os nomes de botões e abas aparecem aqui em inglês, como você vai vê-los no app.</p>
+    <p class="app-lang-note">Este app está em português: coloque o celular, ou só este app, em português (Configurações › Apps › QR Buddy › Idioma). Os nomes dos botões e das telas aparecem aqui como você os vê no app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/qr-buddy/qr-buddy-feature-banner.png" alt="QR Buddy: leia, verifique e crie QR codes" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/pt/index.html">&larr; Voltar para o AppStack Studio</a></p>
     <div>
@@ -120,57 +121,57 @@
         <p>Tudo abaixo é o mesmo texto do Manual do app (aba 📖 Manual), traduzido.</p>
 
         <h3>👋 O que o QR Buddy faz</h3>
-        <p>O QR Buddy lê QR codes e códigos de barras e mostra o que há neles: um link, uma rede Wi-Fi, um contato, um número de telefone, um e-mail, um texto, um local, um evento de calendário ou um número de produto. Ele também cria QR codes para você compartilhar ou imprimir.</p>
-        <p>A tela da câmera é o leitor de códigos do Google, integrado ao Android por meio do Google Play services. Ele funciona no próprio celular, então o app não precisa de permissão para usar a sua câmera.</p>
+        <p>O QR Buddy lê QR codes e códigos de barras e mostra o que há neles: um link, uma rede Wi-Fi, um contato, um número de telefone, um e-mail, um texto, um local, um evento da agenda ou um número de produto. Ele também cria QR codes para você compartilhar ou imprimir.</p>
+        <p>A tela da câmera é o leitor de códigos do Google, integrado ao Android pelo Google Play Services. Ele funciona no celular, então o app não precisa de permissão para usar sua câmera.</p>
 
-        <h3>📷 Lendo um código</h3>
-        <p>Em 📷 Scan, toque em 📷 Scan with the camera e segure o celular com o código dentro da moldura. A leitura é automática.</p>
-        <p>Para ler um código em uma imagem que você já tem (uma captura de tela ou uma foto), toque em 🖼️ Scan a code in a photo e escolha a imagem. O seletor de fotos do Android entrega ao app apenas a imagem que você escolher. Se a imagem tiver mais de um código, você escolhe qual.</p>
-        <p>Na primeira vez, o Android pode levar um instante para preparar o leitor.</p>
+        <h3>📷 Escanear um código</h3>
+        <p>Em 📷 Escanear, toque em 📷 Escanear com a câmera e segure o celular de modo que o código fique dentro da moldura. O código é lido sozinho.</p>
+        <p>Para ler um código em uma imagem que você já tem (uma captura de tela ou uma foto), toque em 🖼️ Escanear código de foto e escolha a imagem. O seletor de fotos do Android dá ao app só a imagem que você escolhe. Se uma imagem tiver mais de um código, você escolhe qual.</p>
+        <p>Na primeira vez, o Android pode levar um momento para preparar o leitor.</p>
 
         <h3>🔗 Links e segurança</h3>
-        <p>Um link nunca abre sozinho. Primeiro você vê o nome do site em negrito e o endereço completo, e depois toca em 🌐 Open in the browser se quiser abrir.</p>
-        <p>O QR Buddy verifica o endereço em busca de sinais de alerta: um endereço que não é seguro (https), um link encurtado que esconde o endereço real, um número no lugar do nome do site, um endereço sem um nome de site claro, letras parecidas de outros alfabetos, um "@" antes do nome do site, nomes de site com muitas partes e nomes terminados em .zip ou .mov que parecem nomes de arquivo. Se houver um sinal de alerta, ele pergunta mais uma vez antes de abrir.</p>
-        <p>As verificações olham apenas o endereço (nada é consultado na internet), então a ausência de alertas não prova que um site é seguro. Abra apenas links de pessoas e lugares em que você confia e nunca digite senhas ou dados de cartão em um site que você acessou por um código que não esperava.</p>
+        <p>Um link nunca abre sozinho. Primeiro você vê o nome do site em negrito e o endereço completo; depois, se quiser, toque em 🌐 Abrir no navegador.</p>
+        <p>O QR Buddy verifica o endereço em busca de sinais de alerta: um endereço não seguro (sem https), um link encurtado que esconde o endereço verdadeiro, um número em vez do nome de um site, um endereço sem um nome de site claro, letras parecidas de outros alfabetos, um "@" antes do nome do site, nomes de sites com muitas partes e nomes terminados em .zip ou .mov que parecem nomes de arquivo. Se houver um sinal de alerta, ele pergunta mais uma vez antes de abrir.</p>
+        <p>As verificações olham só o endereço (nada é consultado on-line), então a falta de alertas não prova que um site é seguro. Abra só links de pessoas e lugares em que você confia e nunca digite senhas nem dados de cartão em um site aberto por um código que você não esperava.</p>
 
         <h3>📶 Wi-Fi, contatos e mais</h3>
         <ul>
-            <li>📶 Wi-Fi: veja o nome da rede e a senha. No Android 11 e mais novo, 📶 Join this network abre a tela do próprio Android para salvar a rede (não vale para redes WEP antigas). Você também pode copiar a senha ou abrir os ajustes de Wi-Fi.</li>
-            <li>👤 Contato: adicione aos seus contatos (o app de contatos abre com os dados já preenchidos).</li>
-            <li>📞 Telefone, ✉️ E-mail, 💬 Mensagem de texto: abre o app de telefone, e-mail ou mensagens pronto para usar; nada é enviado até você enviar por lá.</li>
-            <li>📍 Local e 📅 Evento de calendário: abrem no seu app de mapas ou de calendário.</li>
-            <li>📦 Código de barras de produto: mostra o número; você pode pesquisá-lo na web.</li>
+            <li>📶 Wi-Fi: veja o nome e a senha da rede. No Android 11 e versões mais recentes, 📶 Entrar nesta rede abre a tela do próprio Android para salvá-la (não vale para redes WEP antigas). Você também pode copiar a senha ou abrir as configurações de Wi-Fi, por exemplo se o Android não conseguir adicionar a rede.</li>
+            <li>👤 Contato: adicione aos seus contatos (seu app de contatos abre com os dados já preenchidos).</li>
+            <li>📞 Telefone, ✉️ E-mail, 💬 Mensagem de texto: abre seu app de telefone, e-mail ou mensagens com tudo pronto; nada é enviado até você enviar por lá.</li>
+            <li>📍 Localização e 📅 Evento da agenda: abrem no seu app de mapas ou de agenda.</li>
+            <li>📦 Código de barras de produto: mostra o número; você pode buscá-lo na web.</li>
         </ul>
         <p>Todo resultado pode ser copiado ou compartilhado.</p>
 
-        <h3>🕘 History</h3>
-        <p>Cada leitura vai para 🕘 History, na aba 📷 Scan, da mais recente para a mais antiga. Toque em uma leitura para vê-la de novo, ou exclua. 🗑 Clear history apaga todas as leituras (os códigos salvos são mantidos).</p>
-        <p>O Free guarda as suas 20 leituras mais recentes; as mais antigas são removidas conforme chegam novas. O Pro guarda todas, permite 🔍 Find in history e oferece a 📊 planilha do histórico (CSV) para Excel ou Google Sheets. Com palavras em 🔍 Find, a planilha traz apenas as leituras encontradas.</p>
+        <h3>🕘 Histórico</h3>
+        <p>Cada escaneamento vai para 🕘 Histórico, na aba 📷 Escanear, com os mais recentes primeiro. Toque em um escaneamento para vê-lo de novo ou excluí-lo. 🗑 Limpar tudo exclui todos os escaneamentos (os códigos salvos são mantidos).</p>
+        <p>A versão grátis mantém seus 20 escaneamentos mais recentes; os mais antigos são removidos conforme chegam novos. O Pro mantém todos, permite usar 🔍 Buscar no histórico e oferece a 📊 planilha do histórico (CSV) para Excel ou Google Sheets. Com palavras em 🔍 Buscar no histórico, a planilha contém só os escaneamentos encontrados.</p>
 
-        <h3>✏️ Criando um QR code</h3>
-        <p>Em ✏️ Make, escolha o que o código deve conter: 🔗 Link, 📶 Wi-Fi, 🔤 Text, 👤 Contact, 📞 Phone ou ✉️ Email. Preencha os dados e toque em Make.</p>
-        <p>O código aparece grande na tela, pronto para outro celular ler. 📤 Share as a picture salva ou envia o código como imagem PNG. 💾 Save guarda em ⭐ Saved codes.</p>
-        <p>Um código de Wi-Fi permite que seus convidados entrem na sua rede sem digitar a senha. Teste um código novo lendo-o com outro celular antes de imprimir.</p>
+        <h3>✏️ Como criar um QR code</h3>
+        <p>Em ✏️ Criar, escolha o que o código deve conter: 🔗 Link, 📶 Wi-Fi, 🔤 Texto, 👤 Contato, 📞 Telefone ou ✉️ E-mail. Preencha os dados e toque em Criar.</p>
+        <p>O código aparece grande na tela, pronto para outro celular escanear. 📤 Compartilhar como imagem salva ou envia o código como imagem PNG. 💾 Salvar o guarda em ⭐ Códigos salvos.</p>
+        <p>Um código de Wi-Fi permite que visitas entrem na sua rede sem digitar a senha. Confira um código novo escaneando-o com outro celular antes de imprimir.</p>
 
-        <h3>⭐ Free e Pro</h3>
-        <p>Free: leitura com a câmera e a partir de fotos, verificação de links, todas as ações, criação de todos os tipos de código, compartilhamento como imagem, as 20 leituras mais recentes e até 5 códigos salvos. Sem anúncios.</p>
-        <p>Pro (um único pagamento, sem assinatura): o histórico completo, 🔍 Find in history, a 📊 planilha do histórico, códigos salvos ilimitados e 🖨️ cartões QR para imprimir (PDF): o código grande em uma página A4 ou Letter com os detalhes escritos embaixo, por exemplo um cartão de Wi-Fi para convidados.</p>
-        <p>📄 Paper: A4 ou Letter, em ✏️ Make (com o Pro) e na aba Manual. É definido pela sua região; toque para mudar. Cada PDF usa o papel que aparece ali.</p>
-        <p>Toque em GO PRO no alto da tela. Restore purchase recupera o Pro em um celular novo com a mesma conta Google.</p>
+        <h3>⭐ Grátis e Pro</h3>
+        <p>Grátis: escanear com a câmera e a partir de fotos, verificação de links, todas as ações, criar todos os tipos de códigos, compartilhá-los como imagem, os 20 escaneamentos mais recentes e até 5 códigos salvos. Sem anúncios.</p>
+        <p>Pro (um único pagamento, sem assinatura): todo o histórico, 🔍 Buscar no histórico, a 📊 planilha do histórico, códigos salvos ilimitados e 🖨️ cartões QR para imprimir (PDF): o código em tamanho grande em uma página A4 ou Letter com os dados escritos embaixo, por exemplo, um cartão de Wi-Fi para visitas.</p>
+        <p>📄 Papel: A4 ou Letter, em ✏️ Criar (com o Pro) e na aba Manual. É definido pela sua região; toque para mudar. Todo PDF usa o papel mostrado.</p>
+        <p>Toque em SEJA PRO no topo. Restaurar compra traz o Pro de volta em um celular novo com a mesma conta Google.</p>
 
         <h3>🔒 Privacidade</h3>
-        <p>Sem conta, sem login e sem anúncios. Seu histórico e seus códigos salvos ficam apenas no armazenamento próprio do app neste celular. O QR Buddy não tem servidores: a leitura, a verificação de links e a criação de códigos acontecem no celular. Algo só sai do celular quando você compartilha, ou quando escolhe abrir um link, ligar, enviar um e-mail ou entrar em uma rede.</p>
-        <p>Desinstalar o app apaga o histórico e os códigos salvos. O Google Play cuida da compra do Pro.</p>
+        <p>Sem conta, sem login e sem anúncios. Seu histórico e seus códigos salvos ficam só no armazenamento do próprio app neste celular. O QR Buddy não tem servidores: o escaneamento, a verificação de links e a criação de códigos acontecem no celular. Algo só sai do celular quando você compartilha, ou quando escolhe abrir um link, ligar, enviar um e-mail ou entrar em uma rede.</p>
+        <p>Desinstalar o app exclui o histórico e os códigos salvos. O Google Play cuida da compra do Pro.</p>
 
         <h3>Sobre</h3>
-        <p>QR Buddy v1.4 (Build 5)</p>
+        <p>QR Buddy v1.5 (compilação 6)</p>
         <p>Editor: AppStack Studio</p>
 
         <h3>⚡ POR QUE O QR BUDDY</h3>
         <table class="rival-table">
             <tr><th>Pergunta</th><th>Muitos apps de QR</th><th>QR Buddy</th></tr>
             <tr><td>Anúncios</td><td>Muitas vezes anúncios em tela cheia depois de cada leitura</td><td><strong>Sem anúncios, nunca</strong></td></tr>
-            <tr><td>Links</td><td>Muitas vezes abrem na hora</td><td><strong>Mostrados e verificados antes em busca de sinais de alerta; só abrem quando você toca em Open</strong></td></tr>
+            <tr><td>Links</td><td>Muitas vezes abrem na hora</td><td><strong>Mostrados e verificados antes em busca de sinais de alerta; só abrem quando você toca em “Abrir no navegador”</strong></td></tr>
             <tr><td>Permissões</td><td>Câmera e, às vezes, localização ou telefone</td><td><strong>Sem permissão de câmera, localização ou contatos: o leitor do Google entrega apenas o que o código diz</strong></td></tr>
             <tr><td>Preço</td><td>Assinaturas semanais ou anuais</td><td><strong>Ler e criar é grátis; o Pro é um único pagamento para sempre (sem assinatura)</strong></td></tr>
         </table>
@@ -187,12 +188,15 @@
             <li>Seu histórico e seus códigos salvos ficam apenas no seu celular.</li>
         </ul>
     </div>
+    <h2>Vídeo de apresentação</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/qr-buddy/pt-qr-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/qr-buddy/pt-qr-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galeria de capturas de tela do app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/qr-buddy/pt-qr-buddy-history.jpg" alt="Histórico de leituras"><p><strong>1. Scan</strong><br>Leia com a câmera ou a partir de uma foto; toda leitura vai para o histórico.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/qr-buddy/qr-buddy-link.jpg" alt="Um link com sinais de alerta"><p><strong>2. Links verificados</strong><br>O endereço e seus sinais de alerta antes de abrir qualquer coisa.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/qr-buddy/qr-buddy-wifi.jpg" alt="Um código de Wi-Fi lido"><p><strong>3. Wi-Fi</strong><br>Entre pela tela do próprio Android ou copie a senha.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/qr-buddy/pt-qr-buddy-make.jpg" alt="Um QR code de Wi-Fi criado no app"><p><strong>4. Make</strong><br>Um código de Wi-Fi para convidados, pronto para mostrar, compartilhar ou imprimir.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/qr-buddy/pt-qr-buddy-history.jpg" alt="Histórico de leituras"><p><strong>1. Escanear</strong><br>Leia com a câmera ou a partir de uma foto; toda leitura vai para o histórico.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/qr-buddy/pt-qr-buddy-link.jpg" alt="Um link com sinais de alerta"><p><strong>2. Links verificados</strong><br>O endereço e seus sinais de alerta antes de abrir qualquer coisa.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/qr-buddy/pt-qr-buddy-wifi.jpg" alt="Um código de Wi-Fi lido"><p><strong>3. Wi-Fi</strong><br>Entre pela tela do próprio Android ou copie a senha.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/qr-buddy/pt-qr-buddy-make.jpg" alt="Um QR code de Wi-Fi criado no app"><p><strong>4. Criar</strong><br>Um código de Wi-Fi para convidados, pronto para mostrar, compartilhar ou imprimir.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Capturas de tela: QR Buddy 1.0 em celulares Samsung Galaxy, com códigos de teste inventados.</p>
     
