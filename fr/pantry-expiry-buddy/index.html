@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #FED7AA; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #FB923C; border: 1px solid #FB923C; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #FB923C; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🥫 Pantry Expiry Buddy — Manuel d'utilisation</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Version internationale</p>
-    <p class="app-lang-note">L'app est en anglais. Les noms des boutons et des onglets sont montrés ici en anglais, tels que vous les verrez dans l'app.</p>
+    <p class="app-lang-note">Cette application est en français : réglez votre téléphone, ou seulement cette application, en français (Paramètres › Applications › Pantry Expiry Buddy › Langue). Les noms des boutons et des écrans sont indiqués ici tels que vous les voyez dans l'application.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/pantry-expiry-buddy-feature-banner.png" alt="Pantry Expiry Buddy : sachez quoi manger en premier" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">&larr; Retour à AppStack Studio</a></p>
     <div>
@@ -117,62 +118,62 @@
 
     <div class="section-box">
         <h2>📖 Manuel de Pantry Expiry Buddy</h2>
-        <p>Tout ce qui suit est le même texte que le Manuel de l'app (onglet 📖 Manual), traduit.</p>
+        <p>Tout ce qui suit est le même texte que le Manuel de l'app (onglet 📖 Manuel), traduit.</p>
 
         <h3>👋 Ce que fait Pantry Expiry Buddy</h3>
-        <p>Pantry Expiry Buddy tient la liste des aliments de votre réfrigérateur, congélateur et placards avec la date de chaque emballage, et montre ce qu'il faut manger en premier. Un rappel chaque matin vous dit quoi utiliser aujourd'hui ou demain, et une liste de courses garde la trace de ce qu'il faut acheter.</p>
-        <p>Tout reste sur votre téléphone : pas de compte et pas de publicité.</p>
+        <p>Pantry Expiry Buddy tient la liste des aliments de votre réfrigérateur, de votre congélateur et de vos placards avec la date de chaque emballage, et montre quoi manger en premier. Un rappel chaque matin vous dit quoi utiliser aujourd'hui ou demain, et une liste de courses garde la trace de ce qu'il faut acheter.</p>
+        <p>Tout reste sur votre téléphone : pas de compte et pas de publicité.</p>
 
-        <h3>➕ Ajouter un aliment</h3>
-        <p>Dans 🥫 Pantry, touchez ➕ Add food. Saisissez le nom, et la quantité si vous voulez (par ex. 2 boîtes), choisissez où il se trouve (🥛 Fridge, 🧊 Freezer ou 🥫 Cupboard) et la date de l'emballage. Utilisez les boutons rapides (+3 days, +1 week, +1 month) ou 📅 Pick the date.</p>
-        <p>Choisissez de quelle date il s'agit : « Use by » (DLC) ou « Best before » (DDM), ou « No date » pour un aliment sans date.</p>
+        <h3>➕ Ajouter des aliments</h3>
+        <p>Dans 🥫 Réserve, touchez ➕ Nouvel aliment. Saisissez le nom et, si vous voulez, la quantité (p. ex. 2 boîtes), choisissez où il se trouve (🥛 Réfrigérateur, 🧊 Congélateur ou 🥫 Placard) et la date de l'emballage. Utilisez les boutons rapides (+3 jours, +1 semaine, +1 mois) ou 📅 Choisir la date.</p>
+        <p>Choisissez de quelle date il s'agit : "À consommer jusqu'au (sécurité)" ou "À consommer de préférence avant le (qualité)", ou "Pas de date" pour un aliment qui n'en a pas.</p>
 
         <h3>📷 Scanner un code-barres</h3>
-        <p>Touchez 📷 Scan a barcode et tenez le téléphone devant le code-barres de l'emballage. L'écran de l'appareil photo est le lecteur de codes de Google, intégré à Android via les services Google Play, donc l'application n'a pas besoin d'autorisation pour utiliser votre appareil photo.</p>
-        <p>La première fois que vous scannez un produit, saisissez son nom. Pantry Expiry Buddy s'en souvient sur votre téléphone, donc la fois suivante le nom et le lieu sont remplis pour vous : vous n'ajoutez que la date. Rien n'est recherché en ligne.</p>
-        <p>La première fois, Android peut mettre un moment à préparer le scanner.</p>
+        <p>Touchez 📷 Scanner un code et tenez le téléphone au-dessus du code-barres de l'emballage. L'écran de l'appareil photo est le lecteur de codes de Google, intégré à Android par les services Google Play : l'app n'a donc pas besoin d'autorisation pour utiliser votre appareil photo.</p>
+        <p>La première fois que vous scannez un produit, saisissez son nom. Pantry Expiry Buddy le garde en mémoire sur votre téléphone : la fois suivante, le nom et l'endroit sont déjà remplis et vous n'ajoutez que la date. Rien n'est recherché en ligne.</p>
+        <p>La première fois, Android peut mettre un moment à préparer le lecteur.</p>
 
-        <h3>📅 Use by et best before</h3>
-        <p>« Use by » (date limite de consommation) concerne la sécurité : ne mangez pas un aliment après sa date limite, même s'il a l'air et l'odeur bons.</p>
-        <p>« Best before » (date de durabilité minimale) concerne la qualité : un aliment est souvent bon après cette date. Vérifiez son aspect et son odeur avant de le manger.</p>
-        <p>Suivez toujours les consignes de conservation indiquées sur l'emballage. Congeler un aliment avant sa date limite de consommation le garde plus longtemps : quand vous le déplacez dans 🧊 Freezer, changez la date pour celle à laquelle vous voulez l'utiliser.</p>
+        <h3>📅 Date limite et date de préférence</h3>
+        <p>"À consommer jusqu'au" concerne la sécurité : ne mangez pas un aliment après cette date, même s'il a l'air bon et sent bon.</p>
+        <p>"À consommer de préférence avant le" concerne la qualité : un aliment est souvent encore bon après cette date. Vérifiez son aspect et son odeur avant de le manger.</p>
+        <p>Suivez toujours les consignes de conservation de l'emballage. Congeler un aliment avant sa date limite permet de le garder plus longtemps : quand vous le mettez dans 🧊 Congélateur, remplacez la date par celle à laquelle vous voulez l'utiliser au plus tard.</p>
 
-        <h3>⚠️ Use first</h3>
-        <p>En haut de 🥫 Pantry, ⚠️ Use first liste ce qui a dépassé sa date, arrive à échéance aujourd'hui ou dans les 3 prochains jours. En dessous, tout le reste est classé par date, le plus proche d'abord ; les aliments sans date viennent en dernier.</p>
-        <p>Affichez un lieu à la fois avec le bouton de lieu (par ex. 🧊 Freezer uniquement), ou All places.</p>
-        <p>Touchez un aliment pour dire ce qu'il est devenu : ✅ Used it ou 🗑 Threw it away (les deux le retirent de la liste et le comptent dans le bilan de ce mois), ✏️ Change it, ou 🛒 ajoutez-le à la liste de courses. ❌ Delete sert pour un aliment ajouté par erreur (non compté).</p>
+        <h3>⚠️ À utiliser d'abord</h3>
+        <p>En haut de 🥫 Réserve, ⚠️ À utiliser d'abord liste ce qui a dépassé sa date, ce qui arrive à échéance aujourd'hui et ce qui arrive à échéance dans les 3 prochains jours. En dessous, tout le reste est classé par date, la plus proche en premier ; les aliments sans date viennent en dernier.</p>
+        <p>Affichez un seul endroit à la fois avec le bouton d'endroit (p. ex. 🧊 Congélateur uniquement), ou 🏠 Tous les endroits.</p>
+        <p>Touchez un aliment pour dire ce qu'il est devenu : ✅ Utilisé ou 🗑 Jeté (les deux le retirent de la liste et l'ajoutent au décompte du mois), ✏️ Modifier ou 🛒 Ajouter aux Courses. ❌ Supprimer sert aux aliments ajoutés par erreur (non comptés).</p>
 
         <h3>🔔 Rappel du matin</h3>
-        <p>Vers 9 h 00 chaque matin, une notification liste les aliments à utiliser aujourd'hui ou demain, et tout ce qui a dépassé sa date. S'il n'y a rien à échéance, il n'y a pas de notification.</p>
-        <p>Activez-le ou désactivez-le en bas de 🥫 Pantry. Android demande une fois si l'application peut afficher des notifications. L'heure est approximative : Android regroupe les rappels pour économiser la batterie.</p>
+        <p>Chaque matin vers 9:00, une notification liste les aliments à utiliser aujourd'hui ou demain, et tout ce qui a dépassé sa date. S'il n'y a rien à signaler, il n'y a pas de notification.</p>
+        <p>Activez-le ou désactivez-le en bas de 🥫 Réserve. Android demande une seule fois si l'app peut afficher des notifications. L'heure est approximative : Android regroupe les rappels pour économiser la batterie.</p>
 
         <h3>🛒 Liste de courses</h3>
-        <p>Dans 🛒 Shopping, touchez ➕ Add to the list, ou ajoutez un aliment depuis sa carte 🥫 Pantry quand il est épuisé. Touchez un article pour le cocher quand il est dans le caddie ; 🧹 Clear ticked items les retire. Maintenez un article appuyé pour le retirer. 📤 Share the list l'envoie sous forme de texte, par ex. à quelqu'un d'autre qui fait les courses.</p>
+        <p>Dans 🛒 Courses, touchez ➕ Ajouter, ou ajoutez un aliment depuis sa fiche dans 🥫 Réserve quand il n'y en a plus. Touchez un article pour le cocher quand il est dans le chariot ; 🧹 Ôter les cochés les retire de la liste. Appuyez longuement sur un article pour le retirer. 📤 Partager envoie la liste sous forme de texte, p. ex. à une autre personne qui fait les courses.</p>
 
-        <h3>⭐ Free et Pro</h3>
-        <p>Gratuit : jusqu'à 30 aliments à la fois, scan de codes-barres, Use first, le rappel du matin, la liste de courses et le bilan du mois. Pas de publicité.</p>
-        <p>Pro (un seul paiement, sans abonnement) : autant d'aliments que vous voulez, 📄 le rapport des aliments utilisés et gaspillés (PDF) mois par mois, 🖨️ une liste imprimable de ce qu'il y a dans votre réfrigérateur, congélateur et placards (PDF), et 📊 un tableur (CSV) pour Excel ou Google Sheets.</p>
-        <p>📄 Paper : A4 ou Letter, dans 🥫 Pantry sous le bouton du tableur (avec Pro) et dans l'onglet Manual. Il est réglé selon votre région ; touchez-le pour le changer. Chaque PDF utilise le papier affiché.</p>
-        <p>Touchez GO PRO en haut. Restore purchase récupère Pro sur un nouveau téléphone avec le même compte Google.</p>
+        <h3>⭐ Gratuit et Pro</h3>
+        <p>Gratuit : jusqu'à 30 aliments à la fois, scan de codes-barres, À utiliser d'abord, le rappel du matin, la liste de courses et le décompte du mois. Sans publicité.</p>
+        <p>Pro (un seul paiement, sans abonnement) : autant d'aliments que vous voulez, 📄 le rapport d'utilisation et de gaspillage (PDF) mois par mois, 🖨️ une liste imprimable de ce qu'il y a dans votre réfrigérateur, votre congélateur et vos placards (PDF) et 📊 un tableur (CSV) pour Excel ou Google Sheets.</p>
+        <p>📄 Papier : A4 ou Letter, dans 🥫 Réserve sous le bouton du tableur (avec Pro) et dans l'onglet 📖 Manuel. Il est réglé selon votre région ; touchez-le pour le changer. Tous les PDF utilisent le papier affiché.</p>
+        <p>Touchez PASSER À PRO en haut. Restaurer l'achat récupère Pro sur un nouveau téléphone avec le même compte Google.</p>
 
         <h3>🔒 Confidentialité</h3>
-        <p>Pas de compte, pas de connexion, pas de publicité. Vos aliments, votre liste de courses et votre bilan sont conservés uniquement dans le stockage propre à l'application sur ce téléphone. Pantry Expiry Buddy n'a aucun serveur, et les codes-barres ne sont jamais recherchés en ligne. Rien ne quitte le téléphone sauf si vous le partagez.</p>
-        <p>Désinstaller l'application supprime tout ce qu'elle a enregistré. Google Play gère l'achat de Pro.</p>
+        <p>Pas de compte, pas de connexion et pas de publicité. Vos aliments, votre liste de courses et votre décompte sont conservés uniquement dans le stockage de l'app, sur ce téléphone. Pantry Expiry Buddy n'a pas de serveur, et les codes-barres ne sont jamais recherchés en ligne. Rien ne quitte le téléphone, sauf ce que vous partagez.</p>
+        <p>La désinstallation de l'app supprime tout ce qu'elle a enregistré. Google Play gère l'achat de Pro.</p>
 
         <h3>À propos</h3>
-        <p>Pantry Expiry Buddy v1.4 (Build 5)</p>
-        <p>Éditeur : AppStack Studio</p>
+        <p>Pantry Expiry Buddy v1.5 (build 6)</p>
+        <p>Éditeur : AppStack Studio</p>
 
         <h3>⚡ POURQUOI PANTRY EXPIRY BUDDY</h3>
         <table class="rival-table">
             <tr><th>Question</th><th>Beaucoup d'applications de dates de péremption</th><th>Pantry Expiry Buddy</th></tr>
             <tr><td>Publicité</td><td>Souvent des bannières ou des publicités plein écran</td><td><strong>Jamais de publicité</strong></td></tr>
             <tr><td>Compte</td><td>Souvent une connexion et un compte dans le cloud</td><td><strong>Pas de compte : votre liste reste sur votre téléphone</strong></td></tr>
-            <tr><td>Dates</td><td>Une seule date de « péremption » pour tout</td><td><strong>Date limite de consommation (sécurité) et date de durabilité minimale (qualité) gardées séparées</strong></td></tr>
+            <tr><td>Dates</td><td>Une seule date de « péremption » pour tout</td><td><strong>« À consommer jusqu'au » (sécurité) et « à consommer de préférence avant le » (qualité) séparés</strong></td></tr>
             <tr><td>Prix</td><td>Abonnements mensuels ou annuels</td><td><strong>Gratuit jusqu'à 30 aliments ; Pro est un seul paiement à vie (sans abonnement)</strong></td></tr>
         </table>
         <ul>
-            <li>⚠️ Use first : ce qui a dépassé sa date ou arrive à échéance dans les 3 prochains jours, en haut.</li>
+            <li>⚠️ À utiliser d'abord : ce qui a dépassé sa date ou arrive à échéance dans les 3 prochains jours, en haut.</li>
             <li>📷 Codes-barres mémorisés sur le téléphone : la fois suivante, vous n'ajoutez que la date.</li>
             <li>🔔 Une notification le matin avec ce qu'il faut utiliser aujourd'hui ou demain.</li>
             <li>🛒 Une liste de courses que vous pouvez partager.</li>
@@ -184,12 +185,15 @@
             <li>Vos aliments, votre liste de courses et votre bilan sont conservés uniquement sur votre téléphone.</li>
         </ul>
     </div>
+    <h2>Vidéo de présentation</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/fr-pantry-expiry-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/fr-pantry-expiry-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galerie de captures d'écran de l'app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/pantry-expiry-buddy-use-first.jpg" alt="La liste Use first"><p><strong>1. Use first</strong><br>Ce qui a dépassé sa date ou arrive bientôt à échéance, en haut.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/pantry-expiry-buddy-add.jpg" alt="Ajouter un aliment"><p><strong>2. Add food</strong><br>Nom, lieu et date de l'emballage : use by ou best before.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/pantry-expiry-buddy-food.jpg" alt="Un aliment périmé"><p><strong>3. Used it or threw it away</strong><br>Touchez un aliment quand il n'y en a plus ; le bilan du mois en tient le compte.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/fr-pantry-expiry-buddy-shopping.jpg" alt="La liste de courses"><p><strong>4. Shopping list</strong><br>Cochez les articles au magasin, ou partagez la liste.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/fr-pantry-expiry-buddy-use-first.jpg" alt="La liste À utiliser d'abord"><p><strong>1. À utiliser d'abord</strong><br>Ce qui a dépassé sa date ou arrive bientôt à échéance, en haut.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/fr-pantry-expiry-buddy-add.jpg" alt="Ajouter un aliment"><p><strong>2. Nouvel aliment</strong><br>Nom, lieu et date de l'emballage : « à consommer jusqu'au » ou « à consommer de préférence avant le ».</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/fr-pantry-expiry-buddy-food.jpg" alt="Un aliment périmé"><p><strong>3. Utilisé ou jeté</strong><br>Touchez un aliment quand il n'y en a plus ; le bilan du mois en tient le compte.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pantry-expiry-buddy/fr-pantry-expiry-buddy-shopping.jpg" alt="La liste de courses"><p><strong>4. Liste de courses</strong><br>Cochez les articles au magasin, ou partagez la liste.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Captures d'écran : Pantry Expiry Buddy 1.0 sur des téléphones Samsung Galaxy, avec des aliments de test inventés.</p>
     
