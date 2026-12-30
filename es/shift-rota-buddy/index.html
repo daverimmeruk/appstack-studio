@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #E0E7FF; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #C7D2FE; border: 1px solid #C7D2FE; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #C7D2FE; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🗓 Shift Rota Buddy — Manual de usuario</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versión internacional</p>
-    <p class="app-lang-note">La app está en inglés. Los nombres de botones y pestañas se muestran aquí en inglés, tal como los verás en la app.</p>
+    <p class="app-lang-note">Esta app está en español: pon tu teléfono, o solo esta app, en español (Ajustes › Aplicaciones › Shift Rota Buddy › Idioma). Los nombres de los botones y de las pantallas aparecen aquí tal como los ves en la app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/shift-rota-buddy-feature-banner.png" alt="Shift Rota Buddy: tus turnos con meses de antelación, a partir de tu patrón de turnos" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/es/index.html">&larr; Volver a AppStack Studio</a></p>
     <div>
@@ -119,68 +120,68 @@
         <h2>📖 Manual de Shift Rota Buddy</h2>
         <p>Todo lo que sigue es el mismo texto del Manual de la app (pestaña 📖 Manual), traducido.</p>
         <h3>👋 Qué hace Shift Rota Buddy</h3>
-        <p>Calcula tus turnos a partir de tu patrón de turnos: qué días trabajas, qué turno y cuándo libras, con tanta antelación como quieras. Cambia un día, pide permiso, añade horas extra o una nota en cualquier fecha. 📊 Hours suma tus horas pagadas por semana y por mes.</p>
-        <p>La app no guarda alarmas propias. ⏰ Set an alarm pasa la hora de tu próximo turno a la app Reloj de tu teléfono, que pone la alarma por ti.</p>
+        <p>Calcula tus turnos a partir de tu patrón de horario: qué días trabajas, qué turno y cuándo libras, con toda la antelación que quieras. Cambia un día, toma vacaciones o añade horas extra o una nota en cualquier fecha. 📊 Horas suma tus horas pagadas por semana y por mes.</p>
+        <p>La app no tiene alarmas propias. ⏰ Poner alarma pasa la hora de tu próximo turno a la app Reloj de tu teléfono, que pone la alarma por ti.</p>
 
-        <h3>🔁 Configurar tu patrón</h3>
-        <p>En 🔁 Pattern, toca 🔁 Choose a pattern:</p>
+        <h3>🔁 Configura tu patrón</h3>
+        <p>En 🔁 Patrón, toca 🔁 Elegir patrón:</p>
         <ul>
-            <li>5 de trabajo, 2 de descanso (de lunes a viernes)</li>
-            <li>4 de trabajo, 4 de descanso</li>
-            <li>4 de trabajo, 4 de descanso: 2 días, 2 noches</li>
-            <li>3 de trabajo, 3 de descanso</li>
-            <li>2-2-3 (Panamá, 14 días): 2 de trabajo, 2 de descanso, 3 de trabajo, 2 de descanso, 2 de trabajo, 3 de descanso</li>
-            <li>Crea el tuyo: elige cuántos días tiene el ciclo y luego fija cada día.</li>
+            <li>5 de trabajo, 2 libres (lunes a viernes)</li>
+            <li>4 de trabajo, 4 libres</li>
+            <li>4 de trabajo, 4 libres: 2 días, 2 noches</li>
+            <li>3 de trabajo, 3 libres</li>
+            <li>2-2-3 (Panamá, 14 días): 2 de trabajo, 2 libres, 3 de trabajo, 2 libres, 2 de trabajo, 3 libres</li>
+            <li>Crear el tuyo: elige cuántos días tiene el ciclo y luego configura cada día.</li>
         </ul>
-        <p>Después elige el turno para los días de trabajo (y para las noches) y la fecha del día 1: un día que sepas que es el primer día de trabajo del ciclo. Toca cualquier día del ciclo en 🔁 Pattern para fijarlo en un turno, libre o permiso (esto cambia todos los ciclos); 📅 Change day 1 mueve el día 1.</p>
+        <p>Luego elige el turno para los días de trabajo (y para las noches) y la fecha del día 1: un día que sepas que es el primer día de trabajo del ciclo. Toca cualquier día del ciclo en 🔁 Patrón para ponerle un turno, libre o vacaciones (esto cambia todos los ciclos); 📅 Cambiar día 1 mueve el día 1.</p>
 
         <h3>🕐 Tipos de turno</h3>
-        <p>Un tipo de turno tiene un nombre, un emoji, una hora de inicio y de fin y una pausa sin pagar. Un turno que termina antes de empezar (de 19:00 a 07:00) termina a la mañana siguiente y cuenta en el día en que empieza. Tiempo pagado = la duración menos la pausa.</p>
-        <p>Hay cuatro listos: ☀️ Day, 🌙 Night, 🌅 Early y 🌆 Late. Cambia sus horas en 🔁 Pattern › ✏️ Edit. Free tiene 4 tipos de turno; Pro tiene tantos como quieras. Un tipo de turno solo se puede borrar cuando ningún día lo usa.</p>
+        <p>Un tipo de turno tiene un nombre, un emoji, una hora de inicio, una hora de fin y una pausa no pagada. Un turno que termina antes de empezar (19:00 a 07:00) termina a la mañana siguiente y cuenta en el día en que empieza. Tiempo pagado = la duración menos la pausa.</p>
+        <p>Hay cuatro listos: ☀️ Día, 🌙 Noche, 🌅 Mañana y 🌆 Tarde. Cambia sus horas en 🔁 Patrón › ✏️ Editar. La versión gratis tiene 4 tipos de turno; Pro tiene todos los que quieras. Un tipo de turno solo se puede eliminar cuando ningún día lo usa.</p>
 
-        <h3>🗓 Rota</h3>
-        <p>Arriba: hoy y tu próximo turno. Debajo: el mes, con el turno de cada día; ◀ y ▶ van a otros meses. Con texto muy grande el mes se muestra como lista, un día por línea.</p>
+        <h3>🗓 Horario</h3>
+        <p>Arriba: hoy y tu próximo turno. Debajo: el mes, con el turno de cada día; ◀ y ▶ van a otros meses. Con el texto muy grande, el mes se muestra como una lista, un día por línea.</p>
         <p>Toca un día para:</p>
         <ul>
-            <li>🔄 Change this day: otro turno, libre o 🌴 permiso (vuelve al patrón en cualquier momento)</li>
-            <li>➕ Overtime: horas extra pagadas ese día</li>
-            <li>📝 Note: por ejemplo un cambio con un compañero</li>
+            <li>🔄 Cambiar este día: otro turno, libre o 🌴 vacaciones (vuelve al horario cuando quieras)</li>
+            <li>➕ Horas extra: horas pagadas extra ese día</li>
+            <li>📝 Nota: por ejemplo un cambio con un compañero</li>
         </ul>
         <p>Un día con un cambio, horas extra o una nota muestra ✎.</p>
 
         <h3>⏰ Alarma para tu próximo turno</h3>
-        <p>⏰ Set an alarm abre la app Reloj de tu teléfono con la hora ya rellenada: el inicio de tu próximo turno menos el tiempo que elijas (por ejemplo 90 minutos antes). Entonces la app Reloj pone la alarma (algunas apps Reloj la muestran primero para que la guardes). El Reloj de Android solo pone una alarma para la próxima vez que llegue esa hora, así que la app la ofrece cuando tu próximo turno empieza dentro de 24 horas. Durante un turno, la alarma es para el turno siguiente.</p>
+        <p>⏰ Poner alarma abre la app Reloj de tu teléfono con la hora ya puesta: el inicio de tu próximo turno menos el tiempo que elijas (por ejemplo 90 minutos antes). Luego la app Reloj pone la alarma (algunas apps Reloj te la muestran primero para que la guardes). El Reloj de Android solo pone una alarma para la próxima vez que llega esa hora, así que la app la ofrece cuando tu próximo turno empieza dentro de 24 horas. Durante un turno, la alarma es para el turno siguiente.</p>
 
-        <h3>📊 Hours</h3>
-        <p>Para el mes mostrado: el número de cada tipo de turno, los días de permiso, las horas pagadas, las horas extra y el total, y luego cada semana (las semanas empiezan en el primer día de la semana de tu teléfono). Un turno cuenta en la semana y el mes en que empieza.</p>
-        <p>Pro: fija tu pago por hora (y por hora extra) y mira el pago del mes antes de impuestos y deducciones, en tu moneda: al principio la moneda de tu teléfono; toca Currency para elegir cualquier otra.</p>
+        <h3>📊 Horas</h3>
+        <p>Para el mes mostrado: el número de turnos de cada tipo, los días de vacaciones, los días libres, las horas pagadas, las horas extra y el total, y luego cada semana (las semanas empiezan el primer día de la semana de tu teléfono). Un turno cuenta en la semana y el mes en que empieza.</p>
+        <p>Pro: indica tu pago por hora (y por hora extra) y ve el pago del mes antes de impuestos y deducciones, en tu moneda: al principio, la de tu teléfono; toca Moneda para elegir otra.</p>
 
-        <h3>📄 PDF del rota y archivo de calendario</h3>
-        <p>Pro: 📄 Rota for the month (PDF) crea un PDF con cada día del mes, su turno y horas, y las horas. 📅 Calendar file (ICS) pone tus turnos de los próximos 3 meses en un archivo que tu app de calendario puede añadir (Google Calendar, Outlook, Samsung Calendar): compártelo y luego ábrelo con tu calendario.</p>
-        <p>Los PDF (el rota y el manual) son en papel A4 o Letter, según el país de tu teléfono (Letter en EE. UU., Canadá, México y algunos más). 📊 Hours › 📄 Paper for the PDFs lo cambia, y tu elección se guarda.</p>
+        <h3>📄 PDF del horario y archivo de calendario</h3>
+        <p>Pro: 📄 Horario del mes (PDF) crea un PDF con cada día del mes, su turno y sus horas de inicio y fin, y las horas. 📅 Archivo de calendario, próximos 3 meses (ICS) pone tus turnos en un archivo que tu app de calendario puede añadir (Google Calendar, Outlook, Samsung Calendar): compártelo y luego ábrelo con tu calendario.</p>
+        <p>Los PDF (el horario y el manual) usan papel A4 o Letter, según el país de tu teléfono (Letter en EE. UU., Canadá, México y algunos otros). 📊 Horas › 📄 Papel para los PDF lo cambia, y tu elección se guarda.</p>
 
         <h3>💡 Consejos</h3>
         <ul>
-            <li>Fija el día 1 en una fecha que conozcas: el primer día de trabajo de tu ciclo actual.</li>
-            <li>Turnos que cambian cada pocas semanas: cambia los días del ciclo, o usa cambios para el día suelto.</li>
-            <li>Las horas y las fechas siguen los ajustes de tu teléfono (reloj de 24 o de 12 horas, el primer día de la semana).</li>
+            <li>Pon como día 1 una fecha que conozcas: el primer día de trabajo de tu ciclo actual.</li>
+            <li>Horarios que cambian cada pocas semanas: cambia los días del ciclo o usa cambios para algún día suelto.</li>
+            <li>Las horas y las fechas siguen los ajustes de tu teléfono (reloj de 24 o de 12 horas, el primer día de la semana).</li>
         </ul>
 
         <h3>⭐ Pro</h3>
-        <p>Un solo pago para siempre, sin suscripción:</p>
+        <p>Un solo pago de por vida, sin suscripción:</p>
         <ul>
-            <li>🕐 Tantos tipos de turno como quieras (Free: 4)</li>
-            <li>💰 Pago del mes con tus tarifas, antes de impuestos</li>
-            <li>📄 Rota del mes (PDF)</li>
-            <li>📅 Tus turnos como archivo de calendario (ICS), 3 meses por delante</li>
+            <li>🕐 Todos los tipos de turno que quieras (gratis: 4)</li>
+            <li>💰 El pago del mes según tus tarifas, antes de impuestos</li>
+            <li>📄 Horario del mes (PDF)</li>
+            <li>📅 Tus turnos como archivo de calendario (ICS), con 3 meses de antelación</li>
         </ul>
-        <p>Toca GO PRO en la parte superior. Restore purchase recupera Pro en un teléfono nuevo con la misma cuenta de Google.</p>
+        <p>Toca HAZTE PRO arriba. Restaurar compra recupera Pro en un teléfono nuevo con la misma cuenta de Google.</p>
 
         <h3>🔒 Privacidad</h3>
-        <p>Sin cuenta y sin anuncios. La app no usa internet por sí misma y no necesita permisos aparte de Google Play Billing y pasar una hora de alarma a la app Reloj. Tu rota se queda en este teléfono; algo solo sale de él cuando lo compartes (un PDF, un archivo de calendario o el manual).</p>
+        <p>Sin cuenta y sin anuncios. La app no usa internet por sí misma y no necesita permisos aparte de Google Play Billing y pasar la hora de una alarma a la app Reloj. Tu horario se queda en este teléfono; algo solo sale de él cuando lo compartes (un PDF, un archivo de calendario o el manual).</p>
 
         <h3>Acerca de</h3>
-        <p>Shift Rota Buddy v1.4 (Build 5)</p>
+        <p>Shift Rota Buddy v1.5 (compilación 6)</p>
         <p>Editor: AppStack Studio</p>
 
         <h3>🗓 POR QUÉ SHIFT ROTA BUDDY</h3>
@@ -201,12 +202,15 @@
         </ul>
     </div>
 
+    <h2>Vídeo de presentación</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/es-shift-rota-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/es-shift-rota-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galería de capturas de la app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/es-shift-rota-buddy-rota.jpg" alt="Rota"><p><strong>1. Rota</strong><br>Hoy, tu próximo turno y el mes.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/es-shift-rota-buddy-pattern.jpg" alt="Pattern"><p><strong>2. Pattern</strong><br>Tu ciclo, el día 1 y tus tipos de turno.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/es-shift-rota-buddy-hours.jpg" alt="Hours"><p><strong>3. Hours</strong><br>Horas pagadas por mes y semana, y tu pago.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/es-shift-rota-buddy-manual.jpg" alt="El manual"><p><strong>4. The manual</strong><br>Todo explicado, en la app y como PDF.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/es-shift-rota-buddy-rota.jpg" alt="Horario"><p><strong>1. Horario</strong><br>Hoy, tu próximo turno y el mes.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/es-shift-rota-buddy-pattern.jpg" alt="Patrón"><p><strong>2. Patrón</strong><br>Tu ciclo, el día 1 y tus tipos de turno.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/es-shift-rota-buddy-hours.jpg" alt="Horas"><p><strong>3. Horas</strong><br>Horas pagadas por mes y semana, y tu pago.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/shift-rota-buddy/es-shift-rota-buddy-manual.jpg" alt="El manual"><p><strong>4. El manual</strong><br>Todo explicado, en la app y como PDF.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Capturas de pantalla: Shift Rota Buddy 1.0 en teléfonos Samsung Galaxy, con un rota de prueba preparado para las imágenes.</p>
 
