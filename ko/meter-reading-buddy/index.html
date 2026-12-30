@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #A7F3D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #6EE7B7; border: 1px solid #6EE7B7; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #6EE7B7; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>⚡ Meter Reading Buddy — 사용 설명서</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 국제 버전</p>
-    <p class="app-lang-note">앱은 영어로 되어 있습니다. 버튼과 탭 이름은 앱에서 보이는 그대로 영어로 표시했습니다.</p>
+    <p class="app-lang-note">이 앱은 한국어를 지원해요. 휴대전화 또는 이 앱만 한국어로 설정하세요(설정 › 애플리케이션 › Meter Reading Buddy › 언어). 버튼과 화면 이름은 앱에 표시되는 그대로 적었어요.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-feature-banner.png" alt="Meter Reading Buddy: 사진 증거가 있는 검침값" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">&larr; AppStack Studio로 돌아가기</a></p>
     <div>
@@ -117,56 +118,56 @@
 
     <div class="section-box">
         <h2>📖 Meter Reading Buddy Manual</h2>
-        <p>아래 내용은 앱 안의 설명서(📖 Manual 탭)와 같은 글을 번역한 것입니다.</p>
+        <p>아래 내용은 앱 안의 설명서(📖 설명서 탭)와 같은 글을 번역한 것입니다.</p>
 
 
-        <h3>👋 Meter Reading Buddy가 하는 일</h3>
-        <p>Meter Reading Buddy는 검침값을 날짜, 시간, 계량기 사진과 함께 보관하고, 검침 사이에 얼마나 썼는지 계산하며, 청구서가 추정치이거나 계량기와 맞지 않을 때 공급업체에 보낼 수 있는 PDF를 만들어 줍니다.</p>
-        <p>공급업체나 스마트 계량기와 연결되지 않습니다. 검침값은 직접 입력한 값이며, 사진은 그 값이 맞다는 증거가 됩니다.</p>
+        <h3>👋 Meter Reading Buddy로 할 수 있는 일</h3>
+        <p>Meter Reading Buddy는 검침값을 날짜, 시각, 계량기 사진과 함께 보관하고, 검침 사이의 사용량을 계산해요. 청구서가 추정치이거나 계량기와 맞지 않을 때 공급업체에 보낼 수 있는 PDF도 만들어요.</p>
+        <p>공급업체나 스마트 계량기와 연결되지 않아요. 검침값은 직접 입력한 값이고, 사진이 그 값이 맞음을 보여 줘요.</p>
 
-        <h3>⚡ Meters</h3>
-        <p>계량기마다 한 번씩 추가하세요(⚡ Meters › ＋ Add a meter). 전기(kWh), 가스(m³ 또는 100입방피트 단위), 수도(m³, 미국 갤런 또는 입방피트), 기타 중에서 고릅니다. 사용하는 나라의 계량기에 보통 표시되는 단위가 목록 맨 위에 나옵니다.</p>
-        <p>계량기 이름을 바꾸거나, 요금(💷 Cost estimates 참고)을 설정하거나, 검침값과 함께 삭제하려면 계량기의 Readings를 누르고 ⚙️ Meter를 누르세요.</p>
+        <h3>⚡ 계량기</h3>
+        <p>계량기는 하나씩 한 번만 추가하세요(⚡ 계량기 › ＋ 계량기 추가). 전기(kWh), 가스(m³ 또는 100세제곱피트), 수도(m³, 미국 갤런, 세제곱피트), 기타 중에서 골라요. 해당 국가의 계량기에 흔히 쓰이는 단위가 목록 맨 앞에 나와요.</p>
+        <p>계량기 이름을 바꾸거나, 요금을 설정하거나(💷 예상 비용 참고), 검침값과 함께 삭제하려면 계량기의 검침값을 누른 다음 ⚙️ 계량기를 누르세요.</p>
 
         <h3>📸 검침하기</h3>
-        <p>계량기에서 ＋ Reading을 누르고 표시된 숫자를 왼쪽에서 오른쪽으로 입력하세요. 대부분의 전기와 가스 계량기는 빨간 숫자나 소수점 뒤의 숫자를 무시합니다. 날짜와 시간은 휴대폰에서 가져옵니다.</p>
-        <p>그런 다음 계량기 사진을 찍으세요(이미 찍은 사진을 골라도 됩니다). 사진은 검침값과 함께 보관되고 PDF에 인쇄되므로, 공급업체가 계량기가 그 값을 보여 줬다는 것을 확인할 수 있습니다.</p>
-        <p>검침값이 이전보다 낮으면 앱이 확인해 보라고 합니다. 계량기는 거꾸로 가지 않기 때문입니다(계량기를 교체한 경우 제외). 계량기 화면(계량기의 Readings)에서 검침값을 누르면 사진을 보거나, 사진을 추가·교체하거나, 잘못된 값을 삭제할 수 있습니다.</p>
+        <p>계량기에서 ＋ 검침을 누르고 표시된 숫자를 왼쪽부터 오른쪽으로 입력하세요. 대부분의 전기, 가스 계량기에서는 빨간 숫자와 소수점 아래 숫자를 무시하세요. 날짜와 시각은 휴대폰에서 가져와요.</p>
+        <p>그런 다음 계량기 사진을 찍으세요(이미 찍은 사진을 골라도 돼요). 사진은 검침값과 함께 보관되고 PDF에 인쇄되어, 계량기에 표시된 값임을 공급업체가 확인할 수 있어요.</p>
+        <p>검침값이 이전보다 작으면 앱이 확인을 요청해요. 계량기는 거꾸로 가지 않으니까요(교체한 경우 제외). 계량기 화면(계량기의 검침값)에서 검침값을 누르면 사진을 보거나, 사진을 추가하거나 바꾸거나, 잘못된 값을 삭제할 수 있어요.</p>
 
-        <h3>📈 Usage</h3>
-        <p>📈 Usage 탭에는 계량기별로 검침과 검침 사이에 쓴 양, 그 일수, 하루 사용량이 표시됩니다. 막대는 각 기간의 하루 사용량을 보여 주므로 언제 더 많이 썼는지 알 수 있습니다.</p>
+        <h3>📈 사용량</h3>
+        <p>📈 사용량 탭에는 계량기마다 두 검침 사이의 사용량, 일수, 하루 사용량(검침 간격이 하루 이상일 때)이 표시돼요. 막대는 기간별 하루 사용량이라서 언제 더 많이 썼는지 알 수 있어요. 하루 미만인 기간에는 막대가 없어요.</p>
 
-        <h3>💷 Cost estimates (Pro)</h3>
-        <p>청구서에 나온 단가(예: kWh당 또는 수도 m³당 펜스나 센트)와 기본요금(하루 기준)을 입력하세요. 그러면 각 기간에 추정 비용이 표시됩니다. 사용량 × 단가 + 일수 × 기본요금입니다.</p>
-        <p>(영국 등의) 많은 청구서는 가스를 kWh 단위로 매기므로, 가스 사용량은 그런 청구서와 같은 방식으로 kWh로 바꿉니다. m³ × 1.02264 × 열량값 ÷ 3.6이며, 일반적인 열량값은 39.5입니다. 정확한 열량값은 청구서에 나와 있으므로 청구서와는 조금 다를 수 있습니다. 청구서가 가스를 m³ 또는 100입방피트 단위로 매긴다면 ⚙️ Meter에서 그것을 고르세요. 추정치에는 세금 변동, 할인, 기간 중의 가격 변경이 포함되지 않습니다. 검침값이 줄어든 기간(계량기 교체)에는 추정치가 없습니다.</p>
+        <h3>💷 예상 비용(Pro)</h3>
+        <p>청구서에 있는 단가(예: kWh당 또는 수도 m³당 펜스나 센트)와 기본요금(하루 기준)을 입력하세요. 그러면 기간마다 예상 비용이 표시돼요. 사용량 × 단가 + 일수 × 기본요금으로 계산해요.</p>
+        <p>가스 요금을 kWh당으로 매기는 청구서가 많아서(예: 영국), 가스 사용량은 그런 청구서와 같은 방식으로 kWh로 바꿔요. m³ × 1.02264 × 발열량 ÷ 3.6이고, 일반적인 발열량 39.5를 써요. 정확한 발열량은 청구서에 있어서, 실제 청구서와 조금 다를 수 있어요. 청구서의 가스 요금이 m³당이나 100세제곱피트당이면 ⚙️ 계량기에서 고르세요. 예상치에는 세금 변경, 할인, 기간 중 요금 변경이 포함되지 않아요. 검침값이 내려간 기간(계량기 교체)에는 예상치가 없어요.</p>
 
         <h3>🌍 모든 통화</h3>
-        <p>비용은 휴대폰의 통화로, 휴대폰이 금액을 쓰는 방식대로 표시됩니다. 다른 통화를 쓰려면 📄 Reports에서 Change the currency를 누르세요. 가격은 그 통화의 청구서에서 보통 쓰는 방식대로 입력합니다. 펜스나 센트 단위(예: kWh당 24.5p)이거나 통화 자체(예: kWh당 €0.30)이며, ⚙️ Meter의 가격 입력란에 어느 쪽인지 표시됩니다. 통화에 두 방식이 모두 있으면 📄 Reports의 Change the currency 아래 버튼으로 다른 방식으로 바꿀 수 있습니다.</p>
-        <p>앱은 가격을 환산하지 않습니다. 통화를 바꾼 뒤에는 청구서의 가격을 다시 입력하세요.</p>
+        <p>비용은 휴대폰의 통화와 금액 표기 방식으로 표시돼요. 다른 통화를 쓰려면 📄 보고서에서 통화 변경을 누르세요. 요금은 사용하는 통화의 청구서에 흔히 나오는 방식으로 입력해요. 펜스나 센트(예: kWh당 24.5p) 또는 통화 단위(예: kWh당 €0.30)예요. 어느 방식인지는 ⚙️ 계량기의 요금 입력란에 표시돼요. 두 방식이 모두 있는 통화에서는 📄 보고서의 통화 변경 아래에 있는 버튼으로 다른 방식으로 바꿀 수 있어요.</p>
+        <p>앱은 요금을 환산하지 않아요. 통화를 바꾼 뒤에는 청구서의 요금을 다시 입력하세요.</p>
 
-        <h3>📄 PDFs</h3>
+        <h3>📄 PDF</h3>
         <ul>
-            <li>📄 Latest readings PDF (free): 각 계량기의 최신 검침값을 날짜, 시간, 사진과 함께 담아 공급업체에 바로 보낼 수 있습니다.</li>
-            <li>📄 Full history PDF (Pro): 모든 검침값과 사진, 각 기간의 사용량, 추정 비용.</li>
-            <li>📊 Spreadsheet (Pro): 모든 검침값을 Excel이나 Google Sheets용 CSV로 내보내며, 통화는 별도의 열에 들어갑니다.</li>
+            <li>📄 최신 검침값 PDF(무료): 계량기마다 최신 검침값과 날짜, 시각, 사진이 들어 있어 공급업체에 바로 보낼 수 있어요.</li>
+            <li>📄 전체 기록 PDF(Pro): 모든 검침값과 사진, 기간별 사용량, 예상 비용.</li>
+            <li>📊 시트(Pro): 모든 검침값을 Excel이나 Google Sheets용 CSV로 만들어요. 통화는 별도 열에 들어가요.</li>
         </ul>
-        <p>📄 Reports에 계정 번호를 추가하면 맨 위에 인쇄됩니다.</p>
+        <p>📄 보고서에서 고객 번호를 추가하면 맨 위에 인쇄돼요.</p>
 
         <h3>🔔 월간 알림</h3>
-        <p>📄 Reports에서 매달 며칠인지 고르면, 그날 아침 9시쯤 계량기를 확인하라고 알려 줍니다. 많은 공급업체가 매달 비슷한 날짜에 검침값을 요청합니다. Android가 알림 허용을 물어볼 수 있습니다.</p>
-        <p>Android가 앱의 알림을 차단하면 📄 Reports에 🔕 Notifications are blocked가 표시됩니다. 누르면 허용할 수 있습니다.</p>
+        <p>📄 보고서에서 매월 며칠인지 고르면, 그날 오전 9시쯤에 계량기를 읽으라고 앱이 알려 줘요. 매월 비슷한 날짜에 검침값을 요청하는 공급업체가 많아요. Android가 알림 허용을 물어볼 수 있어요.</p>
+        <p>Android가 앱 알림을 차단하면 📄 보고서에 🔕 알림이 차단됨이 표시돼요. 눌러서 허용하세요.</p>
 
-        <h3>⭐ Free와 Pro</h3>
-        <p>Free: 계량기 3개, 사진이 있는 검침값, 하루 사용량, 월간 알림, 최신 검침값 PDF. 광고 없음.</p>
-        <p>Pro (한 번만 결제, 구독 아님): 계량기 무제한, 비용 추정, 전체 기록 PDF, 스프레드시트.</p>
-        <p>위쪽의 GO PRO를 누르세요. Restore purchase를 누르면 같은 Google 계정으로 새 휴대전화에서 Pro를 되찾을 수 있습니다.</p>
+        <h3>⭐ 무료 버전과 Pro</h3>
+        <p>무료: 계량기 3개, 사진이 있는 검침값, 하루 사용량, 월간 알림, 최신 검침값 PDF. 광고 없음.</p>
+        <p>Pro(한 번 결제, 구독 없음): 계량기 무제한, 예상 비용, 전체 기록 PDF, 시트.</p>
+        <p>위쪽의 PRO 구매를 누르세요. 구매 복원을 누르면 같은 Google 계정의 새 휴대폰에서도 Pro가 돌아와요.</p>
 
         <h3>🔒 개인정보</h3>
-        <p>계정도 로그인도 광고도 없습니다. 계량기, 검침값, 사진, 계정 번호는 이 휴대폰의 앱 전용 저장소에만 보관됩니다. Meter Reading Buddy에는 서버가 없습니다. PDF나 스프레드시트는 직접 공유할 때만 휴대폰 밖으로 나갑니다.</p>
-        <p>Pro 구매는 Google Play가 처리합니다.</p>
+        <p>계정도 로그인도 광고도 없어요. 계량기, 검침값, 사진, 고객 번호는 이 휴대폰의 앱 전용 저장공간에만 보관돼요. Meter Reading Buddy에는 서버가 없어요. PDF나 시트는 직접 공유할 때만 휴대폰 밖으로 나가요.</p>
+        <p>Pro 구매는 Google Play가 처리해요.</p>
 
-        <h3>앱 정보</h3>
-        <p>Meter Reading Buddy v1.9 (Build 10)</p>
+        <h3>정보</h3>
+        <p>Meter Reading Buddy v1.10(빌드 11)</p>
         <p>게시자: AppStack Studio</p>
 
         <h3>⚡ 왜 METER READING BUDDY인가</h3>
@@ -191,12 +192,15 @@
             <li>앱은 통화 간에 가격을 환산하지 않습니다. 통화를 바꾼 뒤에는 청구서의 가격을 다시 입력하세요.</li>
         </ul>
     </div>
+    <h2>소개 영상</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ko-meter-reading-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ko-meter-reading-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>앱 스크린샷 갤러리</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ko-meter-reading-buddy-meters.jpg" alt="최신 검침값과 사진이 있는 계량기"><p><strong>1. Meters</strong><br>각 계량기의 최신 검침값, 사진, 하루 사용량.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-readings.jpg" alt="사진이 있는 계량기의 검침값"><p><strong>2. Readings</strong><br>날짜, 시간, 계량기 사진이 있는 모든 검침값.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ko-meter-reading-buddy-usage.jpg" alt="검침 사이의 사용량과 비용"><p><strong>3. Usage</strong><br>기간별, 하루별 사용량과 추정 비용 (Pro).</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ko-meter-reading-buddy-reports.jpg" alt="PDF, 스프레드시트, 월간 알림"><p><strong>4. Reports</strong><br>공급업체에 보낼 PDF, 스프레드시트, 🌍 통화, 월간 알림.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ko-meter-reading-buddy-meters.jpg" alt="최신 검침값과 사진이 있는 계량기"><p><strong>1. 계량기</strong><br>각 계량기의 최신 검침값, 사진, 하루 사용량.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-readings.jpg" alt="사진이 있는 계량기의 검침값"><p><strong>2. 검침값</strong><br>날짜, 시간, 계량기 사진이 있는 모든 검침값.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ko-meter-reading-buddy-usage.jpg" alt="검침 사이의 사용량과 비용"><p><strong>3. 사용량</strong><br>기간별, 하루별 사용량과 추정 비용 (Pro).</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ko-meter-reading-buddy-reports.jpg" alt="PDF, 스프레드시트, 월간 알림"><p><strong>4. 보고서</strong><br>공급업체에 보낼 PDF, 스프레드시트, 🌍 통화, 월간 알림.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">스크린샷: Samsung Galaxy S24의 Meter Reading Buddy. 샘플 검침값과 그려 넣은 샘플 계량기입니다.</p>
     <div class="section-box" style="margin-top: 20px;">

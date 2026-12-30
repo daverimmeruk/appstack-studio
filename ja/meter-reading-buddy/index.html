@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #A7F3D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #6EE7B7; border: 1px solid #6EE7B7; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #6EE7B7; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>⚡ Meter Reading Buddy — ユーザーマニュアル</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国際版</p>
-    <p class="app-lang-note">アプリは英語です。ボタン名とタブ名は、アプリで表示されるとおり英語のままで載せています。</p>
+    <p class="app-lang-note">このアプリは日本語に対応しています。スマートフォン、またはこのアプリだけを日本語に設定してください（設定 › アプリ › Meter Reading Buddy › 言語）。ボタンや画面の名前は、アプリで表示されるとおりにここに記載しています。</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-feature-banner.png" alt="Meter Reading Buddy：写真付きの証拠になる検針" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/ja/index.html">&larr; AppStack Studio に戻る</a></p>
     <div>
@@ -117,57 +118,57 @@
 
     <div class="section-box">
         <h2>📖 Meter Reading Buddy Manual</h2>
-        <p>以下は、アプリ内のマニュアル（📖 Manual タブ）と同じ内容を翻訳したものです。</p>
+        <p>以下は、アプリ内のマニュアル（📖 マニュアル タブ）と同じ内容を翻訳したものです。</p>
 
 
-        <h3>👋 Meter Reading Buddy でできること</h3>
-        <p>Meter Reading Buddy は、検針値を日付、時刻、メーターの写真とともに保存し、検針と検針の間の使用量を計算します。請求が推定値だったり、メーターと合わなかったりするときに、供給会社に送れる PDF も作成します。</p>
-        <p>供給会社やスマートメーターには接続しません。検針値はご自身で入力したもので、写真がその正しさを裏付けます。</p>
+        <h3>👋 Meter Reading Buddyで⁠で⁠き⁠る⁠こ⁠と</h3>
+        <p>Meter Reading Buddyは、検針値を日付、時刻、メーターの写真と一緒に記録し、検針の間の使用量を計算します。請求が推定だったり、メーターと合わなかったりしたときに、供給会社に送れるPDFも作れます。</p>
+        <p>供給会社やスマートメーターとは連携しません。検針値はご自身で入力したもので、写真がその正しさを示します。</p>
 
-        <h3>⚡ Meters</h3>
-        <p>メーターは、1つずつ一度だけ追加します（⚡ Meters › ＋ Add a meter）。種類は、電気（kWh）、ガス（m³ または100立方フィート単位）、水道（m³、米ガロン、または立方フィート）、その他です。お住まいの国のメーターで通常表示される単位が、リストの先頭に表示されます。</p>
-        <p>メーターの名前を変更したり、料金を設定したり（💷 Cost estimates を参照）、検針値ごと削除したりするには、メーターの Readings をタップし、次に ⚙️ Meter をタップします。</p>
+        <h3>⚡ メーター</h3>
+        <p>メーターを1つずつ、一度だけ追加します (⚡ メーター › ＋ メーターを追加)。電気 (kWh)、ガス (m³または100立方フィート単位)、水道 (m³、米ガロン、立方フィート)、その他から選びます。お住まいの国のメーターで一般的な単位が、リストの先頭に表示されます。</p>
+        <p>メーターの名前の変更、単価の設定 (「💷 費用の推定」を参照)、検針値を含めた削除をするには、メーターの「検針値」をタップし、「⚙️ メーター」をタップします。</p>
 
         <h3>📸 検針する</h3>
-        <p>メーターの ＋ Reading をタップし、表示されている数字を左から順に入力します。ほとんどの電気メーターとガスメーターでは、赤い数字や小数点以下の数字は無視してください。日付と時刻は、スマートフォンから取得されます。</p>
-        <p>次にメーターの写真を撮ります（すでに撮った写真を選ぶこともできます）。写真は検針値とともに保存され、PDF にも印刷されるので、供給会社はメーターがその値を示していたことを確認できます。</p>
-        <p>検針値が前回より低い場合、アプリは確認をお願いします。メーターが逆戻りすることはありません（メーターが交換された場合を除きます）。メーターの画面（メーターの Readings）で検針値をタップすると、写真の表示、写真の追加や置き換え、間違いの削除ができます。</p>
+        <p>メーターの「＋ 検針」をタップし、表示されている数字を左から右へ入力します。ほとんどの電気メーターとガスメーターでは、赤い数字と小数点以下の数字は無視します。日付と時刻はスマートフォンのものが使われます。</p>
+        <p>次に、メーターの写真を撮ります (撮影済みの写真も選べます)。写真は検針値と一緒に保存されてPDFに印刷されるので、メーターの表示を供給会社に見せられます。</p>
+        <p>検針値が前回より小さいと、アプリが確認を求めます。メーターが戻ることはないためです (交換した場合を除く)。メーターの画面 (メーターの「検針値」) で検針値をタップすると、写真の表示、追加、差し替え、間違いの削除ができます。</p>
 
-        <h3>📈 Usage</h3>
-        <p>📈 Usage タブには、メーターごとに、各検針の間にどれだけ使ったか、それが何日間か、1日あたりの使用量が表示されます。バーは各期間の1日あたりの使用量を示すので、いつ多く使ったかがわかります。</p>
+        <h3>📈 使用量</h3>
+        <p>「📈 使用量」タブには、メーターごとに、検針と検針の間の使用量、日数、1日あたりの使用量 (検針の間が1日以上あるとき) が表示されます。バーは各期間の1日あたりの使用量なので、いつ多く使ったかがわかります。1日未満の期間にはバーがありません。</p>
 
-        <h3>💷 Cost estimates (Pro)</h3>
-        <p>請求書にある単価（たとえば kWh あたり、または水道の m³ あたりのペンスやセント）と基本料金（1日あたり）を入力します。すると各期間に、推定費用が表示されます。計算式は、使用量 × 単価 + 日数 × 基本料金です。</p>
-        <p>多くの請求書（たとえば英国）ではガスが kWh 単位で請求されるため、ガスの使用量は、そうした請求書と同じ方法で kWh に換算されます。m³ × 1.02264 × 発熱量 ÷ 3.6 で、一般的な発熱量は 39.5 です。正確な発熱量は請求書に記載されているので、請求額とは少し異なります。請求書がガスを m³ や100立方フィートあたりで請求している場合は、⚙️ Meter でそれを選んでください。見積もりには、税の変更、割引、期間中の料金変更は含まれません。検針値が下がった期間（メーター交換）には、見積もりはありません。</p>
+        <h3>💷 費用の推定 (Pro)</h3>
+        <p>請求書にある単価 (例えば、1kWhあたりや水道1m³あたりのペンスやセント) と基本料金 (1日あたり) を入力します。すると、期間ごとに推定費用が表示されます。使用量 × 単価 + 日数 × 基本料金で計算します。</p>
+        <p>多くの請求書 (例えばイギリス) ではガスの単価が1kWhあたりなので、ガスの使用量は、そうした請求書と同じ方法でkWhに換算します。m³ × 1.02264 × 発熱量 ÷ 3.6で、標準的な発熱量39.5を使います。正確な発熱量は請求書に記載されているため、請求額とは少し異なります。請求書のガスの単価が1m³あたりや100立方フィートあたりの場合は、「⚙️ メーター」で選んでください。推定には、税の変更、割引、期間中の料金変更は含まれません。検針値が下がった期間 (メーターの交換) には推定が出ません。</p>
 
         <h3>🌍 どの通貨でも</h3>
-        <p>費用は、スマートフォンの通貨で、スマートフォンの金額表記に従って表示されます。別の通貨を使うには、📄 Reports で Change the currency をタップします。料金は、その通貨の請求書で一般的な形で入力します。ペンスやセント単位（たとえば kWh あたり24.5p）か、通貨そのもの（たとえば kWh あたり€0.30）です。どちらかは ⚙️ Meter の料金欄に表示されます。通貨に両方の形がある場合は、📄 Reports の Change the currency の下にあるボタンで、もう一方に切り替えられます。</p>
-        <p>アプリが料金を換算することはありません。通貨を変更したら、請求書の料金をもう一度入力してください。</p>
+        <p>費用は、スマートフォンの通貨と金額の表記で表示されます。別の通貨を使うには、「📄 レポート」で「通貨を変更」をタップします。単価は、お使いの通貨の請求書で一般的な形で入力します。ペンスやセント (例: 1kWhあたり24.5p) か、通貨そのもの (例: 1kWhあたり€0.30) です。どちらで入力するかは「⚙️ メーター」の単価欄に表示されます。両方の形がある通貨では、「📄 レポート」の「通貨を変更」の下にあるボタンでもう一方に切り替えられます。</p>
+        <p>アプリが単価を換算することはありません。通貨を変更したら、請求書の単価をもう一度入力してください。</p>
 
-        <h3>📄 PDFs</h3>
+        <h3>📄 PDF</h3>
         <ul>
-            <li>📄 Latest readings PDF（無料）：各メーターの最新の検針値を、日付、時刻、写真とともにまとめたもので、そのまま供給会社に送れます。</li>
-            <li>📄 Full history PDF（Pro）：すべての検針値を写真付きで、各期間の使用量と推定費用とともにまとめます。</li>
-            <li>📊 Spreadsheet（Pro）：すべての検針値を、Excel や Google Sheets 用の CSV で出力します。通貨は専用の列に入ります。</li>
+            <li>📄 最新の検針値PDF (無料): 各メーターの最新の検針値と日付、時刻、写真。そのまま供給会社に送れます。</li>
+            <li>📄 全履歴のPDF (Pro): すべての検針値と写真、期間ごとの使用量、推定費用。</li>
+            <li>📊 表計算 (Pro): すべての検針値をExcelやGoogle Sheetsで使えるCSVに。通貨は専用の列に入ります。</li>
         </ul>
-        <p>📄 Reports にアカウント番号を追加すると、先頭に印刷されます。</p>
+        <p>「📄 レポート」でお客様番号を追加すると、先頭に印刷されます。</p>
 
         <h3>🔔 毎月のリマインダー</h3>
-        <p>📄 Reports で月の日付を選ぶと、その日の午前9時ごろに、メーターを読むようアプリがお知らせします。多くの供給会社は、毎月同じころの検針を求めています。Android から、通知の許可を求められることがあります。</p>
-        <p>Android がアプリの通知をブロックしている場合、📄 Reports に 🔕 Notifications are blocked と表示されます。タップして許可してください。</p>
+        <p>「📄 レポート」で毎月の日にちを選ぶと、その日の午前9時頃に、メーターを読むようアプリがお知らせします。多くの供給会社は、毎月同じ頃に検針値を求めます。Androidから通知の許可を求められることがあります。</p>
+        <p>Androidがアプリの通知をブロックしている場合は、「📄 レポート」に「🔕 通知がブロック中」と表示されます。タップして許可してください。</p>
 
-        <h3>⭐ Free と Pro</h3>
-        <p>Free：メーター3つ、写真付きの検針値、1日あたりの使用量、毎月のリマインダー、最新検針値の PDF。広告なし。</p>
-        <p>Pro（一度のお支払い、サブスクリプションなし）：メーター数無制限、費用の見積もり、全履歴の PDF、スプレッドシート。</p>
-        <p>上部の GO PRO をタップします。Restore purchase を使うと、同じ Google アカウントなら新しいスマートフォンでも Pro を取り戻せます。</p>
+        <h3>⭐ 無料版とPro</h3>
+        <p>無料版: メーター3台、写真付きの検針値、1日あたりの使用量、毎月のリマインダー、最新の検針値PDF。広告なし。</p>
+        <p>Pro (1回払い、サブスクリプションではありません): メーター数は無制限、費用の推定、全履歴のPDF、表計算ファイル。</p>
+        <p>上部の「Pro版へ」をタップしてください。「購入を復元」で、同じGoogleアカウントの新しいスマートフォンでもProが戻ります。</p>
 
         <h3>🔒 プライバシー</h3>
-        <p>アカウントもサインインも広告もありません。メーター、検針値、写真、アカウント番号は、このスマートフォン内のアプリ専用の保存領域にだけ保存されます。Meter Reading Buddy にはサーバーがありません。PDF やスプレッドシートは、ご自身で共有したときだけスマートフォンの外に出ます。</p>
-        <p>Pro の購入は Google Play が処理します。</p>
+        <p>アカウントもログインも広告もありません。メーター、検針値、写真、お客様番号は、このスマートフォンのアプリ専用の保存領域だけに保存されます。Meter Reading Buddyにはサーバーがありません。PDFや表計算ファイルがスマートフォンの外に出るのは、ご自身で共有したときだけです。</p>
+        <p>Proの購入はGoogle Playが処理します。</p>
 
-        <h3>アプリについて</h3>
-        <p>Meter Reading Buddy v1.9 (Build 10)</p>
-        <p>発行元：AppStack Studio</p>
+        <h3>このアプリについて</h3>
+        <p>Meter Reading Buddy v1.10 (ビルド 11)</p>
+        <p>発行元: AppStack Studio</p>
 
         <h3>⚡ なぜ METER READING BUDDY なのか</h3>
         <table class="rival-table">
@@ -191,12 +192,15 @@
             <li>アプリが通貨間で料金を換算することはありません。通貨を変更したら、請求書の料金をもう一度入力してください。</li>
         </ul>
     </div>
+    <h2>紹介動画</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ja-meter-reading-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ja-meter-reading-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>アプリのスクリーンショット ギャラリー</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ja-meter-reading-buddy-meters.jpg" alt="最新の検針値と写真付きのメーター"><p><strong>1. Meters</strong><br>各メーターの最新の検針値、その写真、1日あたりの使用量。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-readings.jpg" alt="写真付きのメーターの検針値"><p><strong>2. Readings</strong><br>すべての検針値を、日付、時刻、メーターの写真とともに表示。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ja-meter-reading-buddy-usage.jpg" alt="検針と検針の間の使用量と費用"><p><strong>3. Usage</strong><br>期間ごと・1日ごとの使用量と、推定費用（Pro）。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ja-meter-reading-buddy-reports.jpg" alt="PDF、スプレッドシート、毎月のリマインダー"><p><strong>4. Reports</strong><br>供給会社向けの PDF、スプレッドシート、🌍 通貨、毎月のリマインダー。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ja-meter-reading-buddy-meters.jpg" alt="最新の検針値と写真付きのメーター"><p><strong>1. メーター</strong><br>各メーターの最新の検針値、その写真、1日あたりの使用量。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-readings.jpg" alt="写真付きのメーターの検針値"><p><strong>2. 検針値</strong><br>すべての検針値を、日付、時刻、メーターの写真とともに表示。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ja-meter-reading-buddy-usage.jpg" alt="検針と検針の間の使用量と費用"><p><strong>3. 使用量</strong><br>期間ごと・1日ごとの使用量と、推定費用（Pro）。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/ja-meter-reading-buddy-reports.jpg" alt="PDF、スプレッドシート、毎月のリマインダー"><p><strong>4. レポート</strong><br>供給会社向けの PDF、スプレッドシート、🌍 通貨、毎月のリマインダー。</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">スクリーンショット：Samsung Galaxy S24 での Meter Reading Buddy。サンプルの検針値と、描いたサンプルのメーターを使用。</p>
     <div class="section-box" style="margin-top: 20px;">

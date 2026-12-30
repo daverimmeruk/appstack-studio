@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #A7F3D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #6EE7B7; border: 1px solid #6EE7B7; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #6EE7B7; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>⚡ Meter Reading Buddy — Kullanım Kılavuzu</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Uluslararası sürüm</p>
-    <p class="app-lang-note">Uygulama İngilizcedir. Düğme ve sekme adları burada uygulamada göreceğiniz gibi İngilizce gösterilir.</p>
+    <p class="app-lang-note">Bu uygulama Türkçedir: telefonunuzu veya yalnızca bu uygulamayı Türkçeye ayarlayın (Ayarlar › Uygulamalar › Meter Reading Buddy › Dil). Düğme ve ekran adları burada uygulamada gördüğünüz gibi gösterilir.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-feature-banner.png" alt="Meter Reading Buddy: fotoğraf kanıtlı okumalar" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">&larr; AppStack Studio'ya geri dön</a></p>
     <div>
@@ -117,56 +118,56 @@
 
     <div class="section-box">
         <h2>📖 Meter Reading Buddy Manual</h2>
-        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Manual sekmesi) çevrilmiş metnidir.</p>
+        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Kılavuz sekmesi) çevrilmiş metnidir.</p>
 
 
-        <h3>👋 Meter Reading Buddy ne yapar</h3>
-        <p>Meter Reading Buddy, sayaç okumalarınızı tarih, saat ve sayacın fotoğrafıyla saklar, okumalar arasında ne kadar kullandığınızı hesaplar ve bir fatura tahmini olduğunda veya sayacınızla uyuşmadığında tedarikçinize gönderebileceğiniz bir PDF hazırlar.</p>
-        <p>Tedarikçinize veya akıllı sayaca bağlanmaz: okumalar sizin yazdığınız sayılardır ve fotoğraf bunların doğru olduğunu gösterir.</p>
+        <h3>👋 Meter Reading Buddy ne yapar?</h3>
+        <p>Meter Reading Buddy sayaç okumalarınızı tarih, saat ve sayacın fotoğrafıyla saklar, okumalar arasında ne kadar tükettiğinizi hesaplar ve bir fatura tahmini olduğunda veya sayacınızla uyuşmadığında tedarikçinize gönderebileceğiniz bir PDF hazırlar.</p>
+        <p>Tedarikçinize veya akıllı bir sayaca bağlanmaz: okumalar sizin yazdıklarınızdır, fotoğraf da doğru olduklarını gösterir.</p>
 
-        <h3>⚡ Meters</h3>
-        <p>Her sayacı bir kez ekleyin (⚡ Meters › ＋ Add a meter): elektrik (kWh), gaz (m³ veya yüz fit küp), su (m³, ABD galonu veya fit küp) ya da diğer. Ülkenizdeki sayaçların genellikle gösterdiği birimler listenin başında yer alır.</p>
-        <p>Bir sayacı yeniden adlandırmak, fiyatlarını ayarlamak (bkz. 💷 Cost estimates) veya okumalarıyla birlikte silmek için sayaçta Readings düğmesine, sonra ⚙️ Meter düğmesine dokunun.</p>
+        <h3>⚡ Sayaçlar</h3>
+        <p>Her sayacı bir kez ekleyin (⚡ Sayaçlar › ＋ Sayaç ekle): elektrik (kWh), gaz (m³ veya yüz fit küp), su (m³, ABD galonu veya fit küp) ya da diğer. Ülkenizdeki sayaçların genellikle gösterdiği birimler listenin başında yer alır.</p>
+        <p>Bir sayacın adını değiştirmek, fiyatlarını ayarlamak (bkz. 💷 Maliyet tahminleri) veya okumalarıyla birlikte silmek için sayaçta Okumalar düğmesine, sonra ⚙️ Sayaç düğmesine dokunun.</p>
 
-        <h3>📸 Okuma yapmak</h3>
-        <p>Bir sayaçta ＋ Reading düğmesine dokunun ve gösterilen sayıları soldan sağa yazın. Çoğu elektrik ve gaz sayacında: kırmızı basamakları veya ondalık noktadan sonraki basamakları yok sayın. Tarih ve saat telefondan alınır.</p>
+        <h3>📸 Okuma ekleme</h3>
+        <p>Bir sayaçta ＋ Okuma düğmesine dokunun ve gösterilen sayıları soldan sağa yazın. Çoğu elektrik ve gaz sayacında kırmızı rakamları ve virgülden sonraki rakamları dikkate almayın. Tarih ve saat telefondan alınır.</p>
         <p>Sonra sayacın fotoğrafını çekin (veya önceden çektiğiniz birini seçin). Fotoğraf okumayla birlikte saklanır ve PDF'ye basılır; böylece tedarikçi sayacın bunu gösterdiğini görebilir.</p>
-        <p>Bir okuma öncekinden düşükse uygulama kontrol etmenizi ister: sayaçlar geri gitmez (sizinki değiştirilmediyse). Fotoğrafını görmek, fotoğraf eklemek veya değiştirmek ya da bir hatayı silmek için sayacın ekranında (sayaçta Readings) bir okumaya dokunun.</p>
+        <p>Bir okuma öncekinden düşükse uygulama kontrol etmenizi ister: sayaçlar geri gitmez (sizinki değiştirilmediyse). Fotoğrafını görmek, fotoğraf eklemek veya değiştirmek ya da bir hatayı silmek için sayacın ekranında (sayaçtaki Okumalar) bir okumaya dokunun.</p>
 
-        <h3>📈 Usage</h3>
-        <p>📈 Usage sekmesi her sayaç için, her okuma çifti arasında ne kadar kullanıldığını, bunun kaç gün olduğunu ve günlük kullanımı gösterir. Çubuk her dönemin günlük kullanımını gösterir; böylece ne zaman daha çok kullandığınızı görebilirsiniz.</p>
+        <h3>📈 Tüketim</h3>
+        <p>📈 Tüketim sekmesi her sayaç için art arda iki okuma arasında ne kadar tüketildiğini, bunun kaç gün sürdüğünü ve günlük tüketimi (okumalar arasında en az bir gün varsa) gösterir. Çubuk her dönemin günlük tüketimini gösterir; böylece ne zaman daha çok tükettiğinizi görebilirsiniz; bir günden kısa dönemin çubuğu yoktur.</p>
 
         <h3>💷 Maliyet tahminleri (Pro)</h3>
-        <p>Faturanızdaki birim fiyatı (örneğin kWh başına veya su için m³ başına peni ya da sent) ve sabit ücreti (günlük) girin. Her dönem de tahmini bir maliyet gösterir: birimler × birim fiyat + günler × sabit ücret.</p>
-        <p>Birçok fatura (örneğin Birleşik Krallık'ta) gazı kWh başına fiyatlandırır; bu yüzden gaz kullanımı, bu faturaların yaptığı gibi kWh'ye çevrilir: m³ × 1,02264 × kalorifik değer ÷ 3,6, tipik kalorifik değer 39,5. Faturanız tam kalorifik değeri gösterir; bu yüzden faturanız biraz farklı olacaktır. Faturanız gazı m³ veya yüz fit küp başına fiyatlandırıyorsa bunu ⚙️ Meter içinde seçin. Tahminler vergi değişikliklerini, indirimleri veya bir dönem içindeki fiyat değişikliklerini içermez. Okumanın düştüğü bir dönemin (değiştirilmiş sayaç) tahmini yoktur.</p>
+        <p>Faturanızdaki birim fiyatı (örneğin kWh başına veya m³ su başına peni ya da sent) ve sabit ücreti (günlük) girin. Her dönem o zaman tahmini bir maliyet gösterir: birim × birim fiyat + gün × sabit ücret.</p>
+        <p>Birçok faturada (örneğin Birleşik Krallık'ta) gaz kWh başına fiyatlandırılır; bu yüzden gaz tüketimi bu faturalardaki gibi kWh'ye çevrilir: m³ × 1,02264 × ısıl değer ÷ 3,6, tipik ısıl değer 39,5. Kesin ısıl değer faturanızda yazar, bu yüzden faturanız biraz farklı olur. Faturanız gazı m³ veya yüz fit küp başına fiyatlandırıyorsa bunu ⚙️ Sayaç bölümünde seçin. Tahminler vergi değişikliklerini, indirimleri veya dönem içindeki fiyat değişikliklerini içermez. Okumanın düştüğü bir dönemin (değiştirilmiş sayaç) tahmini yoktur.</p>
 
         <h3>🌍 Her para birimi</h3>
-        <p>Maliyetler telefonunuzun para biriminde, telefonunuzun parayı yazdığı biçimde gösterilir. Başka bir para birimi kullanmak için 📄 Reports içinde Change the currency düğmesine dokunun. Fiyatlar, para biriminizdeki faturaların genellikle verdiği biçimde yazılır: peni veya sent olarak (örneğin kWh başına 24,5p) ya da para biriminin kendisiyle (örneğin kWh başına €0,30); ⚙️ Meter içindeki fiyat kutuları hangisi olduğunu gösterir. Bir para biriminde iki yol da varsa, 📄 Reports içinde Change the currency altındaki bir düğme diğerine geçer.</p>
-        <p>Uygulama fiyatları asla dönüştürmez: para birimini değiştirdikten sonra faturanızdaki fiyatları yeniden yazın.</p>
+        <p>Maliyetler telefonunuzun para biriminde, telefonunuzun parayı yazdığı biçimde gösterilir. Başka bir para birimi kullanmak için 📄 Raporlar bölümünde Para birimini değiştir düğmesine dokunun. Fiyatlar, para biriminizdeki faturaların genellikle verdiği biçimde yazılır: peni veya sent olarak (örneğin kWh başına 24,5p) ya da para biriminin kendisiyle (örneğin kWh başına €0,30); hangisi olduğunu ⚙️ Sayaç bölümündeki fiyat kutuları gösterir. Para biriminde iki biçim de varsa 📄 Raporlar bölümünde Para birimini değiştir düğmesinin altındaki düğme diğerine geçer.</p>
+        <p>Uygulama fiyatları hiçbir zaman dönüştürmez: para birimini değiştirdikten sonra faturanızdaki fiyatları yeniden yazın.</p>
 
         <h3>📄 PDF'ler</h3>
         <ul>
-            <li>📄 Latest readings PDF (free): her sayacın en son okuması, tarihi, saati ve fotoğrafıyla, tedarikçinize göndermeye hazır.</li>
-            <li>📄 Full history PDF (Pro): fotoğraflarıyla her okuma, her dönemdeki kullanım ve tahmini maliyetler.</li>
-            <li>📊 Spreadsheet (Pro): her okuma, para birimi kendi sütununda olmak üzere Excel veya Google Sheets için CSV olarak.</li>
+            <li>📄 Son okumalar PDF'si (ücretsiz): her sayacın son okuması tarih, saat ve fotoğrafıyla, tedarikçinize göndermeye hazır.</li>
+            <li>📄 Tüm geçmiş PDF'si (Pro): fotoğrafıyla her okuma, her dönemdeki tüketim ve tahmini maliyetler.</li>
+            <li>📊 Tablo (Pro): Excel veya Google E-Tablolar için CSV olarak her okuma; para birimi kendi sütununda.</li>
         </ul>
-        <p>Hesap numaranızı üstte basılması için 📄 Reports içine ekleyin.</p>
+        <p>Üstte yazdırılması için müşteri numaranızı 📄 Raporlar bölümünde ekleyin.</p>
 
-        <h3>🔔 Aylık hatırlatma</h3>
-        <p>📄 Reports içinde ayın bir gününü seçin: uygulama o gün sabah saat 9 civarında sayaçlarınızı okumanız için sizi uyarır. Birçok tedarikçi her ay aşağı yukarı aynı tarihte bir okuma ister. Android bildirimlere izin vermenizi isteyebilir.</p>
-        <p>Android uygulamanın bildirimlerini engellerse 📄 Reports 🔕 Notifications are blocked gösterir: izin vermek için ona dokunun.</p>
+        <h3>🔔 Aylık hatırlatıcı</h3>
+        <p>📄 Raporlar bölümünde ayın bir gününü seçin: uygulama o gün sabah 9 civarında size sayaçlarınızı okumanızı hatırlatır. Birçok tedarikçi her ay aşağı yukarı aynı tarihte bir okuma ister. Android bildirimlere izin vermenizi isteyebilir.</p>
+        <p>Android uygulamanın bildirimlerini engellerse 📄 Raporlar bölümünde 🔕 Bildirimler engelli yazar: izin vermek için ona dokunun.</p>
 
-        <h3>⭐ Free ve Pro</h3>
-        <p>Free: 3 sayaç, fotoğraflı okumalar, günlük kullanım, aylık hatırlatma ve son okumalar PDF'si. Reklam yok.</p>
-        <p>Pro (tek ödeme, abonelik yok): sınırsız sayaç, maliyet tahminleri, tam geçmiş PDF'si ve elektronik tablo.</p>
-        <p>En üstteki GO PRO düğmesine dokunun. Restore purchase, aynı Google hesabıyla yeni bir telefonda Pro'yu geri getirir.</p>
+        <h3>⭐ Ücretsiz sürüm ve Pro</h3>
+        <p>Ücretsiz: 3 sayaç, fotoğraflı okumalar, günlük tüketim, aylık hatırlatıcı ve son okumalar PDF'si. Reklam yok.</p>
+        <p>Pro (tek ödeme, abonelik yok): sınırsız sayaç, maliyet tahminleri, tüm geçmiş PDF'si ve tablo.</p>
+        <p>Üstteki PRO'YA GEÇ düğmesine dokunun. Satın alımı geri yükle, aynı Google hesabıyla yeni bir telefonda Pro'yu geri getirir.</p>
 
         <h3>🔒 Gizlilik</h3>
-        <p>Hesap yok, giriş yok ve reklam yok. Sayaçlarınız, okumalarınız, fotoğraflarınız ve hesap numaranız yalnızca bu telefondaki uygulamanın kendi depolama alanında tutulur. Meter Reading Buddy'nin sunucusu yoktur. Bir PDF veya elektronik tablo telefondan yalnızca siz paylaştığınızda çıkar.</p>
+        <p>Hesap yok, giriş yok ve reklam yok. Sayaçlarınız, okumalarınız, fotoğraflarınız ve müşteri numaranız yalnızca uygulamanın bu telefondaki kendi depolama alanında tutulur. Meter Reading Buddy'nin sunucusu yoktur. Bir PDF veya tablo telefondan yalnızca siz paylaştığınızda çıkar.</p>
         <p>Pro satın alımını Google Play yönetir.</p>
 
         <h3>Hakkında</h3>
-        <p>Meter Reading Buddy v1.9 (Build 10)</p>
+        <p>Meter Reading Buddy v1.10 (Derleme 11)</p>
         <p>Yayıncı: AppStack Studio</p>
 
         <h3>⚡ NEDEN METER READING BUDDY</h3>
@@ -191,12 +192,15 @@
             <li>Uygulama fiyatları para birimleri arasında asla dönüştürmez: para birimini değiştirdikten sonra faturanızdaki fiyatları yeniden yazın.</li>
         </ul>
     </div>
+    <h2>Tanıtım videosu</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/tr-meter-reading-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/tr-meter-reading-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Uygulama Ekran Görüntüleri Galerisi</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/tr-meter-reading-buddy-meters.jpg" alt="Sayaçlar, son okumaları ve fotoğraflarıyla"><p><strong>1. Meters</strong><br>Her sayacın son okuması, fotoğrafı ve günlük kullanımı.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-readings.jpg" alt="Bir sayacın fotoğraflı okumaları"><p><strong>2. Readings</strong><br>Tarih, saat ve sayaç fotoğrafıyla her okuma.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/tr-meter-reading-buddy-usage.jpg" alt="Okumalar arasındaki kullanım ve maliyetler"><p><strong>3. Usage</strong><br>Dönem ve gün başına kullanım, tahmini maliyetlerle (Pro).</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/tr-meter-reading-buddy-reports.jpg" alt="PDF'ler, elektronik tablo ve aylık hatırlatma"><p><strong>4. Reports</strong><br>Tedarikçiniz için PDF, elektronik tablo, 🌍 para birimi ve aylık hatırlatma.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/tr-meter-reading-buddy-meters.jpg" alt="Sayaçlar, son okumaları ve fotoğraflarıyla"><p><strong>1. Sayaçlar</strong><br>Her sayacın son okuması, fotoğrafı ve günlük kullanımı.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-readings.jpg" alt="Bir sayacın fotoğraflı okumaları"><p><strong>2. Okumalar</strong><br>Tarih, saat ve sayaç fotoğrafıyla her okuma.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/tr-meter-reading-buddy-usage.jpg" alt="Okumalar arasındaki kullanım ve maliyetler"><p><strong>3. Tüketim</strong><br>Dönem ve gün başına kullanım, tahmini maliyetlerle (Pro).</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/tr-meter-reading-buddy-reports.jpg" alt="PDF'ler, elektronik tablo ve aylık hatırlatma"><p><strong>4. Raporlar</strong><br>Tedarikçiniz için PDF, elektronik tablo, 🌍 para birimi ve aylık hatırlatma.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Ekran görüntüleri: Samsung Galaxy S24'te Meter Reading Buddy, örnek okumalar ve çizilmiş örnek sayaçlarla.</p>
     <div class="section-box" style="margin-top: 20px;">

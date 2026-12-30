@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #A7F3D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #6EE7B7; border: 1px solid #6EE7B7; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #6EE7B7; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>⚡ Meter Reading Buddy — Manual do usuário</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versão internacional</p>
-    <p class="app-lang-note">O app está em inglês. Os nomes de botões e abas aparecem aqui em inglês, como você vai vê-los no app.</p>
+    <p class="app-lang-note">Este app está em português: coloque o celular, ou só este app, em português (Configurações › Apps › Meter Reading Buddy › Idioma). Os nomes dos botões e das telas aparecem aqui como você os vê no app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-feature-banner.png" alt="Meter Reading Buddy: leituras com foto como prova" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/pt/index.html">&larr; Voltar para o AppStack Studio</a></p>
     <div>
@@ -121,52 +122,52 @@
 
 
         <h3>👋 O que o Meter Reading Buddy faz</h3>
-        <p>O Meter Reading Buddy guarda as leituras dos seus medidores com data, hora e uma foto do medidor, calcula quanto você usou entre as leituras e gera um PDF que você pode enviar à sua fornecedora quando uma conta é estimada ou não bate com o seu medidor.</p>
+        <p>O Meter Reading Buddy guarda as leituras dos seus medidores com data, hora e uma foto do medidor, calcula quanto você consumiu entre as leituras e cria um PDF que você pode enviar à sua fornecedora quando uma conta é estimada ou não bate com o seu medidor.</p>
         <p>Ele não se conecta à sua fornecedora nem a um medidor inteligente: as leituras são as que você digita, e a foto mostra que estão certas.</p>
 
-        <h3>⚡ Meters</h3>
-        <p>Adicione cada medidor uma vez (⚡ Meters › ＋ Add a meter): eletricidade (kWh), gás (m³ ou centenas de pés cúbicos), água (m³, galões americanos ou pés cúbicos) ou outro. As unidades que os medidores do seu país costumam mostrar aparecem primeiro na lista.</p>
-        <p>Para renomear um medidor, definir seus preços (veja 💷 Cost estimates) ou excluí-lo com as leituras, toque em Readings no medidor e depois em ⚙️ Meter.</p>
+        <h3>⚡ Medidores</h3>
+        <p>Adicione cada medidor uma vez (⚡ Medidores › ＋ Adicionar medidor): eletricidade (kWh), gás (m³ ou centenas de pés cúbicos), água (m³, galões americanos ou pés cúbicos) ou outro. As unidades que os medidores do seu país costumam mostrar aparecem primeiro na lista.</p>
+        <p>Para mudar o nome de um medidor, definir seus preços (veja 💷 Estimativas de custo) ou excluí-lo com as leituras, toque em Leituras no medidor e depois em ⚙️ Medidor.</p>
 
         <h3>📸 Fazer uma leitura</h3>
-        <p>Toque em ＋ Reading em um medidor e digite os números mostrados, da esquerda para a direita. Na maioria dos medidores de eletricidade e gás: ignore os dígitos vermelhos ou os dígitos depois da vírgula decimal. A data e a hora vêm do celular.</p>
+        <p>Toque em ＋ Leitura em um medidor e digite os números mostrados, da esquerda para a direita. Na maioria dos medidores de eletricidade e gás, ignore os dígitos vermelhos e os que vêm depois da vírgula decimal. A data e a hora vêm do celular.</p>
         <p>Depois tire uma foto do medidor (ou escolha uma que você já tirou). A foto fica guardada com a leitura e é impressa no PDF, para a fornecedora ver que o medidor mostrava aquele valor.</p>
-        <p>Se uma leitura for menor que a anterior, o app pede para você conferir: medidores não andam para trás (a menos que o seu tenha sido trocado). Toque em uma leitura na tela do medidor (Readings no medidor) para ver a foto, adicionar ou trocar a foto, ou excluir um erro.</p>
+        <p>Se uma leitura for menor que a anterior, o app pede que você confira: medidores não andam para trás (a menos que o seu tenha sido trocado). Toque em uma leitura na tela do medidor (Leituras, no medidor) para ver a foto, adicionar ou trocar a foto, ou excluir um erro.</p>
 
-        <h3>📈 Usage</h3>
-        <p>A aba 📈 Usage mostra, para cada medidor, quanto foi usado entre cada par de leituras, quantos dias isso levou e o consumo por dia. A barra mostra o consumo por dia de cada período, para você ver quando usou mais.</p>
+        <h3>📈 Consumo</h3>
+        <p>A aba 📈 Consumo mostra, para cada medidor, quanto foi consumido entre cada par de leituras, quantos dias isso levou e o consumo por dia (quando há pelo menos um dia entre as leituras). A barra mostra o consumo por dia de cada período, para você ver quando consumiu mais; um período de menos de um dia não tem barra.</p>
 
-        <h3>💷 Cost estimates (Pro)</h3>
-        <p>Digite o preço por unidade (por exemplo, centavos por kWh, ou por m³ de água) e a taxa fixa (por dia) da sua conta. Cada período então mostra um custo estimado: unidades × preço por unidade + dias × taxa fixa.</p>
-        <p>Muitas contas (no Reino Unido, por exemplo) cobram o gás por kWh, então o consumo de gás é convertido em kWh do jeito que essas contas fazem: m³ × 1,02264 × poder calorífico ÷ 3,6, com um poder calorífico típico de 39,5. Sua conta mostra o poder calorífico exato, então ela vai diferir um pouco. Se a sua conta cobra o gás por m³ ou por cem pés cúbicos, escolha isso em ⚙️ Meter. As estimativas não incluem mudanças de impostos, descontos ou mudanças de preço durante um período. Um período em que a leitura diminuiu (um medidor trocado) não tem estimativa.</p>
+        <h3>💷 Estimativas de custo (Pro)</h3>
+        <p>Digite o preço por unidade (por exemplo, pence ou centavos por kWh, ou por m³ de água) e a taxa fixa (por dia) da sua conta. Cada período então mostra um custo estimado: unidades × preço por unidade + dias × taxa fixa.</p>
+        <p>Muitas contas (no Reino Unido, por exemplo) cobram o gás por kWh, então o consumo de gás é convertido em kWh do jeito que essas contas fazem: m³ × 1,02264 × poder calorífico ÷ 3,6, com um poder calorífico típico de 39,5. Sua conta mostra o poder calorífico exato, então haverá uma pequena diferença. Se a sua conta cobra o gás por m³ ou por cem pés cúbicos, escolha isso em ⚙️ Medidor. As estimativas não incluem mudanças de impostos, descontos ou mudanças de preço durante um período. Um período em que a leitura diminuiu (um medidor trocado) não tem estimativa.</p>
 
         <h3>🌍 Qualquer moeda</h3>
-        <p>Os custos ficam na moeda do seu celular, escritos do jeito que o seu celular escreve valores em dinheiro. Para usar outra moeda, toque em Change the currency em 📄 Reports. Os preços são digitados como as contas na sua moeda costumam informar: em pence ou centavos (por exemplo, 24,5p por kWh) ou na própria moeda (por exemplo, €0,30 por kWh); as caixas de preço em ⚙️ Meter mostram qual é. Quando uma moeda tem as duas formas, um botão abaixo de Change the currency em 📄 Reports troca para a outra.</p>
+        <p>Os custos ficam na moeda do seu celular, escritos do jeito que o seu celular escreve dinheiro. Para usar outra moeda, toque em Mudar a moeda em 📄 Relatórios. Os preços são digitados como as contas da sua moeda costumam dá-los: em pence ou centavos (por exemplo, 24,5p por kWh) ou na própria moeda (por exemplo, €0,30 por kWh); as caixas de preço em ⚙️ Medidor mostram qual. Quando a moeda permite as duas formas, um botão abaixo de Mudar a moeda em 📄 Relatórios troca para a outra.</p>
         <p>O app nunca converte preços: depois de mudar a moeda, digite de novo os preços da sua conta.</p>
 
         <h3>📄 PDFs</h3>
         <ul>
-            <li>📄 Latest readings PDF (grátis): a última leitura de cada medidor com data, hora e foto, pronta para enviar à sua fornecedora.</li>
-            <li>📄 Full history PDF (Pro): todas as leituras com a foto, o consumo em cada período e os custos estimados.</li>
-            <li>📊 Spreadsheet (Pro): todas as leituras em CSV para Excel ou Google Sheets, com a moeda em uma coluna própria.</li>
+            <li>📄 PDF das últimas leituras (grátis): a última leitura de cada medidor com data, hora e foto, pronto para enviar à sua fornecedora.</li>
+            <li>📄 PDF do histórico completo (Pro): cada leitura com sua foto, o consumo de cada período e os custos estimados.</li>
+            <li>📊 Planilha (Pro): todas as leituras em um CSV para Excel ou Google Sheets, com a moeda em coluna própria.</li>
         </ul>
-        <p>Adicione o número da sua conta em 📄 Reports para imprimi-lo no topo.</p>
+        <p>Adicione o número da sua conta em 📄 Relatórios para imprimi-lo no topo.</p>
 
         <h3>🔔 Lembrete mensal</h3>
-        <p>Em 📄 Reports, escolha um dia do mês: o app lembra você, por volta das 9 da manhã desse dia, de ler seus medidores. Muitas fornecedoras pedem uma leitura mais ou menos na mesma data a cada mês. O Android pode pedir que você permita notificações.</p>
-        <p>Se o Android bloquear as notificações do app, 📄 Reports mostra 🔕 Notifications are blocked: toque nisso para permiti-las.</p>
+        <p>Em 📄 Relatórios, escolha um dia do mês: por volta das 9 da manhã desse dia, o app lembra você de ler seus medidores. Muitas fornecedoras pedem uma leitura mais ou menos na mesma data todo mês. O Android pode pedir que você permita notificações.</p>
+        <p>Se o Android bloquear as notificações do app, 📄 Relatórios mostra 🔕 Notificações bloqueadas: toque ali para permitir.</p>
 
-        <h3>⭐ Free e Pro</h3>
+        <h3>⭐ Grátis e Pro</h3>
         <p>Grátis: 3 medidores, leituras com fotos, consumo por dia, o lembrete mensal e o PDF das últimas leituras. Sem anúncios.</p>
         <p>Pro (um único pagamento, sem assinatura): medidores ilimitados, estimativas de custo, o PDF do histórico completo e a planilha.</p>
-        <p>Toque em GO PRO no alto da tela. Restore purchase recupera o Pro em um celular novo com a mesma conta Google.</p>
+        <p>Toque em SEJA PRO no topo. Restaurar compra traz o Pro de volta num celular novo com a mesma conta Google.</p>
 
         <h3>🔒 Privacidade</h3>
-        <p>Sem conta, sem login e sem anúncios. Seus medidores, leituras, fotos e número da conta ficam só no armazenamento do próprio app neste celular. O Meter Reading Buddy não tem servidores. Um PDF ou planilha só sai do celular quando você mesmo o compartilha.</p>
+        <p>Sem conta, sem login e sem anúncios. Seus medidores, leituras, fotos e o número da conta ficam só no armazenamento do próprio app neste celular. O Meter Reading Buddy não tem servidores. Um PDF ou uma planilha só sai do celular quando você compartilha.</p>
         <p>O Google Play cuida da compra do Pro.</p>
 
         <h3>Sobre</h3>
-        <p>Meter Reading Buddy v1.9 (Build 10)</p>
+        <p>Meter Reading Buddy v1.10 (build 11)</p>
         <p>Editor: AppStack Studio</p>
 
         <h3>⚡ POR QUE O METER READING BUDDY</h3>
@@ -191,12 +192,15 @@
             <li>O app nunca converte preços entre moedas: depois de mudar a moeda, digite de novo os preços da sua conta.</li>
         </ul>
     </div>
+    <h2>Vídeo de apresentação</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/pt-meter-reading-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/pt-meter-reading-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galeria de capturas de tela do app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/pt-meter-reading-buddy-meters.jpg" alt="Medidores com as últimas leituras e fotos"><p><strong>1. Meters</strong><br>A última leitura de cada medidor, sua foto e o consumo por dia.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-readings.jpg" alt="As leituras de um medidor com fotos"><p><strong>2. Readings</strong><br>Todas as leituras com data, hora e a foto do medidor.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/pt-meter-reading-buddy-usage.jpg" alt="Consumo entre leituras com custos"><p><strong>3. Usage</strong><br>Consumo por período e por dia, com custos estimados (Pro).</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/pt-meter-reading-buddy-reports.jpg" alt="PDFs, planilha e lembrete mensal"><p><strong>4. Reports</strong><br>PDF para a sua fornecedora, planilha, 🌍 moeda e o lembrete mensal.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/pt-meter-reading-buddy-meters.jpg" alt="Medidores com as últimas leituras e fotos"><p><strong>1. Medidores</strong><br>A última leitura de cada medidor, sua foto e o consumo por dia.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-readings.jpg" alt="As leituras de um medidor com fotos"><p><strong>2. Leituras</strong><br>Todas as leituras com data, hora e a foto do medidor.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/pt-meter-reading-buddy-usage.jpg" alt="Consumo entre leituras com custos"><p><strong>3. Consumo</strong><br>Consumo por período e por dia, com custos estimados (Pro).</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/pt-meter-reading-buddy-reports.jpg" alt="PDFs, planilha e lembrete mensal"><p><strong>4. Relatórios</strong><br>PDF para a sua fornecedora, planilha, 🌍 moeda e o lembrete mensal.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Capturas de tela: Meter Reading Buddy em um Samsung Galaxy S24, com leituras de exemplo e medidores de exemplo desenhados.</p>
     <div class="section-box" style="margin-top: 20px;">

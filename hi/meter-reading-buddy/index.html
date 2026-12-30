@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #A7F3D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #6EE7B7; border: 1px solid #6EE7B7; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #6EE7B7; color: #0A192F; }
@@ -117,7 +118,7 @@
 
     <div class="section-box">
         <h2>📖 Meter Reading Buddy Manual</h2>
-        <p>नीचे का सारा पाठ ऐप के मैनुअल (📖 Manual टैब) जैसा ही है, अनुवाद के साथ।</p>
+        <p>नीचे का सारा पाठ ऐप के मैनुअल (📖 मैनुअल टैब) जैसा ही है, अनुवाद के साथ।</p>
 
 
         <h3>👋 Meter Reading Buddy क्या करता है</h3>
@@ -134,11 +135,11 @@
         <p>अगर कोई रीडिंग पिछली से कम है, तो ऐप आपसे उसे जाँचने को कहता है: मीटर पीछे नहीं जाते (जब तक आपका मीटर बदला न गया हो)। किसी रीडिंग की फ़ोटो देखने, फ़ोटो जोड़ने या बदलने, या गलती मिटाने के लिए मीटर की स्क्रीन पर उस रीडिंग पर टैप करें (मीटर पर रीडिंग)।</p>
 
         <h3>📈 खपत</h3>
-        <p>📈 खपत टैब हर मीटर के लिए दिखाता है कि हर दो रीडिंग के बीच कितना इस्तेमाल हुआ, वह कितने दिन थे, और रोज़ का इस्तेमाल। बार हर अवधि का रोज़ का इस्तेमाल दिखाता है, ताकि आप देख सकें कि आपने कब ज़्यादा इस्तेमाल किया।</p>
+        <p>📈 खपत टैब हर मीटर के लिए दिखाता है कि हर दो रीडिंग के बीच कितना इस्तेमाल हुआ, वह कितने दिन थे, और रोज़ का इस्तेमाल (जब रीडिंग के बीच कम से कम एक दिन हो)। बार हर अवधि का रोज़ का इस्तेमाल दिखाता है, ताकि आप देख सकें कि आपने कब ज़्यादा इस्तेमाल किया; एक दिन से कम की अवधि का बार नहीं होता।</p>
 
         <h3>💷 खर्च का अनुमान (Pro)</h3>
-        <p>अपने बिल से यूनिट की कीमत (जैसे पैसे या सेंट प्रति kWh, या पानी के प्रति m³) और स्टैंडिंग चार्ज (प्रति दिन) डालें। तब हर अवधि एक अनुमानित खर्च दिखाती है: यूनिट × यूनिट की कीमत + दिन × स्टैंडिंग चार्ज।</p>
-        <p>कई बिल (जैसे UK में) गैस की कीमत प्रति kWh लगाते हैं, इसलिए गैस का इस्तेमाल उसी तरह kWh में बदला जाता है जैसे वे बिल करते हैं: m³ × 1.02264 × कैलोरिफ़िक वैल्यू ÷ 3.6, आम कैलोरिफ़िक वैल्यू 39.5 के साथ। आपके बिल में सटीक कैलोरिफ़िक वैल्यू होती है, इसलिए आपका बिल थोड़ा अलग होगा। अगर आपका बिल गैस की कीमत प्रति m³ या प्रति सौ घन फ़ुट लगाता है, तो ⚙️ मीटर में वही चुनें। अनुमानों में टैक्स में बदलाव, छूट या किसी अवधि के दौरान कीमतों में बदलाव शामिल नहीं होते। जिस अवधि में रीडिंग नीचे गई (मीटर बदला गया), उसका कोई अनुमान नहीं होता।</p>
+        <p>अपने बिल से यूनिट की कीमत (जैसे पेंस या सेंट प्रति kWh, या पानी के प्रति m³) और तय शुल्क (प्रति दिन) डालें। तब हर अवधि एक अनुमानित खर्च दिखाती है: यूनिट × यूनिट की कीमत + दिन × तय शुल्क।</p>
+        <p>कई बिल (जैसे UK में) गैस की कीमत प्रति kWh लगाते हैं, इसलिए गैस का इस्तेमाल उसी तरह kWh में बदला जाता है जैसे वे बिल करते हैं: m³ × 1.02264 × ऊष्मीय मान ÷ 3.6, सामान्य ऊष्मीय मान 39.5 के साथ। आपके बिल में सटीक ऊष्मीय मान होता है, इसलिए आपका बिल थोड़ा अलग होगा। अगर आपका बिल गैस की कीमत प्रति m³ या प्रति सौ घन फ़ुट लगाता है, तो ⚙️ मीटर में वही चुनें। अनुमानों में टैक्स में बदलाव, छूट या किसी अवधि के दौरान कीमतों में बदलाव शामिल नहीं होते। जिस अवधि में रीडिंग नीचे गई (मीटर बदला गया), उसका कोई अनुमान नहीं होता।</p>
 
         <h3>🌍 कोई भी मुद्रा</h3>
         <p>खर्च आपके फ़ोन की मुद्रा में होते हैं, उसी तरह लिखे जैसे आपका फ़ोन पैसे लिखता है। दूसरी मुद्रा इस्तेमाल करने के लिए 📄 रिपोर्ट में मुद्रा बदलें पर टैप करें। कीमतें उसी तरह टाइप की जाती हैं जैसे आपकी मुद्रा के बिल आम तौर पर देते हैं: पेंस या सेंट में (जैसे 24.5p प्रति kWh) या मुद्रा में ही (जैसे €0.30 प्रति kWh); ⚙️ मीटर के कीमत वाले बॉक्स दिखाते हैं कि किसमें। जिस मुद्रा में दोनों तरीके हैं, वहाँ 📄 रिपोर्ट में मुद्रा बदलें के नीचे का बटन दूसरे तरीके पर ले जाता है।</p>
@@ -157,16 +158,16 @@
         <p>अगर Android ऐप के नोटिफ़िकेशन रोकता है, तो 📄 रिपोर्ट "🔕 नोटिफ़िकेशन बंद हैं" दिखाता है: उन्हें अनुमति देने के लिए उस पर टैप करें।</p>
 
         <h3>⭐ मुफ़्त संस्करण और Pro</h3>
-        <p>मुफ़्त: 3 मीटर, फ़ोटो के साथ रीडिंग, रोज़ का इस्तेमाल, मासिक रिमाइंडर और ताज़ा रीडिंग वाली PDF। कोई विज्ञापन नहीं।</p>
-        <p>Pro (एक बार का भुगतान, कोई सब्सक्रिप्शन नहीं): असीमित मीटर, खर्च के अनुमान, पूरे इतिहास की PDF और स्प्रेडशीट।</p>
+        <p>मुफ़्त: 3 मीटर, फ़ोटो के साथ रीडिंग, रोज़ का इस्तेमाल, मासिक रिमाइंडर और हाल की रीडिंग की PDF। कोई विज्ञापन नहीं।</p>
+        <p>Pro (एक बार का भुगतान, कोई सब्सक्रिप्शन नहीं): असीमित मीटर, खर्च के अनुमान, सभी रीडिंग की PDF और स्प्रेडशीट।</p>
         <p>ऊपर PRO लें पर टैप करें। उसी Google खाते से नए फ़ोन पर Pro वापस पाने के लिए खरीदारी वापस लाएँ पर टैप करें।</p>
 
-        <h3>🔒 गोपनीयता</h3>
+        <h3>🔒 निजता</h3>
         <p>कोई खाता नहीं, कोई साइन-इन नहीं, और कोई विज्ञापन नहीं। आपके मीटर, रीडिंग, फ़ोटो और खाता नंबर सिर्फ़ इस फ़ोन में ऐप की अपनी स्टोरेज में रहते हैं। Meter Reading Buddy का कोई सर्वर नहीं है। PDF या स्प्रेडशीट तभी फ़ोन से बाहर जाती है जब आप उसे खुद शेयर करें।</p>
         <p>Pro की खरीदारी Google Play संभालता है।</p>
 
         <h3>ऐप के बारे में</h3>
-        <p>Meter Reading Buddy v1.9 (बिल्ड 10)</p>
+        <p>Meter Reading Buddy v1.10 (बिल्ड 11)</p>
         <p>प्रकाशक: AppStack Studio</p>
 
         <h3>⚡ क्यों चुनें METER READING BUDDY</h3>
@@ -191,12 +192,15 @@
             <li>ऐप मुद्राओं के बीच कीमतें कभी नहीं बदलता: मुद्रा बदलने के बाद अपने बिल की कीमतें फिर से टाइप करें।</li>
         </ul>
     </div>
+    <h2>परिचय वीडियो</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/hi-meter-reading-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/hi-meter-reading-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>ऐप स्क्रीनशॉट गैलरी</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/hi-meter-reading-buddy-meters.jpg" alt="मीटर, उनकी ताज़ा रीडिंग और फ़ोटो के साथ"><p><strong>1. Meters</strong><br>हर मीटर की ताज़ा रीडिंग, उसकी फ़ोटो और रोज़ का इस्तेमाल।</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/hi-meter-reading-buddy-readings.jpg" alt="किसी मीटर की रीडिंग फ़ोटो के साथ"><p><strong>2. Readings</strong><br>हर रीडिंग तारीख, समय और मीटर की फ़ोटो के साथ।</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/hi-meter-reading-buddy-usage.jpg" alt="खर्च के साथ रीडिंग के बीच का इस्तेमाल"><p><strong>3. Usage</strong><br>हर अवधि और हर दिन का इस्तेमाल, अनुमानित खर्च के साथ (Pro)।</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/hi-meter-reading-buddy-reports.jpg" alt="PDF, स्प्रेडशीट और मासिक रिमाइंडर"><p><strong>4. Reports</strong><br>सप्लायर के लिए PDF, स्प्रेडशीट, 🌍 मुद्रा और मासिक रिमाइंडर।</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/hi-meter-reading-buddy-meters.jpg" alt="मीटर, उनकी ताज़ा रीडिंग और फ़ोटो के साथ"><p><strong>1. मीटर</strong><br>हर मीटर की ताज़ा रीडिंग, उसकी फ़ोटो और रोज़ का इस्तेमाल।</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/hi-meter-reading-buddy-readings.jpg" alt="किसी मीटर की रीडिंग फ़ोटो के साथ"><p><strong>2. रीडिंग</strong><br>हर रीडिंग तारीख, समय और मीटर की फ़ोटो के साथ।</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/hi-meter-reading-buddy-usage.jpg" alt="खर्च के साथ रीडिंग के बीच का इस्तेमाल"><p><strong>3. खपत</strong><br>हर अवधि और हर दिन का इस्तेमाल, अनुमानित खर्च के साथ (Pro)।</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/hi-meter-reading-buddy-reports.jpg" alt="PDF, स्प्रेडशीट और मासिक रिमाइंडर"><p><strong>4. रिपोर्ट</strong><br>सप्लायर के लिए PDF, स्प्रेडशीट, 🌍 मुद्रा और मासिक रिमाइंडर।</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">स्क्रीनशॉट: Samsung Galaxy S24 पर Meter Reading Buddy, नमूना रीडिंग और बनाए हुए नमूना मीटरों के साथ।</p>
     <div class="section-box" style="margin-top: 20px;">

@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #A7F3D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #6EE7B7; border: 1px solid #6EE7B7; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #6EE7B7; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>⚡ Meter Reading Buddy — Manual de usuario</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versión internacional</p>
-    <p class="app-lang-note">La app está en inglés. Los nombres de botones y pestañas se muestran aquí en inglés, tal como los verás en la app.</p>
+    <p class="app-lang-note">Esta app está en español: pon tu teléfono, o solo esta app, en español (Ajustes › Aplicaciones › Meter Reading Buddy › Idioma). Los nombres de los botones y de las pantallas aparecen aquí tal como los ves en la app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-feature-banner.png" alt="Meter Reading Buddy: lecturas con prueba fotográfica" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/es/index.html">&larr; Volver a AppStack Studio</a></p>
     <div>
@@ -121,52 +122,52 @@
 
 
         <h3>👋 Qué hace Meter Reading Buddy</h3>
-        <p>Meter Reading Buddy guarda las lecturas de tus contadores con la fecha, la hora y una foto del contador, calcula cuánto consumiste entre lecturas y crea un PDF que puedes enviar a tu compañía suministradora cuando una factura es estimada o no coincide con tu contador.</p>
-        <p>No se conecta con tu compañía suministradora ni con un contador inteligente: las lecturas son las que tú escribes, y la foto demuestra que son correctas.</p>
+        <p>Meter Reading Buddy guarda las lecturas de tus contadores con la fecha, la hora y una foto del contador, calcula cuánto consumiste entre lecturas y crea un PDF que puedes enviar a tu compañía cuando una factura es estimada o no coincide con tu contador.</p>
+        <p>No se conecta con tu compañía ni con un contador inteligente: las lecturas son las que tú escribes, y la foto demuestra que son correctas.</p>
 
-        <h3>⚡ Meters</h3>
-        <p>Añade cada contador una sola vez (⚡ Meters › ＋ Add a meter): electricidad (kWh), gas (m³ o centenares de pies cúbicos), agua (m³, galones estadounidenses o pies cúbicos) u otro. Las unidades que suelen mostrar los contadores de tu país aparecen primero en la lista.</p>
-        <p>Para cambiar el nombre de un contador, fijar sus precios (consulta 💷 Cost estimates) o borrarlo con sus lecturas, toca Readings en el contador y luego ⚙️ Meter.</p>
+        <h3>⚡ Contadores</h3>
+        <p>Añade cada contador una sola vez (⚡ Contadores › ＋ Añadir un contador): electricidad (kWh), gas (m³ o cientos de pies cúbicos), agua (m³, galones de EE. UU. o pies cúbicos) u otro. Las unidades que suelen mostrar los contadores de tu país aparecen primero en la lista.</p>
+        <p>Para cambiar el nombre de un contador, poner sus precios (consulta 💷 Estimaciones de coste) o eliminarlo con sus lecturas, toca Lecturas en el contador y luego ⚙️ Contador.</p>
 
         <h3>📸 Hacer una lectura</h3>
-        <p>Toca ＋ Reading en un contador y escribe los números que se muestran, de izquierda a derecha. En la mayoría de los contadores de electricidad y gas: ignora los dígitos rojos o los dígitos después de una coma decimal. La fecha y la hora se toman del teléfono.</p>
-        <p>Después haz una foto del contador (o elige una que ya hayas hecho). La foto se guarda con la lectura y se imprime en el PDF, para que la compañía suministradora vea lo que marcaba el contador.</p>
-        <p>Si una lectura es menor que la anterior, la app te pide que la revises: los contadores no van hacia atrás (a menos que se haya cambiado el tuyo). Toca una lectura en la pantalla del contador (Readings en el contador) para ver su foto, añadir o reemplazar la foto, o borrar un error.</p>
+        <p>Toca ＋ Lectura en un contador y escribe los números que se ven, de izquierda a derecha. En la mayoría de los contadores de electricidad y gas, ignora los dígitos rojos y los que van después de la coma decimal. La fecha y la hora se toman del teléfono.</p>
+        <p>Después haz una foto del contador (o elige una que ya tengas). La foto se guarda con la lectura y se imprime en el PDF, para que la compañía vea que el contador marcaba eso.</p>
+        <p>Si una lectura es menor que la anterior, la app te pide que la revises: los contadores no van hacia atrás (a menos que hayan cambiado el tuyo). Toca una lectura en la pantalla del contador (Lecturas, en el contador) para ver su foto, añadir o cambiar la foto, o eliminar un error.</p>
 
-        <h3>📈 Usage</h3>
-        <p>La pestaña 📈 Usage muestra, para cada contador, cuánto se consumió entre cada par de lecturas, cuántos días fueron y el consumo por día. La barra muestra el consumo por día de cada periodo, para que veas cuándo consumiste más.</p>
+        <h3>📈 Consumo</h3>
+        <p>La pestaña 📈 Consumo muestra, para cada contador, cuánto se consumió entre cada par de lecturas, cuántos días fueron y el consumo por día (cuando hay al menos un día entre las lecturas). La barra muestra el consumo por día de cada periodo, para que veas cuándo consumiste más; un periodo de menos de un día no tiene barra.</p>
 
-        <h3>💷 Cost estimates (Pro)</h3>
-        <p>Introduce el precio por unidad (por ejemplo, céntimos por kWh, o por m³ de agua) y el término fijo (por día) de tu factura. Cada periodo muestra entonces un coste estimado: unidades × precio por unidad + días × término fijo.</p>
-        <p>Muchas facturas (por ejemplo, en el Reino Unido) cobran el gas por kWh, así que el consumo de gas se convierte a kWh como lo hacen esas facturas: m³ × 1,02264 × poder calorífico ÷ 3,6, con un poder calorífico típico de 39,5. Tu factura muestra el poder calorífico exacto, así que tu factura diferirá un poco. Si tu factura cobra el gas por m³ o por centenar de pies cúbicos, elígelo en ⚙️ Meter. Las estimaciones no incluyen cambios de impuestos, descuentos ni cambios de precio durante un periodo. Un periodo en el que la lectura bajó (un contador reemplazado) no tiene estimación.</p>
+        <h3>💷 Estimaciones de coste (Pro)</h3>
+        <p>Escribe el precio por unidad (por ejemplo, peniques o céntimos por kWh, o por m³ de agua) y el cargo fijo (por día) de tu factura. Cada periodo muestra entonces un coste estimado: unidades × precio por unidad + días × cargo fijo.</p>
+        <p>Muchas facturas (por ejemplo, en el Reino Unido) cobran el gas por kWh, así que el consumo de gas se convierte a kWh como lo hacen esas facturas: m³ × 1,02264 × poder calorífico ÷ 3,6, con un poder calorífico típico de 39,5. Tu factura muestra el poder calorífico exacto, así que habrá una pequeña diferencia. Si tu factura cobra el gas por m³ o por cien pies cúbicos, elígelo en ⚙️ Contador. Las estimaciones no incluyen cambios de impuestos, descuentos ni cambios de precio durante un periodo. Un periodo en el que la lectura bajó (un contador cambiado) no tiene estimación.</p>
 
         <h3>🌍 Cualquier moneda</h3>
-        <p>Los costes están en la moneda de tu teléfono, escritos como tu teléfono escribe el dinero. Para usar otra moneda, toca Change the currency en 📄 Reports. Los precios se escriben como suelen darlos las facturas en tu moneda: en peniques o céntimos (por ejemplo, 24,5 p por kWh) o en la propia moneda (por ejemplo, 0,30 € por kWh); las casillas de precio en ⚙️ Meter indican cuál. Si una moneda tiene las dos formas, un botón bajo Change the currency en 📄 Reports cambia a la otra.</p>
+        <p>Los costes están en la moneda de tu teléfono, escritos como tu teléfono escribe el dinero. Para usar otra moneda, toca Cambiar la moneda en 📄 Informes. Los precios se escriben como suelen darlos las facturas de tu moneda: en peniques o céntimos (por ejemplo, 24,5 p por kWh) o en la propia moneda (por ejemplo, 0,30 € por kWh); las casillas de precio de ⚙️ Contador indican cuál. Si la moneda admite las dos formas, un botón debajo de Cambiar la moneda en 📄 Informes cambia a la otra.</p>
         <p>La app nunca convierte precios: después de cambiar la moneda, vuelve a escribir los precios de tu factura.</p>
 
-        <h3>📄 PDFs</h3>
+        <h3>📄 PDF</h3>
         <ul>
-            <li>📄 Latest readings PDF (gratis): la última lectura de cada contador con su fecha, hora y foto, lista para enviar a tu compañía suministradora.</li>
-            <li>📄 Full history PDF (Pro): cada lectura con su foto, el consumo de cada periodo y los costes estimados.</li>
-            <li>📊 Spreadsheet (Pro): cada lectura como CSV para Excel o Google Sheets, con la moneda en su propia columna.</li>
+            <li>📄 PDF de las últimas lecturas (gratis): la última lectura de cada contador con su fecha, hora y foto, listo para enviar a tu compañía.</li>
+            <li>📄 PDF del historial completo (Pro): cada lectura con su foto, el consumo de cada periodo y los costes estimados.</li>
+            <li>📊 Tabla (Pro): todas las lecturas en un CSV para Excel o Google Sheets, con la moneda en su propia columna.</li>
         </ul>
-        <p>Añade tu número de cliente en 📄 Reports para que se imprima en la parte superior.</p>
+        <p>Añade tu número de cliente en 📄 Informes para imprimirlo arriba.</p>
 
         <h3>🔔 Recordatorio mensual</h3>
-        <p>En 📄 Reports, elige un día del mes: la app te recuerda a las 9 de la mañana más o menos de ese día que leas tus contadores. Muchas compañías piden una lectura hacia la misma fecha cada mes. Android puede pedirte que permitas las notificaciones.</p>
-        <p>Si Android bloquea las notificaciones de la app, 📄 Reports muestra 🔕 Notifications are blocked: tócalo para permitirlas.</p>
+        <p>En 📄 Informes, elige un día del mes: hacia las 9 de la mañana de ese día, la app te recuerda que leas tus contadores. Muchas compañías piden una lectura hacia la misma fecha cada mes. Android puede pedirte que permitas las notificaciones.</p>
+        <p>Si Android bloquea las notificaciones de la app, 📄 Informes muestra 🔕 Notificaciones bloqueadas: tócalo para permitirlas.</p>
 
-        <h3>⭐ Free y Pro</h3>
-        <p>Free: 3 contadores, lecturas con fotos, consumo por día, el recordatorio mensual y el PDF de las últimas lecturas. Sin anuncios.</p>
-        <p>Pro (un solo pago, sin suscripción): contadores ilimitados, estimaciones de costes, el PDF del historial completo y la hoja de cálculo.</p>
-        <p>Toca GO PRO en la parte superior. Restore purchase recupera Pro en un teléfono nuevo con la misma cuenta de Google.</p>
+        <h3>⭐ Gratis y Pro</h3>
+        <p>Gratis: 3 contadores, lecturas con fotos, consumo por día, el recordatorio mensual y el PDF de las últimas lecturas. Sin anuncios.</p>
+        <p>Pro (un solo pago, sin suscripción): contadores ilimitados, estimaciones de coste, el PDF del historial completo y la tabla.</p>
+        <p>Toca HAZTE PRO arriba. Restaurar compra recupera Pro en un teléfono nuevo con la misma cuenta de Google.</p>
 
         <h3>🔒 Privacidad</h3>
-        <p>Sin cuenta, sin inicio de sesión y sin anuncios. Tus contadores, lecturas, fotos y número de cliente se guardan solo en el almacenamiento propio de la app en este teléfono. Meter Reading Buddy no tiene servidores. Un PDF o una hoja de cálculo solo sale del teléfono cuando tú lo compartes.</p>
+        <p>Sin cuenta, sin inicio de sesión y sin anuncios. Tus contadores, lecturas, fotos y número de cliente se guardan solo en el almacenamiento propio de la app en este teléfono. Meter Reading Buddy no tiene servidores. Un PDF o una tabla solo sale del teléfono cuando tú lo compartes.</p>
         <p>Google Play gestiona la compra de Pro.</p>
 
         <h3>Acerca de</h3>
-        <p>Meter Reading Buddy v1.9 (Build 10)</p>
+        <p>Meter Reading Buddy v1.10 (compilación 11)</p>
         <p>Editor: AppStack Studio</p>
 
         <h3>⚡ POR QUÉ METER READING BUDDY</h3>
@@ -191,12 +192,15 @@
             <li>La app nunca convierte precios entre monedas: después de cambiar la moneda, vuelve a escribir los precios de tu factura.</li>
         </ul>
     </div>
+    <h2>Vídeo de presentación</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/es-meter-reading-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/es-meter-reading-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galería de capturas de la app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/es-meter-reading-buddy-meters.jpg" alt="Contadores con sus últimas lecturas y fotos"><p><strong>1. Meters</strong><br>La última lectura de cada contador, su foto y el consumo por día.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-readings.jpg" alt="Las lecturas de un contador con fotos"><p><strong>2. Readings</strong><br>Cada lectura con la fecha, la hora y la foto del contador.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/es-meter-reading-buddy-usage.jpg" alt="Consumo entre lecturas con costes"><p><strong>3. Usage</strong><br>Consumo por periodo y por día, con costes estimados (Pro).</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/es-meter-reading-buddy-reports.jpg" alt="PDF, hoja de cálculo y recordatorio mensual"><p><strong>4. Reports</strong><br>PDF para tu compañía suministradora, hoja de cálculo, 🌍 moneda y el recordatorio mensual.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/es-meter-reading-buddy-meters.jpg" alt="Contadores con sus últimas lecturas y fotos"><p><strong>1. Contadores</strong><br>La última lectura de cada contador, su foto y el consumo por día.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/meter-reading-buddy-readings.jpg" alt="Las lecturas de un contador con fotos"><p><strong>2. Lecturas</strong><br>Cada lectura con la fecha, la hora y la foto del contador.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/es-meter-reading-buddy-usage.jpg" alt="Consumo entre lecturas con costes"><p><strong>3. Consumo</strong><br>Consumo por periodo y por día, con costes estimados (Pro).</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/meter-reading-buddy/es-meter-reading-buddy-reports.jpg" alt="PDF, hoja de cálculo y recordatorio mensual"><p><strong>4. Informes</strong><br>PDF para tu compañía suministradora, hoja de cálculo, 🌍 moneda y el recordatorio mensual.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Capturas de pantalla: Meter Reading Buddy en un Samsung Galaxy S24, con lecturas de ejemplo y contadores de ejemplo dibujados.</p>
     <div class="section-box" style="margin-top: 20px;">
