@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #EDE9FE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #DDD6FE; border: 1px solid #DDD6FE; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #DDD6FE; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>📳 Vibration Meter Buddy — Manual do usuário</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versão internacional</p>
-    <p class="app-lang-note">O app está em inglês. Os nomes de botões e abas aparecem aqui em inglês, como você vai vê-los no app.</p>
+    <p class="app-lang-note">Este app está em português: coloque o celular, ou só este app, em português (Configurações › Apps › Vibration Meter Buddy › Idioma). Os nomes dos botões e das telas aparecem aqui como você os vê no app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/vibration-meter-buddy-feature-banner.png" alt="Vibration Meter Buddy: máquinas, pisos e máquinas de lavar" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/pt/index.html">&larr; Voltar para o AppStack Studio</a></p>
     <div>
@@ -119,61 +120,61 @@
         <h2>📖 Manual do Vibration Meter Buddy</h2>
         <p>Tudo abaixo é o mesmo texto do Manual do app (aba 📖 Manual), traduzido.</p>
         <h3>👋 O que o Vibration Meter Buddy faz</h3>
-        <p>Ele usa o sensor de movimento do seu celular (o acelerômetro) para medir com que força o celular é sacudido e em que frequência. Deite o celular sobre a coisa que treme e ele mede isso.</p>
-        <p>Um celular não é um medidor de vibração calibrado. As leituras servem para comparar: o mesmo celular, no mesmo lugar, antes e depois de uma mudança (um novo pé sob a máquina de lavar, um ventilador balanceado, um painel solto consertado).</p>
+        <p>Ele usa o sensor de movimento do celular (o acelerômetro) para medir com que força o celular é sacudido e em que frequência. Coloque o celular sobre o que vibra, e ele mede essa vibração.</p>
+        <p>Um celular não é um medidor de vibração calibrado. As leituras dele servem para comparar: o mesmo celular, no mesmo lugar, antes e depois de uma mudança (um pé novo embaixo da máquina de lavar, um ventilador balanceado, um painel solto que foi fixado).</p>
 
-        <h3>📳 Measure</h3>
-        <p>Deite o celular reto e parado sobre a máquina, o piso ou a mesa e toque em ▶️ Start. Tire as mãos: o primeiro segundo é ignorado para o toque não contar. O sensor fica desligado até você tocar em ▶️ Start, a tela fica ligada durante a medição, e a medição para quando você toca em ⏹ Stop, sai do app ou depois de 30 minutos.</p>
+        <h3>📳 Medir</h3>
+        <p>Coloque o celular deitado e parado sobre a máquina, o piso ou a mesa e toque em ▶️ Iniciar. Tire as mãos: o primeiro segundo é ignorado para o toque não contar. O sensor fica desligado até você tocar em ▶️ Iniciar, a tela fica ligada durante a medição, e a medição para quando você toca em ⏹ Parar, sai do app ou após 30 minutos.</p>
         <ul>
-            <li>O número grande é o RMS do último segundo: a intensidade média da vibração.</li>
-            <li>Peak é o maior solavanco isolado naquele segundo.</li>
-            <li>Strongest frequency é o ritmo principal da vibração, se houver um claro. Enquanto a vibração é Barely any, nenhuma frequência é indicada: um sinal tão pequeno é na maior parte o próprio ruído do sensor. Frequências abaixo de cerca de 2 Hz nunca são indicadas.</li>
-            <li>O gráfico mostra os últimos 30 segundos, com os níveis do guia de conforto como faixas coloridas.</li>
+            <li>O número grande é o RMS do último segundo: a força média da vibração.</li>
+            <li>O pico é o maior solavanco isolado nesse segundo.</li>
+            <li>A frequência mais forte é o ritmo principal da vibração, se houver um claro. Enquanto a vibração for "Quase nada", nenhuma frequência é indicada: um sinal tão pequeno é quase todo ruído do próprio sensor. Frequências abaixo de cerca de 2 Hz nunca são indicadas.</li>
+            <li>O gráfico mostra os últimos 30 segundos, com os níveis do guia de conforto como faixas coloridas.</li>
         </ul>
-        <p>A gravidade e a inclinação do celular são removidas: um celular parado lê perto de 0.</p>
+        <p>A gravidade e a inclinação do celular são descontadas: um celular parado marca perto de 0.</p>
 
         <h3>✅ O resultado</h3>
-        <p>Depois de ⏹ Stop você vê quanto tempo mediu, a média, o RMS mais alto de um segundo, o solavanco de pico e a frequência mais forte. 💾 Save o guarda com um nome; 🗑 Throw away o apaga.</p>
+        <p>Depois de ⏹ Parar, você vê quanto tempo mediu, a média, o maior RMS de um segundo, o pico de solavanco e a frequência mais forte. 💾 Salvar guarda o resultado com um nome; 🗑 Descartar apaga.</p>
 
-        <h3>🎵 Frequency</h3>
-        <p>As barras mostram a força de cada frequência (mais alta = mais forte); a linha vermelha marca a mais forte. Um motor, um ventilador ou um tambor de centrífuga gera uma frequência clara: Hz × 60 = rpm, então 25&nbsp;Hz são 1.500&nbsp;rpm. Passos, trânsito e vento se espalham por muitas frequências.</p>
-        <p>O celular informa quantas vezes por segundo ele mede (muitas vezes 200 ou mais). Ele só enxerga frequências até a metade disso, então um celular de 200 por segundo enxerga até 100&nbsp;Hz.</p>
+        <h3>🎵 Frequência</h3>
+        <p>As barras mostram a força de cada frequência (mais alta = mais forte); a linha vermelha marca a mais forte. Um motor, um ventilador ou um tambor de centrifugação produz uma frequência clara: Hz × 60 = rpm, então 25 Hz são 1,500 rpm. Passos, trânsito e vento se espalham por muitas frequências.</p>
+        <p>O celular informa quantas vezes por segundo ele mede (muitas vezes 200 ou mais). Ele só vê frequências até a metade disso, então um celular de 200 por segundo vê até 100 Hz.</p>
 
         <h3>🙂 Guia de conforto</h3>
-        <p>Os níveis de not uncomfortable a extremely uncomfortable (not uncomfortable, a little uncomfortable, fairly uncomfortable, uncomfortable, very uncomfortable, extremely uncomfortable) vêm das faixas de conforto para vibração de corpo inteiro da norma ISO 2631-1. Barely any é o nível mais baixo próprio deste app, abaixo de 0,05 m/s²: abaixo disso um celular mede principalmente o ruído do próprio sensor. A norma usa leituras ponderadas por frequência ao longo de muito tempo; as deste app não são ponderadas, então os níveis são só uma referência, não uma medição padrão nem uma avaliação de saúde.</p>
+        <p>Os níveis de não desconfortável a extremamente desconfortável (não desconfortável, um pouco desconfortável, moderadamente desconfortável, desconfortável, muito desconfortável, extremamente desconfortável) vêm das faixas de conforto para vibração de corpo inteiro da norma ISO 2631-1. Quase nada é o nível mais baixo, próprio deste app, abaixo de 0.05 m⁠/⁠s²: abaixo desse valor, um celular mede principalmente o ruído do próprio sensor. A norma usa leituras ponderadas em frequência durante um longo tempo; as deste app não são ponderadas, então os níveis são só um guia, não uma medição normalizada nem uma avaliação de saúde.</p>
 
         <h3>📏 Unidades</h3>
-        <p>A vibração é mostrada em m⁠/⁠s² (metros por segundo por segundo, a unidade usada no mundo todo) com g entre parênteses, ou em g primeiro (1&nbsp;g = a atração da gravidade, 9,81 m⁠/⁠s²). Show g first / Show m⁠/⁠s² first em 📳 Measure alterna. Os números e horários seguem as configurações do seu celular.</p>
+        <p>A vibração é mostrada em m⁠/⁠s² (metros por segundo por segundo, a unidade usada no mundo todo) com g entre parênteses, ou com g primeiro (1 g = a atração da gravidade, 9.81 m⁠/⁠s²). Mostrar g primeiro / Mostrar m⁠/⁠s² primeiro em 📳 Medir alterna. Números e horários seguem as configurações do seu celular.</p>
 
-        <h3>💾 Saved</h3>
-        <p>Cada leitura salva tem o nome, quando foi feita, quanto tempo durou, a média, a mais alta e o pico, e a frequência mais forte. ✏️ Rename ou 🗑 Delete qualquer leitura. O plano grátis guarda 3 leituras; o Pro guarda quantas você quiser.</p>
+        <h3>💾 Salvas</h3>
+        <p>Cada leitura salva tem nome, quando foi feita, quanto durou, a média, o máximo e o pico, e a frequência mais forte. ✏️ Renomear ou 🗑 Excluir qualquer leitura. A versão grátis guarda 3 leituras; o Pro guarda quantas você quiser.</p>
 
         <h3>💡 Dicas</h3>
         <ul>
-            <li>Para uma máquina de lavar, meça em cima durante a centrifugação mais rápida e depois de novo após nivelar os pés.</li>
-            <li>Para um piso, coloque o celular no piso, não sobre um tapete ou uma almofada.</li>
-            <li>Uma capa de celular pode amortecer a vibração: meça com ou sem ela, mas sempre do mesmo jeito.</li>
-            <li>Alguns celulares reduzem o número de medições por segundo para poupar bateria: conecte à tomada para medições longas.</li>
+            <li>Para uma máquina de lavar, meça em cima durante a centrifugação mais rápida e de novo depois de nivelar os pés.</li>
+            <li>Para um piso, coloque o celular no piso, não em um tapete ou almofada.</li>
+            <li>Uma capinha pode amortecer a vibração: meça com ou sem ela, mas sempre do mesmo jeito.</li>
+            <li>Alguns celulares reduzem o número de medições por segundo para economizar bateria: ligue no carregador para medições longas.</li>
         </ul>
 
         <h3>📄 O manual em PDF</h3>
-        <p>📤 Share the manual, no topo da aba 📖 Manual, gera este manual em PDF para salvar, enviar por e-mail ou imprimir.</p>
-        <p>📄 Paper: A4 ou Letter é o botão abaixo desta seção na aba Manual. É definido pela sua região; toque para mudar. O PDF usa o papel que aparece ali.</p>
+        <p>📤 Compartilhar, no topo da aba 📖 Manual, cria este manual em PDF para salvar, enviar por e-mail ou imprimir.</p>
+        <p>📄 Papel: A4 ou Letter é o botão abaixo desta seção na aba Manual. Ele é definido pela sua região; toque nele para mudar. O PDF usa o papel que ele mostra.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Um pagamento único, para sempre, sem assinatura:</p>
+        <p>Um único pagamento vitalício, sem assinatura:</p>
         <ul>
             <li>💾 Guarde quantas leituras quiser (grátis: 3)</li>
             <li>📊 Compartilhe uma medição como planilha (CSV): o RMS de cada quarto de segundo</li>
             <li>📊 Todas as suas leituras como planilha (CSV)</li>
         </ul>
-        <p>Toque em GO PRO no topo. Restore purchase traz o Pro de volta em um celular novo com a mesma conta Google.</p>
+        <p>Toque em SEJA PRO no topo. Restaurar compra traz o Pro de volta em um celular novo com a mesma conta Google.</p>
 
         <h3>🔒 Privacidade</h3>
-        <p>Sem conta e sem anúncios. O app não usa internet por conta própria e não pede que você permita nada. O Android lista permissões para ele que não precisam de autorização: o Google Play Billing com o acesso à internet dele (só para comprar o Pro) e a leitura do sensor de movimento em velocidade máxima. O sensor de movimento só é usado enquanto você mede. Suas leituras ficam neste celular; algo só sai dele quando você compartilha (uma planilha ou o manual).</p>
+        <p>Sem conta e sem anúncios. O app não usa a internet por conta própria e não pede para você permitir nada. O Android lista permissões dele que não precisam ser pedidas: o faturamento do Google Play com o acesso à internet dele (só para a compra do Pro) e a leitura do sensor de movimento em velocidade máxima. O sensor de movimento só é usado enquanto você mede. Suas leituras ficam neste celular; algo só sai dele quando você compartilha (uma planilha ou o manual).</p>
 
         <h3>Sobre</h3>
-        <p>Vibration Meter Buddy v1.5 (Build 6)</p>
+        <p>Vibration Meter Buddy v1.6 (compilação 7)</p>
         <p>Editor: AppStack Studio</p>
 
         <h3>📳 POR QUE O VIBRATION METER BUDDY</h3>
@@ -194,12 +195,15 @@
         </ul>
     </div>
 
+    <h2>Vídeo de apresentação</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/pt-vibration-meter-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/pt-vibration-meter-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galeria de capturas de tela do app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/pt-vibration-meter-buddy-measure.jpg" alt="Measure"><p><strong>1. Measure</strong><br>RMS, pico e um gráfico de 30 segundos.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/pt-vibration-meter-buddy-frequency.jpg" alt="Frequência"><p><strong>2. Frequency</strong><br>A frequência mais forte em Hz e rpm.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/pt-vibration-meter-buddy-saved.jpg" alt="Leituras salvas"><p><strong>3. Saved</strong><br>Compare antes e depois.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/pt-vibration-meter-buddy-manual.jpg" alt="O manual"><p><strong>4. The manual</strong><br>Tudo explicado, no app e em PDF.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/pt-vibration-meter-buddy-measure.jpg" alt="Medir"><p><strong>1. Medir</strong><br>RMS, pico e um gráfico de 30 segundos.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/pt-vibration-meter-buddy-frequency.jpg" alt="Frequência"><p><strong>2. Frequência</strong><br>A frequência mais forte em Hz e rpm.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/pt-vibration-meter-buddy-saved.jpg" alt="Leituras salvas"><p><strong>3. Salvas</strong><br>Compare antes e depois.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/pt-vibration-meter-buddy-manual.jpg" alt="O manual"><p><strong>4. O manual</strong><br>Tudo explicado, no app e em PDF.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Capturas de tela: Vibration Meter Buddy 1.0 em celulares Samsung Galaxy, com leituras reais do sensor de movimento de cada celular.</p>
 
