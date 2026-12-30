@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BFDBFE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #93C5FD; border: 1px solid #93C5FD; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #93C5FD; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🚀 Speed &amp; GPS Buddy — Kullanım Kılavuzu</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Uluslararası sürüm</p>
-    <p class="app-lang-note">Uygulama İngilizcedir. Düğme ve sekme adları burada uygulamada göreceğiniz gibi İngilizce gösterilir.</p>
+    <p class="app-lang-note">Bu uygulama Türkçedir: telefonunuzu veya yalnızca bu uygulamayı Türkçeye ayarlayın (Ayarlar › Uygulamalar › Speed & GPS Buddy › Dil). Düğme ve ekran adları burada uygulamada gördüğünüz gibi gösterilir.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-feature-banner.png" alt="Speed &amp; GPS Buddy: GPS ile ölçülen hızınız" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">&larr; AppStack Studio'ya geri dön</a></p>
     <div>
@@ -117,56 +118,56 @@
 
     <div class="section-box">
         <h2>📖 Speed &amp; GPS Buddy Manual</h2>
-        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Manual sekmesi) çevrilmiş metnidir.</p>
+        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Kılavuz sekmesi) çevrilmiş metnidir.</p>
 
 
-        <h3>👋 Speed &amp; GPS Buddy ne yapar</h3>
-        <p>Speed &amp; GPS Buddy hızınızı telefonunuzun GPS'inden, GPS konumunun ne kadar doğru olduğu ve kaç uydunun kullanıldığıyla birlikte gösterir. Yolculukları kaydeder (mesafe, süre, en yüksek hız ve ortalama), seçtiğiniz bir hızı aştığınızda bip sesi çıkarır ve ön cam için aynalı bir baş üstü ekranı vardır (Pro).</p>
-        <p>Uygulama konumu yalnızca ekranda açıkken kullanır. Arka planda takip yoktur ve hiçbir yere hiçbir şey göndermez.</p>
+        <h3>👋 Speed &amp; GPS Buddy ne yapar?</h3>
+        <p>Speed &amp; GPS Buddy, hızınızı telefonunuzun GPS'inden gösterir; GPS konumunun ne kadar doğru olduğunu ve kaç uydunun kullanıldığını da belirtir. Yolculukları kaydeder (mesafe, süre, en yüksek hız ve ortalama), seçtiğiniz hızı aştığınızda bip sesi çıkarır ve ön cam için aynalı bir HUD ekranı sunar (Pro).</p>
+        <p>Uygulama konumu yalnızca ekranda açıkken kullanır. Arka planda takip yapmaz ve hiçbir yere hiçbir şey göndermez.</p>
 
         <h3>▶️ Baştan sona kullanım</h3>
-        <p>1. Uygulamayı açtığınızda GPS kapalıdır ve hız 0 gösterir ("GPS off · tap Start"): henüz hiçbir şey ölçülmüyor.</p>
-        <p>2. ▶️ Start düğmesine dokunun. İlk seferde Android konuma izin vermenizi ister. GPS açılır; konum bulunana kadar hız -- ve "Waiting for GPS" gösterir. GPS'in gökyüzünü görmesi gerekir.</p>
-        <p>3. Sonra gördüğünüz hız GPS ile ölçülür. Sinyal kaybolursa (bir tünel, iç mekân) tahmin etmek yerine -- gösterir ve bunu söyler.</p>
-        <p>4. ▶️ Start trip bir yolculuğu kaydeder (GPS kapalıysa açar) ve ekranı açık tutar. ⏹️ Stop trip onu kaydeder (hareketsiz bir yolculuk kaydedilmez).</p>
-        <p>5. İşiniz bitince ⏹️ Stop (GPS off) düğmesine dokunun: GPS kapanır ve hız 0'a döner. Çalışan bir yolculuk önce kaydedilir.</p>
-        <p>6. Uygulamadan çıkmak da GPS'i kapatır. Geri döndüğünüzde, bir yolculuk çalışmıyorsa kapalı kalır: çalışıyorsa GPS kendiliğinden geri açılır ve yolculuk devam eder.</p>
+        <p>1. Uygulamayı açtığınızda GPS kapalıdır ve hız 0 gösterir ("GPS kapalı · Başlat'a dokunun"): henüz hiçbir şey ölçülmez. Yalnızca bir yolculuk hâlâ sürüyorsa GPS kendiliğinden açılır ve yolculuk devam eder.</p>
+        <p>2. ▶️ Başlat düğmesine dokunun. İlk seferde Android konuma izin vermenizi ister. GPS açılır; konum bulunana kadar hız yerine -- ve "GPS bekleniyor" gösterilir. GPS'in gökyüzünü görmesi gerekir.</p>
+        <p>3. Bundan sonra gördüğünüz hız GPS ile ölçülür. Sinyal kaybolursa (tünelde, kapalı alanda) uygulama tahmin etmek yerine -- gösterir ve bunu belirtir.</p>
+        <p>4. ▶️ Yolculuğu başlat bir yolculuk kaydeder (GPS kapalıysa açar) ve ekranı açık tutar. ⏹️ Yolculuğu durdur onu kaydeder (hareketsiz bir yolculuk kaydedilmez).</p>
+        <p>5. İşiniz bitince ⏹️ Durdur (GPS'i kapat) düğmesine dokunun: GPS kapanır ve hız 0'a döner. Süren bir yolculuk varsa önce o kaydedilir.</p>
+        <p>6. Uygulamadan çıkmak da GPS'i kapatır. Geri döndüğünüzde GPS kapalı kalır; ancak süren bir yolculuk varsa GPS kendiliğinden yeniden açılır ve yolculuk devam eder.</p>
 
         <h3>⚠️ Güvenlik</h3>
-        <p>Araç kullanıyorsanız telefonu sabit bir tutucuya koyun ve yola çıkmadan önce ayarlayın. Hareket halindeyken ona dokunmayın. GPS hızı bir kılavuzdur: aracınızın hız göstergesi ve yol işaretleri önce gelir ve uygulama hız sınırını bilemez.</p>
+        <p>Araç kullanıyorsanız telefonu sabit bir tutucuya koyun ve yola çıkmadan önce hazırlayın. Hareket halindeyken telefona dokunmayın. GPS hızı yalnızca yol göstericidir: aracınızın hız göstergesi ve trafik işaretleri önce gelir; uygulama hız sınırını bilemez.</p>
 
-        <h3>🚀 Speed</h3>
-        <p>Büyük sayı GPS'ten hızınızdır, mph veya km&#8288;/&#8288;h cinsinden (geçiş yapmak için ⚙️ mph veya ⚙️ km&#8288;/&#8288;h düğmesine dokunun; hız uyarısı da dönüştürülür). Uygulama telefonunuzun ayarlandığı yerdeki yol işaretlerinin birimiyle başlar: Birleşik Krallık ve ABD'de mph, diğer çoğu ülkede km&#8288;/&#8288;h. GPS'in gökyüzünü açıkça görmesi gerekir: iç mekânda veya tünellerde hız durabilir veya zıplayabilir.</p>
-        <p>Hızın altında GPS doğruluğunu (örneğin ±4&nbsp;m veya mph kullandığınızda ABD, Liberya ve Myanmar'da ±13&nbsp;ft) ve gidiş yönünüzü görürsünüz. Doğruluk zayıfsa uygulama bunu söyler.</p>
+        <h3>🚀 Hız</h3>
+        <p>Büyük sayı, GPS'ten alınan hızınızdır; mph veya km⁠/⁠h olarak gösterilir (değiştirmek için ⚙️ mph veya ⚙️ km⁠/⁠h düğmesine dokunun; hız uyarısı da dönüştürülür). Uygulama, telefonunuzda ayarlı ülkenin trafik işaretlerindeki birimle başlar: Birleşik Krallık'ta ve ABD'de mph, diğer ülkelerin çoğunda km⁠/⁠h. GPS'in gökyüzünü açıkça görmesi gerekir: kapalı alanda veya tünelde hız durabilir ya da sıçrayabilir.</p>
+        <p>Hızın altında GPS doğruluğunu (örneğin ±4 m; mph kullanırken ABD, Liberya ve Myanmar'da ±13 ft) ve gidiş yönünüzü görürsünüz. Doğruluk düşükse uygulama bunu belirtir.</p>
 
         <h3>🛰️ GPS</h3>
-        <p>🛰️ GPS sekmesi telefonunuzun görebildiği uyduları ve kaçını kullandığını, sistemlerini (GPS, Galileo, GLONASS, BeiDou ve daha fazlası), konum bulmanın doğruluğunu, yüksekliğinizi (bir GPS tahmini, çoğu zaman 10–20&nbsp;m (30–65&nbsp;ft) hatalı, metre olarak veya mph kullandığınızda ABD, Liberya ve Myanmar'da fit olarak; Android 14 ve daha yenisinde deniz seviyesinin üstünde gösterilir) ve konumunuzu gösterir. Hızınızın veya bir navigasyon uygulamasının neden zorlandığını kontrol etmek için kullanın.</p>
+        <p>🛰️ GPS sekmesi telefonunuzun görebildiği uyduları ve kaçını kullandığını, bunların sistemlerini (GPS, Galileo, GLONASS, BeiDou ve diğerleri), konumun doğruluğunu, yüksekliğinizi (bir GPS tahmini, çoğu zaman 10–20 m (30–65 ft) sapar; metre olarak, mph kullanırken ABD, Liberya ve Myanmar'da fit olarak; Android 14 ve sonrasında deniz seviyesine göre gösterilir) ve konumunuzu gösterir. Hızın veya bir navigasyon uygulamasının neden sorun yaşadığını anlamak için kullanın.</p>
 
-        <h3>🗺️ Trips</h3>
-        <p>🚀 Speed üzerinde ▶️ Start trip düğmesine dokunun. Bir yolculuk çalışırken ekran açık kalır. Uygulama mesafeyi yalnızca iyi GPS konumlarından toplar, bu yüzden dururken GPS kaymasını saymaz. Kaydetmek için ⏹️ Stop trip düğmesine dokunun. Hareket etmediyseniz yolculuk kaydedilmez.</p>
-        <p>🗺️ Trips yolculuklarınızı mesafe, süre, hareket süresi, en yüksek hız ve ortalama hareket hızıyla listeler. Yolculuk yalnızca uygulama ekranda açıkken kaydeder: başka bir uygulamaya geçerseniz yolculuk geri dönene kadar duraklar ve bu arada gittiğiniz mesafe sayılmaz. Listedeki bir yolculuğa dokunarak onu GPX olarak paylaşabilir (Pro) veya silebilirsiniz.</p>
+        <h3>🗺️ Yolculuklar</h3>
+        <p>🚀 Hız sekmesinde ▶️ Yolculuğu başlat düğmesine dokunun. Yolculuk sürerken ekran açık kalır. Uygulama mesafeyi yalnızca iyi GPS konumlarından toplar; bu yüzden siz dururken GPS kaymasını saymaz. Kaydetmek için ⏹️ Yolculuğu durdur düğmesine dokunun. Hareket etmediyseniz yolculuk kaydedilmez.</p>
+        <p>🗺️ Yolculuklar sekmesi yolculuklarınızı mesafe, süre, hareket süresi, en yüksek hız ve hareket halindeki ortalama hızla listeler. Yolculuk yalnızca uygulama ekranda açıkken kaydedilir: başka bir uygulamaya geçerseniz yolculuk siz dönene kadar duraklar ve bu arada gittiğiniz mesafe sayılmaz. Listedeki bir yolculuğa dokunarak onu GPX olarak paylaşabilir (Pro) veya silebilirsiniz.</p>
 
         <h3>🔔 Hız uyarısı</h3>
-        <p>🚀 Speed üzerinde 🔕 Speed alert düğmesine dokunun ve bir hız seçin. GPS hızınız onu aştığında telefon bir kez bip sesi çıkarır ve sayı kırmızıya döner. Yalnızca hızınız bunun 2 mph'den (veya 2 km/h) fazla altına düştükten sonra tekrar bip sesi çıkarır. Bip sesi telefonun medya ses düzeyine göre çalar.</p>
+        <p>🚀 Hız sekmesinde 🔕 Hız uyarısı düğmesine dokunun ve bir hız seçin. GPS hızınız bunu aştığında telefon bir kez bip sesi çıkarır ve sayı kırmızıya döner. Yeniden bip sesi ancak hızınız bunun 2 mph'ten (veya 2 km⁠/⁠h'ten) fazla altına düştükten sonra çıkar. Bip sesi telefonun medya ses düzeyine bağlıdır.</p>
 
         <h3>🪞 HUD (Pro)</h3>
-        <p>Siyah bir ekranda büyük, aynalı bir hız için 🪞 HUD düğmesine dokunun. Geceleyin telefonu gösterge paneline (kaymaz bir tutucuda) alt kenarı ön cama dönük olacak şekilde düz koyun: hız camda doğru yönde yansır. Çıkmak için ekrana dokunun veya Geri tuşuna basın. Bir yolculuk çalışmıyorsa uygulamadan çıkmak HUD'u da kapatır. En iyi yansıma için telefonun parlaklığını yükseltin.</p>
+        <p>Siyah ekranda büyük, aynalı hız için 🪞 Ön cam için HUD düğmesine dokunun. Geceleyin telefonu, alt kenarı ön cama bakacak şekilde gösterge panelinin üzerine (kaymaz bir tutucuya) düz koyun: hız camda doğru yönde yansır. Çıkmak için ekrana dokunun veya Geri'ye basın. Süren bir yolculuk yoksa uygulamadan çıkmak HUD'u da kapatır. En iyi yansıma için telefonun parlaklığını artırın.</p>
 
         <h3>📄 PDF olarak kılavuz</h3>
-        <p>📖 Manual sekmesinin üstündeki 📤 Share the manual, bu kılavuzu kaydedebileceğiniz, e-postayla gönderebileceğiniz veya yazdırabileceğiniz bir PDF yapar.</p>
-        <p>📄 Paper: A4 veya Letter, Manual sekmesinde bu bölümün altındaki düğmedir. Bölgenize göre ayarlanır; değiştirmek için dokunun. PDF gösterdiği kağıdı kullanır.</p>
+        <p>📖 Kılavuz sekmesinin üstündeki 📤 Kılavuzu paylaş, bu kılavuzu kaydetmek, e-postayla göndermek veya yazdırmak için PDF olarak oluşturur.</p>
+        <p>📄 Kâğıt: A4 veya Letter, Kılavuz sekmesinde bu bölümün altındaki düğmedir. Bölgenize göre ayarlanır; değiştirmek için ona dokunun. PDF burada gösterilen kâğıdı kullanır.</p>
 
-        <h3>⭐ Free ve Pro</h3>
-        <p>Free: hız göstergesi, GPS doğruluğu ve uydular, hız uyarısı ve yolculuklar (son 3 saklanır). Reklam yok.</p>
-        <p>Pro (tek ödeme, abonelik yok): her yolculuk saklanır, HUD modu ve yolculuklar GPX (harita uygulamaları için) ve CSV olarak.</p>
-        <p>En üstteki GO PRO düğmesine dokunun. Restore purchase, aynı Google hesabıyla yeni bir telefonda Pro'yu geri getirir.</p>
+        <h3>⭐ Ücretsiz sürüm ve Pro</h3>
+        <p>Ücretsiz: hız göstergesi, GPS doğruluğu ve uydular, hız uyarısı ve yolculuklar (son 3 yolculuk saklanır). Pro ile kaydedilen yolculuklar Pro biterse telefonda kalır: son 3'ü gösterilir, Pro geri gelince hepsi yeniden gösterilir. Reklam yok.</p>
+        <p>Pro (tek ödeme, abonelik yok): tüm yolculuklar saklanır, HUD modu ve yolculuklar GPX (harita uygulamaları için) ve CSV olarak.</p>
+        <p>Üstteki PRO'YA GEÇ düğmesine dokunun. Satın alımı geri yükle, aynı Google hesabıyla yeni bir telefonda Pro'yu geri getirir.</p>
 
         <h3>🔒 Gizlilik</h3>
-        <p>Hesap yok, giriş yok ve reklam yok. Konum yalnızca uygulama ekranda açıkken kullanılır ve yolculuklar yalnızca bu telefondaki uygulamanın kendi depolama alanında tutulur. Speed &amp; GPS Buddy'nin sunucusu yoktur ve hiçbir yere hiçbir şey göndermez. Bir yolculuk dosyası telefondan yalnızca siz paylaştığınızda çıkar.</p>
-        <p>Pro satın alımını Google Play yönetir.</p>
+        <p>Hesap yok, oturum açma yok, reklam yok. Konum yalnızca uygulama ekranda açıkken kullanılır ve yolculuklar yalnızca bu telefonda, uygulamanın kendi depolama alanında tutulur. Speed &amp; GPS Buddy'nin sunucusu yoktur ve hiçbir yere hiçbir şey göndermez. Bir yolculuk dosyası telefondan yalnızca siz paylaştığınızda çıkar.</p>
+        <p>Pro satın alımını Google Play yürütür.</p>
 
         <h3>Hakkında</h3>
-        <p>Speed &amp; GPS Buddy v1.10 (Build 11)</p>
+        <p>Speed &amp; GPS Buddy v1.11 (Derleme 12)</p>
         <p>Yayıncı: AppStack Studio</p>
 
         <h3>⚡ NEDEN SPEED &amp; GPS BUDDY</h3>
@@ -189,11 +190,14 @@
             <li>Konum yalnızca uygulama ekranda açıkken kullanılır ve hiçbir yere gönderilmez.</li>
         </ul>
     </div>
+    <h2>Tanıtım videosu</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/tr-speed-gps-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/tr-speed-gps-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Uygulama Ekran Görüntüleri Galerisi</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/tr-speed-gps-buddy-speed.jpg" alt="Doğrulukla birlikte mph cinsinden büyük GPS hızı"><p><strong>1. Speed</strong><br>GPS'ten hızınız, konum bulmanın doğruluğuyla.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-satellites.jpg" alt="Sisteme ve sinyal gücüne göre kullanılan uydular"><p><strong>2. Satellites</strong><br>Her sistemden kullanılan uydular ve en güçlü sinyaller.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/tr-speed-gps-buddy-trips.jpg" alt="Mesafe, süre ve hızlarla yolculuklar"><p><strong>3. Trips</strong><br>Mesafe, süre, en yüksek hız ve ortalama hareket hızı.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/tr-speed-gps-buddy-speed.jpg" alt="Doğrulukla birlikte mph cinsinden büyük GPS hızı"><p><strong>1. Hız</strong><br>GPS'ten hızınız, konum bulmanın doğruluğuyla.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-satellites.jpg" alt="Sisteme ve sinyal gücüne göre kullanılan uydular"><p><strong>2. Uydular</strong><br>Her sistemden kullanılan uydular ve en güçlü sinyaller.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/tr-speed-gps-buddy-trips.jpg" alt="Mesafe, süre ve hızlarla yolculuklar"><p><strong>3. Yolculuklar</strong><br>Mesafe, süre, en yüksek hız ve ortalama hareket hızı.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-hud.jpg" alt="Ön cam için aynalı hız"><p><strong>4. HUD (Pro)</strong><br>Geceleyin ön camda yansıyan büyük aynalı bir hız.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Ekran görüntüleri: Samsung Galaxy telefonlarda Speed &amp; GPS Buddy. Daha uzun yolculuklar örnek yolculuklardır; uydular gerçektir.</p>

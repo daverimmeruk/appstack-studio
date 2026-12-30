@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BFDBFE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #93C5FD; border: 1px solid #93C5FD; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #93C5FD; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🚀 Speed &amp; GPS Buddy — Manuale utente</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versione internazionale</p>
-    <p class="app-lang-note">L'app è in inglese. I nomi dei pulsanti e delle schede sono mostrati qui in inglese, come li vedrai nell'app.</p>
+    <p class="app-lang-note">Questa app è in italiano: imposta il telefono, o solo questa app, in italiano (Impostazioni › App › Speed & GPS Buddy › Lingua). I nomi dei pulsanti e delle schermate sono indicati qui come li vedi nell'app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-feature-banner.png" alt="Speed &amp; GPS Buddy: la tua velocità, misurata dal GPS" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/it/index.html">&larr; Torna a AppStack Studio</a></p>
     <div>
@@ -117,56 +118,56 @@
 
     <div class="section-box">
         <h2>📖 Manuale di Speed &amp; GPS Buddy</h2>
-        <p>Tutto quello che segue è il testo del Manuale dell'app (scheda 📖 Manual), tradotto.</p>
+        <p>Tutto quello che segue è il testo del Manuale dell'app (scheda 📖 Manuale), tradotto.</p>
 
 
         <h3>👋 Cosa fa Speed &amp; GPS Buddy</h3>
-        <p>Speed &amp; GPS Buddy mostra la tua velocità dal GPS del telefono, con quanto è precisa la posizione GPS e quanti satelliti sono in uso. Registra i viaggi (distanza, tempo, velocità massima e media), emette un bip quando superi una velocità che scegli, e ha un head-up display speculare per il parabrezza (Pro).</p>
+        <p>Speed &amp; GPS Buddy mostra la tua velocità dal GPS del telefono, con la precisione della posizione GPS e il numero di satelliti in uso. Registra i viaggi (distanza, tempo, velocità massima e media), emette un bip quando superi una velocità scelta da te e ha un display HUD speculare per il parabrezza (Pro).</p>
         <p>L'app usa la posizione solo mentre è aperta sullo schermo. Non traccia in background e non invia nulla da nessuna parte.</p>
 
-        <h3>▶️ Usarla, dall'inizio alla fine</h3>
-        <p>1. Quando apri l'app, il GPS è spento e la velocità mostra 0 («GPS off · tap Start»): non viene ancora misurato nulla.</p>
-        <p>2. Tocca ▶️ Start. La prima volta, Android chiede di consentire la posizione. Il GPS si accende; finché non ha una posizione la velocità mostra -- e «Waiting for GPS». Il GPS ha bisogno di vedere il cielo.</p>
-        <p>3. La velocità che vedi poi è misurata dal GPS. Se il segnale si perde (una galleria, al chiuso), mostra -- e lo dice invece di tirare a indovinare.</p>
-        <p>4. ▶️ Start trip registra un viaggio (accende il GPS se era spento) e tiene lo schermo acceso. ⏹️ Stop trip lo salva (un viaggio senza movimento non viene salvato).</p>
-        <p>5. Tocca ⏹️ Stop (GPS off) quando hai finito: il GPS si spegne e la velocità torna a 0. Un viaggio in corso viene prima salvato.</p>
-        <p>6. Anche uscire dall'app spegne il GPS. Quando torni, resta spento, a meno che un viaggio fosse in corso: allora il GPS si riaccende da solo e il viaggio continua.</p>
+        <h3>▶️ Come si usa, dall'inizio alla fine</h3>
+        <p>1. Quando apri l'app, il GPS è spento e la velocità mostra 0 ("GPS spento · tocca Avvia"): non viene ancora misurato nulla. Solo se un viaggio era ancora in corso, il GPS si accende da solo e il viaggio continua.</p>
+        <p>2. Tocca ▶️ Avvia. La prima volta Android chiede di consentire la posizione. Il GPS si accende; finché non ha una posizione, la velocità mostra -- e "In attesa del GPS". Il GPS ha bisogno di vedere il cielo.</p>
+        <p>3. La velocità che vedi poi è misurata dal GPS. Se il segnale si perde (in galleria, al chiuso), l'app mostra -- e te lo dice invece di tirare a indovinare.</p>
+        <p>4. ▶️ Avvia viaggio registra un viaggio (accende il GPS se era spento) e tiene lo schermo acceso. ⏹️ Ferma viaggio lo salva (un viaggio senza movimento non viene salvato).</p>
+        <p>5. Tocca ⏹️ Ferma (spegni il GPS) quando hai finito: il GPS si spegne e la velocità torna a 0. Se c'è un viaggio in corso, viene prima salvato.</p>
+        <p>6. Anche uscire dall'app spegne il GPS. Quando torni, resta spento, a meno che non ci fosse un viaggio in corso: in quel caso il GPS si riaccende da solo e il viaggio continua.</p>
 
         <h3>⚠️ Sicurezza</h3>
-        <p>Se guidi, metti il telefono in un supporto fisso e impostalo prima di partire. Non toccarlo mentre ti muovi. La velocità GPS è un'indicazione: il tachimetro del tuo veicolo e i cartelli stradali vengono prima, e l'app non può conoscere il limite di velocità.</p>
+        <p>Se guidi, metti il telefono in un supporto fisso e preparalo prima di partire. Non toccarlo mentre sei in movimento. La velocità GPS è solo indicativa: il tachimetro del veicolo e i cartelli stradali hanno la precedenza, e l'app non può conoscere il limite di velocità.</p>
 
-        <h3>🚀 Speed</h3>
-        <p>Il grande numero è la tua velocità dal GPS, in mph o km&#8288;/&#8288;h (tocca il pulsante ⚙️ mph o ⚙️ km&#8288;/&#8288;h per cambiare; anche un avviso di velocità viene convertito). L'app parte con l'unità dei cartelli stradali del luogo in cui è impostato il tuo telefono: mph nel Regno Unito e negli USA, km&#8288;/&#8288;h nella maggior parte degli altri paesi. Il GPS ha bisogno di vedere bene il cielo: al chiuso o nelle gallerie la velocità può fermarsi o saltare.</p>
-        <p>Sotto la velocità vedi la precisione del GPS (per esempio ±4&nbsp;m, o ±13&nbsp;ft negli USA, in Liberia e in Myanmar quando usi mph) e la tua direzione di marcia. Se la precisione è scarsa, l'app lo dice.</p>
+        <h3>🚀 Velocità</h3>
+        <p>Il numero grande è la tua velocità dal GPS, in mph o km⁠/⁠h (tocca il pulsante ⚙️ mph o ⚙️ km⁠/⁠h per cambiare; viene convertito anche l'avviso di velocità). L'app parte con l'unità dei cartelli stradali del Paese impostato sul telefono: mph nel Regno Unito e negli USA, km⁠/⁠h nella maggior parte degli altri Paesi. Il GPS ha bisogno di una vista libera del cielo: al chiuso o in galleria la velocità può bloccarsi o saltare.</p>
+        <p>Sotto la velocità vedi la precisione del GPS (per esempio ±4 m, oppure ±13 ft negli USA, in Liberia e in Myanmar quando usi mph) e la tua direzione di marcia. Se la precisione è scarsa, l'app te lo dice.</p>
 
         <h3>🛰️ GPS</h3>
-        <p>La scheda 🛰️ GPS mostra i satelliti che il tuo telefono vede e quanti ne sta usando, i loro sistemi (GPS, Galileo, GLONASS, BeiDou e altri), la precisione della posizione, la tua altitudine (una stima GPS, spesso sbagliata di 10–20&nbsp;m (30–65&nbsp;ft), in metri, o in piedi negli USA, in Liberia e in Myanmar quando usi mph; mostrata sopra il livello del mare su Android 14 e successivi) e la tua posizione. Usala per capire perché la tua velocità o un'app di navigazione fa fatica.</p>
+        <p>La scheda 🛰️ GPS mostra i satelliti che il telefono riesce a vedere e quanti ne usa, i loro sistemi (GPS, Galileo, GLONASS, BeiDou e altri), la precisione della posizione, la tua altitudine (una stima GPS, spesso con un errore di 10–20 m (30–65 ft), in metri, oppure in piedi negli USA, in Liberia e in Myanmar quando usi mph; mostrata sul livello del mare su Android 14 e versioni successive) e la tua posizione. Usala per capire perché la velocità o un'app di navigazione ha problemi.</p>
 
-        <h3>🗺️ Trips</h3>
-        <p>Tocca ▶️ Start trip in 🚀 Speed. Lo schermo resta acceso mentre un viaggio è in corso. L'app somma la distanza solo dalle buone rilevazioni GPS, quindi non conta la deriva del GPS mentre stai fermo. Tocca ⏹️ Stop trip per salvarlo. Se non ti sei mosso, il viaggio non viene salvato.</p>
-        <p>🗺️ Trips elenca i tuoi viaggi con distanza, tempo, tempo in movimento, velocità massima e velocità media in movimento. Il viaggio registra solo mentre l'app è aperta sullo schermo: se passi a un'altra app, il viaggio va in pausa finché non torni, e la distanza percorsa nel frattempo non viene contata. Tocca un viaggio nell'elenco per condividerlo in GPX (Pro) o eliminarlo.</p>
+        <h3>🗺️ Viaggi</h3>
+        <p>Tocca ▶️ Avvia viaggio in 🚀 Velocità. Lo schermo resta acceso mentre un viaggio è in corso. L'app somma la distanza solo dalle posizioni GPS buone, quindi non conta gli spostamenti apparenti del GPS mentre stai fermo. Tocca ⏹️ Ferma viaggio per salvarlo. Se non ti sei mosso, il viaggio non viene salvato.</p>
+        <p>La scheda 🗺️ Viaggi elenca i tuoi viaggi con distanza, tempo, tempo in movimento, velocità massima e velocità media in movimento. Il viaggio viene registrato solo mentre l'app è aperta sullo schermo: se passi a un'altra app, il viaggio va in pausa finché non torni, e la distanza percorsa nel frattempo non viene contata. Tocca un viaggio nell'elenco per condividerlo in GPX (Pro) o eliminarlo.</p>
 
         <h3>🔔 Avviso di velocità</h3>
-        <p>Tocca 🔕 Speed alert in 🚀 Speed e scegli una velocità. Quando la tua velocità GPS la supera, il telefono emette un bip una volta e il numero diventa rosso. Emette un altro bip solo dopo che la tua velocità è scesa di oltre 2 mph (o 2 km/h) sotto il limite. Il bip segue il volume multimediale del telefono.</p>
+        <p>Tocca 🔕 Avviso di velocità in 🚀 Velocità e scegli una velocità. Quando la tua velocità GPS la supera, il telefono emette un bip e il numero diventa rosso. Suona di nuovo solo dopo che sei sceso di oltre 2 mph (o 2 km⁠/⁠h) sotto quella velocità. Il bip segue il volume dei contenuti multimediali del telefono.</p>
 
         <h3>🪞 HUD (Pro)</h3>
-        <p>Tocca 🪞 HUD per una grande velocità speculare su uno schermo nero. Di notte, appoggia il telefono in piano sul cruscotto (in un supporto antiscivolo) con il bordo inferiore verso il parabrezza: la velocità si riflette nel vetro nel verso giusto. Tocca lo schermo o premi Indietro per uscire. Anche uscire dall'app chiude l'HUD, a meno che un viaggio sia in corso. Alza la luminosità del telefono per il miglior riflesso.</p>
+        <p>Tocca 🪞 HUD per il parabrezza per vedere la velocità in grande e speculare su uno schermo nero. Di notte, appoggia il telefono in piano sul cruscotto (in un supporto antiscivolo) con il bordo inferiore verso il parabrezza: la velocità si riflette nel vetro nel verso giusto. Tocca lo schermo o premi Indietro per uscire. Anche uscire dall'app chiude l'HUD, a meno che non ci sia un viaggio in corso. Alza la luminosità del telefono per il riflesso migliore.</p>
 
         <h3>📄 Il manuale in PDF</h3>
-        <p>📤 Share the manual, in alto nella scheda 📖 Manual, crea questo manuale in PDF da salvare, inviare per email o stampare.</p>
-        <p>📄 Paper: A4 o Letter è il pulsante sotto questa sezione nella scheda Manual. Viene impostato in base alla tua regione; toccalo per cambiarlo. Il PDF usa il formato carta mostrato.</p>
+        <p>📤 Condividi, in cima alla scheda 📖 Manuale, crea questo manuale in PDF da salvare, inviare per email o stampare.</p>
+        <p>📄 Carta: A4 o Letter è il pulsante sotto questa sezione nella scheda Manuale. È impostata in base alla tua regione; toccalo per cambiarla. Il PDF usa la carta indicata.</p>
 
-        <h3>⭐ Free e Pro</h3>
-        <p>Gratis: il tachimetro, la precisione del GPS e i satelliti, l'avviso di velocità e i viaggi (gli ultimi 3 vengono conservati). Nessuna pubblicità.</p>
-        <p>Pro (un solo pagamento, nessun abbonamento): ogni viaggio conservato, la modalità HUD, e i viaggi come GPX (per le app di mappe) e CSV.</p>
-        <p>Tocca GO PRO in alto. Restore purchase ti ridà Pro su un telefono nuovo con lo stesso account Google.</p>
+        <h3>⭐ Versione gratuita e Pro</h3>
+        <p>Gratis: il tachimetro, la precisione del GPS e i satelliti, l'avviso di velocità e i viaggi (vengono conservati gli ultimi 3). I viaggi salvati con Pro restano sul telefono se Pro finisce: vengono mostrati gli ultimi 3, e di nuovo tutti quando Pro torna. Niente pubblicità.</p>
+        <p>Pro (un unico pagamento, nessun abbonamento): tutti i viaggi conservati, la modalità HUD e i viaggi in GPX (per le app di mappe) e CSV.</p>
+        <p>Tocca PASSA A PRO in alto. Ripristina acquisto riattiva Pro su un nuovo telefono con lo stesso account Google.</p>
 
         <h3>🔒 Privacy</h3>
-        <p>Nessun account, nessun accesso e nessuna pubblicità. La posizione viene usata solo mentre l'app è aperta sullo schermo, e i viaggi restano solo nella memoria propria dell'app su questo telefono. Speed &amp; GPS Buddy non ha server e non invia nulla da nessuna parte. Un file di viaggio lascia il telefono solo quando lo condividi tu.</p>
+        <p>Nessun account, nessun accesso e nessuna pubblicità. La posizione viene usata solo mentre l'app è aperta sullo schermo e i viaggi sono conservati solo nello spazio di archiviazione dell'app su questo telefono. Speed &amp; GPS Buddy non ha server e non invia nulla da nessuna parte. Un file di viaggio lascia il telefono solo quando lo condividi tu.</p>
         <p>Google Play gestisce l'acquisto di Pro.</p>
 
         <h3>Informazioni</h3>
-        <p>Speed &amp; GPS Buddy v1.10 (Build 11)</p>
+        <p>Speed &amp; GPS Buddy v1.11 (Build 12)</p>
         <p>Editore: AppStack Studio</p>
 
         <h3>⚡ PERCHÉ SPEED &amp; GPS BUDDY</h3>
@@ -189,11 +190,14 @@
             <li>La posizione viene usata solo mentre l'app è aperta sullo schermo e non viene mai inviata da nessuna parte.</li>
         </ul>
     </div>
+    <h2>Video di presentazione</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/it-speed-gps-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/it-speed-gps-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galleria degli screenshot</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/it-speed-gps-buddy-speed.jpg" alt="Grande velocità GPS in mph con la precisione"><p><strong>1. Speed</strong><br>La tua velocità dal GPS, con la precisione della posizione.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-satellites.jpg" alt="Satelliti in uso per sistema e intensità del segnale"><p><strong>2. Satellites</strong><br>Satelliti in uso di ogni sistema e i segnali più forti.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/it-speed-gps-buddy-trips.jpg" alt="Viaggi con distanza, tempo e velocità"><p><strong>3. Trips</strong><br>Distanza, tempo, velocità massima e velocità media in movimento.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/it-speed-gps-buddy-speed.jpg" alt="Grande velocità GPS in mph con la precisione"><p><strong>1. Velocità</strong><br>La tua velocità dal GPS, con la precisione della posizione.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-satellites.jpg" alt="Satelliti in uso per sistema e intensità del segnale"><p><strong>2. Satelliti</strong><br>Satelliti in uso di ogni sistema e i segnali più forti.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/it-speed-gps-buddy-trips.jpg" alt="Viaggi con distanza, tempo e velocità"><p><strong>3. Viaggi</strong><br>Distanza, tempo, velocità massima e velocità media in movimento.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-hud.jpg" alt="Velocità speculare per un parabrezza"><p><strong>4. HUD (Pro)</strong><br>Una grande velocità speculare che di notte si riflette nel parabrezza.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Screenshot: Speed &amp; GPS Buddy su telefoni Samsung Galaxy. I viaggi più lunghi sono viaggi di esempio; i satelliti sono reali.</p>

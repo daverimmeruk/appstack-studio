@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BFDBFE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #93C5FD; border: 1px solid #93C5FD; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #93C5FD; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🚀 Speed &amp; GPS Buddy — 用户手册</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国际版</p>
-    <p class="app-lang-note">应用是英文的。按钮和标签页的名称在这里保持英文，与你在应用中看到的一样。</p>
+    <p class="app-lang-note">本应用提供中文版：将手机或仅将本应用设为中文（设置 › 应用 › Speed & GPS Buddy › 语言）。这里的按钮和画面名称与您在应用中看到的一致（应用使用繁体字）。</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-feature-banner.png" alt="Speed &amp; GPS Buddy：用 GPS 测量你的速度" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/zh/index.html">&larr; 返回 AppStack Studio</a></p>
     <div>
@@ -117,57 +118,57 @@
 
     <div class="section-box">
         <h2>📖 Speed &amp; GPS Buddy Manual</h2>
-        <p>以下内容是应用内手册（📖 Manual 标签页）的翻译，文字内容相同。</p>
+        <p>以下内容是应用内手册（📖 说明书 标签页）的翻译，文字内容相同。</p>
 
 
-        <h3>👋 Speed &amp; GPS Buddy 能做什么</h3>
-        <p>Speed &amp; GPS Buddy 通过手机的 GPS 显示你的速度，并显示 GPS 定位有多准确、正在使用多少颗卫星。它记录行程（距离、时间、最高速度和平均速度），在你超过所选速度时发出提示音，并有一个用于挡风玻璃的镜像抬头显示（Pro）。</p>
-        <p>应用只在显示于屏幕上时才使用位置信息。它没有后台跟踪，也不会向任何地方发送任何东西。</p>
+        <h3>👋 Speed &amp; GPS Buddy 的功能</h3>
+        <p>Speed &amp; GPS Buddy 会显示手机 GPS 测得的速度，以及 GPS 定位的精确度和使用中的卫星数量。它会记录行程（距离、时间、最高速度和平均速度），在您超过所选速度时发出哔声，并提供可投影在挡风玻璃上的镜像抬头显示器（Pro）。</p>
+        <p>应用只有在显示于屏幕上时才会使用定位。它不会在背景追踪，也不会将任何资料传送到任何地方。</p>
 
-        <h3>▶️ 从头到尾怎么用</h3>
-        <p>1. 打开应用时，GPS 是关闭的，速度显示 0（“GPS off · tap Start”）：此时还没有测量任何东西。</p>
-        <p>2. 点按 ▶️ Start。第一次使用时，Android 会请求允许位置信息。GPS 会打开；在定位成功之前，速度显示 --，并显示“Waiting for GPS”。GPS 需要能看到天空。</p>
-        <p>3. 此后你看到的速度是由 GPS 测量的。如果信号丢失（隧道里、室内），它会显示 -- 并说明情况，而不是瞎猜。</p>
-        <p>4. ▶️ Start trip 会记录一次行程（如果 GPS 是关闭的，它会把 GPS 打开），并让屏幕保持常亮。⏹️ Stop trip 会保存它（没有移动的行程不会被保存）。</p>
-        <p>5. 结束时点按 ⏹️ Stop (GPS off)：GPS 会关闭，速度回到 0。正在进行的行程会先被保存。</p>
-        <p>6. 离开应用也会关闭 GPS。回来时它保持关闭，除非有行程正在进行：那样的话 GPS 会自动重新打开，行程继续。</p>
+        <h3>▶️ 从头到尾的使用步骤</h3>
+        <p>1. 开启应用时，GPS 是关闭的，速度显示为 0（「GPS 关闭 · 轻触开始」）：尚未测量任何资料。只有在行程仍在进行时，GPS 才会自动开启，行程也会继续。</p>
+        <p>2. 轻触「▶️ 开始」。第一次使用时，Android 会询问是否允许定位。GPS 会开启；在完成定位之前，速度会显示 -- 以及「正在等待 GPS」。GPS 需要看得到天空。</p>
+        <p>3. 之后您看到的速度是由 GPS 测量的。如果讯号中断（隧道、室内），会显示 -- 并告诉您，而不会用猜的。</p>
+        <p>4. 「▶️ 开始行程」会记录行程（若 GPS 为关闭，则会将其开启），并保持屏幕开启。「⏹️ 结束行程」会储存行程（没有移动的行程不会储存）。</p>
+        <p>5. 完成后轻触「⏹️ 停止（关闭 GPS）」：GPS 会关闭，速度回到 0。进行中的行程会先储存。</p>
+        <p>6. 离开应用也会关闭 GPS。返回后 GPS 仍会保持关闭，除非有行程正在进行：这时 GPS 会自动重新开启，行程继续记录。</p>
 
         <h3>⚠️ 安全</h3>
-        <p>如果你在开车，请把手机放进固定支架，并在出发前设置好。行驶时不要碰它。GPS 速度只是参考：你的车辆速度表和道路标志才是第一位的，应用也不可能知道限速。</p>
+        <p>如果您要开车，请将手机放在固定的支架上，并在出发前完成设定。行驶中请勿触碰手机。GPS 速度仅供参考：请以车辆的速度表和道路标志为准，应用无法得知速限。</p>
 
-        <h3>🚀 Speed</h3>
-        <p>大数字是你通过 GPS 得到的速度，单位是 mph 或 km&#8288;/&#8288;h（点按 ⚙️ mph 或 ⚙️ km&#8288;/&#8288;h 按钮可切换；速度提醒也会一并换算）。应用一开始使用你的手机所设地区的道路标志所用的单位：英国和美国用 mph，大多数其他国家用 km&#8288;/&#8288;h。GPS 需要能清楚地看到天空：在室内或隧道里，速度可能会停止或跳动。</p>
-        <p>速度下方会显示 GPS 精度（例如 ±4&nbsp;m，或在美国、利比里亚和缅甸使用 mph 时显示 ±13&nbsp;ft）和你的行进方向。如果精度不佳，应用会说明。</p>
+        <h3>🚀 速度</h3>
+        <p>大数字是 GPS 测得的速度，单位为 mph 或 km⁠/⁠h（轻触「⚙️ mph」或「⚙️ km⁠/⁠h」按钮即可切换；速度警示也会一并换算）。应用一开始会使用手机所设地区道路标志的单位：英国和美国为 mph，其他大多数国家/地区为 km⁠/⁠h。GPS 需要看得到开阔的天空：在室内或隧道中，速度可能会停住或跳动。</p>
+        <p>速度下方会显示 GPS 精确度（例如 ±4 m；在美国、赖比瑞亚和缅甸使用 mph 时则为 ±13 ft）和您的行进方向。如果精确度不佳，应用会告诉您。</p>
 
         <h3>🛰️ GPS</h3>
-        <p>🛰️ GPS 标签页显示你的手机能看到的卫星和它正在使用的数量、它们所属的系统（GPS、Galileo、GLONASS、BeiDou 等）、定位的精度、你的高度（GPS 的估计值，往往有 10–20&nbsp;m（30–65&nbsp;ft）的误差，以米显示，在美国、利比里亚和缅甸使用 mph 时以英尺显示；在 Android 14 及更新版本上显示为海拔高度）和你的位置。可以用它来检查为什么你的速度或导航应用表现不佳。</p>
+        <p>「🛰️ GPS」分页会显示手机可见的卫星和使用中的数量、卫星系统（GPS、Galileo、GLONASS、BeiDou 等）、定位的精确度、您的高度（GPS 估计值，常有 10–20 m（30–65 ft）的误差；以公尺为单位，在美国、赖比瑞亚和缅甸使用 mph 时则以英尺为单位；Android 14 以上版本显示海拔高度）以及您的位置。当速度或导航应用不正常时，可用它来找出原因。</p>
 
-        <h3>🗺️ Trips</h3>
-        <p>在 🚀 Speed 上点按 ▶️ Start trip。行程进行时屏幕保持常亮。应用只根据良好的 GPS 定位累计距离，所以你站着不动时它不会计入 GPS 漂移。点按 ⏹️ Stop trip 来保存它。如果你没有移动，行程不会被保存。</p>
-        <p>🗺️ Trips 列出你的行程，包含距离、时间、移动时间、最高速度和平均移动速度。行程只在应用显示于屏幕上时才记录：如果你切换到另一个应用，行程会暂停，直到你回来，期间你移动的距离不计算在内。点按列表中的行程，即可以 GPX 格式分享（Pro）或删除。</p>
+        <h3>🗺️ 行程</h3>
+        <p>在「🚀 速度」中轻触「▶️ 开始行程」。行程进行期间，屏幕会保持开启。应用只以良好的 GPS 定位累计距离，因此不会计入您静止时的 GPS 漂移。轻触「⏹️ 结束行程」即可储存。如果没有移动，行程不会储存。</p>
+        <p>「🗺️ 行程」会列出您的行程，包括距离、时间、移动时间、最高速度和移动时的平均速度。只有在应用显示于屏幕上时才会记录行程：如果切换到其他应用，行程会暂停，直到您返回，这段期间移动的距离不会计入。轻触清单中的行程，即可以 GPX 分享（Pro）或删除。</p>
 
-        <h3>🔔 速度提醒</h3>
-        <p>在 🚀 Speed 上点按 🔕 Speed alert 并选择一个速度。当你的 GPS 速度超过它时，手机会响一声，数字变成红色。只有当你的速度降到比它低 2 mph（或 2 km/h）以上之后，它才会再次响起。提示音跟随手机的媒体音量。</p>
+        <h3>🔔 速度警示</h3>
+        <p>在「🚀 速度」中轻触「🔕 速度警示」，然后选择速度。当 GPS 速度超过该数值时，手机会发出一次哔声，数字也会变成红色。只有在速度比该数值低超过 2 mph（或 2 km⁠/⁠h）之后，才会再次发出哔声。哔声的音量依手机的媒体音量而定。</p>
 
         <h3>🪞 HUD (Pro)</h3>
-        <p>点按 🪞 HUD，会在黑色屏幕上显示大号的镜像速度。夜间，把手机平放在仪表台上（放在防滑支架里），底边朝向挡风玻璃：速度会以正确的方向反射在玻璃上。点按屏幕或按返回键即可退出。离开应用也会关闭 HUD，除非有行程正在进行。把手机的亮度调高，反射效果最好。</p>
+        <p>轻触「🪞 挡风玻璃 HUD」即可在黑色画面上显示大型的镜像速度。夜间将手机平放在仪表板上（使用防滑支架），底端朝向挡风玻璃：速度会以正确的方向反射在玻璃上。轻触屏幕或按「返回」即可离开。离开应用也会关闭 HUD，除非有行程正在进行。将手机亮度调高，反射效果最好。</p>
 
-        <h3>📄 PDF 版手册</h3>
-        <p>📖 Manual 标签页顶部的 📤 Share the manual 会把这份手册做成 PDF，可保存、发邮件或打印。</p>
-        <p>📄 Paper：A4 或 Letter 是 Manual 标签页上本节下方的按钮。它根据你所在的地区设定；点一下即可更改。PDF 使用它所显示的纸张。</p>
+        <h3>📄 说明书 PDF</h3>
+        <p>「📤 分享说明书」位于「📖 说明书」分页顶端，可将本说明书制作成 PDF，以便储存、寄送电子邮件或列印。</p>
+        <p>「📄 纸张：A4 或 Letter」是说明书分页中本节下方的按钮。它会依您的地区设定；轻触即可变更。PDF 会使用按钮上显示的纸张。</p>
 
-        <h3>⭐ Free 与 Pro</h3>
-        <p>Free：速度表、GPS 精度和卫星、速度提醒和行程（保留最近 3 条）。没有广告。</p>
-        <p>Pro（一次付费，无需订阅）：保留每一次行程、HUD 模式，以及作为 GPX（供地图应用使用）和 CSV 的行程。</p>
-        <p>点按顶部的 GO PRO。Restore purchase 可以在新手机上用同一个 Google 账号找回 Pro。</p>
+        <h3>⭐ 免费版和 Pro</h3>
+        <p>免费：速度表、GPS 精确度与卫星、速度警示和行程（保留最近 3 笔）。使用 Pro 时储存的行程，在 Pro 结束后仍会留在手机上：只显示最近 3 笔，恢复 Pro 后会再次全部显示。没有广告。</p>
+        <p>Pro（单次付款，无需订阅）：保留每一笔行程、HUD 模式，以及将行程汇出为 GPX（供地图应用使用）和 CSV。</p>
+        <p>轻触顶端的「升级 Pro」。「恢复购买」可在使用相同 Google 帐户的新手机上找回 Pro。</p>
 
-        <h3>🔒 隐私</h3>
-        <p>无需账号，无需登录，没有广告。位置信息只在应用显示于屏幕上时才使用，行程只保存在这部手机上应用自己的存储空间中。Speed &amp; GPS Buddy 没有服务器，也不会向任何地方发送任何东西。只有当你自己分享时，行程文件才会离开手机。</p>
+        <h3>🔒 隐私权</h3>
+        <p>不需帐户，不需登入，也没有广告。只有在应用显示于屏幕上时才会使用定位，行程只保存在这支手机上应用自己的储存空间中。Speed &amp; GPS Buddy 没有伺服器，也不会将任何资料传送到任何地方。只有在您自己分享时，行程档案才会离开手机。</p>
         <p>Pro 的购买由 Google Play 处理。</p>
 
         <h3>关于</h3>
-        <p>Speed &amp; GPS Buddy v1.10 (Build 11)</p>
-        <p>发布者：AppStack Studio</p>
+        <p>Speed &amp; GPS Buddy v1.11（建置 12）</p>
+        <p>发行者：AppStack Studio</p>
 
         <h3>⚡ 为什么选择 SPEED &amp; GPS BUDDY</h3>
         <table class="rival-table">
@@ -189,11 +190,14 @@
             <li>位置信息只在应用显示于屏幕上时使用，并且从不发送到任何地方。</li>
         </ul>
     </div>
+    <h2>介绍视频</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/zh-speed-gps-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/zh-speed-gps-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>应用截图展示</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/zh-speed-gps-buddy-speed.jpg" alt="以 mph 显示的大号 GPS 速度及精度"><p><strong>1. Speed</strong><br>你通过 GPS 得到的速度，以及定位的精度。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-satellites.jpg" alt="按系统和信号强度显示的在用卫星"><p><strong>2. Satellites</strong><br>来自每个系统的在用卫星和最强的信号。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/zh-speed-gps-buddy-trips.jpg" alt="带距离、时间和速度的行程"><p><strong>3. Trips</strong><br>距离、时间、最高速度和平均移动速度。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/zh-speed-gps-buddy-speed.jpg" alt="以 mph 显示的大号 GPS 速度及精度"><p><strong>1. 速度</strong><br>你通过 GPS 得到的速度，以及定位的精度。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-satellites.jpg" alt="按系统和信号强度显示的在用卫星"><p><strong>2. 卫星</strong><br>来自每个系统的在用卫星和最强的信号。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/zh-speed-gps-buddy-trips.jpg" alt="带距离、时间和速度的行程"><p><strong>3. 行程</strong><br>距离、时间、最高速度和平均移动速度。</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-hud.jpg" alt="用于挡风玻璃的镜像速度"><p><strong>4. HUD (Pro)</strong><br>夜间会反射在挡风玻璃上的大号镜像速度。</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">截图：Samsung Galaxy 手机上的 Speed &amp; GPS Buddy。较长的行程是示例行程；卫星是真实的。</p>

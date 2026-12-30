@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BFDBFE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #93C5FD; border: 1px solid #93C5FD; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #93C5FD; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🚀 Speed &amp; GPS Buddy — ユーザーマニュアル</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国際版</p>
-    <p class="app-lang-note">アプリは英語です。ボタン名とタブ名は、アプリで表示されるとおり英語のままで載せています。</p>
+    <p class="app-lang-note">このアプリは日本語に対応しています。スマートフォン、またはこのアプリだけを日本語に設定してください（設定 › アプリ › Speed & GPS Buddy › 言語）。ボタンや画面の名前は、アプリで表示されるとおりにここに記載しています。</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-feature-banner.png" alt="Speed &amp; GPS Buddy：GPS で測る、あなたの速度" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/ja/index.html">&larr; AppStack Studio に戻る</a></p>
     <div>
@@ -117,57 +118,57 @@
 
     <div class="section-box">
         <h2>📖 Speed &amp; GPS Buddy Manual</h2>
-        <p>以下は、アプリ内のマニュアル（📖 Manual タブ）と同じ内容を翻訳したものです。</p>
+        <p>以下は、アプリ内のマニュアル（📖 マニュアル タブ）と同じ内容を翻訳したものです。</p>
 
 
-        <h3>👋 Speed &amp; GPS Buddy でできること</h3>
-        <p>Speed &amp; GPS Buddy は、スマートフォンの GPS から速度を表示し、GPS の測位がどれだけ正確か、何機の衛星を使っているかも示します。移動（距離、時間、最高速度、平均）を記録し、設定した速度を超えるとビープ音で知らせ、フロントガラス用の鏡像ヘッドアップディスプレイも備えています（Pro）。</p>
+        <h3>👋 Speed &amp; GPS Buddyで⁠で⁠き⁠る⁠こ⁠と</h3>
+        <p>Speed &amp; GPS Buddyは、スマホのGPSで測った速度を、測位の精度と使用中の衛星の数とともに表示します。走行 (距離、時間、最高速度、平均速度) を記録し、選んだ速度を超えるとビープ音で知らせます。フロントガラスに映す左右反転のヘッドアップディスプレイもあります (Pro)。</p>
         <p>アプリが位置情報を使うのは、画面に開いている間だけです。バックグラウンドでの追跡はなく、どこにも何も送信しません。</p>
 
-        <h3>▶️ 使い方、最初から最後まで</h3>
-        <p>1. アプリを開くと、GPS はオフで、速度は 0 と表示されます（「GPS off · tap Start」）。まだ何も測定されていません。</p>
-        <p>2. ▶️ Start をタップします。初回は、Android から位置情報の許可を求められます。GPS がオンになり、測位できるまで、速度には -- と「Waiting for GPS」が表示されます。GPS には空が見える環境が必要です。</p>
-        <p>3. その後に表示される速度は、GPS で測定されたものです。信号が失われた場合（トンネル、屋内）は、推測せずに -- を表示して、その旨を伝えます。</p>
-        <p>4. ▶️ Start trip は、移動を記録し（GPS がオフならオンにします）、画面をオンのままにします。⏹️ Stop trip は、それを保存します（動きのなかった移動は保存されません）。</p>
-        <p>5. 終わったら ⏹️ Stop (GPS off) をタップします。GPS がオフになり、速度は 0 に戻ります。記録中の移動は、先に保存されます。</p>
-        <p>6. アプリを離れても GPS はオフになります。戻ってもオフのままですが、移動が記録中だった場合は、GPS が自動でオンに戻り、移動が続きます。</p>
+        <h3>▶️ 使い方の流れ</h3>
+        <p>1. アプリを開いた時点ではGPSはオフで、速度は0です (「GPSオフ · 開始をタップ」)。まだ何も測定していません。走行の記録が続いていたときだけ、GPSが自動でオンになり、記録が続きます。</p>
+        <p>2. 「▶️ 開始」をタップします。初回はAndroidが位置情報の許可を求めます。GPSがオンになり、測位できるまで速度は「--」、表示は「GPSを待っています」になります。GPSには空が見える場所が必要です。</p>
+        <p>3. その後に表示される速度はGPSで測定したものです。信号が途切れると (トンネルや屋内)、推測はせず「--」と表示してお知らせします。</p>
+        <p>4. 「▶️ 走行を開始」で走行を記録します (GPSがオフならオンになります)。画面は消えません。「⏹️ 走行を終了」で保存します (移動がなかった走行は保存されません)。</p>
+        <p>5. 終わったら「⏹️ 停止 (GPSオフ)」をタップします。GPSがオフになり、速度は0に戻ります。記録中の走行は先に保存されます。</p>
+        <p>6. アプリを離れてもGPSはオフになります。戻ってきてもオフのままですが、走行の記録中だった場合はGPSが自動でオンに戻り、記録が続きます。</p>
 
-        <h3>⚠️ 安全のために</h3>
-        <p>運転する場合は、スマートフォンを固定したホルダーに置き、出発する前に設定してください。移動中は触らないでください。GPS の速度は目安です。車のスピードメーターと道路標識が優先され、アプリが制限速度を知ることはできません。</p>
+        <h3>⚠️ 安全</h3>
+        <p>運転する場合は、スマホを固定ホルダーに取り付け、出発前に設定を済ませてください。走行中は触らないでください。GPSの速度は目安です。車両のスピードメーターと道路標識を優先してください。アプリは制限速度を知ることができません。</p>
 
-        <h3>🚀 Speed</h3>
-        <p>大きな数字は、GPS による速度で、mph または km&#8288;/&#8288;h で表示されます（⚙️ mph または ⚙️ km&#8288;/&#8288;h のボタンをタップして切り替えます。速度アラートも換算されます）。アプリは、スマートフォンが設定されている地域の道路標識の単位で始まります。英国と米国では mph、それ以外のほとんどの国では km&#8288;/&#8288;h です。GPS には空がよく見える環境が必要です。屋内やトンネルでは、速度が止まったり、飛んだりすることがあります。</p>
-        <p>速度の下には、GPS の精度（たとえば ±4&nbsp;m、または米国、リベリア、ミャンマーで mph を使う場合は ±13&nbsp;ft）と、進行方向が表示されます。精度が悪いときは、アプリがその旨を伝えます。</p>
+        <h3>🚀 速度</h3>
+        <p>大きな数字はGPSによる速度で、単位はmphまたはkm⁠/⁠hです (「⚙️ mph」または「⚙️ km⁠/⁠h」ボタンをタップすると切り替わり、速度アラートも換算されます)。最初は、スマホに設定された地域の道路標識の単位になります。イギリスとアメリカではmph、ほとんどの国ではkm⁠/⁠hです。GPSには空がよく見える場所が必要です。屋内やトンネルでは、速度が止まったり飛んだりすることがあります。</p>
+        <p>速度の下には、GPSの精度 (例: ±4 m、アメリカ、リベリア、ミャンマーでmphを使う場合は±13 ft) と進行方向が表示されます。精度が低いときは、アプリがお知らせします。</p>
 
         <h3>🛰️ GPS</h3>
-        <p>🛰️ GPS タブには、スマートフォンから見える衛星と、使用中の数、そのシステム（GPS、Galileo、GLONASS、BeiDou など）、測位の精度、高度（GPS による推定値で、多くは10〜20&nbsp;m（30〜65&nbsp;ft）ずれます。メートルで、または米国、リベリア、ミャンマーで mph を使う場合はフィートで表示され、Android 14 以降では海抜高度）、位置が表示されます。速度やナビアプリがうまく動かない理由を確認するのに使います。</p>
+        <p>「🛰️ GPS」タブには、スマホから見える衛星と使用中の数、衛星のシステム (GPS、Galileo、GLONASS、BeiDouなど)、測位の精度、高さ (GPSによる推定で、10～20 m (30～65 ft) ほどずれることがよくあります。単位はメートルですが、アメリカ、リベリア、ミャンマーでmphを使う場合はフィートです。Android 14以降では海抜で表示されます)、位置が表示されます。速度やナビアプリの調子が悪い原因を調べるのに使えます。</p>
 
-        <h3>🗺️ Trips</h3>
-        <p>🚀 Speed で ▶️ Start trip をタップします。移動の記録中は、画面がオンのままです。アプリは、良好な GPS の位置情報だけから距離を合計するので、止まっている間の GPS のずれは数えません。⏹️ Stop trip をタップして保存します。動かなかった場合、移動は保存されません。</p>
-        <p>🗺️ Trips には、移動が、距離、時間、移動時間、最高速度、平均移動速度とともに一覧表示されます。移動が記録されるのは、アプリが画面に開いている間だけです。別のアプリに切り替えると、戻るまで移動は一時停止し、その間に移動した距離は数えられません。一覧の移動をタップすると、GPX で共有（Pro）または削除できます。</p>
+        <h3>🗺️ 走行</h3>
+        <p>「🚀 速度」で「▶️ 走行を開始」をタップします。走行の記録中、画面は消えません。距離は精度のよいGPS測位だけから合計するので、止まっている間のGPSのずれは含まれません。「⏹️ 走行を終了」をタップすると保存されます。移動しなかった場合、走行は保存されません。</p>
+        <p>「🗺️ 走行」には、走行ごとの距離、時間、移動時間、最高速度、移動中の平均速度が一覧表示されます。記録されるのは、アプリを画面に開いている間だけです。別のアプリに切り替えると、戻ってくるまで記録が一時停止し、その間に移動した距離は含まれません。一覧の走行をタップすると、GPXで共有 (Pro) または削除できます。</p>
 
         <h3>🔔 速度アラート</h3>
-        <p>🚀 Speed で 🔕 Speed alert をタップし、速度を選びます。GPS の速度がそれを超えると、スマートフォンが1回ビープ音を鳴らし、数字が赤くなります。もう一度鳴るのは、その速度を 2 mph（または 2 km/h）を超えて下回ってからです。ビープ音はスマートフォンのメディア音量に従います。</p>
+        <p>「🚀 速度」で「🔕 速度アラート」をタップし、速度を選びます。GPSの速度がそれを超えると、ビープ音が1回鳴り、数字が赤くなります。次に鳴るのは、その速度を2 mph (または2 km⁠/⁠h) より大きく下回った後です。ビープ音の大きさはスマホのメディアの音量に従います。</p>
 
         <h3>🪞 HUD (Pro)</h3>
-        <p>🪞 HUD をタップすると、黒い画面に、大きな鏡像の速度が表示されます。夜は、スマートフォンを（滑り止めのホルダーに入れて）ダッシュボードに平らに置き、下端をフロントガラスのほうに向けます。速度が、ガラスに正しい向きで映ります。画面をタップするか、Back を押すと終了します。移動の記録中でなければ、アプリを離れると HUD も閉じます。最もよく映るように、スマートフォンの明るさを上げてください。</p>
+        <p>「🪞 フロントガラス用HUD」をタップすると、黒い画面に左右反転の大きな速度が表示されます。夜間に、スマホの下端をフロントガラス側に向けてダッシュボードに平らに置くと (滑り止めのホルダーを使用)、速度が正しい向きでガラスに映ります。終了するには画面をタップするか「戻る」を押します。アプリを離れるとHUDも閉じますが、走行の記録中は閉じません。画面の明るさを上げると、よりはっきり映ります。</p>
 
-        <h3>📄 PDF のマニュアル</h3>
-        <p>📖 Manual タブの上部にある 📤 Share the manual は、このマニュアルを PDF にして、保存、メール送信、印刷ができるようにします。</p>
-        <p>📄 Paper：A4 または Letter は、Manual タブのこのセクションの下にあるボタンです。お住まいの地域に合わせて設定されていて、タップすると変更できます。PDF は、表示されている用紙サイズで作成されます。</p>
+        <h3>📄 PDF版のマニュアル</h3>
+        <p>「📤 マニュアル共有」は「📖 マニュアル」タブの一番上にあり、このマニュアルをPDFにして保存、メール、印刷できます。</p>
+        <p>「📄 用紙: A4またはLetter」は、マニュアルタブのこのセクションの下にあるボタンです。お住まいの地域に合わせて設定されます。タップすると変更できます。PDFには表示されている用紙が使われます。</p>
 
-        <h3>⭐ Free と Pro</h3>
-        <p>Free：スピードメーター、GPS の精度と衛星、速度アラート、移動（直近3件を保存）。広告なし。</p>
-        <p>Pro（一度のお支払い、サブスクリプションなし）：すべての移動を保存、HUD モード、移動を GPX（地図アプリ用）と CSV で出力。</p>
-        <p>上部の GO PRO をタップします。Restore purchase を使うと、同じ Google アカウントなら新しいスマートフォンでも Pro を取り戻せます。</p>
+        <h3>⭐ 無料版とPro</h3>
+        <p>無料: スピードメーター、GPSの精度と衛星、速度アラート、走行の記録 (最新3件を保存)。Pro版で保存した記録は、Pro版が終了してもスマホに残ります。表示されるのは最新3件で、Pro版に戻るとすべて表示されます。広告はありません。</p>
+        <p>Pro (買い切り、サブスクリプションなし): すべての走行の保存、HUDモード、走行のGPX (地図アプリ用) とCSV。</p>
+        <p>上部の「Pro版へ」をタップしてください。「購入を復元」で、同じGoogleアカウントの新しいスマホでもProが戻ります。</p>
 
         <h3>🔒 プライバシー</h3>
-        <p>アカウントもサインインも広告もありません。位置情報が使われるのは、アプリが画面に開いている間だけで、移動は、このスマートフォン内のアプリ専用の保存領域にだけ保存されます。Speed &amp; GPS Buddy にはサーバーがなく、どこにも何も送信しません。移動のファイルは、ご自身で共有したときだけスマートフォンの外に出ます。</p>
-        <p>Pro の購入は Google Play が処理します。</p>
+        <p>アカウントもログインも広告もありません。位置情報を使うのはアプリを画面に開いている間だけで、走行はこのスマホにあるアプリ専用のストレージにだけ保存されます。Speed &amp; GPS Buddyにサーバーはなく、どこにも何も送信しません。走行のファイルがスマホの外に出るのは、自分で共有したときだけです。</p>
+        <p>Proの購入はGoogle Playが処理します。</p>
 
-        <h3>アプリについて</h3>
-        <p>Speed &amp; GPS Buddy v1.10 (Build 11)</p>
-        <p>発行元：AppStack Studio</p>
+        <h3>このアプリについて</h3>
+        <p>Speed &amp; GPS Buddy v1.11 (ビルド 12)</p>
+        <p>発行元: AppStack Studio</p>
 
         <h3>⚡ なぜ SPEED &amp; GPS BUDDY なのか</h3>
         <table class="rival-table">
@@ -189,11 +190,14 @@
             <li>位置情報は、アプリが画面に開いている間だけ使われ、どこにも送信されません。</li>
         </ul>
     </div>
+    <h2>紹介動画</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/ja-speed-gps-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/ja-speed-gps-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>アプリのスクリーンショット ギャラリー</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/ja-speed-gps-buddy-speed.jpg" alt="精度付きの、mph での大きな GPS の速度"><p><strong>1. Speed</strong><br>GPS による速度と、測位の精度。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-satellites.jpg" alt="システム別の使用中の衛星と信号の強さ"><p><strong>2. Satellites</strong><br>各システムの使用中の衛星と、最も強い信号。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/ja-speed-gps-buddy-trips.jpg" alt="距離、時間、速度つきの移動"><p><strong>3. Trips</strong><br>距離、時間、最高速度、平均移動速度。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/ja-speed-gps-buddy-speed.jpg" alt="精度付きの、mph での大きな GPS の速度"><p><strong>1. 速度</strong><br>GPS による速度と、測位の精度。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-satellites.jpg" alt="システム別の使用中の衛星と信号の強さ"><p><strong>2. 衛星</strong><br>各システムの使用中の衛星と、最も強い信号。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/ja-speed-gps-buddy-trips.jpg" alt="距離、時間、速度つきの移動"><p><strong>3. 走行</strong><br>距離、時間、最高速度、平均移動速度。</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/speed-gps-buddy/speed-gps-buddy-hud.jpg" alt="フロントガラス用の鏡像の速度"><p><strong>4. HUD (Pro)</strong><br>夜にフロントガラスに映る、大きな鏡像の速度。</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">スクリーンショット：Samsung Galaxy スマートフォンでの Speed &amp; GPS Buddy。長めの移動はサンプルの移動で、衛星は実際のものです。</p>
