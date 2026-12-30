@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BAE6FD; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #7DD3FC; border: 1px solid #7DD3FC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #7DD3FC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🌡️ Fridge Temp Log Buddy — Kullanım Kılavuzu</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Uluslararası sürüm</p>
-    <p class="app-lang-note">Uygulama İngilizcedir. Düğme ve sekme adları burada uygulamada göreceğiniz gibi İngilizce gösterilir.</p>
+    <p class="app-lang-note">Bu uygulama Türkçedir: telefonunuzu veya yalnızca bu uygulamayı Türkçeye ayarlayın (Ayarlar › Uygulamalar › Fridge Temp Log Buddy › Dil). Düğme ve ekran adları burada uygulamada gördüğünüz gibi gösterilir.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fridge-temp-log-buddy-feature-banner.png" alt="Fridge Temp Log Buddy: göstermeye hazır sıcaklık kayıtları" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">&larr; AppStack Studio'ya geri dön</a></p>
     <div>
@@ -117,69 +118,69 @@
 
     <div class="section-box">
         <h2>📖 Fridge Temp Log Buddy Kılavuzu</h2>
-        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Manual sekmesi) çevrilmiş metnidir.</p>
+        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Kılavuz sekmesi) çevrilmiş metnidir.</p>
 
 
         <h3>👋 Fridge Temp Log Buddy ne yapar?</h3>
-        <p>Fridge Temp Log Buddy buzdolaplarınızın, dondurucularınızın ve sıcak tutma ünitelerinizin sıcaklıkları için bir kayıt defteridir. Her ünitenin kendi termometresini okur, sıcaklığı yazarsınız ve uygulama kimin kontrol ettiğiyle tarihli bir kayıt tutar, bir okuma aralık dışındayken sizi uyarır ve bununla ilgili ne yaptığınızı saklar. Kayıt çizelgesi PDF'i yazdırılabilir veya bir müfettişe gösterilebilir.</p>
-        <p>Bir telefon buzdolabının sıcaklığını ölçemez: okumalar bir termometreden sizin girdiklerinizdir.</p>
+        <p>Fridge Temp Log Buddy; buzdolaplarınızın, dondurucularınızın ve sıcak tutma ünitelerinizin sıcaklıkları için bir kayıt defteridir. Her ünitenin kendi termometresini okuyup sıcaklığı yazarsınız; uygulama kimin kontrol ettiğiyle birlikte tarihli bir kayıt tutar, bir ölçüm sınır dışında olduğunda sizi uyarır ve ne yaptığınızı saklar. Kayıt çizelgesi PDF'si yazdırılabilir veya bir denetçiye gösterilebilir.</p>
+        <p>Bir telefon buzdolabının sıcaklığını ölçemez: ölçümler, bir termometreden okuyup sizin girdiklerinizdir.</p>
 
         <h3>🧊 Üniteler</h3>
-        <p>Her üniteyi bir kez ekleyin (🌡️ Today › ＋ Add a unit): bir ad (örneğin "Display fridge") ve ne olduğu:</p>
+        <p>Her üniteyi bir kez ekleyin (🌡️ Bugün › ＋ Ünite ekle): bir ad (örneğin "Teşhir dolabı") ve ne olduğu:</p>
         <ul>
-            <li>🧊 Fridge</li>
-            <li>❄️ Freezer</li>
-            <li>🔥 Hot holding</li>
+            <li>🧊 Buzdolabı</li>
+            <li>❄️ Dondurucu</li>
+            <li>🔥 Sıcak tutma</li>
         </ul>
-        <p>Her okuma seçtiğiniz sıcaklık düzeylerine göre kontrol edilir (bkz. 📏 Temperature levels).</p>
-        <p>Yeniden adlandırmak veya okumalarıyla birlikte silmek için bir ünitenin adına dokunun.</p>
+        <p>Her ölçüm, seçtiğiniz sıcaklık düzeyleriyle karşılaştırılır (bkz. 📏 Sıcaklık düzeyleri).</p>
+        <p>Adını değiştirmek veya ölçümleriyle birlikte silmek için bir ünitenin adına dokunun.</p>
 
         <h3>📏 Sıcaklık düzeyleri</h3>
-        <p>Gıda güvenliği kuralları ülkeden ülkeye farklıdır, bu yüzden okumaların karşılaştırıldığı düzeyleri siz seçersiniz (📄 Reports › 📏 Temperature levels):</p>
+        <p>Gıda güvenliği kuralları ülkeden ülkeye değişir, bu yüzden ölçümlerin karşılaştırılacağı düzeyleri siz seçersiniz (📄 Raporlar › 📏 Sıcaklık düzeyleri):</p>
         <ul>
-            <li>Yaygın rehberlik (Birleşik Krallık değerleri): buzdolapları 5&nbsp;°C (41&nbsp;°F) veya daha soğuk, İngiltere, Galler ve Kuzey İrlanda'da yasal azami 8&nbsp;°C (46.4&nbsp;°F); dondurucular -18&nbsp;°C (-0.4&nbsp;°F) veya daha soğuk; sıcak tutma 63&nbsp;°C (145.4&nbsp;°F) veya daha sıcak.</li>
-            <li>ABD FDA Gıda Kodu: buzdolapları 41&nbsp;°F (5&nbsp;°C) veya daha soğuk; sıcak tutma 135&nbsp;°F (57.2&nbsp;°C) veya daha sıcak; dondurucular 0&nbsp;°F (yaklaşık -18&nbsp;°C) veya daha soğuk, olağan rehberlik.</li>
-            <li>Kendi düzeyleriniz: ülkenizin kuralları veya kendi gıda güvenliği planınız için.</li>
+            <li>Genel kılavuz (Birleşik Krallık değerleri): buzdolapları 5 °C (41 °F) veya daha soğuk, İngiltere, Galler ve Kuzey İrlanda'da yasal üst sınır 8 °C (46,4 °F); dondurucular -18 °C (-0,4 °F) veya daha soğuk; sıcak tutma 63 °C (145,4 °F) veya daha sıcak.</li>
+            <li>US FDA Food Code: buzdolapları 41 °F (5 °C) veya daha soğuk; sıcak tutma 135 °F (57,2 °C) veya daha sıcak; dondurucular, alışılmış kılavuz olarak 0 °F (yaklaşık -18 °C) veya daha soğuk.</li>
+            <li>Kendi düzeyleriniz: ülkenizin kuralları veya kendi gıda güvenliği planınız için. Kendi düzeylerinizle bir buzdolabı ancak -2 °C (28,4 °F) altında çok soğuk olarak işaretlenir, çünkü taze balık ve et çoğu zaman 0 °C'nin (32 °F) hemen altında saklanır. OK düzeyiniz -1 °C (30,2 °F) veya daha soğuksa çok soğuk olarak işaretlenmez.</li>
         </ul>
-        <p>ABD'de uygulama FDA düzeyleriyle, başka her yerde yaygın rehberlikle başlar. Yerel gıda güvenliği otoritenizin kurallarını kontrol edin. Kayıt çizelgesi kullandığı düzeyleri basar.</p>
+        <p>Uygulama ABD'de FDA düzeyleriyle, başka her yerde genel kılavuzla başlar. Yerel gıda güvenliği kurumunuzun kurallarına bakın. Kayıt çizelgesi, kullandığı düzeyleri yazdırır.</p>
 
-        <h3>🌡️ Okuma yapma</h3>
-        <p>Bir ünitede ＋ Reading'e dokunun, termometresinden sıcaklığı (örneğin 3.5 veya bir dondurucu için -19) ve baş harflerinizi yazın. Not isteğe bağlıdır. Saat telefondan alınır.</p>
-        <p>Sıcaklıklar °C veya °F olarak yazılır ve gösterilir. Uygulama telefonunuzun ayarlandığı yerde kullanılan birimle başlar; 📄 Reports › 🌡️ Temperature içinde değiştirin. Okumalar, kayıt çizelgesi ve elektronik tablo diğer birimi de gösterir, örneğin 3.5&nbsp;°C (38.3&nbsp;°F), böylece onları okuyan herkes için açıktır. Okumalar °C olarak saklanır, bu yüzden birimi değiştirmek hiçbir okumayı veya durumu değiştirmez.</p>
+        <h3>🌡️ Ölçüm ekleme</h3>
+        <p>Bir ünitede ＋ Ölçüm düğmesine dokunun, termometresindeki sıcaklığı (örneğin 3,5 veya bir dondurucu için -19) ve adınızın baş harflerini yazın. Not isteğe bağlıdır. Saat telefondan alınır.</p>
+        <p>Sıcaklıklar °C veya °F olarak yazılır ve gösterilir. Uygulama telefonunuzun ayarlı olduğu yerde kullanılan birimle başlar; 📄 Raporlar › 🌡️ Sıcaklık bölümünde değiştirin. Ölçümler, kayıt çizelgesi ve tablo diğer birimi de gösterir, örneğin 3,5 °C (38,3 °F); böylece okuyan herkes için açıktır. Ölçümler °C olarak saklanır, bu yüzden birimi değiştirmek hiçbir ölçümü veya durumu değiştirmez.</p>
         <p>Her ünite bugünün kontrollerini gösterir: ☀️ sabah (12:00'den önce) ve 🌙 akşam (12:00 veya sonrası), yapıldığında ✅.</p>
 
-        <h3>⚠️ Bir okuma aralık dışındayken</h3>
-        <p>Okuma, seçtiğiniz sıcaklık düzeylerine göre işaretlenir. Yaygın rehberlikle:</p>
+        <h3>⚠️ Bir ölçüm sınır dışında olduğunda</h3>
+        <p>Ölçüm, seçtiğiniz sıcaklık düzeylerine göre işaretlenir. Genel kılavuzla:</p>
         <ul>
-            <li>✅ OK: düzeylerin içinde.</li>
-            <li>⚠️ Check: 5&nbsp;°C (41&nbsp;°F) üzerinde bir buzdolabı (veya gıdanın donabileceği -1&nbsp;°C (30.2&nbsp;°F) altında) ya da -18&nbsp;°C (-0.4&nbsp;°F)'den daha sıcak bir dondurucu. Kapıyı, contayı ve ayarı kontrol edin ve yakında yeniden kontrol edin.</li>
-            <li>❌ Act now: 8&nbsp;°C (46.4&nbsp;°F) üzerinde bir buzdolabı, -15&nbsp;°C (5&nbsp;°F)'den daha sıcak bir dondurucu veya 63&nbsp;°C (145.4&nbsp;°F) altında sıcak tutma.</li>
+            <li>✅ OK: düzeyler içinde.</li>
+            <li>⚠️ Kontrol edin: 5 °C (41 °F) üstünde bir buzdolabı (veya yiyeceklerin donabileceği -1 °C (30,2 °F) altında) ya da -18 °C'den (-0,4 °F) sıcak bir dondurucu. Kapıyı, contayı ve ayarı kontrol edin ve kısa süre sonra yeniden kontrol edin.</li>
+            <li>❌ Hemen harekete geçin: 8 °C (46,4 °F) üstünde bir buzdolabı, -15 °C'den (5 °F) sıcak bir dondurucu veya 63 °C (145,4 °F) altında sıcak tutma.</li>
         </ul>
-        <p>⚠️ ve ❌ için uygulama ne yaptığınızı sorar (örneğin "moved food to the back fridge, rechecked at 11:30: 4&nbsp;°C"). Okumayla birlikte saklanır ve kayıt çizelgesine basılır. Save, action later'a dokunursanız sonradan ekleyin: 📋 Log › ✏️ Add what you did içinde okumaya dokunun.</p>
+        <p>⚠️ ve ❌ için uygulama ne yaptığınızı sorar (örneğin "yiyecekler arka dolaba taşındı, 11:30'da yeniden kontrol edildi: 4 °C"). Bu, ölçümle birlikte saklanır ve kayıt çizelgesine yazdırılır. Kaydet, sonra yazarım düğmesine dokunursanız daha sonra ekleyin: 📋 Kayıt bölümünde ölçüme dokunun › ✏️ Ne yaptığınızı ekleyin.</p>
 
-        <h3>📋 Log</h3>
-        <p>📋 Log sekmesi her okumayı, en yenisi başta, durumu, kimin kontrol ettiği ve varsa eylemiyle listeler. En yeni 300 tanesini gösterir; kayıt sayfası ve elektronik tabloda hepsi bulunur. Yalnızca okumalarını görmek için en üstte bir ünite seçin. Ne yaptığınızı eklemek veya değiştirmek (⚠️ ve ❌ okumaları için) ya da bir hatayı silmek için bir okumaya dokunun.</p>
+        <h3>📋 Kayıt</h3>
+        <p>📋 Kayıt sekmesi ölçümleri, en yenisi başta olmak üzere, durumu, kimin kontrol ettiği ve varsa yapılanla birlikte listeler. En yeni 300 ölçümü gösterir (⬇️ Daha eskileri göster 300 ölçüm daha ekler); kayıt çizelgesi ve tablo hepsini içerir. Yalnızca bir ünitenin ölçümlerini görmek için üstten o üniteyi seçin. Ne yaptığınızı eklemek veya değiştirmek (⚠️ ve ❌ ölçümler için) ya da bir hatayı silmek için bir ölçüme dokunun.</p>
 
-        <h3>🔔 Hatırlatmalar</h3>
-        <p>📄 Reports içinde ☀️ sabah hatırlatmasını (ücretsiz) ve 🌙 akşam hatırlatmasını (Pro) açın ve saatleri seçin. Sabah hatırlatması 12:00'den önce, akşam hatırlatması 12:00'den itibaren ayarlanır; bu, sabah ve akşam kontrolleriyle eşleşir. Android pil tasarrufu için bir hatırlatmayı, özellikle telefon bir süredir kullanılmamışsa, geç gösterebilir. Her ünite zaten kontrol edildiyse hiçbir hatırlatma gösterilmez. Android bildirimlere izin vermenizi isteyebilir.</p>
-        <p>Android uygulamanın bildirimlerini engellerse 📄 Reports 🔕 Notifications are blocked gösterir: izin vermek için ona dokunun.</p>
+        <h3>🔔 Hatırlatıcılar</h3>
+        <p>📄 Raporlar bölümünde ☀️ sabah hatırlatıcısını (ücretsiz) ve 🌙 akşam hatırlatıcısını (Pro) açın ve saatleri seçin. Sabah ve akşam kontrollerine uyması için sabah hatırlatıcısı 12:00'den önceye, akşam hatırlatıcısı 12:00 veya sonrasına ayarlanır. Android, özellikle telefon bir süredir kullanılmadıysa, pil tasarrufu için bir hatırlatıcıyı geç gösterebilir. Tüm üniteler zaten kontrol edildiyse hatırlatıcı gösterilmez. Android bildirimlere izin vermenizi isteyebilir.</p>
+        <p>Android uygulamanın bildirimlerini engellerse 📄 Raporlar bölümünde 🔕 Bildirimler engelli yazar: izin vermek için ona dokunun.</p>
 
         <h3>📄 Kayıt çizelgesi</h3>
-        <p>📄 Reports › 📄 This week's record sheet bir PDF tablosu yapar: her gün, her ünitenin sabah ve akşam okumaları, kimin kontrol ettiği ve yapılan eylem (ücretsiz). ⭐ Pro çizelgeyi herhangi bir ay için yapar, en üste işletme adınızı ekler ve bir elektronik tablo (CSV) yapar.</p>
-        <p>Kayıtları yerel gıda güvenliği rehberliğinizin istediği kadar saklayın.</p>
-        <p>📄 Paper: A4 veya Letter, 📄 Reports üzerinde ve Manual sekmesinde. Bölgenize göre ayarlanır; değiştirmek için dokunun. Kayıt çizelgesi ve kılavuz PDF'i gösterdiği kağıdı kullanır.</p>
+        <p>📄 Raporlar › 📄 Bu haftanın kayıt çizelgesi bir PDF tablosu oluşturur: her gün için her ünitenin sabah ve akşam ölçümleri, kimin kontrol ettiği ve varsa yapılan işlem (ücretsiz). ⭐ Pro çizelgeyi herhangi bir ay için oluşturur, üste işletme adınızı ekler ve bir tablo (CSV) hazırlar.</p>
+        <p>Kayıtları yerel gıda güvenliği kılavuzunuzun istediği süre boyunca saklayın.</p>
+        <p>📄 Kâğıt: A4 veya Letter; 📄 Raporlar bölümünde ve Kılavuz sekmesinde. Bölgenize göre ayarlanır; değiştirmek için dokunun. Kayıt çizelgesi ve kılavuz PDF'si burada gösterilen kâğıdı kullanır.</p>
 
-        <h3>⭐ Free ve Pro</h3>
-        <p>Free: 2 ünite, uyarısı ve eylemiyle her okuma, sabah hatırlatması ve bu haftanın kayıt çizelgesi. Reklam yok.</p>
-        <p>Pro (tek ödeme, abonelik yok): sınırsız ünite, akşam hatırlatması, işletme adınızlı aylık kayıt çizelgeleri ve elektronik tablo.</p>
-        <p>En üstteki GO PRO düğmesine dokunun. Restore purchase, aynı Google hesabıyla yeni bir telefonda Pro'yu geri getirir.</p>
+        <h3>⭐ Ücretsiz sürüm ve Pro</h3>
+        <p>Ücretsiz: 2 ünite, uyarısı ve yapılanla birlikte her ölçüm, sabah hatırlatıcısı ve bu haftanın kayıt çizelgesi. Reklam yok.</p>
+        <p>Pro (tek ödeme, abonelik yok): sınırsız ünite, akşam hatırlatıcısı, işletme adınızla aylık kayıt çizelgeleri ve tablo.</p>
+        <p>Üstteki PRO'YA GEÇ düğmesine dokunun. Satın alımı geri yükle, aynı Google hesabıyla yeni bir telefonda Pro'yu geri getirir.</p>
 
         <h3>🔒 Gizlilik</h3>
-        <p>Hesap yok, oturum açma yok, reklam yok. Üniteleriniz, okumalarınız ve ayarlarınız yalnızca bu telefondaki uygulamanın kendi depolama alanında tutulur. Fridge Temp Log Buddy'nin sunucusu yoktur. Bir PDF veya elektronik tablo telefondan yalnızca kendiniz paylaştığınızda çıkar.</p>
+        <p>Hesap yok, giriş yok ve reklam yok. Üniteleriniz, ölçümleriniz ve ayarlarınız yalnızca uygulamanın bu telefondaki kendi depolama alanında tutulur. Fridge Temp Log Buddy'nin sunucusu yoktur. Bir PDF veya tablo telefondan yalnızca siz paylaştığınızda çıkar.</p>
         <p>Pro satın alımını Google Play yönetir.</p>
 
         <h3>Hakkında</h3>
-        <p>Fridge Temp Log Buddy v1.9 (Build 10)</p>
+        <p>Fridge Temp Log Buddy v1.10 (Derleme 11)</p>
         <p>Yayıncı: AppStack Studio</p>
 
         <h3>⚡ NEDEN FRIDGE TEMP LOG BUDDY</h3>
@@ -201,12 +202,15 @@
             <li>Kayıtlar yalnızca telefonunuzda tutulur: kayıt çizelgesini düzenli olarak yapın ve yerel rehberliğinizin istediği gibi saklayın.</li>
         </ul>
     </div>
+    <h2>Tanıtım videosu</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/tr-fridge-temp-log-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/tr-fridge-temp-log-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Uygulama Ekran Görüntüleri Galerisi</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/tr-fridge-temp-log-buddy-today.jpg" alt="Today: her ünite son okumasıyla"><p><strong>1. Today</strong><br>Her ünitenin son okuması ve bugünün sabah ve akşam kontrolleri.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fridge-temp-log-buddy-action.jpg" alt="Aralık dışı okuma ne yapıldığını sorar"><p><strong>2. Out of range</strong><br>Neyin kontrol edileceği ve yaptıklarınız okumayla birlikte saklanır.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/tr-fridge-temp-log-buddy-log.jpg" alt="Her okumanın günlüğü"><p><strong>3. Log</strong><br>Kimin kontrol ettiği ve varsa eylemiyle her okuma.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/tr-fridge-temp-log-buddy-reports.jpg" alt="Kayıt çizelgesi ve hatırlatmalar"><p><strong>4. Reports</strong><br>Kayıt çizelgesi PDF'i, elektronik tablo ve hatırlatmalar.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/tr-fridge-temp-log-buddy-today.jpg" alt="Today: her ünite son okumasıyla"><p><strong>1. Bugün</strong><br>Her ünitenin son okuması ve bugünün sabah ve akşam kontrolleri.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fridge-temp-log-buddy-action.jpg" alt="Aralık dışı okuma ne yapıldığını sorar"><p><strong>2. Aralık dışı</strong><br>Neyin kontrol edileceği ve yaptıklarınız okumayla birlikte saklanır.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/tr-fridge-temp-log-buddy-log.jpg" alt="Her okumanın günlüğü"><p><strong>3. Kayıt</strong><br>Kimin kontrol ettiği ve varsa eylemiyle her okuma.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/tr-fridge-temp-log-buddy-reports.jpg" alt="Kayıt çizelgesi ve hatırlatmalar"><p><strong>4. Raporlar</strong><br>Kayıt çizelgesi PDF'i, elektronik tablo ve hatırlatmalar.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Ekran görüntüleri: Samsung Galaxy telefonlarda Fridge Temp Log Buddy 1.5 (Today, Out of range, Log) ve 1.8 (Reports).</p>
     <div class="section-box" style="margin-top: 20px;">

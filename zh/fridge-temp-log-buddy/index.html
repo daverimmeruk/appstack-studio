@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BAE6FD; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #7DD3FC; border: 1px solid #7DD3FC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #7DD3FC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🌡️ Fridge Temp Log Buddy — 用户手册</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国际版</p>
-    <p class="app-lang-note">应用是英文的。按钮和标签页的名称在这里保持英文，与你在应用中看到的一样。</p>
+    <p class="app-lang-note">本应用提供中文版：将手机或仅将本应用设为中文（设置 › 应用 › Fridge Temp Log Buddy › 语言）。这里的按钮和画面名称与您在应用中看到的一致（应用使用繁体字）。</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fridge-temp-log-buddy-feature-banner.png" alt="Fridge Temp Log Buddy：随时可出示的温度记录" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/zh/index.html">&larr; 返回 AppStack Studio</a></p>
     <div>
@@ -117,70 +118,70 @@
 
     <div class="section-box">
         <h2>📖 Fridge Temp Log Buddy 手册</h2>
-        <p>以下内容是应用内手册（📖 Manual 标签页）的翻译，文字内容相同。</p>
+        <p>以下内容是应用内手册（📖 说明书 标签页）的翻译，文字内容相同。</p>
 
 
-        <h3>👋 Fridge Temp Log Buddy 能做什么</h3>
-        <p>Fridge Temp Log Buddy 是你的冰箱、冷冻柜和保温设备温度的记录簿。你读取每台设备自带温度计的读数并输入温度，应用会保存一份带日期和检查人的记录，在读数超出范围时提醒你，并记下你为此采取的措施。记录表 PDF 可以打印或出示给检查员。</p>
-        <p>手机无法测量冰箱的温度：读数是你根据温度计输入的。</p>
+        <h3>👋 Fridge Temp Log Buddy 能做⁠什⁠么</h3>
+        <p>Fridge Temp Log Buddy 是冰箱、冷冻库和热藏设备的温度纪录簿。您读取每台设备的温度计并输入温度，应用会保存附日期和检查人的纪录，在测量值超出范围时警告您，并记下您的处理方式。纪录表 PDF 可以列印，或出示给稽查人员。</p>
+        <p>手机无法测量冰箱的温度：测量值是您依温度计输入的。</p>
 
         <h3>🧊 设备</h3>
-        <p>每台设备添加一次（🌡️ Today › ＋ Add a unit）：一个名称（例如“Display fridge”）以及它是什么：</p>
+        <p>每台设备只需新增一次（🌡️ 今天 › ＋ 新增设备）：名称（例如「展示冰箱」）和种类：</p>
         <ul>
-            <li>🧊 Fridge</li>
-            <li>❄️ Freezer</li>
-            <li>🔥 Hot holding</li>
+            <li>🧊 冰箱</li>
+            <li>❄️ 冷冻库</li>
+            <li>🔥 热藏</li>
         </ul>
-        <p>每个读数都会与你选择的温度标准进行核对（见 📏 Temperature levels）。</p>
-        <p>点一台设备的名称可以重命名它，或把它连同它的读数一起删除。</p>
+        <p>每笔测量值都会与您选择的温度基准比对（请见「📏 温度基准」）。</p>
+        <p>轻触设备名称，即可重新命名，或连同测量值一并删除。</p>
 
-        <h3>📏 温度标准</h3>
-        <p>各国的食品安全规定不同，所以由你选择用来核对读数的标准（📄 Reports › 📏 Temperature levels）：</p>
+        <h3>📏 温度基准</h3>
+        <p>食品安全规定因国家/地区而异，因此由您选择比对测量值的基准（📄 报告 › 📏 温度基准）：</p>
         <ul>
-            <li>通用指导（英国数字）：冰箱 5&nbsp;°C（41&nbsp;°F）或更冷，在英格兰、威尔士和北爱尔兰，法定最高为 8&nbsp;°C（46.4&nbsp;°F）；冷冻柜 -18&nbsp;°C（-0.4&nbsp;°F）或更冷；保温设备 63&nbsp;°C（145.4&nbsp;°F）或更热。</li>
-            <li>美国 FDA Food Code：冰箱 41&nbsp;°F（5&nbsp;°C）或更冷；保温设备 135&nbsp;°F（57.2&nbsp;°C）或更热；冷冻柜 0&nbsp;°F（约 -18&nbsp;°C）或更冷，这是通常的指导。</li>
-            <li>你自己的标准：用于你所在国家的规定或你自己的食品安全计划。</li>
+            <li>一般准则（英国数值）：冰箱 5 °C（41 °F）以下，8 °C（46.4 °F）是英格兰、威尔斯和北爱尔兰的法定上限；冷冻库 -18 °C（-0.4 °F）以下；热藏 63 °C（145.4 °F）以上。</li>
+            <li>US FDA Food Code：冰箱 41 °F（5 °C）以下；热藏 135 °F（57.2 °C）以上；冷冻库 0 °F（约 -18 °C）以下，为通用准则。</li>
+            <li>自订基准：依您所在国家/地区的规定或您自己的食品安全计画设定。使用自订基准时，冰箱低于 -2 °C（28.4 °F）才会标示为太冷，因为新鲜的鱼和肉常保存在略低于 0 °C（32 °F）的温度。如果您的 OK 上限是 -1 °C（30.2 °F）或更低，就不会标示为太冷。</li>
         </ul>
-        <p>在美国，应用一开始使用 FDA 标准，其他地方则使用通用指导。请查阅你当地食品安全部门的规定。记录表会印出它所使用的标准。</p>
+        <p>在美国，应用一开始使用 FDA 的基准，其他地方则使用一般准则。请查看当地食品安全主管机关的规定。纪录表会印出所使用的基准。</p>
 
-        <h3>🌡️ 记录一次读数</h3>
-        <p>在设备上点 ＋ Reading，输入温度计上的温度（例如 3.5，冷冻柜则是 -19）和你的姓名首字母。备注是可选的。时间取自手机。</p>
-        <p>温度以 °C 或 °F 输入和显示。应用一开始使用你手机所在地区使用的单位；可在 📄 Reports › 🌡️ Temperature 中更改。读数、记录表和电子表格也会显示另一种单位，例如 3.5&nbsp;°C（38.3&nbsp;°F），这样任何阅读的人都清楚。读数以 °C 保存，所以更改单位不会改变任何读数或状态。</p>
-        <p>每台设备会显示今天的检查：☀️ 上午（12:00 之前）和 🌙 晚上（12:00 或之后），完成后显示 ✅。</p>
+        <h3>🌡️ 记录测量值</h3>
+        <p>在设备上轻触「＋ 测量」，输入温度计上的温度（例如 3.5，冷冻库则为 -19）和您的姓名缩写。备注为选填。时间会取自手机。</p>
+        <p>温度以 °C 或 °F 输入和显示。应用一开始使用您手机所在地区的单位；可在「📄 报告 › 🌡️ 温度」变更。测量值、纪录表和试算表也会显示另一种单位，例如 3.5 °C（38.3 °F），让任何人都看得懂。测量值以 °C 保存，因此变更单位不会改变任何测量值或状态。</p>
+        <p>每台设备会显示今天的检查：☀️ 早上（12:00 前）和 🌙 晚间（12:00 或之后），完成后显示 ✅。</p>
 
-        <h3>⚠️ 读数超出范围时</h3>
-        <p>读数会按你选择的温度标准做标记。采用通用指导时：</p>
+        <h3>⚠️ 测量值超出范围时</h3>
+        <p>测量值会依您选择的温度基准标示。使用一般准则时：</p>
         <ul>
-            <li>✅ OK：在标准范围内。</li>
-            <li>⚠️ Check：冰箱高于 5&nbsp;°C（41&nbsp;°F）（或低于 -1&nbsp;°C（30.2&nbsp;°F），食物可能结冰），或冷冻柜比 -18&nbsp;°C（-0.4&nbsp;°F）更暖。请检查门、密封条和设定，并尽快再检查一次。</li>
-            <li>❌ Act now：冰箱高于 8&nbsp;°C（46.4&nbsp;°F），冷冻柜比 -15&nbsp;°C（5&nbsp;°F）更暖，或保温设备低于 63&nbsp;°C（145.4&nbsp;°F）。</li>
+            <li>✅ OK：在基准范围内。</li>
+            <li>⚠️ 留意：冰箱高于 5 °C（41 °F）（或低于 -1 °C（30.2 °F），食物可能结冻），或冷冻库高于 -18 °C（-0.4 °F）。请检查门、门封条和设定，并尽快再检查一次。</li>
+            <li>❌ 立即处理：冰箱高于 8 °C（46.4 °F）、冷冻库高于 -15 °C（5 °F），或热藏低于 63 °C（145.4 °F）。</li>
         </ul>
-        <p>对于 ⚠️ 和 ❌，应用会询问你做了什么（例如“moved food to the back fridge, rechecked at 11:30: 4&nbsp;°C”）。它会与读数一起保存并印在记录表上。如果你点了 Save, action later，之后可以补充：在 📋 Log › ✏️ Add what you did 中点这个读数。</p>
+        <p>出现 ⚠️ 和 ❌ 时，应用会询问您做了什么处理（例如「将食物移到后方冰箱，11:30 重新检查：4 °C」）。内容会与测量值一起保存，并印在纪录表上。如果轻触了「储存，稍后填写处理」，请之后再补上：在「📋 纪录」轻触该测量值 › ✏️ 新增处理方式。</p>
 
-        <h3>📋 Log</h3>
-        <p>📋 Log 标签页列出读数，最新的在最前，附带状态、检查人和任何措施。它显示最新的 300 条；记录表和电子表格包含全部读数。在顶部选择一台设备，只看它的读数。点一个读数可以添加或更改你做了什么（对于 ⚠️ 和 ❌ 读数），或删除一个错误。</p>
+        <h3>📋 纪录</h3>
+        <p>「📋 纪录」分页会由新到旧列出测量值，以及状态、检查人和处理方式。这里显示最新的 300 笔（⬇️ 显示较旧的项目 会再加 300 笔）；纪录表和试算表包含全部资料。在上方选择设备，即可只看该设备的测量值。轻触测量值，可新增或变更处理方式（⚠️ 和 ❌ 的测量值），或删除输入错误的项目。</p>
 
         <h3>🔔 提醒</h3>
-        <p>在 📄 Reports 中，打开 ☀️ 上午提醒（免费）和 🌙 晚上提醒 (Pro)，并选择时间。上午提醒设在 12:00 之前，晚上提醒设在 12:00 起，与上午和晚上的检查对应。为了省电，Android 可能会让提醒延迟显示，多发生在手机闲置一段时间后。如果每台设备都已检查，就不会显示提醒。Android 可能会请你允许通知。</p>
-        <p>如果 Android 屏蔽了应用的通知，📄 Reports 会显示 🔕 Notifications are blocked：点它即可允许。</p>
+        <p>在「📄 报告」开启「☀️ 早上提醒」（免费）和「🌙 晚间提醒」（Pro），并选择时间。早上提醒设在 12:00 前，晚间提醒设在 12:00 或之后，以配合早上和晚间的检查。为了省电，Android 可能会延迟显示提醒，尤其是手机闲置一段时间后。如果所有设备都已检查，就不会显示提醒。Android 可能会请您允许通知。</p>
+        <p>如果 Android 封锁了应用的通知，「📄 报告」会显示「🔕 通知已封锁」：轻触即可允许。</p>
 
-        <h3>📄 记录表</h3>
-        <p>📄 Reports › 📄 This week's record sheet 会生成一份 PDF 表格：每一天、每台设备的上午和晚上读数、检查人以及采取的任何措施（免费）。⭐ Pro 可以生成任意月份的记录表，在顶部加上你的企业名称，并生成电子表格 (CSV)。</p>
-        <p>请按你当地食品安全指导的要求，保存记录足够长的时间。</p>
-        <p>📄 Paper：A4 或 Letter，位于 📄 Reports 和 Manual 标签页。它根据你所在的地区设定；点一下即可更改。记录表和手册 PDF 都使用它所显示的纸张。</p>
+        <h3>📄 纪录表</h3>
+        <p>「📄 报告 › 📄 本周纪录表」会制作 PDF 表格：每一天、每台设备早上和晚间的测量值、检查人，以及采取的处理（免费）。⭐ Pro 可制作任何月份的纪录表，在最上方加上店家名称，并制作试算表（CSV）。</p>
+        <p>请依当地食品安全准则要求的期限保存纪录。</p>
+        <p>📄 纸张：A4 或 Letter，位于「📄 报告」和「说明书」分页。它会依您的地区设定；轻触即可变更。纪录表和说明书 PDF 都使用这里显示的纸张。</p>
 
-        <h3>⭐ Free 与 Pro</h3>
-        <p>免费版：2 台设备、带警告和措施的每个读数、上午提醒以及本周的记录表。没有广告。</p>
-        <p>Pro（一次付费，无需订阅）：设备数量不限、晚上提醒、带你企业名称的月度记录表，以及电子表格。</p>
-        <p>点按顶部的 GO PRO。Restore purchase 可以在新手机上用同一个 Google 账号找回 Pro。</p>
+        <h3>⭐ 免费版和 Pro</h3>
+        <p>免费版：2 台设备、每笔测量值及其警告和处理、早上提醒，以及本周纪录表。没有广告。</p>
+        <p>Pro（单次付款，无需订阅）：设备数量不限、晚间提醒、附店家名称的每月纪录表和试算表。</p>
+        <p>轻触顶端的「升级 Pro」。「恢复购买」可在使用相同 Google 帐户的新手机上找回 Pro。</p>
 
-        <h3>🔒 隐私</h3>
-        <p>无需账号，无需登录，没有广告。你的设备、读数和设置只保存在这部手机上应用自己的存储空间里。Fridge Temp Log Buddy 没有服务器。只有当你自己分享时，PDF 或电子表格才会离开手机。</p>
+        <h3>🔒 隐私权</h3>
+        <p>不需帐户、不需登入，也没有广告。您的设备、测量值和设定只保存在这支手机上应用自己的储存空间中。Fridge Temp Log Buddy 没有伺服器。只有在您自己分享时，PDF 或试算表才会离开手机。</p>
         <p>Pro 的购买由 Google Play 处理。</p>
 
         <h3>关于</h3>
-        <p>Fridge Temp Log Buddy v1.9 (Build 10)</p>
-        <p>发布者：AppStack Studio</p>
+        <p>Fridge Temp Log Buddy v1.10（建置 11）</p>
+        <p>发行者：AppStack Studio</p>
 
         <h3>⚡ 为什么选择 FRIDGE TEMP LOG BUDDY</h3>
         <table class="rival-table">
@@ -201,12 +202,15 @@
             <li>记录只保存在你的手机上：请定期生成记录表，并按你当地指导的要求保存。</li>
         </ul>
     </div>
+    <h2>介绍视频</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/zh-fridge-temp-log-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/zh-fridge-temp-log-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>应用截图展示</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/zh-fridge-temp-log-buddy-today.jpg" alt="Today：每台设备及其最近一次读数"><p><strong>1. Today</strong><br>每台设备的最近一次读数以及今天的上午和晚上检查。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/zh-fridge-temp-log-buddy-today.jpg" alt="Today：每台设备及其最近一次读数"><p><strong>1. 今天</strong><br>每台设备的最近一次读数以及今天的上午和晚上检查。</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fridge-temp-log-buddy-action.jpg" alt="读数超出范围时会询问做了什么"><p><strong>2. 超出范围</strong><br>要检查什么，以及你做了什么，都会与读数一起保存。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/zh-fridge-temp-log-buddy-log.jpg" alt="每个读数的记录"><p><strong>3. Log</strong><br>每个读数及其检查人和任何措施。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/zh-fridge-temp-log-buddy-reports.jpg" alt="记录表和提醒"><p><strong>4. Reports</strong><br>记录表 PDF、电子表格和提醒。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/zh-fridge-temp-log-buddy-log.jpg" alt="每个读数的记录"><p><strong>3. 纪录</strong><br>每个读数及其检查人和任何措施。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/zh-fridge-temp-log-buddy-reports.jpg" alt="记录表和提醒"><p><strong>4. 报告</strong><br>记录表 PDF、电子表格和提醒。</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">截图：Samsung Galaxy 手机上的 Fridge Temp Log Buddy 1.5（Today、Out of range、Log）和 1.8（Reports）。</p>
     <div class="section-box" style="margin-top: 20px;">

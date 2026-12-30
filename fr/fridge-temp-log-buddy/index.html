@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BAE6FD; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #7DD3FC; border: 1px solid #7DD3FC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #7DD3FC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🌡️ Fridge Temp Log Buddy — Manuel d'utilisation</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Version internationale</p>
-    <p class="app-lang-note">L'app est en anglais. Les noms des boutons et des onglets sont montrés ici en anglais, tels que vous les verrez dans l'app.</p>
+    <p class="app-lang-note">Cette application est en français : réglez votre téléphone, ou seulement cette application, en français (Paramètres › Applications › Fridge Temp Log Buddy › Langue). Les noms des boutons et des écrans sont indiqués ici tels que vous les voyez dans l'application.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fridge-temp-log-buddy-feature-banner.png" alt="Fridge Temp Log Buddy : des relevés de température, prêts à montrer" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">&larr; Retour à AppStack Studio</a></p>
     <div>
@@ -117,70 +118,70 @@
 
     <div class="section-box">
         <h2>📖 Manuel de Fridge Temp Log Buddy</h2>
-        <p>Tout ce qui suit est le même texte que le Manuel de l'app (onglet 📖 Manual), traduit.</p>
+        <p>Tout ce qui suit est le même texte que le Manuel de l'app (onglet 📖 Manuel), traduit.</p>
 
 
         <h3>👋 Ce que fait Fridge Temp Log Buddy</h3>
-        <p>Fridge Temp Log Buddy est un registre des températures de vos réfrigérateurs, congélateurs et appareils de maintien au chaud. Vous lisez le thermomètre de chaque appareil, saisissez la température, et l'application garde un relevé daté avec la personne qui a contrôlé, vous avertit quand une mesure est hors plage et garde ce que vous avez fait. La feuille de relevés PDF peut être imprimée ou montrée à un inspecteur.</p>
-        <p>Un téléphone ne peut pas mesurer la température d'un réfrigérateur : les mesures sont celles que vous saisissez d'après un thermomètre.</p>
+        <p>Fridge Temp Log Buddy est un registre des températures de vos réfrigérateurs, congélateurs et appareils de maintien au chaud. Vous lisez le thermomètre de chaque appareil, vous saisissez la température, et l'appli garde un relevé daté avec le nom de la personne qui a contrôlé, vous avertit quand un relevé est hors plage et garde ce que vous avez fait. La feuille de relevés en PDF peut être imprimée ou montrée à un inspecteur.</p>
+        <p>Un téléphone ne peut pas mesurer la température d'un réfrigérateur : les relevés sont ceux que vous lisez sur un thermomètre et saisissez.</p>
 
         <h3>🧊 Appareils</h3>
-        <p>Ajoutez chaque appareil une fois (🌡️ Today › ＋ Add a unit) : un nom (par exemple « Display fridge ») et ce que c'est :</p>
+        <p>Ajoutez chaque appareil une fois (🌡️ Ce jour › ＋ Ajouter un appareil) : un nom (par exemple « Vitrine réfrigérée ») et ce que c'est :</p>
         <ul>
-            <li>🧊 Fridge</li>
-            <li>❄️ Freezer</li>
-            <li>🔥 Hot holding</li>
+            <li>🧊 Réfrigérateur</li>
+            <li>❄️ Congélateur</li>
+            <li>🔥 Maintien au chaud</li>
         </ul>
-        <p>Chaque mesure est comparée aux niveaux de température que vous choisissez (voir 📏 Temperature levels).</p>
-        <p>Touchez le nom d'un appareil pour le renommer ou le supprimer avec ses mesures.</p>
+        <p>Chaque relevé est comparé aux niveaux de température que vous choisissez (voir 📏 Niveaux de température).</p>
+        <p>Touchez le nom d'un appareil pour le renommer ou le supprimer avec ses relevés.</p>
 
         <h3>📏 Niveaux de température</h3>
-        <p>Les règles de sécurité alimentaire diffèrent selon les pays : vous choisissez donc les niveaux auxquels les mesures sont comparées (📄 Reports › 📏 Temperature levels) :</p>
+        <p>Les règles de sécurité alimentaire varient selon les pays : vous choisissez donc les niveaux auxquels les relevés sont comparés (📄 Rapports › 📏 Niveaux de température) :</p>
         <ul>
-            <li>Conseils courants (chiffres du Royaume-Uni) : réfrigérateurs à 5&nbsp;°C (41&nbsp;°F) ou moins, avec 8&nbsp;°C (46.4&nbsp;°F) comme maximum légal en Angleterre, au Pays de Galles et en Irlande du Nord ; congélateurs à -18&nbsp;°C (-0.4&nbsp;°F) ou moins ; maintien au chaud à 63&nbsp;°C (145.4&nbsp;°F) ou plus.</li>
-            <li>US FDA Food Code : réfrigérateurs à 41&nbsp;°F (5&nbsp;°C) ou moins ; maintien au chaud à 135&nbsp;°F (57.2&nbsp;°C) ou plus ; congélateurs à 0&nbsp;°F (environ -18&nbsp;°C) ou moins, d'après les conseils habituels.</li>
-            <li>Vos propres niveaux : pour les règles de votre pays ou votre propre plan de sécurité alimentaire.</li>
+            <li>Conseils courants (chiffres du Royaume-Uni) : réfrigérateurs à 5 °C (41 °F) ou moins, avec 8 °C (46,4 °F) comme maximum légal en Angleterre, au pays de Galles et en Irlande du Nord ; congélateurs à -18 °C (-0,4 °F) ou moins ; maintien au chaud à 63 °C (145,4 °F) ou plus.</li>
+            <li>US FDA Food Code : réfrigérateurs à 41 °F (5 °C) ou moins ; maintien au chaud à 135 °F (57,2 °C) ou plus ; congélateurs à 0 °F (environ -18 °C) ou moins, le conseil habituel.</li>
+            <li>Vos propres niveaux : pour les règles de votre pays ou votre propre plan de sécurité alimentaire. Avec vos propres niveaux, un réfrigérateur n'est marqué comme très froid qu'en dessous de -2 °C (28,4 °F), car le poisson et la viande frais sont souvent conservés juste en dessous de 0 °C (32 °F). Si votre niveau OK est de -1 °C (30,2 °F) ou plus froid, il n'est pas marqué comme très froid.</li>
         </ul>
-        <p>Aux États-Unis, l'application démarre avec les niveaux de la FDA, partout ailleurs avec les conseils courants. Vérifiez les règles de votre autorité locale de sécurité alimentaire. La feuille de relevés imprime les niveaux utilisés.</p>
+        <p>Aux États-Unis, l'appli commence avec les niveaux de la FDA, partout ailleurs avec les conseils courants. Vérifiez les règles de votre autorité locale de sécurité alimentaire. La feuille de relevés imprime les niveaux utilisés.</p>
 
-        <h3>🌡️ Prendre une mesure</h3>
-        <p>Touchez ＋ Reading sur un appareil, saisissez la température lue sur son thermomètre (par exemple 3.5, ou -19 pour un congélateur) et vos initiales. Une note est facultative. L'heure est prise sur le téléphone.</p>
-        <p>Les températures sont saisies et affichées en °C ou °F. L'application démarre avec l'unité utilisée là où est réglé votre téléphone ; changez-la dans 📄 Reports › 🌡️ Temperature. Les mesures, la feuille de relevés et le tableur montrent aussi l'autre unité, par exemple 3.5&nbsp;°C (38.3&nbsp;°F), pour être clairs pour quiconque les lit. Les mesures sont conservées en °C, donc changer l'unité ne change aucune mesure ni aucun état.</p>
-        <p>Chaque appareil montre les contrôles du jour : ☀️ matin (avant 12:00) et 🌙 soir (12:00 ou plus tard), ✅ quand c'est fait.</p>
+        <h3>🌡️ Faire un relevé</h3>
+        <p>Touchez ＋ Relevé sur un appareil, saisissez la température lue sur son thermomètre (par exemple 3,5, ou -19 pour un congélateur) et vos initiales. La note est facultative. L'heure est celle du téléphone.</p>
+        <p>Les températures sont saisies et affichées en °C ou en °F. L'appli commence avec l'unité utilisée dans la région de votre téléphone ; changez-la dans 📄 Rapports › 🌡️ Température. Les relevés, la feuille de relevés et le tableur montrent aussi l'autre unité, par exemple 3,5 °C (38,3 °F), pour que tout le monde les comprenne. Les relevés sont gardés en °C : changer d'unité ne change donc aucun relevé ni aucun statut.</p>
+        <p>Chaque appareil montre les contrôles du jour : ☀️ matin (avant 12:00) et 🌙 soir (12:00 ou plus tard), avec ✅ quand c'est fait.</p>
 
-        <h3>⚠️ Quand une mesure est hors plage</h3>
-        <p>La mesure est marquée selon les niveaux de température que vous avez choisis. Avec les conseils courants :</p>
+        <h3>⚠️ Quand un relevé est hors plage</h3>
+        <p>Le relevé est marqué selon les niveaux de température que vous avez choisis. Avec les conseils courants :</p>
         <ul>
-            <li>✅ OK : dans les niveaux.</li>
-            <li>⚠️ Check : un réfrigérateur au-dessus de 5&nbsp;°C (41&nbsp;°F) (ou en dessous de -1&nbsp;°C (30.2&nbsp;°F), où les aliments peuvent geler), ou un congélateur plus chaud que -18&nbsp;°C (-0.4&nbsp;°F). Vérifiez la porte, le joint et le réglage, et recontrôlez bientôt.</li>
-            <li>❌ Act now : un réfrigérateur au-dessus de 8&nbsp;°C (46.4&nbsp;°F), un congélateur plus chaud que -15&nbsp;°C (5&nbsp;°F), ou un maintien au chaud en dessous de 63&nbsp;°C (145.4&nbsp;°F).</li>
+            <li>✅ OK : dans les niveaux.</li>
+            <li>⚠️ À vérifier : un réfrigérateur au-dessus de 5 °C (41 °F) (ou en dessous de -1 °C (30,2 °F), où les aliments peuvent geler), ou un congélateur au-dessus de -18 °C (-0,4 °F). Vérifiez la porte, le joint et le réglage, et recontrôlez bientôt.</li>
+            <li>❌ Agissez maintenant : un réfrigérateur au-dessus de 8 °C (46,4 °F), un congélateur au-dessus de -15 °C (5 °F), ou un maintien au chaud en dessous de 63 °C (145,4 °F).</li>
         </ul>
-        <p>Pour ⚠️ et ❌, l'application demande ce que vous avez fait (par exemple « moved food to the back fridge, rechecked at 11:30: 4&nbsp;°C »). C'est conservé avec la mesure et imprimé sur la feuille de relevés. Si vous touchez Save, action later, ajoutez-le ensuite : touchez la mesure dans 📋 Log › ✏️ Add what you did.</p>
+        <p>Pour ⚠️ et ❌, l'appli demande ce que vous avez fait (par exemple « aliments déplacés dans le réfrigérateur du fond, recontrôlé à 11:30 : 4 °C »). C'est gardé avec le relevé et imprimé sur la feuille de relevés. Si vous touchez Enregistrer, action plus tard, ajoutez-la ensuite : touchez le relevé dans 📋 Journal › ✏️ Ajouter ce que vous avez fait.</p>
 
-        <h3>📋 Log</h3>
-        <p>L'onglet 📋 Log liste les mesures, la plus récente d'abord, avec son état, la personne qui a contrôlé et l'action éventuelle. Il montre les 300 plus récentes ; la feuille de relevé et le tableur les contiennent toutes. Choisissez un appareil en haut pour ne voir que ses mesures. Touchez une mesure pour ajouter ou modifier ce que vous avez fait (pour les mesures ⚠️ et ❌), ou pour supprimer une erreur.</p>
+        <h3>📋 Journal</h3>
+        <p>L'onglet 📋 Journal liste les relevés, le plus récent d'abord, avec leur statut, la personne qui a contrôlé et l'action éventuelle. Il affiche les 300 plus récents (⬇️ Afficher la suite en ajoute 300) ; la feuille de relevés et le tableur les contiennent tous. Choisissez un appareil en haut pour ne voir que ses relevés. Touchez un relevé pour ajouter ou modifier ce que vous avez fait (pour les relevés ⚠️ et ❌), ou pour supprimer une erreur.</p>
 
         <h3>🔔 Rappels</h3>
-        <p>Dans 📄 Reports, activez le rappel du ☀️ matin (gratuit) et le rappel du 🌙 soir (Pro) et choisissez les heures. Le rappel du matin se règle avant 12:00 et celui du soir à partir de 12:00, pour correspondre aux contrôles du matin et du soir. Android peut afficher un rappel en retard pour économiser la batterie, surtout quand le téléphone est resté inutilisé. Si chaque appareil a déjà été contrôlé, aucun rappel n'est affiché. Android peut vous demander d'autoriser les notifications.</p>
-        <p>Si Android bloque les notifications de l'application, 📄 Reports affiche 🔕 Notifications are blocked : touchez-le pour les autoriser.</p>
+        <p>Dans 📄 Rapports, activez le rappel du ☀️ matin (gratuit) et celui du 🌙 soir (Pro) et choisissez les heures. Le rappel du matin se règle avant 12:00 et celui du soir à partir de 12:00, pour correspondre aux contrôles du matin et du soir. Android peut afficher un rappel en retard pour économiser la batterie, surtout si le téléphone est resté inutilisé un certain temps. Si tous les appareils ont déjà été contrôlés, aucun rappel ne s'affiche. Android peut vous demander d'autoriser les notifications.</p>
+        <p>Si Android bloque les notifications de l'application, 📄 Rapports affiche 🔕 Notifications bloquées : touchez-le pour les autoriser.</p>
 
         <h3>📄 Feuille de relevés</h3>
-        <p>📄 Reports › 📄 This week's record sheet crée un tableau PDF : chaque jour, les mesures du matin et du soir de chaque appareil, qui a contrôlé, et l'action éventuelle (gratuit). ⭐ Pro crée la feuille pour n'importe quel mois, ajoute le nom de votre entreprise en haut, et crée un tableur (CSV).</p>
+        <p>📄 Rapports › 📄 Feuille de relevés de cette semaine crée un tableau en PDF : chaque jour, les relevés du matin et du soir de chaque appareil, qui a contrôlé et l'action éventuelle (gratuit). ⭐ Pro crée la feuille de n'importe quel mois, ajoute le nom de votre entreprise en haut et crée un tableur (CSV).</p>
         <p>Conservez les relevés aussi longtemps que le demandent vos règles locales de sécurité alimentaire.</p>
-        <p>📄 Paper : A4 ou Letter, dans 📄 Reports et dans l'onglet Manual. Il est réglé d'après votre région ; touchez-le pour le changer. La feuille de relevés et le PDF du manuel utilisent le papier affiché.</p>
+        <p>📄 Papier : A4 ou Letter, dans 📄 Rapports et dans l'onglet Manuel. Il est réglé selon votre région ; touchez-le pour le changer. La feuille de relevés et le PDF du manuel utilisent le papier affiché ici.</p>
 
-        <h3>⭐ Free et Pro</h3>
-        <p>Gratuit : 2 appareils, chaque mesure avec son avertissement et son action, le rappel du matin et la feuille de relevés de cette semaine. Sans publicités.</p>
-        <p>Pro (un seul paiement, sans abonnement) : appareils illimités, le rappel du soir, des feuilles de relevés mensuelles avec le nom de votre entreprise, et le tableur.</p>
-        <p>Touchez GO PRO en haut. Restore purchase récupère Pro sur un nouveau téléphone avec le même compte Google.</p>
+        <h3>⭐ Gratuit et Pro</h3>
+        <p>Gratuit : 2 appareils, chaque relevé avec son avertissement et son action, le rappel du matin et la feuille de relevés de cette semaine. Sans publicité.</p>
+        <p>Pro (un seul paiement, sans abonnement) : appareils illimités, le rappel du soir, des feuilles de relevés mensuelles avec le nom de votre entreprise, et le tableur.</p>
+        <p>Touchez PASSER À PRO en haut. Restaurer l'achat récupère Pro sur un nouveau téléphone avec le même compte Google.</p>
 
         <h3>🔒 Confidentialité</h3>
-        <p>Pas de compte, pas de connexion et pas de publicités. Vos appareils, mesures et réglages sont conservés uniquement dans le stockage propre de l'application sur ce téléphone. Fridge Temp Log Buddy n'a pas de serveurs. Un PDF ou un tableur ne quitte le téléphone que lorsque vous le partagez vous-même.</p>
+        <p>Pas de compte, pas de connexion, pas de publicité. Vos appareils, vos relevés et vos réglages sont conservés uniquement dans le stockage propre à l'appli sur ce téléphone. Fridge Temp Log Buddy n'a aucun serveur. Un PDF ou un tableur ne quitte le téléphone que lorsque vous le partagez vous-même.</p>
         <p>Google Play gère l'achat de Pro.</p>
 
         <h3>À propos</h3>
-        <p>Fridge Temp Log Buddy v1.9 (Build 10)</p>
-        <p>Éditeur : AppStack Studio</p>
+        <p>Fridge Temp Log Buddy v1.10 (build 11)</p>
+        <p>Éditeur : AppStack Studio</p>
 
         <h3>⚡ POURQUOI FRIDGE TEMP LOG BUDDY</h3>
         <table class="rival-table">
@@ -201,12 +202,15 @@
             <li>Les relevés sont conservés uniquement sur votre téléphone : créez régulièrement la feuille de relevés et conservez-la comme le demandent vos règles locales.</li>
         </ul>
     </div>
+    <h2>Vidéo de présentation</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fr-fridge-temp-log-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fr-fridge-temp-log-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galerie de captures d'écran de l'app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fr-fridge-temp-log-buddy-today.jpg" alt="Today : chaque appareil avec sa dernière mesure"><p><strong>1. Today</strong><br>La dernière mesure de chaque appareil et les contrôles du matin et du soir d'aujourd'hui.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fridge-temp-log-buddy-action.jpg" alt="Une mesure hors plage demande ce qui a été fait"><p><strong>2. Out of range</strong><br>Quoi vérifier, et ce que vous avez fait est conservé avec la mesure.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fr-fridge-temp-log-buddy-log.jpg" alt="Journal de chaque mesure"><p><strong>3. Log</strong><br>Chaque mesure avec la personne qui a contrôlé et l'action éventuelle.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fr-fridge-temp-log-buddy-reports.jpg" alt="Feuille de relevés et rappels"><p><strong>4. Reports</strong><br>Feuille de relevés PDF, tableur et rappels.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fr-fridge-temp-log-buddy-today.jpg" alt="Today : chaque appareil avec sa dernière mesure"><p><strong>1. Ce jour</strong><br>La dernière mesure de chaque appareil et les contrôles du matin et du soir d'aujourd'hui.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fridge-temp-log-buddy-action.jpg" alt="Une mesure hors plage demande ce qui a été fait"><p><strong>2. Hors plage</strong><br>Quoi vérifier, et ce que vous avez fait est conservé avec la mesure.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fr-fridge-temp-log-buddy-log.jpg" alt="Journal de chaque mesure"><p><strong>3. Journal</strong><br>Chaque mesure avec la personne qui a contrôlé et l'action éventuelle.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fr-fridge-temp-log-buddy-reports.jpg" alt="Feuille de relevés et rappels"><p><strong>4. Rapports</strong><br>Feuille de relevés PDF, tableur et rappels.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Captures d'écran : Fridge Temp Log Buddy 1.5 (Today, Out of range, Log) et 1.8 (Reports) sur des téléphones Samsung Galaxy.</p>
     <div class="section-box" style="margin-top: 20px;">

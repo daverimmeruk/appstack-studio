@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BAE6FD; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #7DD3FC; border: 1px solid #7DD3FC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #7DD3FC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🌡️ Fridge Temp Log Buddy — 사용 설명서</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 국제 버전</p>
-    <p class="app-lang-note">앱은 영어로 되어 있습니다. 버튼과 탭 이름은 앱에서 보이는 그대로 영어로 표시했습니다.</p>
+    <p class="app-lang-note">이 앱은 한국어를 지원해요. 휴대전화 또는 이 앱만 한국어로 설정하세요(설정 › 애플리케이션 › Fridge Temp Log Buddy › 언어). 버튼과 화면 이름은 앱에 표시되는 그대로 적었어요.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fridge-temp-log-buddy-feature-banner.png" alt="Fridge Temp Log Buddy: 바로 보여 줄 수 있는 온도 기록" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">&larr; AppStack Studio로 돌아가기</a></p>
     <div>
@@ -117,69 +118,69 @@
 
     <div class="section-box">
         <h2>📖 Fridge Temp Log Buddy 설명서</h2>
-        <p>아래 내용은 앱 안의 설명서(📖 Manual 탭)와 같은 글을 번역한 것입니다.</p>
+        <p>아래 내용은 앱 안의 설명서(📖 설명서 탭)와 같은 글을 번역한 것입니다.</p>
 
 
-        <h3>👋 Fridge Temp Log Buddy가 하는 일</h3>
-        <p>Fridge Temp Log Buddy는 냉장고, 냉동고, 보온 보관 장치의 온도를 적는 기록 장부입니다. 각 장치의 온도계를 읽고 온도를 입력하면, 앱이 날짜가 찍힌 기록을 점검한 사람과 함께 보관하고, 측정값이 범위를 벗어나면 경고하며 그에 대해 한 조치를 기록합니다. 기록 시트 PDF는 인쇄하거나 점검 담당자에게 보여 줄 수 있습니다.</p>
-        <p>휴대폰은 냉장고의 온도를 측정할 수 없습니다. 측정값은 온도계에서 읽어 직접 입력하는 값입니다.</p>
+        <h3>👋 Fridge Temp Log Buddy로 할 수 있는 일</h3>
+        <p>Fridge Temp Log Buddy는 냉장고, 냉동고, 보온 장비의 온도 기록부예요. 각 장비의 온도계를 읽고 온도를 입력하면, 앱이 날짜와 확인자가 있는 기록을 남기고, 측정값이 범위를 벗어나면 경고하고, 어떤 조치를 했는지 보관해요. 기록지 PDF는 인쇄하거나 검사관에게 보여 줄 수 있어요.</p>
+        <p>휴대폰은 냉장고 온도를 잴 수 없어요. 측정값은 온도계를 보고 직접 입력한 값이에요.</p>
 
-        <h3>🧊 단위</h3>
-        <p>각 장치를 한 번씩 추가하세요(🌡️ Today › ＋ Add a unit). 이름(예: "Display fridge")과 종류를 고릅니다.</p>
+        <h3>🧊 장비</h3>
+        <p>장비를 하나씩 한 번만 추가하세요(🌡️ 오늘 › ＋ 장비 추가). 이름(예: "진열 냉장고")과 종류를 정해요.</p>
         <ul>
-            <li>🧊 Fridge</li>
-            <li>❄️ Freezer</li>
-            <li>🔥 Hot holding</li>
+            <li>🧊 냉장고</li>
+            <li>❄️ 냉동고</li>
+            <li>🔥 보온</li>
         </ul>
-        <p>각 측정값은 직접 정한 온도 기준과 비교됩니다(📏 Temperature levels 참고).</p>
-        <p>장치 이름을 누르면 이름을 바꾸거나 측정값과 함께 삭제할 수 있습니다.</p>
+        <p>모든 측정값은 선택한 온도 기준과 비교돼요(📏 온도 기준 참고).</p>
+        <p>장비 이름을 누르면 이름을 바꾸거나 측정값과 함께 삭제할 수 있어요.</p>
 
         <h3>📏 온도 기준</h3>
-        <p>식품 안전 규정은 나라마다 다르므로, 측정값을 비교할 기준을 직접 정합니다(📄 Reports › 📏 Temperature levels).</p>
+        <p>식품 안전 규정은 나라마다 달라서, 측정값과 비교할 기준을 직접 골라요(📄 보고서 › 📏 온도 기준).</p>
         <ul>
-            <li>일반적인 지침(영국 수치): 냉장고는 5&nbsp;°C (41&nbsp;°F) 이하, 잉글랜드, 웨일스, 북아일랜드의 법적 최대치는 8&nbsp;°C (46.4&nbsp;°F). 냉동고는 -18&nbsp;°C (-0.4&nbsp;°F) 이하. 보온 보관은 63&nbsp;°C (145.4&nbsp;°F) 이상.</li>
-            <li>미국 FDA Food Code: 냉장고는 41&nbsp;°F (5&nbsp;°C) 이하, 보온 보관은 135&nbsp;°F (57.2&nbsp;°C) 이상, 냉동고는 0&nbsp;°F (약 -18&nbsp;°C) 이하(일반적인 지침).</li>
-            <li>직접 정한 기준: 내 나라의 규정이나 내 식품 안전 계획에 맞게 설정합니다.</li>
+            <li>일반 지침(영국 수치): 냉장고 5 °C (41 °F) 이하, 8 °C (46.4 °F)는 잉글랜드, 웨일스, 북아일랜드의 법정 최고 온도. 냉동고 -18 °C (-0.4 °F) 이하. 보온 63 °C (145.4 °F) 이상.</li>
+            <li>US FDA Food Code: 냉장고 41 °F (5 °C) 이하. 보온 135 °F (57.2 °C) 이상. 냉동고 0 °F(약 -18 °C) 이하로, 통상적인 지침이에요.</li>
+            <li>직접 정한 기준: 해당 국가의 규정이나 자체 식품 안전 계획에 맞게 정해요. 직접 정한 기준에서는 냉장고가 -2 °C (28.4 °F)보다 낮을 때만 너무 차갑다고 표시돼요. 신선한 생선과 고기는 0 °C (32 °F) 바로 아래에서 보관하는 경우가 많기 때문이에요. OK 상한이 -1 °C (30.2 °F) 이하이면 너무 차갑다고 표시되지 않아요.</li>
         </ul>
-        <p>미국에서는 앱이 FDA 기준으로 시작하고, 그 밖의 지역에서는 일반적인 지침으로 시작합니다. 현지 식품 안전 당국의 규정을 확인하세요. 기록 시트에는 사용한 기준이 인쇄됩니다.</p>
+        <p>미국에서는 FDA 기준으로, 그 밖의 곳에서는 일반 지침으로 시작해요. 지역 식품 안전 당국의 규정을 확인하세요. 기록지에는 사용한 기준이 인쇄돼요.</p>
 
-        <h3>🌡️ 온도 측정 기록하기</h3>
-        <p>장치의 ＋ Reading을 누르고 온도계에서 읽은 온도(예: 3.5, 냉동고는 -19)와 이니셜을 입력하세요. 메모는 선택 사항입니다. 시각은 휴대폰에서 가져옵니다.</p>
-        <p>온도는 °C 또는 °F로 입력하고 표시됩니다. 앱은 휴대폰이 설정된 지역에서 쓰는 단위로 시작하며, 📄 Reports › 🌡️ Temperature에서 바꿀 수 있습니다. 측정값, 기록 시트, 스프레드시트에는 다른 단위도 함께 표시되므로(예: 3.5&nbsp;°C (38.3&nbsp;°F)) 읽는 사람 누구에게나 분명합니다. 측정값은 °C로 보관되므로 단위를 바꿔도 측정값이나 상태는 바뀌지 않습니다.</p>
-        <p>각 장치에는 오늘의 점검이 표시됩니다. ☀️ 오전(12:00 이전)과 🌙 저녁(12:00 이후), 완료하면 ✅.</p>
+        <h3>🌡️ 온도 측정하기</h3>
+        <p>장비에서 ＋ 측정을 누르고, 온도계의 온도(예: 3.5, 냉동고는 -19)와 이니셜을 입력하세요. 메모는 선택 사항이에요. 시각은 휴대폰에서 가져와요.</p>
+        <p>온도는 °C 또는 °F로 입력하고 표시해요. 처음에는 휴대폰 지역에서 쓰는 단위로 시작하고, 📄 보고서 › 🌡️ 온도에서 바꿀 수 있어요. 측정값, 기록지, 시트에는 다른 단위도 함께 표시돼요(예: 3.5 °C (38.3 °F)). 그래서 누가 봐도 알기 쉬워요. 측정값은 °C로 보관되므로 단위를 바꿔도 측정값이나 상태는 달라지지 않아요.</p>
+        <p>장비마다 오늘의 확인 상태가 표시돼요. ☀️ 아침(12:00 전)과 🌙 저녁(12:00 이후), 끝나면 ✅ 표시가 나와요.</p>
 
-        <h3>⚠️ 측정값이 범위를 벗어날 때</h3>
-        <p>측정값은 직접 정한 온도 기준에 따라 표시됩니다. 일반적인 지침의 경우:</p>
+        <h3>⚠️ 측정값이 범위를 벗어났을 때</h3>
+        <p>측정값은 선택한 온도 기준에 따라 표시돼요. 일반 지침의 경우:</p>
         <ul>
-            <li>✅ OK: 기준 안에 있음.</li>
-            <li>⚠️ Check: 냉장고가 5&nbsp;°C (41&nbsp;°F)를 넘거나(또는 음식이 얼 수 있는 -1&nbsp;°C (30.2&nbsp;°F) 미만), 냉동고가 -18&nbsp;°C (-0.4&nbsp;°F)보다 따뜻함. 문, 고무 패킹, 설정을 확인하고 곧 다시 확인하세요.</li>
-            <li>❌ Act now: 냉장고가 8&nbsp;°C (46.4&nbsp;°F)를 넘거나, 냉동고가 -15&nbsp;°C (5&nbsp;°F)보다 따뜻하거나, 보온 보관이 63&nbsp;°C (145.4&nbsp;°F) 미만.</li>
+            <li>✅ OK: 기준 이내.</li>
+            <li>⚠️ 확인: 냉장고가 5 °C (41 °F)를 넘거나(또는 식품이 얼 수 있는 -1 °C (30.2 °F)보다 낮거나), 냉동고가 -18 °C (-0.4 °F)보다 높을 때. 문, 고무 패킹, 설정을 확인하고 잠시 후 다시 확인하세요.</li>
+            <li>❌ 즉시 조치: 냉장고가 8 °C (46.4 °F)를 넘거나, 냉동고가 -15 °C (5 °F)보다 높거나, 보온이 63 °C (145.4 °F)보다 낮을 때.</li>
         </ul>
-        <p>⚠️와 ❌일 때 앱이 어떤 조치를 했는지 묻습니다(예: "moved food to the back fridge, rechecked at 11:30: 4&nbsp;°C"). 이 내용은 측정값과 함께 보관되고 기록 시트에 인쇄됩니다. Save, action later를 누르면 나중에 추가할 수 있습니다. 📋 Log › ✏️ Add what you did에서 측정값을 누르세요.</p>
+        <p>⚠️⁠와 ❌⁠일 때는 앱이 어떤 조치를 했는지 물어봐요(예: "식품을 뒤쪽 냉장고로 옮김, 11:30에 다시 확인: 4 °C"). 조치는 측정값과 함께 보관되고 기록지에 인쇄돼요. 저장, 조치는 나중에를 눌렀다면 나중에 추가하세요. 📋 기록에서 측정값을 누르고 › ✏️ 조치 추가.</p>
 
-        <h3>📋 Log</h3>
-        <p>📋 Log 탭에는 측정값이 최신순으로 상태, 점검한 사람, 조치와 함께 나열됩니다. 최신 300개가 표시되며, 기록지와 스프레드시트에는 전부 들어 있습니다. 맨 위에서 장치를 고르면 그 장치의 측정값만 볼 수 있습니다. 측정값을 누르면 조치를 추가하거나 바꾸거나(⚠️와 ❌ 측정값), 잘못 입력한 것을 삭제할 수 있습니다.</p>
+        <h3>📋 기록</h3>
+        <p>📋 기록 탭에는 측정값이 최신순으로 상태, 확인자, 조치와 함께 표시돼요. 최신 300개까지 표시되고(⬇️ 이전 항목 보기로 300개씩 더), 기록지와 시트에는 모두 들어 있어요. 위쪽에서 장비를 고르면 그 장비의 측정값만 볼 수 있어요. 측정값을 누르면 조치를 추가하거나 바꾸거나(⚠️⁠와 ❌ 측정값), 잘못 입력한 것을 삭제할 수 있어요.</p>
 
         <h3>🔔 알림</h3>
-        <p>📄 Reports에서 ☀️ 오전 알림(무료)과 🌙 저녁 알림(Pro)을 켜고 시간을 정하세요. 오전 알림은 12:00 이전, 저녁 알림은 12:00부터 설정할 수 있어 오전과 저녁 점검에 맞춰집니다. Android는 배터리를 아끼기 위해 알림을 늦게 표시할 수 있습니다(주로 휴대폰을 한동안 사용하지 않았을 때). 모든 장치를 이미 점검했다면 알림이 표시되지 않습니다. Android가 알림 허용을 요청할 수 있습니다.</p>
-        <p>Android가 앱의 알림을 차단하면 📄 Reports에 🔕 Notifications are blocked가 표시됩니다. 누르면 허용할 수 있습니다.</p>
+        <p>📄 보고서에서 ☀️ 아침 알림(무료)과 🌙 저녁 알림(Pro)을 켜고 시각을 고르세요. 아침과 저녁 확인에 맞춰, 아침 알림은 12:00 전, 저녁 알림은 12:00부터 설정해요. 배터리를 아끼려고 Android가 알림을 늦게 표시할 수 있어요. 특히 휴대폰을 한동안 사용하지 않았을 때 그래요. 모든 장비를 이미 확인했다면 알림이 표시되지 않아요. Android가 알림 허용을 물어볼 수 있어요.</p>
+        <p>Android가 앱 알림을 차단하면 📄 보고서에 🔕 알림이 차단됨이 표시돼요. 눌러서 허용하세요.</p>
 
-        <h3>📄 기록 시트</h3>
-        <p>📄 Reports › 📄 This week's record sheet는 PDF 표를 만듭니다. 날짜별로 각 장치의 오전과 저녁 측정값, 점검한 사람, 조치 내용이 들어 있습니다(무료). ⭐ Pro에서는 원하는 달의 시트를 만들 수 있고, 맨 위에 사업장 이름을 추가하며, 스프레드시트(CSV)도 만들 수 있습니다.</p>
-        <p>기록은 현지 식품 안전 지침에서 요구하는 기간 동안 보관하세요.</p>
-        <p>📄 Paper: A4 or Letter는 📄 Reports와 Manual 탭에 있습니다. 지역에 맞춰 설정되어 있으며 누르면 바꿀 수 있습니다. 기록 시트와 설명서 PDF는 표시된 용지 크기를 사용합니다.</p>
+        <h3>📄 기록지</h3>
+        <p>📄 보고서 › 📄 이번 주 기록지를 누르면 PDF 표가 만들어져요. 날짜별로 각 장비의 아침과 저녁 측정값, 확인자, 조치가 들어가요(무료). ⭐ Pro는 원하는 달의 기록지를 만들고, 맨 위에 업체 이름을 넣고, 시트(CSV)도 만들어요.</p>
+        <p>기록은 지역 식품 안전 지침에서 요구하는 기간만큼 보관하세요.</p>
+        <p>📄 용지: A4 또는 Letter. 📄 보고서와 설명서 탭에 있어요. 지역에 맞춰 설정되고, 누르면 바꿀 수 있어요. 기록지와 설명서 PDF는 여기에 표시된 용지를 사용해요.</p>
 
-        <h3>⭐ Free와 Pro</h3>
-        <p>무료: 장치 2개, 경고와 조치가 포함된 모든 측정값, 오전 알림, 이번 주 기록 시트. 광고 없음.</p>
-        <p>Pro(한 번 결제, 구독 없음): 장치 개수 제한 없음, 저녁 알림, 사업장 이름이 들어간 월별 기록 시트, 스프레드시트.</p>
-        <p>위쪽의 GO PRO를 누르세요. Restore purchase를 누르면 같은 Google 계정으로 새 휴대전화에서 Pro를 되찾을 수 있습니다.</p>
+        <h3>⭐ 무료 버전과 Pro</h3>
+        <p>무료: 장비 2대, 경고와 조치가 있는 모든 측정값, 아침 알림, 이번 주 기록지. 광고 없음.</p>
+        <p>Pro(한 번 결제, 구독 없음): 장비 무제한, 저녁 알림, 업체 이름이 들어간 월별 기록지, 시트.</p>
+        <p>위쪽의 PRO 구매를 누르세요. 구매 복원을 누르면 같은 Google 계정의 새 휴대폰에서도 Pro가 돌아와요.</p>
 
         <h3>🔒 개인정보</h3>
-        <p>계정도, 로그인도, 광고도 없습니다. 장치, 측정값, 설정은 이 휴대폰의 앱 전용 저장 공간에만 보관됩니다. Fridge Temp Log Buddy에는 서버가 없습니다. PDF나 스프레드시트는 직접 공유할 때만 휴대폰 밖으로 나갑니다.</p>
-        <p>Pro 구매는 Google Play가 처리합니다.</p>
+        <p>계정도 로그인도 광고도 없어요. 장비, 측정값, 설정은 이 휴대폰의 앱 전용 저장공간에만 보관돼요. Fridge Temp Log Buddy에는 서버가 없어요. PDF나 시트는 직접 공유할 때만 휴대폰 밖으로 나가요.</p>
+        <p>Pro 구매는 Google Play가 처리해요.</p>
 
-        <h3>앱 정보</h3>
-        <p>Fridge Temp Log Buddy v1.9 (Build 10)</p>
+        <h3>정보</h3>
+        <p>Fridge Temp Log Buddy v1.10(빌드 11)</p>
         <p>게시자: AppStack Studio</p>
 
         <h3>⚡ 왜 FRIDGE TEMP LOG BUDDY인가</h3>
@@ -201,12 +202,15 @@
             <li>기록은 내 휴대폰에만 보관됩니다. 기록 시트를 정기적으로 만들고 현지 지침에서 요구하는 대로 보관하세요.</li>
         </ul>
     </div>
+    <h2>소개 영상</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/ko-fridge-temp-log-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/ko-fridge-temp-log-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>앱 스크린샷 갤러리</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/ko-fridge-temp-log-buddy-today.jpg" alt="Today: 각 장치와 마지막 측정값"><p><strong>1. Today</strong><br>각 장치의 마지막 측정값과 오늘의 오전 및 저녁 점검.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fridge-temp-log-buddy-action.jpg" alt="범위를 벗어난 측정값은 한 조치를 묻습니다"><p><strong>2. Out of range</strong><br>무엇을 확인해야 하는지, 그리고 내가 한 조치가 측정값과 함께 보관됩니다.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/ko-fridge-temp-log-buddy-log.jpg" alt="모든 측정값 기록"><p><strong>3. Log</strong><br>점검한 사람과 조치가 포함된 모든 측정값.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/ko-fridge-temp-log-buddy-reports.jpg" alt="기록 시트와 알림"><p><strong>4. Reports</strong><br>기록 시트 PDF, 스프레드시트, 알림.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/ko-fridge-temp-log-buddy-today.jpg" alt="Today: 각 장치와 마지막 측정값"><p><strong>1. 오늘</strong><br>각 장치의 마지막 측정값과 오늘의 오전 및 저녁 점검.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/fridge-temp-log-buddy-action.jpg" alt="범위를 벗어난 측정값은 한 조치를 묻습니다"><p><strong>2. 범위를 벗어남</strong><br>무엇을 확인해야 하는지, 그리고 내가 한 조치가 측정값과 함께 보관됩니다.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/ko-fridge-temp-log-buddy-log.jpg" alt="모든 측정값 기록"><p><strong>3. 기록</strong><br>점검한 사람과 조치가 포함된 모든 측정값.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/fridge-temp-log-buddy/ko-fridge-temp-log-buddy-reports.jpg" alt="기록 시트와 알림"><p><strong>4. 보고서</strong><br>기록 시트 PDF, 스프레드시트, 알림.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">스크린샷: Samsung Galaxy 휴대폰의 Fridge Temp Log Buddy 1.5(Today, Out of range, Log)와 1.8(Reports).</p>
     <div class="section-box" style="margin-top: 20px;">
