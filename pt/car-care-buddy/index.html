@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #FED7AA; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #FDBA74; border: 1px solid #FDBA74; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #FDBA74; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🚗 Car Care Buddy — Manual do usuário</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versão internacional</p>
-    <p class="app-lang-note">O app está em inglês. Os nomes de botões e abas aparecem aqui em inglês, como você vai vê-los no app.</p>
+    <p class="app-lang-note">Este app está em português: coloque o celular, ou só este app, em português (Configurações › Apps › Car Care Buddy › Idioma). Os nomes dos botões e das telas aparecem aqui como você os vê no app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/car-care-buddy-feature-banner.png" alt="Car Care Buddy: datas de vencimento, combustível e custos em um só lugar" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/pt/index.html">&larr; Voltar para o AppStack Studio</a></p>
     <div>
@@ -121,53 +122,53 @@
 
 
         <h3>👋 O que o Car Care Buddy faz</h3>
-        <p>O Car Care Buddy guarda as datas de vencimento do seu carro (inspeção, imposto de circulação ou licenciamento, renovação do seguro, revisão e mais) e lembra você antes de cada uma. Ele também mantém um registro de combustível, revisões, consertos e outros custos, com a foto do recibo, calcula o consumo de combustível e gera um PDF do histórico do carro.</p>
-        <p>Ele não procura nada na internet: as datas e os custos são os que você digita. A data da inspeção está no seu último certificado ou relatório de inspeção, e a data de renovação do seguro está na sua apólice.</p>
+        <p>O Car Care Buddy guarda os vencimentos do seu carro (inspeção veicular, imposto do veículo ou licenciamento, renovação do seguro, revisão e mais) e lembra você antes de cada um. Ele também mantém um registro de combustível, revisões, consertos e outros gastos, com a foto do recibo, calcula o consumo de combustível e cria um PDF do histórico do carro.</p>
+        <p>Ele não procura nada na internet: as datas e os gastos são os que você digita. A data da inspeção está no seu último certificado ou relatório de inspeção, e a data de renovação do seguro está na sua apólice.</p>
 
         <h3>🚗 Seu carro</h3>
-        <p>Toque em ＋ Add a car e digite o nome (por exemplo "Blue hatchback") e, se quiser, a placa. Escolha milhas ou km para a quilometragem.</p>
-        <p>Toque em ⚙️ Car para renomeá-lo ou apagá-lo com as datas e o registro. Com mais de um carro (Pro), toque no nome do carro no topo de 🚗 Car para trocar.</p>
+        <p>Toque em ＋ Adicionar carro e digite o nome (por exemplo "Hatch azul") e, se quiser, a placa. Escolha milhas ou km para a quilometragem.</p>
+        <p>Toque em ⚙️ Carro para mudar o nome ou excluir o carro com as datas e o registro. Com mais de um carro (Pro), toque no nome do carro no topo de 🚗 Carro para trocar.</p>
 
-        <h3>📅 Datas de vencimento e lembretes</h3>
-        <p>Em 🚗 Car, toque em ＋ Due date, escolha o que é (inspeção, imposto de circulação ou licenciamento, renovação do seguro, revisão, assistência em viagem, garantia ou outro) e escolha a data.</p>
-        <p>Cada data mostra quantos dias faltam: laranja quando está a 30 dias ou menos, vermelha quando faltam 7 dias ou menos ou já passou.</p>
-        <p>O app lembra você por volta das 09:00, 30 dias, 7 dias e 1 dia antes, e no dia. O Android pode pedir para você permitir notificações. Se o celular estava desligado, você recebe o lembrete na manhã seguinte. Ative ou desative os lembretes em 📄 Reports. Se o Android bloquear as notificações do app, 📄 Reports mostra 🔕 Notifications are blocked: toque nisso para permiti-las.</p>
-        <p>Quando você registra uma inspeção, revisão, seguro ou imposto de circulação, o app oferece adiar essa data de vencimento em um ano. Toque em uma data de vencimento para alterá-la ou apagá-la.</p>
+        <h3>📅 Vencimentos e lembretes</h3>
+        <p>Em 🚗 Carro, toque em ＋ Vencimento, escolha o que é (inspeção veicular, imposto do veículo ou licenciamento, renovação do seguro, revisão, assistência em viagem, garantia ou outro) e escolha a data.</p>
+        <p>Cada data mostra quantos dias faltam: em laranja quando faltam 30 dias ou menos, em vermelho quando faltam 7 dias ou menos ou já passou.</p>
+        <p>O app lembra você por volta das 09:00, 30 dias, 7 dias e 1 dia antes, e no próprio dia. O Android pode pedir que você permita notificações. Se o celular estava desligado, você recebe o lembrete na manhã seguinte. Desative ou ative os lembretes em 📄 Relatórios. Se o Android bloquear as notificações do app, 📄 Relatórios mostra 🔕 Notificações bloqueadas: toque ali para permitir.</p>
+        <p>Quando você registra uma inspeção, uma revisão, o seguro ou o imposto do veículo, o app oferece passar esse vencimento para o ano seguinte. Toque em um vencimento para mudar ou excluir.</p>
 
-        <h3>📒 Log</h3>
-        <p>Em 📒 Log, toque em ＋ Add fuel, a service or a repair para registrar combustível, revisão, inspeção, conserto, pneus, seguro, imposto de circulação, estacionamento, lavagem ou qualquer outra coisa. Digite o custo e, se quiser, a quilometragem e uma nota, e depois tire uma foto do recibo (ou escolha uma que você já tirou).</p>
-        <p>Toque em uma entrada para ver o recibo, adicionar um ou apagar a entrada. O topo de 📒 Log mostra o que você gastou neste ano e nos últimos 12 meses.</p>
+        <h3>📒 Registro</h3>
+        <p>Em 📒 Registro, toque em ＋ Adicionar combustível, revisão ou conserto para registrar combustível, uma revisão, uma inspeção, um conserto, pneus, seguro, imposto do veículo, estacionamento, uma lavagem ou qualquer outra coisa. Digite o gasto e, se quiser, a quilometragem e uma nota, e depois tire uma foto do recibo (ou escolha uma que você já tirou).</p>
+        <p>Toque em uma entrada para ver o recibo, adicionar um ou excluir a entrada. O topo de 📒 Registro mostra o que você gastou neste ano e nos últimos 12 meses.</p>
 
         <h3>⛽ Consumo de combustível</h3>
-        <p>Para combustível, digite também os litros (galões nos EUA) e a quilometragem, e diga se você encheu o tanque. Quando você enche duas vezes, o app calcula o consumo entre os dois tanques cheios: litros por 100 km, ou milhas por galão (galões americanos nos EUA, galões britânicos nos demais lugares). Abastecimentos parciais no meio são somados ao próximo tanque cheio.</p>
+        <p>Para combustível, digite também os litros (galões nos EUA) e a quilometragem, e diga se você encheu o tanque. Quando você enche duas vezes, o app calcula o consumo entre os dois tanques cheios: litros por 100 km, ou milhas por galão (galões americanos nos EUA, galões britânicos nos demais lugares). Abastecimentos parciais no meio são somados ao próximo tanque cheio.</p>
         <p>Se você esquecer um abastecimento, o próximo número vai parecer bom demais: continue registrando e ele se ajusta. Um abastecimento registrado sem a quilometragem não pode ser posicionado, então o consumo recomeça a partir do próximo tanque cheio com quilometragem.</p>
 
         <h3>🌍 Seu país e sua moeda</h3>
-        <p>O app usa os nomes do seu país para a inspeção do carro e o imposto de circulação ou licenciamento, por exemplo MOT e road tax no Reino Unido, NCT e motor tax na Irlanda, HU (TÜV) e Kfz-Steuer na Alemanha, contrôle technique na França, ITV na Espanha, revisione na Itália, APK nos Países Baixos e WoF na Nova Zelândia. Um carro novo começa em milhas no Reino Unido, nos EUA, na Libéria e em Mianmar e em km nos demais lugares (você pode mudar para cada carro), e o combustível é em galões americanos nos EUA. Nos EUA e no Canadá o app diz tires, car wash &amp; detailing, roadside assistance e license plate.</p>
-        <p>Ele descobre o seu país pelo chip SIM, ou pela sua rede móvel ou pela região do celular quando não há chip (📄 Reports mostra qual); toque em Change the country em 📄 Reports para escolher outro. Países sem nomes próprios usam nomes gerais.</p>
-        <p>Os custos ficam na moeda do seu celular, escritos do jeito que o seu celular escreve dinheiro; toque em Change the currency em 📄 Reports para usar outra. O app nunca converte valores.</p>
+        <p>O app usa os nomes do seu país para a inspeção do carro e o imposto do veículo ou licenciamento, por exemplo MOT e imposto do veículo no Reino Unido, NCT e imposto do veículo na Irlanda, HU (TÜV) e Kfz-Steuer na Alemanha, contrôle technique na França, ITV na Espanha, revisione na Itália, APK nos Países Baixos e WoF na Nova Zelândia. Um carro novo começa em milhas no Reino Unido, nos EUA, na Libéria e em Mianmar, e em km nos demais lugares (você pode mudar para cada carro), e o combustível fica em galões americanos nos EUA. Nos EUA e no Canadá o app diz pneus, lavagem e detalhamento, assistência na estrada e placa.</p>
+        <p>Ele descobre o seu país pelo chip SIM, ou pela rede móvel ou pela região do celular quando não há chip SIM (📄 Relatórios mostra qual); toque em Mudar o país em 📄 Relatórios para escolher outro. Países sem termos específicos usam termos gerais.</p>
+        <p>Os gastos ficam na moeda do seu celular, escritos do jeito que o seu celular escreve dinheiro; toque em Mudar a moeda em 📄 Relatórios para usar outra. O app nunca converte valores.</p>
 
         <h3>📄 PDF e planilha</h3>
         <ul>
-            <li>📄 Car history PDF (grátis): as datas de vencimento, os custos por tipo, o consumo de combustível e cada entrada do registro.</li>
-            <li>📄 History PDF with receipt photos (Pro): o mesmo, com a foto de cada recibo.</li>
-            <li>📊 Spreadsheet (Pro): cada entrada do registro como CSV para Excel ou Google Sheets, com a moeda e a unidade de combustível em colunas próprias.</li>
+            <li>📄 PDF do histórico (grátis): os vencimentos, os gastos por tipo, o consumo de combustível e todas as entradas do registro.</li>
+            <li>📄 PDF do histórico com fotos de recibos (Pro): o mesmo, com a foto de cada recibo.</li>
+            <li>📊 Planilha (Pro): todas as entradas do registro em um CSV para Excel ou Google Sheets, com a moeda e a unidade de combustível em colunas próprias.</li>
         </ul>
         <p>Um histórico completo com recibos é útil se você vender o carro, acionar uma garantia ou contestar um conserto.</p>
-        <p>📤 Share the manual no topo de 📖 Manual transforma este manual em um PDF para salvar, enviar por e-mail ou imprimir.</p>
-        <p>📄 Paper: A4 ou Letter. Começa com o papel que o seu país usa; toque nele em 📄 Reports ou 📖 Manual para mudar, e toque de novo para voltar. Todo PDF usa o papel que aparece ali.</p>
+        <p>📤 Compartilhar, no topo de 📖 Manual, transforma este manual em um PDF para salvar, enviar por e-mail ou imprimir.</p>
+        <p>📄 Papel: A4 ou Letter. Começa com o papel que o seu país usa; toque nele em 📄 Relatórios ou 📖 Manual para mudar, e toque de novo para voltar. Todos os PDFs usam o papel que aparece ali.</p>
 
-        <h3>⭐ Free e Pro</h3>
-        <p>Grátis: 1 carro, datas de vencimento com lembretes, o registro com fotos de recibos, consumo de combustível e o PDF do histórico do carro. Sem anúncios.</p>
-        <p>Pro (um pagamento, sem assinatura): carros ilimitados, o PDF do histórico com fotos de recibos e a planilha.</p>
-        <p>Toque em GO PRO no alto da tela. Restore purchase recupera o Pro em um celular novo com a mesma conta Google.</p>
+        <h3>⭐ Grátis e Pro</h3>
+        <p>Grátis: 1 carro, vencimentos com lembretes, o registro com fotos de recibos, o consumo de combustível e o PDF do histórico do carro. Sem anúncios.</p>
+        <p>Pro (um único pagamento, sem assinatura): carros ilimitados, o PDF do histórico com fotos de recibos e a planilha.</p>
+        <p>Toque em SEJA PRO no topo. Restaurar compra traz o Pro de volta num celular novo com a mesma conta Google.</p>
 
         <h3>🔒 Privacidade</h3>
-        <p>Sem conta, sem login e sem anúncios. Seus carros, datas, registro e fotos de recibos ficam guardados só no armazenamento do próprio app neste celular. O Car Care Buddy não tem servidores e não consulta a sua placa. Um PDF ou planilha só sai do celular quando você mesmo o compartilha.</p>
+        <p>Sem conta, sem login e sem anúncios. Seus carros, datas, registro e fotos de recibos ficam só no armazenamento do próprio app neste celular. O Car Care Buddy não tem servidores e não consulta a sua placa. Um PDF ou uma planilha só sai do celular quando você compartilha.</p>
         <p>O Google Play cuida da compra do Pro.</p>
 
         <h3>Sobre</h3>
-        <p>Car Care Buddy v1.8 (Build 9)</p>
+        <p>Car Care Buddy v1.9 (build 10)</p>
         <p>Editor: AppStack Studio</p>
 
         <h3>⚡ POR QUE O CAR CARE BUDDY</h3>
@@ -191,12 +192,15 @@
             <li>Seus carros, registro e fotos de recibos ficam guardados só no seu celular.</li>
         </ul>
     </div>
+    <h2>Vídeo de apresentação</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/pt-car-care-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/pt-car-care-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galeria de capturas de tela do app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/pt-car-care-buddy-due-dates.jpg" alt="Datas de vencimento da inspeção, revisão, imposto de circulação e seguro"><p><strong>1. Due dates</strong><br>Todas as datas de vencimento com os dias que faltam, coloridas conforme se aproximam.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/car-care-buddy-fuel-economy.jpg" alt="Consumo de combustível"><p><strong>2. Fuel economy</strong><br>Consumo de tanque cheio a tanque cheio, último tanque e média.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/pt-car-care-buddy-log.jpg" alt="Registro de combustível, estacionamento e outros custos"><p><strong>3. Log</strong><br>Combustível, revisões, consertos e mais, com fotos de recibos e totais.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/pt-car-care-buddy-reports.jpg" alt="PDF do histórico do carro, planilha, tamanho do papel, e país e moeda"><p><strong>4. Reports</strong><br>PDF do histórico do carro, planilha, tamanho do papel (A4 ou Letter) e 🌍 país e moeda.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/pt-car-care-buddy-due-dates.jpg" alt="Datas de vencimento da inspeção, revisão, imposto de circulação e seguro"><p><strong>1. Vencimentos</strong><br>Todas as datas de vencimento com os dias que faltam, coloridas conforme se aproximam.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/car-care-buddy-fuel-economy.jpg" alt="Consumo de combustível"><p><strong>2. Consumo de combustível</strong><br>Consumo de tanque cheio a tanque cheio, último tanque e média.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/pt-car-care-buddy-log.jpg" alt="Registro de combustível, estacionamento e outros custos"><p><strong>3. Registro</strong><br>Combustível, revisões, consertos e mais, com fotos de recibos e totais.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/pt-car-care-buddy-reports.jpg" alt="PDF do histórico do carro, planilha, tamanho do papel, e país e moeda"><p><strong>4. Relatórios</strong><br>PDF do histórico do carro, planilha, tamanho do papel (A4 ou Letter) e 🌍 país e moeda.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Capturas de tela: Car Care Buddy em um Samsung Galaxy S24, com dados de exemplo e recibos de exemplo desenhados.</p>
     <div class="section-box" style="margin-top: 20px;">

@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #FED7AA; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #FDBA74; border: 1px solid #FDBA74; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #FDBA74; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🚗 Car Care Buddy — Kullanım Kılavuzu</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Uluslararası sürüm</p>
-    <p class="app-lang-note">Uygulama İngilizcedir. Düğme ve sekme adları burada uygulamada göreceğiniz gibi İngilizce gösterilir.</p>
+    <p class="app-lang-note">Bu uygulama Türkçedir: telefonunuzu veya yalnızca bu uygulamayı Türkçeye ayarlayın (Ayarlar › Uygulamalar › Car Care Buddy › Dil). Düğme ve ekran adları burada uygulamada gördüğünüz gibi gösterilir.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/car-care-buddy-feature-banner.png" alt="Car Care Buddy: son tarihler, yakıt ve masraflar tek yerde" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">&larr; AppStack Studio'ya geri dön</a></p>
     <div>
@@ -117,57 +118,57 @@
 
     <div class="section-box">
         <h2>📖 Car Care Buddy Kılavuzu</h2>
-        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Manual sekmesi) çevrilmiş metnidir.</p>
+        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Kılavuz sekmesi) çevrilmiş metnidir.</p>
 
 
         <h3>👋 Car Care Buddy ne yapar?</h3>
-        <p>Car Care Buddy, aracınızın son tarihlerini (muayene, yol vergisi veya tescil, sigorta yenileme, servis ve daha fazlası) tutar ve her birinden önce sizi uyarır. Ayrıca yakıt, servis, onarım ve diğer masrafların günlüğünü fiş fotoğrafıyla tutar, yakıt tüketiminizi hesaplar ve aracın geçmişinin bir PDF'ini yapar.</p>
-        <p>Çevrimiçi hiçbir şeyi aramaz: tarihler ve masraflar sizin yazdıklarınızdır. Muayene tarihi son muayene belgenizde veya raporunuzda, sigorta yenileme tarihiniz ise poliçenizdedir.</p>
+        <p>Car Care Buddy aracınızın son tarihlerini (muayene, yol vergisi veya tescil, sigorta yenileme, servis ve daha fazlası) tutar ve her birinden önce size hatırlatır. Ayrıca yakıt, servis, onarım ve diğer masrafların kaydını fiş fotoğrafıyla tutar, yakıt tüketiminizi hesaplar ve aracın geçmişini PDF yapar.</p>
+        <p>İnternette hiçbir şey aramaz: tarihler ve masraflar sizin yazdıklarınızdır. Muayene tarihi son muayene belgenizde veya raporunuzda, sigorta yenileme tarihi poliçenizde yazar.</p>
 
         <h3>🚗 Aracınız</h3>
-        <p>＋ Add a car'a dokunun ve adını yazın (örneğin "Blue hatchback") ve isterseniz plakasını. Kilometre sayacı için miles veya km seçin.</p>
-        <p>Yeniden adlandırmak veya tarihleri ve günlüğüyle birlikte silmek için ⚙️ Car'a dokunun. Birden fazla araçla (Pro), geçmek için 🚗 Car'ın üstündeki aracın adına dokunun.</p>
+        <p>＋ Araç ekle düğmesine dokunun, adını (örneğin "Mavi hatchback") ve isterseniz plakasını yazın. Kilometresi için mil veya km seçin.</p>
+        <p>Adını değiştirmek veya tarihleri ve kayıtlarıyla birlikte silmek için ⚙️ Araç düğmesine dokunun. Birden fazla araçta (Pro) geçiş yapmak için 🚗 Araç bölümünün üstündeki araç adına dokunun.</p>
 
-        <h3>📅 Son tarihler ve hatırlatmalar</h3>
-        <p>🚗 Car üzerinde ＋ Due date'e dokunun, ne olduğunu seçin (muayene, yol vergisi veya tescil, sigorta yenileme, yol yardımı, garanti veya diğer) ve tarihi seçin.</p>
-        <p>Her tarih kaç gün kaldığını gösterir: 30 gün içindeyse turuncu, 7 gün veya daha azsa ya da geçmişse kırmızı.</p>
-        <p>Uygulama sizi 30 gün, 7 gün ve 1 gün önce ve o gün yaklaşık 09:00'da uyarır. Android bildirimlere izin vermenizi isteyebilir. Telefon kapalıysa hatırlatmayı ertesi sabah alırsınız. Hatırlatmaları 📄 Reports'ta kapatın veya açın. Android uygulamanın bildirimlerini engellerse 📄 Reports 🔕 Notifications are blocked gösterir: izin vermek için ona dokunun.</p>
+        <h3>📅 Son tarihler ve hatırlatıcılar</h3>
+        <p>🚗 Araç bölümünde ＋ Son tarih düğmesine dokunun, ne olduğunu seçin (muayene, yol vergisi veya tescil, sigorta yenileme, servis, yol yardımı, garanti veya diğer) ve tarihi seçin.</p>
+        <p>Her tarih kaç gün kaldığını gösterir: 30 gün içindeyse turuncu, 7 gün veya daha az kaldıysa ya da geçtiyse kırmızı.</p>
+        <p>Uygulama size saat 09:00 civarında, 30 gün, 7 gün ve 1 gün önce ve o gün hatırlatır. Android bildirimlere izin vermenizi isteyebilir. Telefon kapalıysa hatırlatıcıyı ertesi sabah alırsınız. Hatırlatıcıları 📄 Raporlar bölümünde açıp kapatabilirsiniz. Android uygulamanın bildirimlerini engellerse 📄 Raporlar bölümünde 🔕 Bildirimler engelli yazar: izin vermek için ona dokunun.</p>
         <p>Bir muayene, servis, sigorta veya yol vergisi kaydettiğinizde uygulama o son tarihi bir yıl ileri almayı önerir. Değiştirmek veya silmek için bir son tarihe dokunun.</p>
 
-        <h3>📒 Log</h3>
-        <p>📒 Log üzerinde yakıt, servis, muayene, onarım, lastikler, sigorta, yol vergisi, otopark, yıkama veya başka bir şeyi kaydetmek için ＋ Add fuel, a service or a repair'a dokunun. Masrafı ve isterseniz kilometreyi ve bir notu yazın, sonra fişin fotoğrafını çekin (veya zaten çektiğiniz birini seçin).</p>
-        <p>Fişini görmek, bir tane eklemek veya kaydı silmek için bir kayda dokunun. 📒 Log'un üstü bu yıl ve son 12 ayda ne harcadığınızı gösterir.</p>
+        <h3>📒 Kayıtlar</h3>
+        <p>📒 Kayıtlar bölümünde yakıt, servis, muayene, onarım, lastik, sigorta, yol vergisi, otopark, yıkama veya başka bir şeyi kaydetmek için ＋ Masraf ekle düğmesine dokunun. Masrafı ve isterseniz kilometreyi ve bir not yazın, sonra fişin fotoğrafını çekin (veya önceden çektiğiniz birini seçin).</p>
+        <p>Fişini görmek, fiş eklemek veya kaydı silmek için bir kayda dokunun. 📒 Kayıtlar bölümünün üstünde bu yıl ve son 12 ayda ne kadar harcadığınız görünür.</p>
 
         <h3>⛽ Yakıt tüketimi</h3>
-        <p>Yakıt için ayrıca litreyi (ABD'de galon) ve kilometreyi yazın ve deponun dolu olup olmadığını söyleyin. İki kez doldurduğunuzda uygulama iki dolu depo arasındaki tüketimi hesaplar: 100 km başına litre veya galon başına mil (ABD'de ABD galonu, başka yerlerde Birleşik Krallık galonu). Aradaki kısmi dolumlar bir sonraki dolu depoya eklenir.</p>
-        <p>Bir dolumu unutursanız bir sonraki rakam fazla iyi görünür: kaydetmeye devam edin, dengelenir. Kilometresiz kaydedilen bir dolum yerleştirilemez, bu yüzden tüketim kilometreli bir sonraki dolu depodan yeniden başlar.</p>
+        <p>Yakıt için litreyi (ABD'de galon) ve kilometreyi de yazın ve depoyu doldurup doldurmadığınızı belirtin. Depoyu iki kez doldurduğunuzda uygulama iki dolu depo arasındaki tüketimi hesaplar: 100 km'de litre veya galon başına mil (ABD'de ABD galonu, başka yerlerde İngiliz galonu). Aradaki kısmi dolumlar bir sonraki dolu depoya eklenir.</p>
+        <p>Bir dolumu unutursanız sonraki değer fazla iyi görünür: kaydetmeye devam edin, dengelenir. Kilometresi yazılmadan kaydedilen bir dolumun yeri belirlenemez; bu yüzden tüketim, kilometresi yazılı bir sonraki dolu depodan yeniden başlar.</p>
 
         <h3>🌍 Ülkeniz ve para biriminiz</h3>
-        <p>Uygulama araç muayenesi ile yol vergisi veya tescil için ülkenizin adlarını kullanır, örneğin Birleşik Krallık'ta MOT ve road tax, İrlanda'da NCT ve motor tax, Almanya'da HU (TÜV) ve Kfz-Steuer, Fransa'da contrôle technique, İspanya'da ITV, İtalya'da revisione, Hollanda'da APK ve Yeni Zelanda'da WoF. Yeni bir araç Birleşik Krallık, ABD, Liberya ve Myanmar'da mil, başka yerlerde km ile başlar (her araç için değiştirebilirsiniz) ve yakıt ABD'de ABD galonu cinsindendir. ABD ve Kanada'da uygulama tires, car wash &amp; detailing, roadside assistance ve license plate der.</p>
-        <p>Ülkenizi SIM kartınızdan, SIM kart yoksa mobil şebekenizden veya telefonunuzun bölgesinden bulur (📄 Reports hangisi olduğunu gösterir); başka bir ülke seçmek için 📄 Reports'taki Change the country'ye dokunun. Kendi adları olmayan ülkeler genel adları kullanır.</p>
-        <p>Masraflar telefonunuzun para biriminde, telefonunuzun parayı yazdığı biçimde gösterilir; başka bir para birimi kullanmak için 📄 Reports'taki Change the currency'ye dokunun. Uygulama tutarları asla çevirmez.</p>
+        <p>Uygulama araç muayenesi ve yol vergisi veya tescil için ülkenizdeki adları kullanır; örneğin Birleşik Krallık'ta MOT ve yol vergisi, İrlanda'da NCT ve motorlu araç vergisi, Almanya'da HU (TÜV) ve Kfz-Steuer, Fransa'da contrôle technique, İspanya'da ITV, İtalya'da revisione, Hollanda'da APK ve Yeni Zelanda'da WoF. Yeni bir araç Birleşik Krallık'ta, ABD'de, Liberya'da ve Myanmar'da mil, başka yerlerde km ile başlar (her araç için değiştirebilirsiniz); ABD'de yakıt ABD galonudur. ABD'de ve Kanada'da uygulama lastikler, araç yıkama ve detaylı bakım, yol yardımı ve plaka der.</p>
+        <p>Ülkenizi SIM kartınızdan, SIM kart yoksa mobil şebekenizden veya telefonunuzun bölgesinden bulur (hangisi olduğunu 📄 Raporlar gösterir); başka bir ülke seçmek için 📄 Raporlar bölümünde Ülkeyi değiştir düğmesine dokunun. Kendi adları olmayan ülkelerde genel adlar kullanılır.</p>
+        <p>Masraflar telefonunuzun para biriminde, telefonunuzun parayı yazdığı biçimde gösterilir; başka birini kullanmak için 📄 Raporlar bölümünde Para birimini değiştir düğmesine dokunun. Uygulama tutarları hiçbir zaman dönüştürmez.</p>
 
-        <h3>📄 PDF ve elektronik tablo</h3>
+        <h3>📄 PDF ve tablo</h3>
         <ul>
-            <li>📄 Car history PDF (ücretsiz): son tarihler, türe göre masraflar, yakıt tüketimi ve her günlük kaydı.</li>
-            <li>📄 History PDF with receipt photos (Pro): aynısı, her fişin fotoğrafıyla birlikte.</li>
-            <li>📊 Spreadsheet (Pro): her günlük kaydı, Excel veya Google Sheets için CSV olarak, para birimi ve yakıt birimi kendi sütunlarında.</li>
+            <li>📄 Araç geçmişi PDF'si (ücretsiz): son tarihler, türe göre masraflar, yakıt tüketimi ve her kayıt.</li>
+            <li>📄 Fiş fotoğraflı geçmiş PDF'si (Pro): aynısı, her fişin fotoğrafıyla.</li>
+            <li>📊 Tablo (Pro): Excel veya Google E-Tablolar için CSV olarak her kayıt; para birimi ve yakıt birimi kendi sütunlarında.</li>
         </ul>
-        <p>Fişlerle tam bir geçmiş, aracı satarsanız, bir garanti talebinde bulunursanız veya bir onarım konusunda tartışırsanız işe yarar.</p>
-        <p>📖 Manual'ın üstündeki 📤 Share the manual, bu kılavuzu kaydedebileceğiniz, e-postayla gönderebileceğiniz veya yazdırabileceğiniz bir PDF yapar.</p>
-        <p>📄 Paper: A4 veya Letter. Ülkenizin kullandığı kağıtla başlar; değiştirmek için 📄 Reports veya 📖 Manual'daki ona dokunun ve geri dönmek için yeniden dokunun. Her PDF gösterdiği kağıdı kullanır.</p>
+        <p>Fişlerle birlikte eksiksiz bir geçmiş, aracı satarken, garanti talebinde bulunurken veya bir onarıma itiraz ederken işe yarar.</p>
+        <p>📖 Kılavuz bölümünün üstündeki 📤 Kılavuzu paylaş, bu kılavuzu kaydedebileceğiniz, e-postayla gönderebileceğiniz veya yazdırabileceğiniz bir PDF yapar.</p>
+        <p>📄 Kâğıt: A4 veya Letter. Başta ülkenizde kullanılan kâğıttır; değiştirmek için 📄 Raporlar veya 📖 Kılavuz bölümünde ona dokunun, geri dönmek için yeniden dokunun. Her PDF burada gösterilen kâğıdı kullanır.</p>
 
-        <h3>⭐ Free ve Pro</h3>
-        <p>Free: 1 araç, hatırlatmalı son tarihler, fiş fotoğraflı günlük, yakıt tüketimi ve araç geçmişi PDF'i. Reklam yok.</p>
-        <p>Pro (tek ödeme, abonelik yok): sınırsız araç, fiş fotoğraflı geçmiş PDF'i ve elektronik tablo.</p>
-        <p>En üstteki GO PRO düğmesine dokunun. Restore purchase, aynı Google hesabıyla yeni bir telefonda Pro'yu geri getirir.</p>
+        <h3>⭐ Ücretsiz sürüm ve Pro</h3>
+        <p>Ücretsiz: 1 araç, hatırlatıcılı son tarihler, fiş fotoğraflı kayıtlar, yakıt tüketimi ve araç geçmişi PDF'si. Reklam yok.</p>
+        <p>Pro (tek ödeme, abonelik yok): sınırsız araç, fiş fotoğraflı geçmiş PDF'si ve tablo.</p>
+        <p>Üstteki PRO'YA GEÇ düğmesine dokunun. Satın alımı geri yükle, aynı Google hesabıyla yeni bir telefonda Pro'yu geri getirir.</p>
 
         <h3>🔒 Gizlilik</h3>
-        <p>Hesap yok, oturum açma yok, reklam yok. Araçlarınız, tarihleriniz, günlüğünüz ve fiş fotoğraflarınız yalnızca bu telefondaki uygulamanın kendi depolama alanında tutulur. Car Care Buddy'nin sunucusu yoktur ve plakanızı sorgulamaz. Bir PDF veya elektronik tablo yalnızca kendiniz paylaştığınızda telefondan çıkar.</p>
+        <p>Hesap yok, giriş yok ve reklam yok. Araçlarınız, tarihleriniz, kayıtlarınız ve fiş fotoğraflarınız yalnızca uygulamanın bu telefondaki kendi depolama alanında tutulur. Car Care Buddy'nin sunucusu yoktur ve plakanızı sorgulamaz. Bir PDF veya tablo telefondan yalnızca siz paylaştığınızda çıkar.</p>
         <p>Pro satın alımını Google Play yönetir.</p>
 
         <h3>Hakkında</h3>
-        <p>Car Care Buddy v1.8 (Build 9)</p>
+        <p>Car Care Buddy v1.9 (Derleme 10)</p>
         <p>Yayıncı: AppStack Studio</p>
 
         <h3>⚡ NEDEN CAR CARE BUDDY</h3>
@@ -191,11 +192,14 @@
             <li>Araçlarınız, günlüğünüz ve fiş fotoğraflarınız yalnızca telefonunuzda tutulur.</li>
         </ul>
     </div>
+    <h2>Tanıtım videosu</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/tr-car-care-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/tr-car-care-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Uygulama Ekran Görüntüleri Galerisi</h2>
     <div class="screenshot-grid">
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/tr-car-care-buddy-due-dates.jpg" alt="Muayene, servis, yol vergisi ve sigorta için son tarihler"><p><strong>1. Son tarihler</strong><br>Her son tarih, kalan günlerle, yaklaştıkça renklendirilir.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/car-care-buddy-fuel-economy.jpg" alt="Yakıt tüketimi"><p><strong>2. Yakıt tüketimi</strong><br>Dolu depodan dolu depoya tüketim, son depo ve ortalama.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/tr-car-care-buddy-log.jpg" alt="Yakıt, otopark ve diğer masrafların günlüğü"><p><strong>3. Günlük</strong><br>Yakıt, servisler, onarımlar ve daha fazlası, fiş fotoğrafları ve toplamlarla.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/tr-car-care-buddy-log.jpg" alt="Yakıt, otopark ve diğer masrafların günlüğü"><p><strong>3. Kayıtlar</strong><br>Yakıt, servisler, onarımlar ve daha fazlası, fiş fotoğrafları ve toplamlarla.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/tr-car-care-buddy-reports.jpg" alt="Araç geçmişi PDF'i, elektronik tablo, kağıt boyutu ve ülke ile para birimi"><p><strong>4. Raporlar</strong><br>Araç geçmişi PDF'i, elektronik tablo, kağıt boyutu (A4 veya Letter) ve 🌍 ülke ve para birimi.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Ekran görüntüleri: Samsung Galaxy S24'te Car Care Buddy, örnek veriler ve çizilmiş örnek fişlerle.</p>

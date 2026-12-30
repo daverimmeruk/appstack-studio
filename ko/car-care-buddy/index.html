@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #FED7AA; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #FDBA74; border: 1px solid #FDBA74; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #FDBA74; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🚗 Car Care Buddy — 사용 설명서</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 국제 버전</p>
-    <p class="app-lang-note">앱은 영어로 되어 있습니다. 버튼과 탭 이름은 앱에서 보이는 그대로 영어로 표시했습니다.</p>
+    <p class="app-lang-note">이 앱은 한국어를 지원해요. 휴대전화 또는 이 앱만 한국어로 설정하세요(설정 › 애플리케이션 › Car Care Buddy › 언어). 버튼과 화면 이름은 앱에 표시되는 그대로 적었어요.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/car-care-buddy-feature-banner.png" alt="Car Care Buddy: 기한, 연료, 비용을 한곳에서" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">&larr; AppStack Studio로 돌아가기</a></p>
     <div>
@@ -117,57 +118,57 @@
 
     <div class="section-box">
         <h2>📖 Car Care Buddy 설명서</h2>
-        <p>아래 내용은 앱 안의 설명서(📖 Manual 탭)와 같은 글을 번역한 것입니다.</p>
+        <p>아래 내용은 앱 안의 설명서(📖 설명서 탭)와 같은 글을 번역한 것입니다.</p>
 
 
-        <h3>👋 Car Care Buddy가 하는 일</h3>
-        <p>Car Care Buddy는 자동차의 기한(검사, 자동차세 또는 등록, 보험 갱신, 정비 등)을 보관하고 각 기한 전에 알려 줍니다. 영수증 사진과 함께 주유, 정비, 수리, 기타 비용의 기록도 보관하고, 연비를 계산하며, 자동차 이력 PDF를 만들어 줍니다.</p>
-        <p>온라인에서 아무것도 조회하지 않습니다. 날짜와 비용은 직접 입력한 값입니다. 검사 날짜는 마지막 검사 증명서나 보고서에, 보험 갱신 날짜는 보험 증권에 적혀 있습니다.</p>
+        <h3>👋 Car Care Buddy로 할 수 있는 일</h3>
+        <p>Car Care Buddy는 자동차의 기한(검사, 자동차세 또는 등록, 보험 갱신, 정비 등)을 관리하고 기한마다 미리 알려 줘요. 주유, 정비, 수리와 그 밖의 비용도 영수증 사진과 함께 기록하고, 연비를 계산하고, 자동차 이력을 PDF로 만들어요.</p>
+        <p>온라인에서 아무것도 조회하지 않아요. 날짜와 비용은 직접 입력한 값이에요. 검사 날짜는 지난 검사 증명서나 보고서에, 보험 갱신일은 보험 증권에 있어요.</p>
 
         <h3>🚗 내 자동차</h3>
-        <p>＋ Add a car를 누르고 이름(예: "Blue hatchback")을 입력하세요. 원하면 번호판도 입력합니다. 주행 거리 단위로 miles 또는 km를 고르세요.</p>
-        <p>⚙️ Car를 누르면 이름을 바꾸거나 날짜와 기록과 함께 삭제할 수 있습니다. 자동차가 둘 이상이면(Pro) 🚗 Car 맨 위의 자동차 이름을 눌러 전환하세요.</p>
+        <p>＋ 자동차 추가를 누르고 이름(예: "파란색 해치백")을 입력하세요. 원하면 번호판도 입력하세요. 주행거리 단위는 마일이나 km 중에서 고르세요.</p>
+        <p>⚙️ 자동차를 누르면 이름을 바꾸거나 기한, 기록과 함께 삭제할 수 있어요. 자동차가 두 대 이상이면(Pro) 🚗 자동차 맨 위의 자동차 이름을 눌러 바꾸세요.</p>
 
         <h3>📅 기한과 알림</h3>
-        <p>🚗 Car에서 ＋ Due date를 누르고 종류(검사, 자동차세 또는 등록, 보험 갱신, 긴급 출동 서비스, 보증, 기타)를 선택한 다음 날짜를 고르세요.</p>
-        <p>각 날짜에는 남은 일수가 표시됩니다. 30일 이내이면 주황색, 7일 이하이거나 지났으면 빨간색입니다.</p>
-        <p>앱은 30일 전, 7일 전, 1일 전, 그리고 당일 오전 09:00경에 알려 줍니다. Android가 알림 허용을 요청할 수 있습니다. 휴대폰이 꺼져 있었다면 다음 날 아침에 알림을 받습니다. 알림은 📄 Reports에서 끄거나 켤 수 있습니다. Android가 앱의 알림을 차단하면 📄 Reports에 🔕 Notifications are blocked가 표시됩니다. 누르면 허용할 수 있습니다.</p>
-        <p>검사, 정비, 보험, 자동차세를 기록하면 앱이 해당 기한을 1년 뒤로 옮기겠냐고 제안합니다. 기한을 누르면 바꾸거나 삭제할 수 있습니다.</p>
+        <p>🚗 자동차에서 ＋ 기한을 누르고 종류(검사, 자동차세 또는 등록, 보험 갱신, 정비, 긴급출동 보장, 보증, 기타)를 고른 다음 날짜를 고르세요.</p>
+        <p>각 기한에는 남은 일수가 표시돼요. 30일 이내면 주황색, 7일 이하이거나 지났으면 빨간색이에요.</p>
+        <p>앱은 기한 30일 전, 7일 전, 1일 전과 당일 09:00쯤에 알려 줘요. Android가 알림 허용을 물어볼 수 있어요. 휴대폰이 꺼져 있었다면 다음 날 아침에 알림이 와요. 알림은 📄 보고서에서 끄거나 켜세요. Android가 앱 알림을 차단하면 📄 보고서에 🔕 알림이 차단됨이 표시돼요. 눌러서 허용하세요.</p>
+        <p>검사, 정비, 보험, 자동차세를 기록하면 앱이 그 기한을 1년 뒤로 옮길지 물어봐요. 기한을 누르면 바꾸거나 삭제할 수 있어요.</p>
 
-        <h3>📒 Log</h3>
-        <p>📒 Log에서 ＋ Add fuel, a service or a repair를 눌러 주유, 정비, 검사, 수리, 타이어, 보험, 자동차세, 주차, 세차 등을 기록하세요. 비용을 입력하고, 원하면 주행 거리와 메모도 입력한 다음 영수증 사진을 찍거나 이미 찍은 사진을 고르세요.</p>
-        <p>항목을 누르면 영수증을 보거나, 추가하거나, 항목을 삭제할 수 있습니다. 📒 Log 맨 위에는 올해와 최근 12개월 동안 쓴 금액이 표시됩니다.</p>
+        <h3>📒 기록</h3>
+        <p>📒 기록에서 ＋ 주유·정비·수리 추가를 누르면 주유, 정비, 검사, 수리, 타이어, 보험, 자동차세, 주차, 세차 등 무엇이든 기록할 수 있어요. 비용을 입력하고, 원하면 주행거리와 메모도 입력한 뒤 영수증 사진을 찍으세요(이미 찍은 사진을 골라도 돼요).</p>
+        <p>기록을 누르면 영수증을 보거나 추가하거나 기록을 삭제할 수 있어요. 📒 기록 맨 위에는 올해와 최근 12개월 동안 쓴 금액이 표시돼요.</p>
 
         <h3>⛽ 연비</h3>
-        <p>주유 시에는 리터(미국에서는 갤런)와 주행 거리도 입력하고 연료를 가득 채웠는지 알려 주세요. 두 번 가득 채우면 앱이 두 번의 만땅 사이의 연비를 계산합니다. 100 km당 리터 또는 갤런당 마일(미국에서는 US 갤런, 그 밖의 지역에서는 UK 갤런)입니다. 그 사이의 부분 주유는 다음 만땅에 더해집니다.</p>
-        <p>주유를 한 번 빠뜨리면 다음 수치가 실제보다 좋게 나옵니다. 계속 기록하면 평평해집니다. 주행 거리 없이 기록한 주유는 위치를 정할 수 없으므로, 연비는 주행 거리가 있는 다음 만땅부터 다시 시작합니다.</p>
+        <p>주유할 때는 리터(미국에서는 갤런)와 주행거리도 입력하고, 가득 채웠는지 표시하세요. 두 번 가득 채우면 앱이 그 사이의 연비를 계산해요. 100 km당 리터 또는 갤런당 마일이에요(미국에서는 미국 갤런, 그 밖의 곳에서는 영국 갤런). 그 사이에 일부만 채운 주유는 다음 가득 주유에 더해져요.</p>
+        <p>주유를 한 번 빠뜨리면 다음 수치가 실제보다 좋게 나와요. 계속 기록하면 평균이 맞춰져요. 주행거리 없이 기록한 주유는 위치를 알 수 없어서, 연비는 주행거리가 있는 다음 가득 주유부터 다시 계산돼요.</p>
 
-        <h3>🌍 내 나라와 통화</h3>
-        <p>앱은 자동차 검사와 자동차세 또는 등록에 대해 내 나라에서 쓰는 이름을 사용합니다. 예를 들어 영국의 MOT와 road tax, 아일랜드의 NCT와 motor tax, 독일의 HU (TÜV)와 Kfz-Steuer, 프랑스의 contrôle technique, 스페인의 ITV, 이탈리아의 revisione, 네덜란드의 APK, 뉴질랜드의 WoF입니다. 새 자동차는 영국, 미국, 라이베리아, 미얀마에서는 마일, 그 밖의 지역에서는 km로 시작하며(자동차마다 바꿀 수 있습니다), 미국에서는 연료가 US 갤런으로 표시됩니다. 미국과 캐나다에서는 앱이 tires, car wash &amp; detailing, roadside assistance, license plate라는 표현을 사용합니다.</p>
-        <p>앱은 SIM 카드로 나라를 알아내고, SIM 카드가 없으면 모바일 네트워크나 휴대폰의 지역 설정으로 알아냅니다(📄 Reports에 어느 쪽인지 표시됩니다). 다른 나라를 고르려면 📄 Reports에서 Change the country를 누르세요. 자체 명칭이 없는 나라에는 일반적인 명칭이 쓰입니다.</p>
-        <p>비용은 휴대폰의 통화로, 휴대폰이 금액을 표기하는 방식으로 표시됩니다. 다른 통화를 쓰려면 📄 Reports에서 Change the currency를 누르세요. 앱은 금액을 환산하지 않습니다.</p>
+        <h3>🌍 내 국가와 통화</h3>
+        <p>앱은 자동차 검사와 자동차세 또는 등록에 해당 국가의 명칭을 써요. 예를 들어 영국은 MOT와 자동차세, 아일랜드는 NCT와 자동차세, 독일은 HU (TÜV)와 Kfz-Steuer, 프랑스는 contrôle technique, 스페인은 ITV, 이탈리아는 revisione, 네덜란드는 APK, 뉴질랜드는 WoF예요. 새 자동차는 영국, 미국, 라이베리아, 미얀마에서는 마일로, 그 밖의 곳에서는 km로 시작하고(자동차마다 바꿀 수 있어요), 미국에서는 연료를 미국 갤런으로 표시해요. 미국과 캐나다에서는 타이어, 세차 및 디테일링, 긴급출동 서비스, 번호판에 현지에서 쓰는 명칭을 써요.</p>
+        <p>국가는 SIM 카드로 알아내고, SIM 카드가 없으면 모바일 네트워크나 휴대폰 지역으로 알아내요(어느 쪽인지 📄 보고서에 표시돼요). 다른 국가를 고르려면 📄 보고서에서 국가 변경을 누르세요. 고유한 명칭이 없는 국가에는 일반적인 명칭을 써요.</p>
+        <p>비용은 휴대폰의 통화와 금액 표기 방식으로 표시돼요. 다른 통화를 쓰려면 📄 보고서에서 통화 변경을 누르세요. 앱은 금액을 환산하지 않아요.</p>
 
-        <h3>📄 PDF와 스프레드시트</h3>
+        <h3>📄 PDF와 시트</h3>
         <ul>
-            <li>📄 Car history PDF (무료): 기한, 종류별 비용, 연비, 모든 기록 항목.</li>
-            <li>📄 History PDF with receipt photos (Pro): 위와 같고, 각 영수증 사진이 포함됩니다.</li>
-            <li>📊 Spreadsheet (Pro): 모든 기록 항목을 Excel이나 Google Sheets용 CSV로 내보냅니다. 통화와 연료 단위는 각각 별도의 열에 들어갑니다.</li>
+            <li>📄 자동차 이력 PDF(무료): 기한, 종류별 비용, 연비, 모든 기록.</li>
+            <li>📄 영수증 사진이 있는 이력 PDF(Pro): 같은 내용에 각 영수증 사진이 들어가요.</li>
+            <li>📊 시트(Pro): 모든 기록을 Excel이나 Google Sheets용 CSV로 만들어요. 통화와 연료 단위는 각각 별도 열에 들어가요.</li>
         </ul>
-        <p>영수증이 포함된 전체 이력은 자동차를 팔거나, 보증 수리를 청구하거나, 수리 비용에 이의를 제기할 때 유용합니다.</p>
-        <p>📖 Manual 맨 위의 📤 Share the manual을 누르면 이 설명서가 저장, 이메일 전송, 인쇄할 수 있는 PDF로 만들어집니다.</p>
-        <p>📄 Paper: A4 or Letter. 처음에는 내 나라에서 쓰는 용지로 설정되어 있습니다. 📄 Reports나 📖 Manual에서 누르면 바뀌고, 다시 누르면 원래대로 돌아갑니다. 모든 PDF는 표시된 용지 크기를 사용합니다.</p>
+        <p>영수증이 있는 전체 이력은 자동차를 팔거나 보증을 청구하거나 수리에 이의를 제기할 때 유용해요.</p>
+        <p>📖 설명서 맨 위의 📤 설명서 공유를 누르면 이 설명서를 PDF로 만들어 저장, 이메일, 인쇄할 수 있어요.</p>
+        <p>📄 용지: A4 또는 Letter. 처음에는 해당 국가에서 쓰는 용지로 설정돼요. 📄 보고서나 📖 설명서에서 누르면 바뀌고, 다시 누르면 돌아가요. 모든 PDF는 여기에 표시된 용지를 사용해요.</p>
 
-        <h3>⭐ Free와 Pro</h3>
+        <h3>⭐ 무료 버전과 Pro</h3>
         <p>무료: 자동차 1대, 알림이 있는 기한, 영수증 사진이 있는 기록, 연비, 자동차 이력 PDF. 광고 없음.</p>
-        <p>Pro(한 번 결제, 구독 없음): 자동차 개수 제한 없음, 영수증 사진이 있는 이력 PDF, 스프레드시트.</p>
-        <p>위쪽의 GO PRO를 누르세요. Restore purchase를 누르면 같은 Google 계정으로 새 휴대전화에서 Pro를 되찾을 수 있습니다.</p>
+        <p>Pro(한 번 결제, 구독 없음): 자동차 무제한, 영수증 사진이 있는 이력 PDF, 시트.</p>
+        <p>위쪽의 PRO 구매를 누르세요. 구매 복원을 누르면 같은 Google 계정의 새 휴대폰에서도 Pro가 돌아와요.</p>
 
         <h3>🔒 개인정보</h3>
-        <p>계정도, 로그인도, 광고도 없습니다. 자동차, 기한, 기록, 영수증 사진은 이 휴대폰의 앱 전용 저장 공간에만 보관됩니다. Car Care Buddy에는 서버가 없으며 번호판을 조회하지 않습니다. PDF나 스프레드시트는 직접 공유할 때만 휴대폰 밖으로 나갑니다.</p>
-        <p>Pro 구매는 Google Play가 처리합니다.</p>
+        <p>계정도 로그인도 광고도 없어요. 자동차, 기한, 기록, 영수증 사진은 이 휴대폰의 앱 전용 저장공간에만 보관돼요. Car Care Buddy에는 서버가 없고 번호판을 조회하지 않아요. PDF나 시트는 직접 공유할 때만 휴대폰 밖으로 나가요.</p>
+        <p>Pro 구매는 Google Play가 처리해요.</p>
 
-        <h3>앱 정보</h3>
-        <p>Car Care Buddy v1.8 (Build 9)</p>
+        <h3>정보</h3>
+        <p>Car Care Buddy v1.9(빌드 10)</p>
         <p>게시자: AppStack Studio</p>
 
         <h3>⚡ 왜 CAR CARE BUDDY인가</h3>
@@ -191,12 +192,15 @@
             <li>자동차, 기록, 영수증 사진은 내 휴대폰에만 보관됩니다.</li>
         </ul>
     </div>
+    <h2>소개 영상</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/ko-car-care-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/ko-car-care-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>앱 스크린샷 갤러리</h2>
     <div class="screenshot-grid">
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/ko-car-care-buddy-due-dates.jpg" alt="검사, 정비, 자동차세, 보험 기한"><p><strong>1. 기한</strong><br>모든 기한과 남은 일수, 가까워지면 색이 바뀝니다.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/car-care-buddy-fuel-economy.jpg" alt="연비"><p><strong>2. 연비</strong><br>만땅에서 만땅까지의 연비, 마지막 주유와 평균.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/ko-car-care-buddy-log.jpg" alt="주유, 주차 및 기타 비용 기록"><p><strong>3. Log</strong><br>주유, 정비, 수리 등을 영수증 사진과 합계와 함께.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/ko-car-care-buddy-reports.jpg" alt="자동차 이력 PDF, 스프레드시트, 용지 크기, 나라와 통화"><p><strong>4. Reports</strong><br>자동차 이력 PDF, 스프레드시트, 용지 크기(A4 또는 Letter), 🌍 나라와 통화.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/ko-car-care-buddy-log.jpg" alt="주유, 주차 및 기타 비용 기록"><p><strong>3. 기록</strong><br>주유, 정비, 수리 등을 영수증 사진과 합계와 함께.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-care-buddy/ko-car-care-buddy-reports.jpg" alt="자동차 이력 PDF, 스프레드시트, 용지 크기, 나라와 통화"><p><strong>4. 보고서</strong><br>자동차 이력 PDF, 스프레드시트, 용지 크기(A4 또는 Letter), 🌍 나라와 통화.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">스크린샷: Samsung Galaxy S24의 Car Care Buddy, 샘플 데이터와 그려 넣은 샘플 영수증이 표시되어 있습니다.</p>
     <div class="section-box" style="margin-top: 20px;">
