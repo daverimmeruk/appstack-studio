@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #F5D0FE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #E879F9; border: 1px solid #E879F9; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #E879F9; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>⚡ Appliance Cost Buddy — Manuale utente</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versione internazionale</p>
-    <p class="app-lang-note">L'app è in inglese. I nomi dei pulsanti e delle schede sono mostrati qui in inglese, come li vedrai nell'app.</p>
+    <p class="app-lang-note">Questa app è in italiano: imposta il telefono, o solo questa app, in italiano (Impostazioni › App › Appliance Cost Buddy › Lingua). I nomi dei pulsanti e delle schermate sono indicati qui come li vedi nell'app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/appliance-cost-buddy-feature-banner.png" alt="Appliance Cost Buddy: quanto costa far funzionare ogni elettrodomestico" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/it/index.html">&larr; Torna a AppStack Studio</a></p>
     <div>
@@ -117,88 +118,91 @@
 
     <div class="section-box">
         <h2>📖 Manuale di Appliance Cost Buddy</h2>
-        <p>Tutto quello che segue è il testo del Manuale dell'app (scheda 📖 Manual), tradotto.</p>
+        <p>Tutto quello che segue è il testo del Manuale dell'app (scheda 📖 Manuale), tradotto.</p>
 
         <h3>👋 Cosa fa Appliance Cost Buddy</h3>
-        <p>Appliance Cost Buddy calcola quanto costa far funzionare ogni elettrodomestico di casa: a uso, al giorno, al mese e all'anno, più il costo di lasciarlo in standby. L'elenco mette in cima i più cari e mostra la quota di ciascuno sul totale, così vedi dove vanno i soldi.</p>
-        <p>Tutto è calcolato dai valori che scrivi tu: la potenza o l'energia dall'etichetta dell'elettrodomestico, per quanto tempo lo usi e il prezzo della tua bolletta. L'app non indovina mai il tuo prezzo. Tutto resta sul tuo telefono: nessun account e nessuna pubblicità.</p>
+        <p>Appliance Cost Buddy calcola quanto costa usare ogni apparecchio di casa: per utilizzo, al giorno, al mese e all'anno, più il costo di lasciarlo in standby. L'elenco mette per primo il più caro e mostra la quota di ciascuno sul totale, così vedi dove vanno i soldi.</p>
+        <p>Tutto è calcolato dai valori che inserisci: la potenza o l'energia riportata sull'etichetta dell'apparecchio, quanto lo usi e il prezzo sulla bolletta. L'app non indovina mai il tuo prezzo. Tutto resta sul tuo telefono: nessun account e nessuna pubblicità.</p>
 
         <h3>🧾 Il tuo prezzo</h3>
-        <p>In 🧾 Tariff, scrivi il prezzo di un kWh (chilowattora) dalla bolletta della luce o dall'app del tuo fornitore, con le tasse, come appare in bolletta. Scrivilo come lo indica la bolletta. Per sterline, euro, rand e dollari statunitensi, canadesi, australiani o neozelandesi, scegli sotto «I type the price in» se scrivi sterline, euro e così via, oppure penny o centesimi (per es. 24,5). Ogni altra valuta si scrive nella sua unità principale (per es. 0,30, non 30).</p>
-        <p>L'app usa la valuta del tuo telefono e scrive i numeri come li scrive il tuo telefono. Se serve, cambia la valuta in 🧾 Tariff; l'app non converte mai i prezzi, quindi scrivi di nuovo il prezzo nella nuova valuta.</p>
-        <p>Finché non scrivi un prezzo, l'app mostra solo l'energia (kWh), non i costi.</p>
-        <p>Un costo fisso in bolletta (una quota fissa giornaliera o mensile) non fa parte del costo di nessun elettrodomestico: lo paghi comunque, qualunque sia l'uso, quindi l'app non lo include. Quando il tuo prezzo cambia, scrivi il nuovo e tutti i costi vengono ricalcolati.</p>
+        <p>In 🧾 Tariffa inserisci il prezzo di un kWh (kilowattora) dalla bolletta della luce o dall'app del tuo fornitore, tasse incluse, così com'è in bolletta. Inseriscilo come lo riporta la bolletta. Con sterline, euro, rand e dollari (USA, Canada, Australia, Nuova Zelanda), scegli in «Inserisco il prezzo in» se lo inserisci in sterline, euro e così via, oppure in pence o centesimi (es. 24,5). Le altre valute si inseriscono nell'unità principale, come in bolletta (es. 0,30, o 31 in yen).</p>
+        <p>L'app usa la valuta del telefono e scrive i numeri come fa il telefono. Se serve, cambia la valuta in 🧾 Tariffa; l'app non converte mai i prezzi, quindi inserisci di nuovo il prezzo nella nuova valuta.</p>
+        <p>Finché non inserisci un prezzo, l'app mostra solo l'energia (kWh), non i costi.</p>
+        <p>La quota fissa della bolletta (giornaliera o mensile) non fa parte del costo di nessun apparecchio: la paghi qualunque sia il consumo, quindi l'app la esclude. Quando il prezzo cambia, inserisci quello nuovo e tutti i costi vengono ricalcolati.</p>
 
-        <h3>➕ Aggiungere un elettrodomestico</h3>
-        <p>In ⚡ Appliances, tocca ➕ Add an appliance e scrivi il nome. Poi scegli come misurarlo:</p>
+        <h3>➕ Aggiungere un apparecchio</h3>
+        <p>In ⚡ Apparecchi tocca ➕ Nuovo apparecchio e inserisci il nome. Poi scegli come misurarlo:</p>
         <ul>
-            <li>Watts and time: la potenza in watt (W) dall'etichetta o dalla presa misuratrice, per quanto tempo è acceso ogni giorno e quanti giorni a settimana. Scrivi 24 ore per qualcosa che è sempre acceso. 1 kW sono 1.000 W.</li>
-            <li>kWh per use: per lavatrice, lavastoviglie o asciugatrice, l'energia di un singolo uso (sull'etichetta, o da un misuratore a presa) e quante volte a settimana.</li>
-            <li>kWh a year: per frigorifero o congelatore, il valore indicato sulla sua etichetta energetica.</li>
+            <li>Watt e tempo: la potenza in watt (W) riportata sull'etichetta o sulla spina, per quanto tempo è acceso ogni giorno e quanti giorni a settimana. Inserisci 24 ore per qualcosa che è sempre acceso. 1 kW è 1.000 W.</li>
+            <li>kWh per utilizzo: per una lavatrice, una lavastoviglie o un'asciugatrice, l'energia di un utilizzo (sull'etichetta o da un misuratore da presa) e quante volte a settimana.</li>
+            <li>kWh all'anno: per un frigorifero o congelatore, il valore sulla sua etichetta energetica.</li>
         </ul>
-        <p>📋 Start from a typical appliance inserisce valori tipici per bollitore, TV, forno e altro. Sono solo un punto di partenza e sono segnati come tipici finché non li cambi: l'etichetta del tuo elettrodomestico dà i valori reali.</p>
+        <p>📋 Apparecchio tipico compila i valori tipici per bollitore, TV, forno e altro. Sono solo un punto di partenza e restano segnati come tipici finché non li cambi: i valori reali sono sull'etichetta del tuo apparecchio.</p>
 
         <h3>🔌 Standby</h3>
-        <p>Molti elettrodomestici consumano un po' di corrente quando sono spenti ma ancora collegati: una TV in standby, l'orologio di un microonde. Per watts and time, scrivi i watt in standby (dal manuale, o da un misuratore a presa). L'app li conta per il resto della settimana, quando l'elettrodomestico non è acceso.</p>
-        <p>La scheda mostra il costo annuo dello standby: è quanto risparmi spegnendolo dalla presa.</p>
+        <p>Molti apparecchi consumano un po' anche da spenti, se restano collegati alla presa: una TV in standby, l'orologio di un microonde. Con watt e tempo, inserisci i watt in standby (dal manuale dell'apparecchio o da un misuratore da presa). L'app li conta per il resto della settimana, quando l'apparecchio non è acceso.</p>
+        <p>La scheda mostra il costo dello standby all'anno: è quanto risparmi staccandolo dalla presa.</p>
 
         <h3>📋 L'elenco e i totali</h3>
-        <p>In alto in ⚡ Appliances c'è il totale di tutti i tuoi elettrodomestici: all'anno, al mese e l'energia in kWh. Ogni scheda mostra come lo usi, il costo all'anno e al mese, la sua quota sul totale e il costo di ogni ora di uso o di ogni uso.</p>
-        <p>Tocca una scheda per ✏️ modificarlo, vedere 🔮 What if (Pro) o ❌ eliminarlo.</p>
-        <p>Gli elettrodomestici con termostato (forno, stufa, ferro da stiro, frigorifero) non assorbono la piena potenza tutto il tempo. Per loro, watts and time danno il costo massimo possibile; un misuratore di energia a presa mostra l'uso reale.</p>
+        <p>In cima a ⚡ Apparecchi, il totale di tutti i tuoi apparecchi: all'anno, al mese e l'energia in kWh. Ogni scheda mostra come lo usi, il costo all'anno e al mese, la quota sul totale e il costo di ogni ora di utilizzo o di ogni utilizzo.</p>
+        <p>Tocca una scheda per usare ✏️ Modifica, 🔮 Simulazione (Pro) o ❌ Elimina.</p>
+        <p>Gli apparecchi con termostato (forno, stufa, ferro da stiro, frigorifero) non assorbono sempre la piena potenza. Per questi, watt e tempo danno il costo massimo possibile; un misuratore di consumo da presa mostra il consumo reale.</p>
 
-        <h3>🌙 Tariffe diurne e notturne</h3>
-        <p>Alcune tariffe hanno un prezzo più basso di notte, per es. Economy 7 nel Regno Unito. Con ⭐ Pro, attiva le tariffe diurne e notturne in 🧾 Tariff e scrivi entrambi i prezzi dalla bolletta, e quante ore al giorno dura la tariffa notturna (per esempio 7). Poi ogni elettrodomestico ha una casella per indicare quanta parte del suo uso avviene di notte (per es. 100% per una lavatrice con timer notturno). Lo standby funziona giorno e notte, quindi viene contato alla tariffa notturna per quelle ore e alla tariffa diurna per il resto.</p>
-        <p>Un apparecchio sempre acceso (un frigorifero, un router) parte con la quota di ore notturne sulla giornata, per esempio 29% per 7 ore. Cambiala se la tua è diversa.</p>
-        <p>Le tue ore notturne sono indicate in bolletta o sul sito del fornitore.</p>
+        <h3>🌙 Tariffe giorno/notte</h3>
+        <p>Alcune tariffe costano meno di notte, es. Economy 7 nel Regno Unito. Con ⭐ Pro, attiva le tariffe giorno/notte in 🧾 Tariffa e inserisci entrambe le tariffe della bolletta e quante ore al giorno dura quella notturna (per esempio 7). Ogni apparecchio ha poi una casella per indicare quanto lo usi di notte (es. 100% per una lavatrice con timer notturno). Lo standby è attivo giorno e notte, quindi viene contato alla tariffa notturna per quelle ore e alla tariffa diurna per il resto.</p>
+        <p>Un apparecchio sempre acceso (un frigorifero, un router) parte dalla quota della giornata coperta dalle ore notturne, per esempio 29% con 7 ore. Cambiala se nel tuo caso è diversa.</p>
+        <p>Le ore notturne sono indicate sulla bolletta o sul sito del tuo fornitore.</p>
 
-        <h3>🔮 What if</h3>
-        <p>Con ⭐ Pro, tocca un elettrodomestico e scegli 🔮 What if. Cambia il tempo, i giorni, i watt (per es. un modello più recente) o disattiva lo standby, e vedi subito il nuovo costo all'anno e il risparmio. Non cambia nulla finché non tocchi Keep the new figures.</p>
+        <h3>🔮 Simulazione</h3>
+        <p>Con ⭐ Pro, tocca un apparecchio e scegli 🔮 Simulazione. Cambia il tempo, i giorni, i watt (es. un modello più nuovo) o elimina lo standby, e vedi subito il nuovo costo all'anno e il risparmio. Nulla cambia finché non tocchi ✅ Usa nuovi valori.</p>
 
-        <h3>⭐ Free e Pro</h3>
-        <p>Gratis: fino a 5 elettrodomestici, il tuo prezzo e la tua valuta, costi a uso, al giorno, al mese e all'anno, costi dello standby, valori tipici e i totali. Niente pubblicità.</p>
-        <p>Pro (un solo pagamento, nessun abbonamento): tutti gli elettrodomestici che vuoi, 🌙 tariffe diurne e notturne, 🔮 What if, 📄 un report dei costi di esercizio (PDF) e 📊 un foglio di calcolo (CSV) per Excel o Google Sheets.</p>
-        <p>Tocca GO PRO in alto. Restore purchase ti ridà Pro su un telefono nuovo con lo stesso account Google.</p>
+        <h3>⭐ Versione gratuita e Pro</h3>
+        <p>Versione gratuita: fino a 5 apparecchi, il tuo prezzo e la tua valuta, i costi per utilizzo, al giorno, al mese e all'anno, i costi dello standby, i valori tipici e i totali. Nessuna pubblicità.</p>
+        <p>Pro (un unico pagamento, nessun abbonamento): quanti apparecchi vuoi, 🌙 tariffe giorno/notte, 🔮 Simulazione, 📄 un report dei costi di utilizzo (PDF) e 📊 un foglio di calcolo (CSV) per Excel o Google Sheets.</p>
+        <p>Tocca PASSA A PRO in alto. Ripristina acquisto riattiva Pro su un nuovo telefono con lo stesso account Google.</p>
 
         <h3>📄 PDF e formato carta</h3>
-        <p>📤 Share the manual nella scheda Manual trasforma questo manuale in un PDF da salvare, inviare per email o stampare. Con ⭐ Pro, 📄 Running-cost report (PDF) in ⚡ Appliances fa lo stesso per i tuoi costi.</p>
-        <p>📄 Paper: A4 o Letter. Viene impostato in base alla tua regione; toccalo per cambiarlo. Entrambi i PDF usano il formato carta mostrato.</p>
+        <p>📤 Condividi nella scheda Manuale trasforma questo manuale in un PDF da salvare, inviare per email o stampare. Con ⭐ Pro, 📄 Report costi (PDF) in ⚡ Apparecchi fa lo stesso per i tuoi costi.</p>
+        <p>📄 Carta: A4 o Letter. È impostata in base alla tua regione; toccala per cambiarla. Entrambi i PDF usano la carta indicata.</p>
 
         <h3>🔒 Privacy</h3>
-        <p>Nessun account, nessun accesso e nessuna pubblicità. I tuoi elettrodomestici e la tua tariffa sono conservati solo nella memoria dell'app su questo telefono. Appliance Cost Buddy non ha server e non richiede permessi, a parte quelli di Google Play per l'acquisto di Pro. Qualcosa lascia il telefono solo quando lo condividi tu.</p>
-        <p>Disinstallare l'app elimina tutto ciò che ha salvato. Google Play gestisce l'acquisto di Pro.</p>
+        <p>Nessun account, nessun accesso e nessuna pubblicità. I tuoi apparecchi e la tua tariffa sono conservati solo nella memoria dell'app su questo telefono. Appliance Cost Buddy non ha server e non richiede autorizzazioni, a parte quelle di Google Play per l'acquisto di Pro. Qualcosa lascia il telefono solo quando lo condividi tu.</p>
+        <p>Disinstallando l'app si elimina tutto ciò che ha salvato. L'acquisto di Pro è gestito da Google Play.</p>
 
         <h3>Informazioni</h3>
-        <p>Appliance Cost Buddy v1.5 (Build 6)</p>
+        <p>Appliance Cost Buddy v1.6 (Build 7)</p>
         <p>Editore: AppStack Studio</p>
 
         <h3>⚡ PERCHÉ APPLIANCE COST BUDDY</h3>
         <table class="rival-table">
             <tr><th>Domanda</th><th>Molti calcolatori di costi</th><th>Appliance Cost Buddy</th></tr>
             <tr><td>Il tuo prezzo</td><td>Spesso una media nazionale</td><td><strong>Solo il tuo prezzo dalla bolletta, nella tua valuta: mai una stima</strong></td></tr>
-            <tr><td>Standby</td><td>Spesso trascurato</td><td><strong>Costo dello standby per ogni elettrodomestico: quanto risparmi spegnendo dalla presa</strong></td></tr>
+            <tr><td>Standby</td><td>Spesso trascurato</td><td><strong>Costo dello standby per ogni apparecchio: quanto risparmi spegnendo dalla presa</strong></td></tr>
             <tr><td>Lavatrici, frigoriferi</td><td>Solo watt</td><td><strong>Watt e tempo, kWh per uso, o kWh all'anno dall'etichetta energetica</strong></td></tr>
             <tr><td>Pubblicità e account</td><td>Spesso pubblicità o un accesso</td><td><strong>Niente pubblicità, nessun account: tutto resta sul tuo telefono</strong></td></tr>
-            <tr><td>Prezzo</td><td>Abbonamenti mensili o annuali</td><td><strong>Gratis fino a 5 elettrodomestici; Pro è un unico pagamento per sempre (nessun abbonamento)</strong></td></tr>
+            <tr><td>Prezzo</td><td>Abbonamenti mensili o annuali</td><td><strong>Gratis fino a 5 apparecchi; Pro è un unico pagamento per sempre (nessun abbonamento)</strong></td></tr>
         </table>
         <ul>
             <li>💷 Costi a uso, al giorno, al mese e all'anno, dal più caro, con la quota di ciascuno sul totale.</li>
             <li>📋 Valori tipici di partenza per 19 elettrodomestici, chiaramente segnati come tipici.</li>
-            <li>🌙 Tariffe diurne e notturne, e 🔮 What if: vedi il risparmio prima di cambiare (Pro).</li>
+            <li>🌙 Tariffe diurne e notturne, e 🔮 Simulazione: vedi il risparmio prima di cambiare (Pro).</li>
             <li>🌍 La valuta e lo stile numerico del tuo telefono, oppure scegli un'altra valuta.</li>
         </ul>
         <h3>⚠️ DA SAPERE</h3>
         <ul>
             <li>Ogni costo è calcolato dai valori che scrivi: potenza × tempo × il tuo prezzo. L'app non misura i tuoi elettrodomestici.</li>
-            <li>Gli elettrodomestici con termostato (forno, stufa, ferro da stiro, frigorifero) non assorbono la piena potenza tutto il tempo: per loro, watts and time danno il costo massimo possibile. Un misuratore di energia a presa mostra l'uso reale.</li>
+            <li>Gli elettrodomestici con termostato (forno, stufa, ferro da stiro, frigorifero) non assorbono la piena potenza tutto il tempo: per loro, watt e tempo danno il costo massimo possibile. Un misuratore di energia a presa mostra l'uso reale.</li>
             <li>Un costo fisso (quota fissa) in bolletta non fa parte del costo di nessun elettrodomestico, quindi viene escluso.</li>
         </ul>
     </div>
+    <h2>Video di presentazione</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/it-appliance-cost-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/it-appliance-cost-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galleria degli screenshot</h2>
     <div class="screenshot-grid">
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/it-appliance-cost-buddy-list.jpg" alt="L'elenco degli elettrodomestici con i loro costi"><p><strong>1. Dove vanno i soldi</strong><br>Il costo all'anno e al mese di ogni elettrodomestico, dal più caro.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/appliance-cost-buddy-add.jpg" alt="Aggiungere un elettrodomestico"><p><strong>2. Aggiungi un elettrodomestico</strong><br>Watt e tempo, kWh per uso, o kWh all'anno dall'etichetta.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/appliance-cost-buddy-appliance.jpg" alt="I costi di un elettrodomestico"><p><strong>3. Ogni costo</strong><br>All'anno, al mese, al giorno, ogni ora di uso e il costo dello standby.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/it-appliance-cost-buddy-add.jpg" alt="Aggiungere un elettrodomestico"><p><strong>2. Aggiungi un elettrodomestico</strong><br>Watt e tempo, kWh per uso, o kWh all'anno dall'etichetta.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/it-appliance-cost-buddy-appliance.jpg" alt="I costi di un elettrodomestico"><p><strong>3. Ogni costo</strong><br>All'anno, al mese, al giorno, ogni ora di uso e il costo dello standby.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/it-appliance-cost-buddy-tariff.jpg" alt="Scrivere il prezzo per kWh"><p><strong>4. Il tuo prezzo, la tua valuta</strong><br>Il prezzo della tua bolletta: l'app non lo indovina mai.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Schermate: Appliance Cost Buddy su telefoni Samsung Galaxy, con valori di prova inventati.</p>

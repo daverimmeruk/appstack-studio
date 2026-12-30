@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #F5D0FE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #E879F9; border: 1px solid #E879F9; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #E879F9; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>⚡ Appliance Cost Buddy — 用户手册</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国际版</p>
-    <p class="app-lang-note">应用是英文的。按钮和标签页的名称在这里保持英文，与你在应用中看到的一样。</p>
+    <p class="app-lang-note">本应用提供中文版：将手机或仅将本应用设为中文（设置 › 应用 › Appliance Cost Buddy › 语言）。这里的按钮和画面名称与您在应用中看到的一致（应用使用繁体字）。</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/appliance-cost-buddy-feature-banner.png" alt="Appliance Cost Buddy：每件电器的运行成本" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/zh/index.html">&larr; 返回 AppStack Studio</a></p>
     <div>
@@ -117,88 +118,91 @@
 
     <div class="section-box">
         <h2>📖 Appliance Cost Buddy 手册</h2>
-        <p>以下内容是应用内手册（📖 Manual 标签页）的翻译，文字内容相同。</p>
+        <p>以下内容是应用内手册（📖 说明书 标签页）的翻译，文字内容相同。</p>
 
-        <h3>👋 Appliance Cost Buddy 能做什么</h3>
-        <p>Appliance Cost Buddy 会算出家里每件电器的运行成本：每次使用、每天、每月和每年，再加上让它保持待机的成本。列表把最贵的排在最前，并显示每件电器占总额的比例，让你看清钱花在了哪里。</p>
-        <p>所有结果都根据你输入的数字算出：电器标签上的功率或能耗、你使用它的时长，以及账单上的电价。应用从不猜测你的电价。所有内容都保存在你的手机上：无需账号，没有广告。</p>
+        <h3>👋 Appliance Cost Buddy 的⁠功⁠能</h3>
+        <p>Appliance Cost Buddy 会计算家中每台电器的使用费用：每次、每天、每月和每年，以及让电器待机的费用。清单由费用最高的排起，并显示每台占总计的比例，让您看出钱花在哪里。</p>
+        <p>一切都依您输入的数值计算：电器标签上的功率或电量、使用时间，以及帐单上的价格。应用绝不会猜测您的价格。所有资料都只保存在您的手机上：不需帐户，也没有广告。</p>
 
-        <h3>🧾 你的电价</h3>
-        <p>在 🧾 Tariff 上，输入电费账单或电力供应商应用里每 kWh（千瓦时）的价格，含税，与账单一致。按账单上的写法输入即可。对于英镑、欧元、兰特以及美国、加拿大、澳大利亚或新西兰元，在“I type the price in”下选择你是按英镑、欧元等输入，还是按便士或分输入（例如 24.5）。其他所有货币都按主单位输入（例如 0.30，而不是 30）。</p>
-        <p>应用使用你手机的货币，并按你手机的习惯书写数字。如有需要，可以在 🧾 Tariff 上更改货币；应用从不换算价格，所以请用新货币重新输入价格。</p>
-        <p>在输入电价之前，应用只显示能耗（kWh），不显示成本。</p>
-        <p>账单上的固定费用（每日或每月的固定收费）不算在任何电器的成本里：无论你用多少都要付，所以应用不计入。当你的电价变化时，输入新价格，所有成本会重新计算。</p>
+        <h3>🧾 您的价格</h3>
+        <p>在「🧾 电价」中，输入电费帐单或电力公司应用上每 1 kWh（千瓦时）的价格，含税，与帐单所列相同。请依帐单的单位输入。使用英镑、欧元、南非兰特，以及美元、加币、澳币或纽西兰币时，请在「价格的输入单位」中选择以英镑、欧元等输入，还是以便士或分输入（例如 24.5）。其他货币一律依帐单以主要单位输入（例如 0.30，日圆则为 31）。</p>
+        <p>应用使用您手机的货币，并依手机的方式显示数字。如有需要，可在「🧾 电价」中变更货币；应用不会换算价格，因此请以新货币重新输入价格。</p>
+        <p>在输入价格之前，应用只显示电量（kWh），不显示费用。</p>
+        <p>帐单上的固定费用（每日或每月的基本费）不属于任何电器的费用：无论用多少电都要支付，因此应用不会计入。价格变动时，请输入新价格，所有费用都会重新计算。</p>
 
-        <h3>➕ 添加电器</h3>
-        <p>在 ⚡ Appliances 上，点 ➕ Add an appliance 并输入名称。然后选择计算方式：</p>
+        <h3>➕ 如何新增电器</h3>
+        <p>在「⚡ 电器」中，轻触「➕ 新增电器」并输入名称。然后选择计算方式：</p>
         <ul>
-            <li>Watts and time：标签或插座上的功率（瓦，W）、每天开多久，以及每周几天。一直开着的电器请输入 24 小时。1 kW 等于 1,000 W。</li>
-            <li>kWh per use：适用于洗衣机、洗碗机或滚筒烘干机，输入一次使用的能耗（在标签上，或用插入式电表测得）以及每周使用次数。</li>
-            <li>kWh a year：适用于冰箱或冷冻柜，输入其能效标签上的数字。</li>
+            <li>瓦数和时间：标签或插头上以瓦（W）标示的功率、每天开启多久，以及每周使用几天。一直开启的电器请输入 24 小时。1 kW 等于 1,000 W。</li>
+            <li>每次 kWh：洗衣机、洗碗机或滚筒式乾衣机请输入每次使用的电量（标示在标签上，或用插座式电量计测量）和每周使用次数。</li>
+            <li>每年 kWh：冰箱或冷冻柜请输入能源标签上的数值。</li>
         </ul>
-        <p>📋 Start from a typical appliance 会为水壶、电视、烤箱等填入典型数值。它们只是起点，在你修改之前都会标明为典型值：你电器上的标签才有真实数据。</p>
+        <p>「📋 从常见电器开始」会填入电热水壶、电视、烤箱等电器的典型数值。这些只是起点，在您修改之前都会标示为典型数值：实际数值请看您电器上的标签。</p>
 
         <h3>🔌 待机</h3>
-        <p>许多电器在关机但仍插着电时会耗一点电：待机的电视、微波炉的时钟。对于 Watts and time，请输入待机功率（瓦）（来自说明书或插入式电表）。应用会把它算在一周中电器没有开着的其余时间。</p>
-        <p>卡片会显示每年的待机成本：也就是在墙上开关处关掉它能省下的钱。</p>
+        <p>许多电器关闭后只要还插着电，就会消耗少量电力：例如待机中的电视、微波炉上的时钟。使用「瓦数和时间」时，请输入待机瓦数（可查阅电器说明书或用插座式电量计测量）。应用会计入一周中电器未开启的其余时间。</p>
+        <p>卡片会显示每年的待机费用：这就是从插座关闭可省下的金额。</p>
 
-        <h3>📋 列表和总额</h3>
-        <p>在 ⚡ Appliances 顶部是所有电器的总额：每年、每月，以及以 kWh 计的能耗。每张卡片显示你的使用方式、每年和每月的成本、占总额的比例，以及每使用一小时或每次使用的成本。</p>
-        <p>点一张卡片即可 ✏️ 修改、查看 🔮 What if (Pro)，或 ❌ 删除。</p>
-        <p>带恒温器的电器（烤箱、取暖器、熨斗、冰箱）并不会一直满功率运行。对它们来说，Watts and time 给出的是可能的最高成本；插入式电表能显示真实用电量。</p>
+        <h3>📋 清单和总计</h3>
+        <p>「⚡ 电器」顶端显示所有电器的总计：每年、每月的费用，以及以 kWh 计的电量。每张卡片会显示使用方式、每年和每月的费用、占总计的比例，以及每小时或每次使用的费用。</p>
+        <p>轻触卡片即可使用「✏️ 变更」、「🔮 假设试算」（Pro）或「❌ 删除」。</p>
+        <p>有温控器的电器（烤箱、电暖器、熨斗、冰箱）不会一直以全功率运转。对这些电器来说，以瓦数和时间算出的是可能的最高费用；插座式电量计可显示实际用量。</p>
 
-        <h3>🌙 日间和夜间电价</h3>
-        <p>有些电价方案夜间更便宜，例如英国的 Economy 7。使用 ⭐ Pro，可以在 🧾 Tariff 上开启日间和夜间电价，输入账单上的两种电价，以及夜间电价每天持续几个小时（例如 7）。然后每件电器会有一个框，用来填写它有多少用电发生在夜间（例如夜间定时运行的洗衣机填 100%）。待机日夜都在进行，所以夜间那几个小时按夜间电价计算，其余时间按日间电价计算。</p>
-        <p>一直开着的电器（冰箱、路由器）一开始按夜间时段在一天中所占的比例计算，例如 7 小时为 29%。如果你的情况不同，请修改。</p>
-        <p>你的夜间时段写在账单上或供应商的网站上。</p>
+        <h3>🌙 日夜电价</h3>
+        <p>有些电价方案在夜间较便宜，例如英国的 Economy 7。使用 ⭐ Pro 时，请在「🧾 电价」中开启日夜电价，并输入帐单上的两种电价，以及夜间电价每天持续几小时（例如 7）。接着，每台电器都会有一个栏位，可输入夜间使用的比例（例如在夜间定时运转的洗衣机为 100%）。待机不分日夜，因此这些小时以夜间电价计算，其余时间以日间电价计算。</p>
+        <p>一直开启的电器（冰箱、路由器）一开始会填入夜间时段占一天的比例，例如 7 小时为 29%。如果您的情况不同，请自行修改。</p>
+        <p>夜间时段可在帐单或电力公司网站上查到。</p>
 
-        <h3>🔮 What if</h3>
-        <p>使用 ⭐ Pro，点一件电器并选择 🔮 What if。修改时间、天数、功率（例如换成更新的型号），或关闭待机，立刻就能看到新的年度成本和节省的金额。在你点 Keep the new figures 之前，什么都不会改变。</p>
+        <h3>🔮 假设试算</h3>
+        <p>使用 ⭐ Pro 时，轻触电器并选择「🔮 假设试算」。变更时间、天数、瓦数（例如较新的机型）或关闭待机，即可立即查看新的每年费用和省下的金额。在您轻触「✅ 采用新数值」之前，不会变更任何内容。</p>
 
-        <h3>⭐ Free 与 Pro</h3>
-        <p>免费版：最多 5 件电器、你自己的电价和货币、每次使用/每天/每月/每年的成本、待机成本、典型数值以及总额。没有广告。</p>
-        <p>Pro（一次付费，无需订阅）：电器数量不限、🌙 日间和夜间电价、🔮 What if、📄 运行成本报告（PDF）和 📊 电子表格（CSV），可用于 Excel 或 Google Sheets。</p>
-        <p>点按顶部的 GO PRO。Restore purchase 可以在新手机上用同一个 Google 账号找回 Pro。</p>
+        <h3>⭐ 免费版和 Pro</h3>
+        <p>免费版：最多 5 台电器、您的价格和货币、每次、每天、每月和每年的费用、待机费用、典型数值和总计。没有广告。</p>
+        <p>Pro（单次付款，无需订阅）：不限数量的电器、🌙 日夜电价、🔮 假设试算、📄 费用报告（PDF），以及适用于 Excel 或 Google Sheets 的 📊 试算表（CSV）。</p>
+        <p>轻触顶端的「升级 Pro」。「恢复购买」可在使用相同 Google 帐户的新手机上找回 Pro。</p>
 
         <h3>📄 PDF 和纸张大小</h3>
-        <p>Manual 标签页上的 📤 Share the manual 会把这份手册做成 PDF，可保存、发邮件或打印。使用 ⭐ Pro，⚡ Appliances 上的 📄 Running-cost report (PDF) 会对你的成本做同样的事。</p>
-        <p>📄 Paper：A4 或 Letter。它根据你所在的地区设定；点一下即可更改。两种 PDF 都使用它所显示的纸张。</p>
+        <p>「📖 说明书」分页中的「📤 分享说明书」会将本说明书制作成 PDF，方便储存、以电子邮件寄送或列印。使用 ⭐ Pro 时，「⚡ 电器」中的「📄 费用报告（PDF）」也能为您的费用做同样的事。</p>
+        <p>📄 纸张：A4 或 Letter。依您的地区设定；轻触即可变更。两种 PDF 都使用按钮上显示的纸张。</p>
 
-        <h3>🔒 隐私</h3>
-        <p>无需账号，无需登录，没有广告。你的电器和电价只保存在这部手机上应用自己的存储空间里。Appliance Cost Buddy 没有服务器，除了 Google Play 用于 Pro 购买的权限外，不需要任何权限。只有当你分享时，内容才会离开手机。</p>
-        <p>卸载应用会删除它保存的所有内容。Pro 的购买由 Google Play 处理。</p>
+        <h3>🔒 隐私权</h3>
+        <p>不需帐户、不用登入，也没有广告。您的电器和电价只保存在这支手机上应用自己的储存空间中。Appliance Cost Buddy 没有伺服器，除了购买 Pro 所需的 Google Play 权限外，不需要任何权限。只有在您分享时，资料才会离开手机。</p>
+        <p>解除安装应用会删除其储存的所有资料。Pro 的购买由 Google Play 处理。</p>
 
         <h3>关于</h3>
-        <p>Appliance Cost Buddy v1.5 (Build 6)</p>
-        <p>发布者：AppStack Studio</p>
+        <p>Appliance Cost Buddy v1.6（建置 7）</p>
+        <p>发行者：AppStack Studio</p>
 
         <h3>⚡ 为什么选择 APPLIANCE COST BUDDY</h3>
         <table class="rival-table">
             <tr><th>问题</th><th>许多成本计算器</th><th>Appliance Cost Buddy</th></tr>
             <tr><td>你的电价</td><td>往往是全国平均值</td><td><strong>只用你账单上自己的电价，用你自己的货币：从不猜测</strong></td></tr>
             <tr><td>待机</td><td>往往被忽略</td><td><strong>每件电器的待机成本：在墙上开关处关掉能省多少</strong></td></tr>
-            <tr><td>洗衣机、冰箱</td><td>只有瓦数</td><td><strong>Watts and time、kWh per use，或根据能效标签的 kWh a year</strong></td></tr>
+            <tr><td>洗衣机、冰箱</td><td>只有瓦数</td><td><strong>瓦数和时间、每次 kWh，或根据能效标签的每年 kWh</strong></td></tr>
             <tr><td>广告和账号</td><td>往往有广告或要求登录</td><td><strong>没有广告，无需账号：所有内容都留在你的手机上</strong></td></tr>
             <tr><td>价格</td><td>按月或按年订阅</td><td><strong>最多 5 件电器免费；Pro 一次付费，终身使用（无需订阅）</strong></td></tr>
         </table>
         <ul>
             <li>💷 每次使用、每天、每月和每年的成本，最贵的排在最前，并显示各自占总额的比例。</li>
             <li>📋 19 种电器的典型起始数值，并清楚标明为典型值。</li>
-            <li>🌙 日间和夜间电价，以及 🔮 What if：改动之前先看到能省多少（Pro）。</li>
+            <li>🌙 日间和夜间电价，以及 🔮 假设试算：改动之前先看到能省多少（Pro）。</li>
             <li>🌍 使用你手机的货币和数字格式，或选择其他货币。</li>
         </ul>
         <h3>⚠️ 请注意</h3>
         <ul>
             <li>每一项成本都根据你输入的数字算出：功率 × 时间 × 你的电价。应用不会测量你的电器。</li>
-            <li>带恒温器的电器（烤箱、取暖器、熨斗、冰箱）并不会一直满功率运行：对它们来说，Watts and time 给出的是可能的最高成本。插入式电表能显示真实用电量。</li>
-            <li>账单上的固定（standing）费用不算在任何电器的成本里，所以不计入。</li>
+            <li>带恒温器的电器（烤箱、取暖器、熨斗、冰箱）并不会一直满功率运行：对它们来说，瓦数和时间给出的是可能的最高成本。插入式电表能显示真实用电量。</li>
+            <li>账单上的固定费用不算在任何电器的成本里，所以不计入。</li>
         </ul>
     </div>
+    <h2>介绍视频</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/zh-appliance-cost-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/zh-appliance-cost-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>应用截图展示</h2>
     <div class="screenshot-grid">
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/zh-appliance-cost-buddy-list.jpg" alt="带成本的电器列表"><p><strong>1. 钱花在哪里</strong><br>每件电器每年和每月的成本，最贵的排在最前。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/appliance-cost-buddy-add.jpg" alt="添加电器"><p><strong>2. 添加电器</strong><br>Watts and time、kWh per use，或标签上的 kWh a year。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/appliance-cost-buddy-appliance.jpg" alt="一件电器的成本"><p><strong>3. 每项成本</strong><br>每年、每月、每天、每使用一小时，以及待机成本。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/zh-appliance-cost-buddy-add.jpg" alt="添加电器"><p><strong>2. 添加电器</strong><br>瓦数和时间、每次 kWh，或标签上的每年 kWh。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/zh-appliance-cost-buddy-appliance.jpg" alt="一件电器的成本"><p><strong>3. 每项成本</strong><br>每年、每月、每天、每使用一小时，以及待机成本。</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/appliance-cost-buddy/zh-appliance-cost-buddy-tariff.jpg" alt="输入每 kWh 的电价"><p><strong>4. 你的电价，你的货币</strong><br>账单上的电价：应用从不猜测。</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">截图：Samsung Galaxy 手机上的 Appliance Cost Buddy，使用的是编造的测试数字。</p>
