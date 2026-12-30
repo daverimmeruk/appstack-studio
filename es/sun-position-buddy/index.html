@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #FEF3C7; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 15px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #FDE68A; border: 1px solid #FDE68A; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #FDE68A; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>☀️ Sun Position Buddy — Manual de usuario</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versión internacional</p>
-    <p class="app-lang-note">La app está en inglés. Los nombres de botones y pestañas se muestran aquí en inglés, tal como los verás en la app.</p>
+    <p class="app-lang-note">Esta app está en español: pon tu teléfono, o solo esta app, en español (Ajustes › Aplicaciones › Sun Position Buddy › Idioma). Los nombres de los botones y de las pantallas aparecen aquí tal como los ves en la app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/sun-position-buddy/sun-position-buddy-feature-banner.png" alt="Sun Position Buddy: salida del sol, puesta y sombras" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/es/index.html">&larr; Volver a AppStack Studio</a></p>
     <div>
@@ -119,55 +120,55 @@
         <h2>📖 Manual de Sun Position Buddy</h2>
         <p>Todo lo que sigue es el mismo texto del Manual de la app (pestaña 📖 Manual), traducido.</p>
         <h3>👋 Qué hace Sun Position Buddy</h3>
-        <p>Calcula dónde está el sol en el cielo (a qué altura y en qué dirección), cuándo sale y se pone, y lo largas que son las sombras, para cualquier lugar y día.</p>
-        <p>Todo se calcula a partir de la fecha, la hora y el lugar con el método de la NOAA (la Administración Nacional Oceánica y Atmosférica de EE. UU.), no se mide. La salida y la puesta del sol difieren como mucho en un minuto. Las colinas, los árboles y los edificios pueden ocultar el sol antes de la puesta calculada.</p>
+        <p>Calcula dónde está el sol en el cielo (a qué altura y en qué dirección), cuándo sale y se pone y qué longitud tienen las sombras, para cualquier lugar y día.</p>
+        <p>Todo se calcula a partir de la fecha, la hora y el lugar con el método de la NOAA (la Administración Nacional Oceánica y Atmosférica de EE. UU.), no se mide. La salida y la puesta del sol tienen como mucho un minuto de error. Colinas, árboles y edificios pueden ocultar el sol antes de la puesta calculada.</p>
 
         <h3>📍 Tu lugar</h3>
-        <p>📍 Use my location pide a Android una sola vez tu posición aproximada y luego vuelve a apagar la ubicación. Lo aproximado basta de sobra para el sol: unos pocos kilómetros suponen mucho menos de un minuto de diferencia.</p>
-        <p>⌨️ Enter a place te permite escribir una latitud y una longitud en su lugar (sur y oeste son negativos), por ejemplo una casa de vacaciones o una vivienda que piensas comprar, con un nombre opcional. El lugar se guarda hasta que lo cambies.</p>
+        <p>📍 Usar ubicación pide a Android una sola vez tu posición aproximada y luego vuelve a desactivar la ubicación. Para el sol basta con una posición aproximada: unos pocos kilómetros cambian bastante menos de un minuto.</p>
+        <p>⌨️ Escribir lugar te permite escribir una latitud y una longitud (el sur y el oeste son negativos), por ejemplo una casa de vacaciones o una casa que piensas comprar, con un nombre opcional. El lugar se guarda hasta que lo cambies.</p>
 
-        <h3>☀️ Now</h3>
-        <p>La línea superior dice dónde está el sol ahora: cuántos grados sobre el horizonte y en qué dirección (por ejemplo SSO, 205°, medido desde el norte verdadero). Se actualiza cada 30 segundos.</p>
-        <p>El dial del cielo muestra el cielo visto desde arriba: el borde es el horizonte, el centro es justo encima de ti y los anillos son 30° y 60° de altura. La línea naranja es la trayectoria del sol hoy, el punto es el sol ahora y las marcas cortas del borde son donde sale y se pone.</p>
-        <p>🧭 Gira el dial con el teléfono: sujeta el teléfono en plano y el dial gira de modo que la dirección hacia la que miras queda arriba (flecha negra). La brújula del teléfono puede desviarse 10° o más cerca de metales, imanes o coches. 🧭 Compass off vuelve a poner el norte arriba. La brújula solo funciona mientras ☀️ Now está abierto.</p>
-        <p>🗓️ Today muestra la salida y la puesta del sol con sus direcciones, las horas de luz, lo más alto que llega el sol (al mediodía solar) y la hora dorada.</p>
+        <h3>☀️ Ahora</h3>
+        <p>La línea de arriba indica dónde está el sol ahora: cuántos grados sobre el horizonte y en qué dirección (por ejemplo SSO, es decir sur-suroeste, 205°, medido desde el norte geográfico). Se actualiza cada 30 segundos.</p>
+        <p>La esfera del cielo muestra el cielo visto desde arriba: el borde es el horizonte, el centro está justo encima de ti y los anillos están a 30° y 60° de altura. La línea naranja es el recorrido del sol hoy, el punto es el sol ahora y las marcas cortas del borde indican por dónde sale y se pone.</p>
+        <p>🧭 Girar la esfera con el teléfono: sujeta el teléfono en horizontal y la esfera gira para que la dirección a la que miras quede arriba (flecha negra). Cerca de metales, imanes o coches, la brújula del teléfono puede desviarse 10° o más. 🧭 Desactivar brújula vuelve a poner el norte arriba. La brújula solo funciona mientras ☀️ Ahora está abierto.</p>
+        <p>🗓️ Hoy muestra la salida y la puesta del sol con sus direcciones, las horas de luz, la altura máxima del sol (al mediodía solar) y la hora dorada.</p>
 
         <h3>✨ Hora dorada</h3>
         <p>La hora dorada es cuando el sol está bajo, a menos de 6° sobre el horizonte: la luz es suave y cálida, buena para fotos. Por la mañana va desde la salida del sol hasta que el sol llega a 6°, y por la tarde desde que baja de 6° hasta la puesta. En invierno, lejos del ecuador, el sol puede quedarse por debajo de 6° todo el día.</p>
 
-        <h3>📅 Day</h3>
-        <p>◀ Day before y Day after ▶ pasan de un día a otro, y 📅 Pick a date salta a cualquier fecha. Cada día muestra sus horas, su dial del cielo y el sol hora a hora: altura, dirección y lo larga que es una sombra (×2 significa el doble de la altura del objeto).</p>
-        <p>Free muestra hoy y los próximos 7 días; Pro muestra cualquier fecha, pasada o futura. El día que eliges también se usa en 🌳 Shadow.</p>
+        <h3>📅 Día</h3>
+        <p>◀ Día anterior y Día siguiente ▶ pasan de un día a otro, y 📅 Elegir una fecha salta a cualquier fecha. Cada día muestra sus horas, su esfera del cielo y el sol hora a hora: altura, dirección y longitud de la sombra (×2 significa el doble de la altura del objeto).</p>
+        <p>La versión gratis muestra hoy y los próximos 7 días; Pro muestra cualquier fecha, pasada o futura. El día que elijas también se usa en 🌳 Sombra.</p>
 
-        <h3>🌳 Shadow</h3>
-        <p>Fija la altura de algo (✏️ Change the height: una valla, un árbol, un muro o una casa) y desliza la hora del día. Ves lo larga que es su sombra en terreno llano y hacia dónde apunta. La sombra más corta del día es al mediodía solar. Una pendiente hace una sombra más corta o más larga.</p>
-        <p>📏 Units: las longitudes se muestran en metros con los pies entre paréntesis, o en pies con los metros entre paréntesis. La app empieza con la unidad habitual de tu país; Show feet first / Show metres first cambia. Las horas siguen el ajuste de 12 o 24 horas de tu teléfono y su zona horaria. Las direcciones son grados desde el norte verdadero.</p>
+        <h3>🌳 Sombra</h3>
+        <p>Fija la altura de algo (✏️ Cambiar la altura: una valla, un árbol, un muro o una casa) y desliza la hora del día. Verás qué longitud tiene su sombra en terreno llano y hacia dónde apunta. La sombra más corta del día es al mediodía solar. Una pendiente hace la sombra más corta o más larga.</p>
+        <p>📏 Unidades: las longitudes se muestran en metros con pies entre paréntesis, o en pies con metros entre paréntesis. La app empieza con la unidad habitual de tu país; Mostrar primero pies / Mostrar primero metros la cambia. Las horas siguen el ajuste de 12 o 24 horas y la zona horaria de tu teléfono. Las direcciones son grados desde el norte geográfico.</p>
 
         <h3>💡 Consejos</h3>
         <ul>
-            <li>Para paneles solares, la altura del sol al mediodía del 21 de diciembre y del 21 de junio muestra lo más bajo y lo más alto que llega.</li>
-            <li>Para un jardín, comprueba dónde cae la sombra de la casa o de una valla por la tarde en primavera y verano.</li>
-            <li>Las horas están en la zona horaria de este teléfono, incluso para un lugar introducido en otro país.</li>
+            <li>Para paneles solares, la altura del sol a mediodía el 21 de diciembre y el 21 de junio muestra lo más bajo y lo más alto que llega.</li>
+            <li>Para un jardín, mira dónde cae la sombra de la casa o de una valla por la tarde en primavera y verano.</li>
+            <li>Las horas están en la zona horaria de este teléfono, incluso para un lugar escrito de otro país.</li>
         </ul>
 
         <h3>📄 El manual en PDF</h3>
-        <p>📤 Share the manual, en la parte superior de la pestaña 📖 Manual, genera este manual como PDF para guardar, enviar por correo o imprimir.</p>
-        <p>📄 Paper: A4 o Letter es el botón bajo esta sección en la pestaña Manual. Se establece según tu región; tócalo para cambiarlo. El PDF usa el papel que muestra.</p>
+        <p>📤 Compartir manual, arriba en la pestaña 📖 Manual, crea este manual en PDF para guardarlo, enviarlo por correo o imprimirlo.</p>
+        <p>📄 Papel: A4 o Letter es el botón que hay debajo de esta sección en la pestaña Manual. Se ajusta según tu región; tócalo para cambiarlo. El PDF usa el papel que se muestra aquí.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Un solo pago para siempre, sin suscripción:</p>
+        <p>Un único pago de por vida, sin suscripción:</p>
         <ul>
-            <li>📅 Cualquier fecha, pasada o futura (Free: hoy y los próximos 7 días)</li>
-            <li>📊 Comparte un día como hoja de cálculo (CSV): la altura, la dirección y la sombra del sol cada 15 minutos</li>
-            <li>📆 Todo un año de salida del sol, puesta, horas de luz y altura al mediodía como hoja de cálculo (CSV)</li>
+            <li>📅 Cualquier fecha, pasada o futura (gratis: hoy y los próximos 7 días)</li>
+            <li>📊 Compartir un día como hoja de cálculo (CSV): la altura, la dirección y la sombra del sol cada 15 minutos</li>
+            <li>📆 Todo un año de salidas y puestas del sol, horas de luz y altura a mediodía como hoja de cálculo (CSV)</li>
         </ul>
-        <p>Toca GO PRO en la parte superior. Restore purchase recupera Pro en un teléfono nuevo con la misma cuenta de Google.</p>
+        <p>Toca HAZTE PRO arriba. Restaurar compra recupera Pro en un teléfono nuevo con la misma cuenta de Google.</p>
 
         <h3>🔒 Privacidad</h3>
-        <p>Sin cuenta y sin anuncios. La app no usa internet por sí misma. Tu lugar y tus ajustes se quedan en este teléfono. La ubicación es aproximada y solo se usa cuando tocas 📍 Use my location. Algo solo sale de tu teléfono cuando lo compartes (una hoja de cálculo o el manual).</p>
+        <p>Sin cuenta y sin anuncios. La app no usa internet por sí misma. Tu lugar y tus ajustes se quedan en este teléfono. La ubicación es aproximada y solo se usa cuando tocas 📍 Usar ubicación. Algo solo sale de tu teléfono cuando lo compartes (una hoja de cálculo o el manual).</p>
 
         <h3>Acerca de</h3>
-        <p>Sun Position Buddy v1.5 (Build 6)</p>
+        <p>Sun Position Buddy v1.6 (compilación 7)</p>
         <p>Editor: AppStack Studio</p>
 
         <h3>☀️ POR QUÉ SUN POSITION BUDDY</h3>
@@ -188,12 +189,15 @@
         </ul>
     </div>
 
+    <h2>Vídeo de presentación</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/sun-position-buddy/es-sun-position-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/sun-position-buddy/es-sun-position-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galería de capturas de la app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/sun-position-buddy/es-sun-position-buddy-now.jpg" alt="El sol ahora"><p><strong>1. Now</strong><br>Dónde está el sol y su trayectoria de hoy en el dial del cielo.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/sun-position-buddy/es-sun-position-buddy-day.jpg" alt="Cualquier día"><p><strong>2. Day</strong><br>La salida y la puesta del sol y el sol hora a hora.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/sun-position-buddy/es-sun-position-buddy-shadow.jpg" alt="Longitud de la sombra"><p><strong>3. Shadow</strong><br>Lo larga que es una sombra y hacia dónde apunta.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/sun-position-buddy/es-sun-position-buddy-manual.jpg" alt="El manual"><p><strong>4. The manual</strong><br>Todo explicado, en la app y como PDF.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/sun-position-buddy/es-sun-position-buddy-now.jpg" alt="El sol ahora"><p><strong>1. Ahora</strong><br>Dónde está el sol y su trayectoria de hoy en el dial del cielo.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/sun-position-buddy/es-sun-position-buddy-day.jpg" alt="Cualquier día"><p><strong>2. Día</strong><br>La salida y la puesta del sol y el sol hora a hora.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/sun-position-buddy/es-sun-position-buddy-shadow.jpg" alt="Longitud de la sombra"><p><strong>3. Sombra</strong><br>Lo larga que es una sombra y hacia dónde apunta.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/sun-position-buddy/es-sun-position-buddy-manual.jpg" alt="El manual"><p><strong>4. El manual</strong><br>Todo explicado, en la app y como PDF.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Capturas de pantalla: Sun Position Buddy 1.0 en teléfonos Samsung Galaxy, en el lugar real de cada teléfono.</p>
 
