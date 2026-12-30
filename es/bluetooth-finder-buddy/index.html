@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #C7D2FE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #A5B4FC; border: 1px solid #A5B4FC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #A5B4FC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>📡 Bluetooth Finder Buddy — Manual de usuario</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versión internacional</p>
-    <p class="app-lang-note">La app está en inglés. Los nombres de botones y pestañas se muestran aquí en inglés, tal como los verás en la app.</p>
+    <p class="app-lang-note">Esta app está en español: pon tu teléfono, o solo esta app, en español (Ajustes › Aplicaciones › Bluetooth Finder Buddy › Idioma). Los nombres de los botones y de las pantallas aparecen aquí tal como los ves en la app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/bluetooth-finder-buddy-feature-banner.png" alt="Bluetooth Finder Buddy: encuentra auriculares, relojes y rastreadores" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/es/index.html">&larr; Volver a AppStack Studio</a></p>
     <div>
@@ -119,82 +120,82 @@
         <h2>📖 Manual de Bluetooth Finder Buddy</h2>
         <p>Todo lo que sigue es el mismo texto del Manual de la app (pestaña 📖 Manual), traducido.</p>
         <h3>👋 Qué hace Bluetooth Finder Buddy</h3>
-        <p>Lista los dispositivos Bluetooth que tu teléfono oye ahora mismo, con la intensidad de cada señal, y te ayuda a caminar hacia uno perdido: una señal más fuerte suele significar que estás más cerca.</p>
-        <p>Toda señal que aparece en la app es una que midió tu teléfono. Bluetooth no puede medir la distancia, así que la app nunca muestra metros ni pies: muestra la señal en dBm y un nivel (Hot, Warm, Cool o Cold).</p>
+        <p>Muestra la lista de dispositivos Bluetooth que tu teléfono detecta ahora mismo, con la intensidad de cada señal, y te ayuda a caminar hacia uno perdido: una señal más fuerte suele significar que estás más cerca.</p>
+        <p>Cada señal de la app es una que midió tu teléfono. Bluetooth no puede medir distancias, así que la app nunca muestra metros ni pies: muestra la señal en dBm y un nivel (Caliente, Templado, Fresco o Frío).</p>
 
         <h3>✅ Antes de empezar</h3>
         <ul>
-            <li>Bluetooth debe estar activado. Si está desactivado, la app lo dice y te abre los ajustes de Bluetooth.</li>
-            <li>Android pide Nearby devices. Bluetooth Finder Buddy lo usa solo para oír los dispositivos cercanos, nunca para saber dónde estás. En Android 11 y anteriores, Android lo llama Location, y Location debe estar activada para que funcione la búsqueda.</li>
-            <li>El dispositivo perdido debe estar encendido, tener algo de batería y estar dentro del alcance de Bluetooth: a menudo de 10 a 30 m (unos 30 a 100 pies) en interiores, menos a través de paredes.</li>
+            <li>Bluetooth debe estar activado. Si está desactivado, la app lo indica: toca Abrir los ajustes de Bluetooth para activarlo.</li>
+            <li>Android pide el permiso Dispositivos cercanos. Bluetooth Finder Buddy lo usa solo para detectar dispositivos cerca de ti, nunca para saber dónde estás. En Android 11 y anteriores, Android lo llama Ubicación, y la Ubicación debe estar activada para que la búsqueda funcione.</li>
+            <li>El dispositivo perdido debe estar encendido, tener algo de batería y estar dentro del alcance de Bluetooth: a menudo de 10 a 30 m (unos 30 a 100 pies) en interiores, menos a través de paredes.</li>
         </ul>
 
-        <h3>📡 Nearby</h3>
-        <p>La app se abre sin buscar. Toca ▶️ Start y aparecen los dispositivos que oye tu teléfono, los más fuertes primero, cada uno con su nombre, su señal en dBm, su nivel y cuándo se oyó por última vez. Toca ⏹ Stop cuando termines; salir de la app también la detiene, y también 10 minutos sin tocar la pantalla (para ahorrar batería). La pantalla se queda encendida mientras busca.</p>
-        <p>Muchos dispositivos no envían un nombre. Aparecen como Unnamed device, o Unnamed Apple device (o Samsung, Google y otros) cuando el dispositivo envía el código Bluetooth de su fabricante. Hide unnamed devices los oculta; Show unnamed devices los recupera.</p>
-        <p>Un dispositivo que no se ha oído en 10 segundos se muestra en gris, con hace cuánto se oyó: no se muestra ningún número viejo como si fuera actual.</p>
-        <p>Paired with this phone lista los dispositivos que has emparejado en los ajustes de Bluetooth de Android. Un dispositivo conectado a tu teléfono a menudo deja de emitir, así que puede no aparecer en la búsqueda hasta que lo desconectes.</p>
+        <h3>📡 Cercanos</h3>
+        <p>La app se abre sin buscar. Toca ▶️ Iniciar y aparecen los dispositivos que detecta tu teléfono, el más fuerte primero, cada uno con su nombre, su señal en dBm, su nivel y cuándo se detectó por última vez. Toca ⏹ Detener cuando termines; salir de la app también la detiene, igual que 10 minutos sin tocar la pantalla (para ahorrar batería). La pantalla sigue encendida mientras busca.</p>
+        <p>Muchos dispositivos no envían un nombre. Aparecen como Dispositivo sin nombre, o Dispositivo Apple sin nombre (o Samsung, Google y otros) cuando el dispositivo envía el código Bluetooth de su fabricante. Ocultar dispositivos sin nombre los oculta; Mostrar dispositivos sin nombre los vuelve a mostrar.</p>
+        <p>Un dispositivo que no se ha detectado durante 10 segundos se muestra en gris, con el tiempo que hace que se detectó: ningún número antiguo se muestra como si fuera actual. Mientras la app busca, un dispositivo no detectado durante 10 minutos sale de la lista. Los recordados, los vinculados y el que está en 🎯 Buscar se quedan.</p>
+        <p>La sección Vinculados a este teléfono muestra los dispositivos que vinculaste en los ajustes de Bluetooth de Android. Un dispositivo conectado a tu teléfono suele dejar de emitir, así que puede no aparecer en la búsqueda hasta que lo desconectes.</p>
 
-        <h3>🎯 Find: más caliente o más frío</h3>
-        <p>Toca un dispositivo en 📡 Nearby (o 🎯 Find en un dispositivo recordado) para seguir su señal.</p>
+        <h3>🎯 Buscar: más caliente o más frío</h3>
+        <p>Toca un dispositivo en 📡 Cercanos (o 🎯 Buscar en un dispositivo recordado) para seguir su señal.</p>
         <ul>
-            <li>El número grande es el valor central de las lecturas de los últimos 4 segundos, así que una lectura rara no lo mueve. Si no se oyó nada en esos 4 segundos, muestra la última lectura hasta 10 segundos.</li>
-            <li>El nivel: 🔥 Hot (-60 dBm o más fuerte), 🟠 Warm (-61 a -72), 🔵 Cool (-73 a -85), 🧊 Cold (más débil que -85).</li>
-            <li>La flecha compara los últimos 3 segundos con los 3 segundos anteriores: ↑ Warmer o ↓ Colder si hay un cambio de 4 dB o más; si no, About the same. Hasta que haya lecturas en ambos, dice Keep moving slowly.</li>
-            <li>El gráfico muestra los últimos 60 segundos: cada punto tenue es una lectura, y la línea es su valor central durante 2 segundos. Los huecos significan que el teléfono no oyó nada en ese momento.</li>
+            <li>El número grande es el valor central de las lecturas de los últimos 4 segundos, así que una lectura rara no lo cambia. Si no se detectó nada en esos 4 segundos, muestra la última lectura durante un máximo de 10 segundos.</li>
+            <li>El nivel: 🔥 Caliente (-60 dBm o más fuerte), 🟠 Templado (-61 a -72), 🔵 Fresco (-73 a -85), 🧊 Frío (más débil que -85).</li>
+            <li>La flecha compara los últimos 3 segundos con los 3 segundos anteriores: ↑ Más caliente o ↓ Más frío si cambia 4 dB o más; si no, Casi igual. Hasta que haya lecturas en ambos, dice Sigue moviéndote despacio.</li>
+            <li>El gráfico muestra los últimos 60 segundos: cada punto tenue es una lectura, y la línea es su valor central en 2 segundos. Los huecos significan que el teléfono no detectó nada en ese momento.</li>
         </ul>
-        <p>Cómo buscar: sostén el teléfono delante de ti y camina despacio. Gira también despacio: tu cuerpo bloquea parte de la señal. Cuando diga Hot, mira abajo y arriba (bajo los cojines, en bolsos, detrás de los muebles). Las paredes, los cuerpos y el metal debilitan la señal, así que una lectura Cool aún puede estar en la habitación de al lado.</p>
+        <p>Cómo buscar: sostén el teléfono delante de ti y camina despacio. Gira despacio también: tu cuerpo bloquea parte de la señal. Cuando diga Caliente, mira abajo y arriba (bajo los cojines, en bolsos, detrás de los muebles). Las paredes, los cuerpos y el metal debilitan la señal, así que con una lectura Fresco el dispositivo aún puede estar en la habitación de al lado.</p>
 
-        <h3>🔊 Sound guide (Pro)</h3>
-        <p>Activa 🔊 Sound guide en 🎯 Find y el teléfono pita más rápido cuanto más fuerte es la señal, para que puedas buscar sin mirar la pantalla. Está en silencio cuando no se oye el dispositivo. Usa el volumen multimedia del teléfono.</p>
+        <h3>🔊 Guía sonora (Pro)</h3>
+        <p>Activa 🔊 Guía sonora en 🎯 Buscar y el teléfono pita más rápido cuanto más fuerte es la señal, para que puedas buscar sin mirar la pantalla. Se queda en silencio cuando no se detecta el dispositivo. Usa el volumen multimedia del teléfono.</p>
 
-        <h3>🕘 Seen: recuerda tus dispositivos</h3>
-        <p>Toca ⭐ Remember en un dispositivo para guardarlo en 🕘 Seen. Siempre que la app esté buscando y lo oiga, guarda cuándo y con qué intensidad, para que veas cuándo oyó este teléfono tus auriculares por última vez, por ejemplo "Last heard 2 h ago, -71 dBm".</p>
-        <p>La versión gratis recuerda 2 dispositivos; Pro recuerda todos los que quieras y guarda un historial de cuándo se oyó cada uno (como máximo una vez por minuto, durante 90 días), que puedes compartir como hoja de cálculo (CSV).</p>
-        <p>No se graba nada en segundo plano: solo mientras la app está abierta y buscando. Rename cambia el nombre que se muestra; Forget quita el dispositivo y su historial.</p>
+        <h3>🕘 Vistos: recuerda tus dispositivos</h3>
+        <p>Toca un dispositivo y luego ⭐ Recordar este dispositivo para guardarlo en 🕘 Vistos. Siempre que la app está buscando y lo detecta, guarda cuándo y con qué intensidad, para que veas cuándo detectó este teléfono tus auriculares por última vez, por ejemplo "Última señal hace 2 h (fecha y hora) · -71 dBm".</p>
+        <p>La versión gratuita recuerda 2 dispositivos; Pro recuerda todos los que quieras y guarda un historial de cuándo se detectó cada uno (como máximo una vez por minuto, durante 90 días), que puedes compartir como hoja de cálculo (CSV).</p>
+        <p>No se registra nada en segundo plano: solo mientras la app está abierta y buscando. Renombrar cambia el nombre que se muestra; Olvidar quita el dispositivo y su historial.</p>
 
         <h3>💡 Consejos para auriculares, relojes y rastreadores</h3>
         <ul>
-            <li>Auriculares: muchos dejan de enviar señal dentro de un estuche cerrado. Abre el estuche, o saca un auricular, y prueba de nuevo.</li>
-            <li>Un dispositivo conectado a otro teléfono o tableta puede quedarse callado: apaga Bluetooth en ese otro.</li>
-            <li>Algunos dispositivos cambian de vez en cuando su dirección Bluetooth por privacidad. Entonces un dispositivo recordado puede aparecer como uno nuevo; su nombre (si envía uno) sigue igual.</li>
-            <li>Los rastreadores hechos para la red de búsqueda de otra empresa (como AirTag o SmartTag) se encuentran mejor con su propia app. Aquí pueden aparecer como Unnamed Apple o Samsung device.</li>
+            <li>Auriculares: muchos dejan de enviar señal dentro del estuche cerrado. Abre el estuche, o saca un auricular, y vuelve a intentarlo.</li>
+            <li>Un dispositivo conectado a otro teléfono o tableta puede quedarse en silencio: desactiva Bluetooth en ese otro.</li>
+            <li>Algunos dispositivos cambian su dirección Bluetooth de vez en cuando por privacidad. Un dispositivo recordado puede aparecer entonces como uno nuevo; su nombre (si envía uno) sigue igual.</li>
+            <li>Los rastreadores hechos para la red de búsqueda de otra empresa (como AirTag o SmartTag) se encuentran mejor con su propia app. Aquí pueden aparecer como Dispositivo Apple o Samsung sin nombre.</li>
         </ul>
 
         <h3>⚠️ Lo que no puede hacer</h3>
         <ul>
             <li>No puede encontrar un dispositivo apagado, sin batería o fuera de alcance, ni mostrar dónde está en un mapa.</li>
-            <li>No puede medir la distancia: un nivel de señal es una guía, no una distancia.</li>
-            <li>No puede hacer sonar un dispositivo. Usa para eso la app del fabricante del dispositivo, si la tiene.</li>
-            <li>Solo oye dispositivos Bluetooth Low Energy (la mayoría de los auriculares, relojes, rastreadores, altavoces y pulseras de actividad fabricados en los últimos años).</li>
+            <li>No puede medir distancias: un nivel de señal es una orientación, no una distancia.</li>
+            <li>No puede hacer sonar un dispositivo. Para eso usa la app del fabricante del dispositivo, si tiene una.</li>
+            <li>Solo detecta dispositivos Bluetooth Low Energy (la mayoría de auriculares, relojes, rastreadores, altavoces y pulseras de actividad de los últimos años).</li>
         </ul>
 
         <h3>📄 El manual en PDF</h3>
-        <p>📤 Share the manual, en la parte superior de la pestaña 📖 Manual, genera este manual como PDF para guardar, enviar por correo o imprimir.</p>
-        <p>📄 Paper: A4 o Letter es el botón bajo esta sección en la pestaña Manual. Se establece según tu región; tócalo para cambiarlo. El PDF usa el papel que muestra.</p>
+        <p>📤 Compartir, arriba en la pestaña 📖 Manual, crea este manual en PDF para guardarlo, enviarlo por correo o imprimirlo.</p>
+        <p>📄 Papel: A4 o Letter es el botón bajo esta sección en la pestaña Manual. Se ajusta según tu región; tócalo para cambiarlo. El PDF usa el papel que se muestra aquí.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Pro es un solo pago para siempre. Sin suscripción.</p>
+        <p>Pro es un solo pago de por vida. Sin suscripción.</p>
         <ul>
-            <li>🔊 Sound guide en 🎯 Find</li>
-            <li>Recuerda tantos dispositivos como quieras (gratis: 2)</li>
-            <li>Historial de Seen durante 90 días, compartido como hoja de cálculo (CSV)</li>
+            <li>🔊 Guía sonora en 🎯 Buscar</li>
+            <li>Recuerda todos los dispositivos que quieras (gratis: 2)</li>
+            <li>Historial de detección durante 90 días, para compartir como hoja de cálculo (CSV)</li>
         </ul>
-        <p>Toca GO PRO en la parte superior. ¿Ya lo compraste, o estás en un teléfono nuevo con la misma cuenta de Google? Toca Restore purchase.</p>
+        <p>Toca HAZTE PRO arriba. ¿Ya lo compraste o tienes un teléfono nuevo con la misma cuenta de Google? Toca Restaurar compra.</p>
 
         <h3>🔒 Tu privacidad</h3>
-        <p>Sin cuenta y sin inicio de sesión. Los dispositivos que recuerdas y su historial se guardan solo en este teléfono: no tienen copia de seguridad y la app nunca los envía a ningún sitio. Nearby devices se usa solo para oír dispositivos Bluetooth cercanos, nunca para tu ubicación. Nada sale de tu teléfono a menos que compartas tú mismo la hoja de cálculo o el manual.</p>
+        <p>Sin cuenta y sin inicio de sesión. Los dispositivos que recuerdas y su historial se guardan solo en este teléfono: no se incluyen en copias de seguridad y la app nunca los envía a ningún sitio. Dispositivos cercanos se usa solo para detectar dispositivos Bluetooth cerca de ti, nunca para tu ubicación. Nada sale de tu teléfono a menos que compartas tú la hoja de cálculo o el manual.</p>
 
         <h3>Acerca de</h3>
-        <p>Bluetooth Finder Buddy v1.5 (Build 6)</p>
+        <p>Bluetooth Finder Buddy v1.6 (compilación 7)</p>
         <p>Editor: AppStack Studio</p>
 
         <h3>📡 POR QUÉ BLUETOOTH FINDER BUDDY</h3>
         <table class="rival-table">
             <tr><th>Pregunta</th><th>Muchas apps de búsqueda por Bluetooth</th><th>Bluetooth Finder Buddy</th></tr>
-            <tr><td>Distancia</td><td>Una distancia en metros o pies, calculada a partir de una suposición</td><td><strong>La señal que midió tu teléfono (dBm) y un nivel: Hot, Warm, Cool o Cold. Sin distancias inventadas</strong></td></tr>
+            <tr><td>Distancia</td><td>Una distancia en metros o pies, calculada a partir de una suposición</td><td><strong>La señal que midió tu teléfono (dBm) y un nivel: Caliente, Templado, Fresco o Frío. Sin distancias inventadas</strong></td></tr>
             <tr><td>¿Más caliente o más frío?</td><td>Un número que salta</td><td><strong>El valor central de los últimos 4 segundos, una flecha para un cambio de 4 dB o más y un gráfico de 60 segundos</strong></td></tr>
-            <tr><td>Permisos</td><td>Ubicación, a menudo en segundo plano</td><td><strong>Solo Nearby devices (nunca se usa para la ubicación), y solo mientras buscas</strong></td></tr>
+            <tr><td>Permisos</td><td>Ubicación, a menudo en segundo plano</td><td><strong>Solo Dispositivos cercanos (nunca se usa para la ubicación), y solo mientras buscas</strong></td></tr>
             <tr><td>Anuncios y cuenta</td><td>A menudo anuncios a pantalla completa</td><td><strong>Sin anuncios y sin cuenta: todo se queda en tu teléfono</strong></td></tr>
             <tr><td>Precio</td><td>Suscripciones</td><td><strong>Se puede usar gratis; Pro es un solo pago para siempre (sin suscripción)</strong></td></tr>
         </table>
@@ -207,12 +208,15 @@
         </ul>
     </div>
 
+    <h2>Vídeo de presentación</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/es-bluetooth-finder-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/es-bluetooth-finder-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galería de capturas de la app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/es-bluetooth-finder-buddy-nearby.jpg" alt="Dispositivos Bluetooth cerca de ti"><p><strong>1. Nearby</strong><br>Los dispositivos que oye tu teléfono, los más fuertes primero.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/bluetooth-finder-buddy-find.jpg" alt="Más caliente o más frío"><p><strong>2. Find</strong><br>Hot, Warm, Cool o Cold, más caliente o más frío, y un gráfico de 60 segundos.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/es-bluetooth-finder-buddy-seen.jpg" alt="Tus dispositivos"><p><strong>3. Seen</strong><br>Cuándo oyó este teléfono tus propios dispositivos por última vez.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/es-bluetooth-finder-buddy-manual.jpg" alt="El manual"><p><strong>4. The manual</strong><br>Todo explicado, en la app y como PDF.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/es-bluetooth-finder-buddy-nearby.jpg" alt="Dispositivos Bluetooth cerca de ti"><p><strong>1. Cercanos</strong><br>Los dispositivos que oye tu teléfono, los más fuertes primero.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/es-bluetooth-finder-buddy-find.jpg" alt="Más caliente o más frío"><p><strong>2. Buscar</strong><br>Caliente, Templado, Fresco o Frío, más caliente o más frío, y un gráfico de 60 segundos.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/es-bluetooth-finder-buddy-seen.jpg" alt="Tus dispositivos"><p><strong>3. Vistos</strong><br>Cuándo oyó este teléfono tus propios dispositivos por última vez.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/es-bluetooth-finder-buddy-manual.jpg" alt="El manual"><p><strong>4. El manual</strong><br>Todo explicado, en la app y como PDF.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Capturas: Bluetooth Finder Buddy 1.0 en teléfonos Samsung Galaxy, con dispositivos Bluetooth reales que oyeron.</p>
 

@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #C7D2FE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #A5B4FC; border: 1px solid #A5B4FC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #A5B4FC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>📡 Bluetooth Finder Buddy — Panduan Pengguna</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versi internasional</p>
-    <p class="app-lang-note">Aplikasinya berbahasa Inggris. Nama tombol dan tab ditampilkan di sini dalam bahasa Inggris, sama seperti yang akan Anda lihat di aplikasi.</p>
+    <p class="app-lang-note">Aplikasi ini tersedia dalam bahasa Indonesia: atur ponsel Anda, atau hanya aplikasi ini, ke bahasa Indonesia (Pengaturan › Aplikasi › Bluetooth Finder Buddy › Bahasa). Nama tombol dan layar di sini sama seperti yang Anda lihat di aplikasi.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/bluetooth-finder-buddy-feature-banner.png" alt="Bluetooth Finder Buddy: temukan earbud, jam tangan, dan pelacak" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/id/index.html">&larr; Kembali ke AppStack Studio</a></p>
     <div>
@@ -117,84 +118,84 @@
 
     <div class="section-box">
         <h2>📖 Manual Bluetooth Finder Buddy</h2>
-        <p>Semua yang ada di bawah ini adalah teks yang sama dengan Manual di aplikasi (tab 📖 Manual), diterjemahkan.</p>
-        <h3>👋 Fungsi Bluetooth Finder Buddy</h3>
-        <p>Aplikasi ini mendaftar perangkat Bluetooth yang bisa didengar ponsel Anda saat ini, dengan kekuatan setiap sinyal, dan membantu Anda berjalan menuju perangkat yang hilang: sinyal yang lebih kuat biasanya berarti Anda lebih dekat.</p>
-        <p>Setiap sinyal di aplikasi adalah sinyal yang diukur ponsel Anda. Bluetooth tidak bisa mengukur jarak, jadi aplikasi tidak pernah menampilkan meter atau kaki: aplikasi menampilkan sinyal dalam dBm dan sebuah tingkat (Hot, Warm, Cool, atau Cold).</p>
+        <p>Semua yang ada di bawah ini adalah teks yang sama dengan Manual di aplikasi (tab 📖 Panduan), diterjemahkan.</p>
+        <h3>👋 Apa yang dilakukan Bluetooth Finder Buddy</h3>
+        <p>Aplikasi ini menampilkan daftar perangkat Bluetooth yang dapat dideteksi ponsel Anda saat ini, beserta kekuatan tiap sinyal, dan membantu Anda berjalan menuju perangkat yang hilang: sinyal yang lebih kuat biasanya berarti Anda makin dekat.</p>
+        <p>Setiap sinyal di aplikasi ini diukur oleh ponsel Anda. Bluetooth tidak dapat mengukur jarak, jadi aplikasi tidak pernah menampilkan meter atau kaki: aplikasi menampilkan sinyal dalam dBm dan tingkatnya (Panas, Hangat, Sejuk, atau Dingin).</p>
 
         <h3>✅ Sebelum mulai</h3>
         <ul>
-            <li>Bluetooth harus aktif. Jika mati, aplikasi mengatakannya dan membuka pengaturan Bluetooth untuk Anda.</li>
-            <li>Android meminta izin Nearby devices. Bluetooth Finder Buddy memakainya hanya untuk mendengar perangkat di dekat Anda, tidak pernah untuk mencari tahu di mana Anda berada. Di Android 11 dan yang lebih lama, Android menyebutnya Location, dan Location harus aktif agar pemindaian berfungsi.</li>
-            <li>Perangkat yang hilang harus menyala, masih punya baterai, dan berada dalam jangkauan Bluetooth: sering 10 sampai 30 m (sekitar 30 sampai 100 kaki) di dalam ruangan, kurang jika menembus dinding.</li>
+            <li>Bluetooth harus menyala. Jika mati, aplikasi memberi tahu: ketuk Buka setelan Bluetooth untuk menyalakannya.</li>
+            <li>Android meminta izin Perangkat di sekitar. Bluetooth Finder Buddy hanya memakainya untuk mendeteksi perangkat di sekitar Anda, tidak pernah untuk mencari tahu lokasi Anda. Di Android 11 dan yang lebih lama, Android menyebutnya Lokasi, dan Lokasi harus aktif agar pemindaian berfungsi.</li>
+            <li>Perangkat yang hilang harus menyala, masih punya sedikit baterai, dan berada dalam jangkauan Bluetooth: sering 10 sampai 30 m (sekitar 30 sampai 100 kaki) di dalam ruangan, lebih pendek jika terhalang dinding.</li>
         </ul>
 
-        <h3>📡 Nearby</h3>
-        <p>Aplikasi terbuka tanpa memindai. Ketuk ▶️ Start dan perangkat yang didengar ponsel Anda muncul, yang terkuat lebih dulu, masing-masing dengan nama, sinyalnya dalam dBm, tingkatnya, dan kapan terakhir terdengar. Ketuk ⏹ Stop setelah selesai; meninggalkan aplikasi juga menghentikannya, begitu juga 10 menit tanpa ketukan (untuk menghemat baterai). Layar tetap menyala selama memindai.</p>
-        <p>Banyak perangkat tidak mengirim nama. Perangkat itu tampil sebagai Unnamed device, atau Unnamed Apple device (atau Samsung, Google, dan lainnya) saat perangkat mengirim kode Bluetooth pembuatnya. Hide unnamed devices menyembunyikannya; Show unnamed devices mengembalikannya.</p>
-        <p>Perangkat yang tidak terdengar selama 10 detik ditampilkan keabu-abuan, dengan berapa lama sejak terakhir terdengar: tidak ada angka lama yang ditampilkan seolah-olah masih terkini.</p>
-        <p>Paired with this phone mencantumkan perangkat yang sudah Anda pasangkan di pengaturan Bluetooth Android. Perangkat yang terhubung ke ponsel Anda sering berhenti menyiarkan sinyal, jadi mungkin tidak muncul dalam pemindaian sampai Anda memutuskannya.</p>
+        <h3>📡 Sekitar</h3>
+        <p>Aplikasi terbuka tanpa memindai. Ketuk ▶️ Mulai dan perangkat yang terdeteksi ponsel Anda akan muncul, yang terkuat dulu, masing-masing dengan namanya, sinyalnya dalam dBm, tingkatnya, dan kapan terakhir terdeteksi. Ketuk ⏹ Berhenti jika sudah selesai; keluar dari aplikasi juga menghentikannya, begitu pula 10 menit tanpa ketukan (untuk menghemat baterai). Layar tetap menyala selama memindai.</p>
+        <p>Banyak perangkat tidak mengirim nama. Perangkat itu muncul sebagai Perangkat tanpa nama, atau Perangkat Apple tanpa nama (atau Samsung, Google, dan lainnya) jika perangkat mengirim kode Bluetooth pembuatnya. Sembunyikan perangkat tanpa nama menyembunyikannya; Tampilkan perangkat tanpa nama memunculkannya lagi.</p>
+        <p>Perangkat yang tidak terdeteksi selama 10 detik ditampilkan abu-abu, beserta berapa lama sejak terakhir terdeteksi: tidak ada angka lama yang ditampilkan seolah-olah masih terkini. Selama aplikasi memindai, perangkat yang tidak terdeteksi selama 10 menit keluar dari daftar. Perangkat yang diingat atau disandingkan, dan yang ada di 🎯 Cari, tetap ada.</p>
+        <p>Disandingkan dengan ponsel ini menampilkan perangkat yang sudah Anda sandingkan di setelan Bluetooth Android. Perangkat yang terhubung ke ponsel Anda sering berhenti memancarkan sinyal, jadi mungkin tidak muncul dalam pemindaian sampai Anda memutuskannya.</p>
 
-        <h3>🎯 Find: makin panas atau makin dingin</h3>
-        <p>Ketuk perangkat di 📡 Nearby (atau 🎯 Find pada perangkat yang diingat) untuk mengikuti sinyalnya.</p>
+        <h3>🎯 Cari: lebih hangat atau lebih dingin</h3>
+        <p>Ketuk perangkat di 📡 Sekitar (atau 🎯 Cari pada perangkat yang diingat) untuk mengikuti sinyalnya.</p>
         <ul>
-            <li>Angka besar adalah nilai tengah dari pembacaan 4 detik terakhir, jadi satu pembacaan yang aneh tidak menggesernya. Jika tidak ada yang terdengar dalam 4 detik itu, pembacaan terakhir ditampilkan hingga 10 detik.</li>
-            <li>Tingkatnya: 🔥 Hot (-60 dBm atau lebih kuat), 🟠 Warm (-61 sampai -72), 🔵 Cool (-73 sampai -85), 🧊 Cold (lebih lemah dari -85).</li>
-            <li>Panah membandingkan 3 detik terakhir dengan 3 detik sebelumnya: ↑ Warmer atau ↓ Colder untuk perubahan 4 dB atau lebih, selain itu About the same. Sebelum ada pembacaan di keduanya, tertulis Keep moving slowly.</li>
-            <li>Grafik menampilkan 60 detik terakhir: setiap titik samar adalah satu pembacaan, dan garisnya adalah nilai tengah mereka selama 2 detik. Celah berarti ponsel tidak mendengar apa pun saat itu.</li>
+            <li>Angka besar adalah nilai tengah pembacaan 4 detik terakhir, jadi satu pembacaan yang aneh tidak menggesernya. Jika tidak ada yang terdeteksi dalam 4 detik itu, angka ini menampilkan pembacaan terakhir paling lama 10 detik.</li>
+            <li>Tingkat: 🔥 Panas (-60 dBm atau lebih kuat), 🟠 Hangat (-61 sampai -72), 🔵 Sejuk (-73 sampai -85), 🧊 Dingin (lebih lemah dari -85).</li>
+            <li>Panah membandingkan 3 detik terakhir dengan 3 detik sebelumnya: ↑ Lebih hangat atau ↓ Lebih dingin untuk perubahan 4 dB atau lebih, selain itu Kurang lebih sama. Sampai ada pembacaan di keduanya, tertulis Terus bergerak perlahan.</li>
+            <li>Grafik menampilkan 60 detik terakhir: setiap titik samar adalah satu pembacaan, dan garisnya adalah nilai tengahnya selama 2 detik. Celah berarti ponsel tidak mendeteksi apa pun saat itu.</li>
         </ul>
-        <p>Cara mencari: pegang ponsel di depan Anda dan berjalanlah pelan-pelan. Berputarlah pelan-pelan juga: tubuh Anda menghalangi sebagian sinyal. Saat tertulis Hot, lihat ke bawah dan ke atas (di bawah bantal, di dalam tas, di belakang perabot). Dinding, tubuh, dan logam melemahkan sinyal, jadi pembacaan Cool masih bisa berarti perangkatnya ada di ruangan sebelah.</p>
+        <p>Cara mencari: pegang ponsel di depan Anda dan berjalanlah perlahan. Berputarlah perlahan juga: tubuh Anda menghalangi sebagian sinyal. Saat muncul Panas, carilah di bawah dan di atas (di bawah bantal, di dalam tas, di balik perabot). Dinding, tubuh, dan logam melemahkan sinyal, jadi perangkat dengan pembacaan Sejuk masih bisa berada di ruangan sebelah.</p>
 
-        <h3>🔊 Sound guide (Pro)</h3>
-        <p>Aktifkan 🔊 Sound guide di 🎯 Find dan ponsel berbunyi bip makin cepat saat sinyal makin kuat, jadi Anda bisa mencari tanpa melihat layar. Ponsel diam saat perangkat tidak terdengar. Aplikasi memakai volume media ponsel.</p>
+        <h3>🔊 Panduan suara (Pro)</h3>
+        <p>Nyalakan 🔊 Panduan suara di 🎯 Cari dan ponsel berbunyi bip makin cepat saat sinyal makin kuat, jadi Anda bisa mencari tanpa melihat layar. Panduan ini diam saat perangkat tidak terdeteksi. Panduan ini memakai volume media ponsel.</p>
 
-        <h3>🕘 Seen: ingat perangkat Anda</h3>
-        <p>Ketuk ⭐ Remember pada perangkat untuk menyimpannya di 🕘 Seen. Setiap kali aplikasi sedang memindai dan mendengarnya, aplikasi menyimpan kapan dan seberapa kuat, jadi Anda bisa melihat kapan ponsel ini terakhir mendengar earbud Anda, misalnya "Last heard 2 h ago, -71 dBm".</p>
-        <p>Versi gratis mengingat 2 perangkat; Pro mengingat sebanyak yang Anda mau dan menyimpan riwayat kapan masing-masing terdengar (paling sering sekali semenit, selama 90 hari), yang bisa Anda bagikan sebagai spreadsheet (CSV).</p>
-        <p>Tidak ada yang direkam di latar belakang: hanya saat aplikasi terbuka dan memindai. Rename mengubah nama yang ditampilkan; Forget menghapus perangkat beserta riwayatnya.</p>
+        <h3>🕘 Terlihat: ingat perangkat Anda</h3>
+        <p>Ketuk perangkat, lalu ⭐ Ingat perangkat ini, untuk menyimpannya di 🕘 Terlihat. Setiap kali aplikasi sedang memindai dan mendeteksinya, aplikasi menyimpan kapan dan seberapa kuat, jadi Anda bisa melihat kapan ponsel ini terakhir mendeteksi earbud Anda, misalnya "Terakhir terdeteksi 2 jam lalu (tanggal dan jam) · -71 dBm".</p>
+        <p>Versi gratis mengingat 2 perangkat; Pro mengingat sebanyak yang Anda mau dan menyimpan riwayat kapan masing-masing terdeteksi (paling sering sekali per menit, selama 90 hari), yang dapat Anda bagikan sebagai tabel (CSV).</p>
+        <p>Tidak ada yang direkam di latar belakang: hanya saat aplikasi terbuka dan memindai. Ganti nama mengubah nama yang ditampilkan; Lupakan menghapus perangkat dan riwayatnya.</p>
 
-        <h3>💡 Tips untuk earbud, jam tangan, dan pelacak</h3>
+        <h3>💡 Kiat untuk earbud, jam tangan, dan pelacak</h3>
         <ul>
-            <li>Earbud: banyak yang berhenti mengirim sinyal di dalam casing yang tertutup. Buka casing, atau keluarkan satu earbud, lalu coba lagi.</li>
-            <li>Perangkat yang terhubung ke ponsel atau tablet lain mungkin tetap diam: matikan Bluetooth di perangkat itu.</li>
-            <li>Beberapa perangkat mengganti alamat Bluetooth-nya dari waktu ke waktu demi privasi. Perangkat yang diingat lalu bisa muncul sebagai perangkat baru; namanya (jika mengirim nama) tetap sama.</li>
-            <li>Pelacak yang dibuat untuk jaringan pencarian perusahaan lain (seperti AirTag atau SmartTag) paling baik ditemukan dengan aplikasinya sendiri. Pelacak itu mungkin tampil di sini sebagai Unnamed Apple atau Samsung device.</li>
+            <li>Earbud: banyak yang berhenti mengirim sinyal di dalam wadah yang tertutup. Buka wadahnya, atau keluarkan satu earbud, lalu coba lagi.</li>
+            <li>Perangkat yang terhubung ke ponsel atau tablet lain mungkin diam saja: matikan Bluetooth di perangkat itu.</li>
+            <li>Beberapa perangkat sesekali mengganti alamat Bluetooth-nya demi privasi. Perangkat yang diingat lalu bisa muncul sebagai perangkat baru; namanya (jika mengirim nama) tetap sama.</li>
+            <li>Pelacak yang dibuat untuk jaringan pencarian perusahaan lain (seperti AirTag atau SmartTag) paling baik ditemukan dengan aplikasinya sendiri. Di sini pelacak itu mungkin muncul sebagai Perangkat Apple atau Samsung tanpa nama.</li>
         </ul>
 
-        <h3>⚠️ Yang tidak bisa dilakukan</h3>
+        <h3>⚠️ Yang tidak dapat dilakukannya</h3>
         <ul>
-            <li>Aplikasi tidak bisa menemukan perangkat yang mati, kehabisan baterai, atau di luar jangkauan, atau menunjukkan lokasinya di peta.</li>
-            <li>Aplikasi tidak bisa mengukur jarak: tingkat sinyal hanyalah panduan, bukan jarak.</li>
-            <li>Aplikasi tidak bisa membuat perangkat berbunyi. Gunakan aplikasi dari pembuat perangkat untuk itu jika ada.</li>
-            <li>Aplikasi hanya mendengar perangkat Bluetooth Low Energy (sebagian besar earbud, jam tangan, pelacak, speaker, dan gelang kebugaran buatan beberapa tahun terakhir).</li>
+            <li>Aplikasi ini tidak dapat menemukan perangkat yang mati, kehabisan baterai, atau di luar jangkauan, dan tidak dapat menunjukkan lokasinya di peta.</li>
+            <li>Aplikasi ini tidak dapat mengukur jarak: tingkat sinyal hanya panduan, bukan jarak.</li>
+            <li>Aplikasi ini tidak dapat membuat perangkat berbunyi. Untuk itu, gunakan aplikasi dari pembuat perangkat, jika ada.</li>
+            <li>Aplikasi ini hanya mendeteksi perangkat Bluetooth Low Energy (sebagian besar earbud, jam tangan, pelacak, pengeras suara, dan gelang kebugaran buatan beberapa tahun terakhir).</li>
         </ul>
 
-        <h3>📄 Manual sebagai PDF</h3>
-        <p>📤 Share the manual, di bagian atas tab 📖 Manual, membuat manual ini menjadi PDF untuk disimpan, dikirim lewat email, atau dicetak.</p>
-        <p>📄 Paper: A4 atau Letter adalah tombol di bawah bagian ini di tab Manual. Ukuran ini diatur dari wilayah Anda; ketuk untuk mengubahnya. PDF memakai ukuran kertas yang tertera.</p>
+        <h3>📄 Panduan sebagai PDF</h3>
+        <p>📤 Bagikan panduan, di bagian atas tab 📖 Panduan, membuat panduan ini sebagai PDF untuk disimpan, dikirim lewat email, atau dicetak.</p>
+        <p>📄 Kertas: A4 atau Letter adalah tombol di bawah bagian ini di tab Panduan. Diatur dari wilayah Anda; ketuk untuk mengubahnya. PDF memakai kertas yang ditampilkan di sini.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Pro adalah sekali bayar seumur hidup. Tanpa langganan.</p>
+        <p>Pro adalah sekali bayar untuk seumur hidup. Tanpa langganan.</p>
         <ul>
-            <li>🔊 Sound guide di 🎯 Find</li>
+            <li>🔊 Panduan suara di 🎯 Cari</li>
             <li>Ingat perangkat sebanyak yang Anda mau (gratis: 2)</li>
-            <li>Riwayat Seen selama 90 hari, dibagikan sebagai spreadsheet (CSV)</li>
+            <li>Riwayat terlihat selama 90 hari, dibagikan sebagai tabel (CSV)</li>
         </ul>
-        <p>Ketuk GO PRO di bagian atas. Sudah membelinya, atau memakai ponsel baru dengan akun Google yang sama? Ketuk Restore purchase.</p>
+        <p>Ketuk BELI PRO di bagian atas. Sudah membelinya, atau memakai ponsel baru dengan akun Google yang sama? Ketuk Pulihkan pembelian.</p>
 
         <h3>🔒 Privasi Anda</h3>
-        <p>Tanpa akun dan tanpa login. Perangkat yang Anda ingat dan riwayatnya hanya disimpan di ponsel ini: tidak dicadangkan dan aplikasi tidak pernah mengirimnya ke mana pun. Nearby devices hanya dipakai untuk mendengar perangkat Bluetooth di dekat Anda, tidak pernah untuk lokasi Anda. Tidak ada yang keluar dari ponsel Anda kecuali Anda sendiri membagikan spreadsheet atau manualnya.</p>
+        <p>Tanpa akun dan tanpa masuk. Perangkat yang Anda ingat beserta riwayatnya hanya disimpan di ponsel ini: tidak dicadangkan dan aplikasi tidak pernah mengirimnya ke mana pun. Izin Perangkat di sekitar hanya dipakai untuk mendeteksi perangkat Bluetooth di sekitar Anda, tidak pernah untuk lokasi Anda. Tidak ada yang keluar dari ponsel Anda kecuali Anda sendiri membagikan tabel atau panduan.</p>
 
         <h3>Tentang</h3>
-        <p>Bluetooth Finder Buddy v1.5 (Build 6)</p>
+        <p>Bluetooth Finder Buddy v1.6 (Build 7)</p>
         <p>Penerbit: AppStack Studio</p>
 
         <h3>📡 MENGAPA BLUETOOTH FINDER BUDDY</h3>
         <table class="rival-table">
             <tr><th>Pertanyaan</th><th>Banyak aplikasi pencari Bluetooth</th><th>Bluetooth Finder Buddy</th></tr>
-            <tr><td>Jarak</td><td>Jarak dalam meter atau kaki, dihitung dari perkiraan</td><td><strong>Sinyal yang diukur ponsel Anda (dBm) dan sebuah tingkat: Hot, Warm, Cool, atau Cold. Tanpa jarak karangan</strong></td></tr>
+            <tr><td>Jarak</td><td>Jarak dalam meter atau kaki, dihitung dari perkiraan</td><td><strong>Sinyal yang diukur ponsel Anda (dBm) dan sebuah tingkat: Panas, Hangat, Sejuk, atau Dingin. Tanpa jarak karangan</strong></td></tr>
             <tr><td>Makin panas atau makin dingin?</td><td>Angka yang melompat-lompat</td><td><strong>Nilai tengah 4 detik terakhir, panah untuk perubahan 4 dB atau lebih, dan grafik 60 detik</strong></td></tr>
-            <tr><td>Izin</td><td>Lokasi, sering di latar belakang</td><td><strong>Hanya Nearby devices (tidak pernah dipakai untuk lokasi), dan hanya saat Anda memindai</strong></td></tr>
+            <tr><td>Izin</td><td>Lokasi, sering di latar belakang</td><td><strong>Hanya Perangkat di sekitar (tidak pernah dipakai untuk lokasi), dan hanya saat Anda memindai</strong></td></tr>
             <tr><td>Iklan dan akun</td><td>Sering iklan layar penuh</td><td><strong>Tanpa iklan, tanpa akun: semuanya tetap di ponsel Anda</strong></td></tr>
             <tr><td>Harga</td><td>Langganan</td><td><strong>Gratis dipakai; Pro adalah sekali bayar seumur hidup (tanpa langganan)</strong></td></tr>
         </table>
@@ -207,11 +208,14 @@
         </ul>
     </div>
 
+    <h2>Video presentasi</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/id-bluetooth-finder-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/id-bluetooth-finder-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galeri Tangkapan Layar Aplikasi</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/id-bluetooth-finder-buddy-nearby.jpg" alt="Perangkat Bluetooth di dekat Anda"><p><strong>1. Nearby</strong><br>Perangkat yang didengar ponsel Anda, yang terkuat lebih dulu.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/bluetooth-finder-buddy-find.jpg" alt="Makin panas atau makin dingin"><p><strong>2. Find</strong><br>Hot, Warm, Cool, atau Cold, makin panas atau makin dingin, dan grafik 60 detik.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/id-bluetooth-finder-buddy-seen.jpg" alt="Perangkat Anda"><p><strong>3. Seen</strong><br>Kapan ponsel ini terakhir mendengar perangkat Anda sendiri.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/id-bluetooth-finder-buddy-nearby.jpg" alt="Perangkat Bluetooth di dekat Anda"><p><strong>1. Sekitar</strong><br>Perangkat yang didengar ponsel Anda, yang terkuat lebih dulu.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/id-bluetooth-finder-buddy-find.jpg" alt="Makin panas atau makin dingin"><p><strong>2. Cari</strong><br>Panas, Hangat, Sejuk, atau Dingin, makin panas atau makin dingin, dan grafik 60 detik.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/id-bluetooth-finder-buddy-seen.jpg" alt="Perangkat Anda"><p><strong>3. Terlihat</strong><br>Kapan ponsel ini terakhir mendengar perangkat Anda sendiri.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/id-bluetooth-finder-buddy-manual.jpg" alt="Manual"><p><strong>4. Manual</strong><br>Semuanya dijelaskan, di dalam aplikasi dan sebagai PDF.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Tangkapan layar: Bluetooth Finder Buddy 1.0 di ponsel Samsung Galaxy, dengan perangkat Bluetooth asli yang mereka dengar.</p>

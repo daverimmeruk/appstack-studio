@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #C7D2FE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #A5B4FC; border: 1px solid #A5B4FC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #A5B4FC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>📡 Bluetooth Finder Buddy — ユーザーマニュアル</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国際版</p>
-    <p class="app-lang-note">アプリは英語です。ボタン名とタブ名は、アプリで表示されるとおり英語のままで載せています。</p>
+    <p class="app-lang-note">このアプリは日本語に対応しています。スマートフォン、またはこのアプリだけを日本語に設定してください（設定 › アプリ › Bluetooth Finder Buddy › 言語）。ボタンや画面の名前は、アプリで表示されるとおりにここに記載しています。</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/bluetooth-finder-buddy-feature-banner.png" alt="Bluetooth Finder Buddy：イヤホン、腕時計、トラッカーを探す" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/ja/index.html">&larr; AppStack Studio に戻る</a></p>
     <div>
@@ -117,84 +118,84 @@
 
     <div class="section-box">
         <h2>📖 Bluetooth Finder Buddy マニュアル</h2>
-        <p>以下は、アプリ内のマニュアル（📖 Manual タブ）と同じ内容を翻訳したものです。</p>
-        <h3>👋 Bluetooth Finder Buddy でできること</h3>
-        <p>スマートフォンが今検出できる Bluetooth デバイスを、信号の強さとともに一覧表示し、なくしたデバイスに向かって歩くお手伝いをします。信号が強いほど、たいていは近くにあります。</p>
-        <p>アプリ内のすべての信号は、スマートフォンが測定したものです。Bluetooth は距離を測れないので、アプリはメートルやフィートを表示せず、dBm での信号と、レベル（Hot、Warm、Cool、Cold）を表示します。</p>
+        <p>以下は、アプリ内のマニュアル（📖 マニュアル タブ）と同じ内容を翻訳したものです。</p>
+        <h3>👋 Bluetooth Finder Buddyで⁠で⁠き⁠る⁠こ⁠と</h3>
+        <p>このスマホが今検出できるBluetoothデバイスを、それぞれの電波の強さとともに一覧表示し、なくしたデバイスに向かって歩くのを助けます: 電波が強いほど、たいていは近づいています。</p>
+        <p>アプリに表示される電波はすべて、あなたのスマホが測ったものです。Bluetoothでは距離を測れないため、アプリはメートルやフィートを表示しません: 電波の強さをdBmで、レベル（熱い、暖かい、涼しい、冷たい）とともに表示します。</p>
 
         <h3>✅ 始める前に</h3>
         <ul>
-            <li>Bluetooth がオンになっている必要があります。オフの場合は、アプリがそうお知らせし、Bluetooth の設定を開きます。</li>
-            <li>Android は、Nearby devices の許可を求めます。Bluetooth Finder Buddy はこれを、近くのデバイスを検出するためだけに使い、あなたの居場所を調べることには使いません。Android 11 以前では、Android はこれを Location と呼び、スキャンを動作させるには Location をオンにする必要があります。</li>
-            <li>なくしたデバイスは、電源が入っていて、バッテリーが少し残っていて、Bluetooth の範囲内にある必要があります。屋内では 10〜30 m（約 30〜100 フィート）が多く、壁があると短くなります。</li>
+            <li>Bluetoothがオンになっている必要があります。オフの場合はアプリがそれを知らせます。「Bluetoothの設定を開く」をタップしてオンにしてください。</li>
+            <li>Androidは「付近のデバイス」の許可を求めます。Bluetooth Finder Buddyはこの権限を周辺のデバイスの検出だけに使い、あなたの居場所を調べることには使いません。Android 11以前では、Androidはこれを「位置情報」と呼び、スキャンするには位置情報をオンにする必要があります。</li>
+            <li>なくしたデバイスは、電源が入っていて、電池が残っていて、Bluetoothの範囲内にある必要があります: 屋内ではたいてい10〜30 m（約30〜100フィート）で、壁越しではもっと短くなります。</li>
         </ul>
 
-        <h3>📡 Nearby</h3>
-        <p>アプリは、スキャンせずに開きます。▶️ Start をタップすると、スマートフォンが検出したデバイスが、強い順に、名前、dBm での信号、レベル、最後に検出された時刻とともに表示されます。終わったら ⏹ Stop をタップしてください。アプリを離れると停止し、10 分間タップしないときも停止します（バッテリー節約のため）。スキャン中は画面がオンのままです。</p>
-        <p>多くのデバイスは名前を送信しません。そのようなデバイスは Unnamed device と表示され、メーカーの Bluetooth コードを送るデバイスは Unnamed Apple device（または Samsung、Google など）と表示されます。Hide unnamed devices で非表示になり、Show unnamed devices で元に戻ります。</p>
-        <p>10 秒間検出されていないデバイスは、グレー表示になり、何秒前に検出されたかが表示されます。古い数値が現在のもののように表示されることはありません。</p>
-        <p>Paired with this phone は、Android の Bluetooth 設定でペアリングしたデバイスを一覧表示します。スマートフォンに接続されているデバイスは、信号の発信をやめることが多いので、接続を解除するまでスキャンに表示されないことがあります。</p>
+        <h3>📡 周辺</h3>
+        <p>アプリはスキャンしない状態で開きます。▶️ 開始 をタップすると、スマホが検出したデバイスが電波の強い順に表示され、それぞれに名前、dBmでの電波の強さ、レベル、最後に検出された時刻が表示されます。終わったら ⏹ 停止 をタップしてください。アプリを離れたときや、10分間タップがなかったときも（電池を節約するため）停止します。スキャン中は画面がオンのままです。</p>
+        <p>名前を送信しないデバイスも多くあります。それらは 名前のないデバイス と表示されるか、デバイスがメーカーのBluetoothコードを送信している場合は 名前のないAppleデバイス（Samsung、Googleなども同様）と表示されます。名前のないデバイスを隠す でそれらを隠し、名前のないデバイスを表示 で元に戻せます。</p>
+        <p>10秒間検出されていないデバイスは灰色で表示され、どれくらい前に検出されたかが示されます: 古い数値を今の数値のように表示することはありません。スキャン中、10分間検出されていないデバイスはリストから消えます。登録済みのデバイス、ペア設定済みのデバイス、「🎯 探す」で表示中のデバイスは残ります。</p>
+        <p>「このスマホとペア設定済み」には、AndroidのBluetooth設定でペア設定したデバイスが表示されます。スマホに接続しているデバイスは電波の発信を止めることが多いため、接続を解除するまでスキャンに表示されないことがあります。</p>
 
-        <h3>🎯 探す: 近づく・遠ざかる</h3>
-        <p>📡 Nearby のデバイス（または記憶したデバイスの 🎯 Find）をタップして、その信号を追います。</p>
+        <h3>🎯 探す: 暖かい、冷たい</h3>
+        <p>📡 周辺 でデバイスをタップすると（または登録したデバイスで 🎯 探す をタップすると）、その電波を追えます。</p>
         <ul>
-            <li>大きな数字は、過去 4 秒間の測定値の中央値なので、1 回だけ外れた値があっても動きません。その 4 秒間に何も受信しなかった場合は、最後の測定値を最大 10 秒間表示します。</li>
-            <li>レベル：🔥 Hot（-60 dBm 以上）、🟠 Warm（-61〜-72）、🔵 Cool（-73〜-85）、🧊 Cold（-85 より弱い）。</li>
-            <li>矢印は、直近の 3 秒間とその前の 3 秒間を比べます。4 dB 以上の変化があれば ↑ Warmer または ↓ Colder、それ以外は About the same です。両方の期間に測定値がそろうまでは、Keep moving slowly と表示されます。</li>
-            <li>グラフには過去 60 秒が表示されます。薄い点のひとつひとつが測定値で、線は 2 秒間の中央値です。途切れている部分は、そのときスマートフォンが何も検出しなかったことを意味します。</li>
+            <li>大きな数字は直近4秒間の測定値の中央値なので、1回だけの異常な値では変わりません。その4秒間に何も検出されなかった場合は、最後の測定値を最大10秒間表示します。</li>
+            <li>レベル: 🔥 熱い（-60 dBm以上）、🟠 暖かい（-61〜-72）、🔵 涼しい（-73〜-85）、🧊 冷たい（-85より弱い）。</li>
+            <li>矢印は直近3秒間とその前の3秒間を比べます: 4 dB以上変わると ↑ 暖かくなった または ↓ 冷たくなった、それ以外は ほぼ同じ と表示されます。両方に測定値がそろうまでは ゆっくり動き続けてください と表示されます。</li>
+            <li>グラフは直近60秒間を表示します: 薄い点が1回の測定値で、線は2秒ごとの中央値です。途切れている所は、そのときスマホが何も検出しなかったことを示します。</li>
         </ul>
-        <p>探し方：スマートフォンを前に持って、ゆっくり歩きます。体の向きもゆっくり変えてください。体が信号の一部をさえぎります。Hot と表示されたら、低い場所と高い場所を見てください（クッションの下、かばんの中、家具の後ろ）。壁、体、金属は信号を弱めるので、Cool と表示されても、隣の部屋にあることがあります。</p>
+        <p>探し方: スマホを体の前に持ち、ゆっくり歩いてください。ゆっくり向きも変えてください: 体が電波の一部をさえぎります。熱い と表示されたら、低い所も高い所も探してください（クッションの下、かばんの中、家具の後ろなど）。壁、人の体、金属で電波は弱くなるため、涼しい と表示されていても隣の部屋にあることがあります。</p>
 
-        <h3>🔊 Sound guide (Pro)</h3>
-        <p>🎯 Find で 🔊 Sound guide をオンにすると、信号が強くなるほどスマートフォンが速くビープ音を鳴らすので、画面を見なくても探せます。デバイスが検出されないときは無音です。スマートフォンのメディア音量を使います。</p>
+        <h3>🔊 サウンドガイド (Pro)</h3>
+        <p>🎯 探す で 🔊 サウンドガイド をオンにすると、電波が強くなるほどスマホのビープ音が速くなるので、画面を見ずに探せます。デバイスが検出されないときは音が鳴りません。スマホのメディアの音量を使います。</p>
 
-        <h3>🕘 Seen: デバイスを記憶する</h3>
-        <p>デバイスの ⭐ Remember をタップすると、🕘 Seen に保存されます。アプリがスキャンしていてそのデバイスを検出するたびに、いつ、どれくらいの強さだったかを保存するので、このスマートフォンがイヤホンを最後に検出した時刻がわかります。たとえば「Last heard 2 h ago, -71 dBm」です。</p>
-        <p>無料版では 2 台のデバイスを記憶できます。Pro では好きなだけ記憶でき、各デバイスをいつ検出したかの履歴（1 分に 1 回まで、90 日間）も保存されます。この履歴は、スプレッドシート（CSV）として共有できます。</p>
-        <p>バックグラウンドでは何も記録されません。アプリが開いていてスキャンしている間だけです。Rename は表示名を変更し、Forget はデバイスとその履歴を削除します。</p>
+        <h3>🕘 検出済み: 自分のデバイスを⁠登⁠録</h3>
+        <p>デバイスをタップしてから ⭐ このデバイスを登録 をタップすると、🕘 検出済み に残ります。アプリがスキャン中にそのデバイスを検出するたびに日時と電波の強さを保存するので、このスマホが最後にイヤホンを検出したのがいつかわかります。例: 「最終検出 2時間前（日時）· -71 dBm」。</p>
+        <p>無料版で登録できるのは2台までです。Proでは何台でも登録でき、それぞれが検出された日時の履歴（最大で1分に1回、90日間）が残り、スプレッドシート (CSV) として共有できます。</p>
+        <p>バックグラウンドでは何も記録しません: 記録するのは、アプリが開いていてスキャンしている間だけです。名前を変更 で表示名を変え、登録を解除 でデバイスとその履歴を削除します。</p>
 
-        <h3>💡 イヤホン、腕時計、トラッカーを探すコツ</h3>
+        <h3>💡 イヤホン、腕時計、トラッカーのヒ⁠ン⁠ト</h3>
         <ul>
-            <li>イヤホン：閉じたケースの中では、信号を出さなくなるものが多くあります。ケースを開けるか、片方のイヤホンを取り出して、もう一度試してください。</li>
-            <li>別のスマートフォンやタブレットに接続されているデバイスは、静かなままのことがあります。そちらの Bluetooth をオフにしてください。</li>
-            <li>一部のデバイスは、プライバシーのために、ときどき Bluetooth アドレスを変更します。そのため、記憶したデバイスが新しいデバイスとして表示されることがあります。名前（送信している場合）は変わりません。</li>
-            <li>他社の探索ネットワーク用に作られたトラッカー（AirTag や SmartTag など）は、それぞれ専用のアプリで探すのが最適です。ここでは Unnamed Apple device や Samsung device と表示されることがあります。</li>
+            <li>イヤホン: 多くはケースを閉じると電波の発信を止めます。ケースを開けるか、片方のイヤホンを取り出して、もう一度試してください。</li>
+            <li>別のスマホやタブレットに接続しているデバイスは電波を出さないことがあります: その機器のBluetoothをオフにしてください。</li>
+            <li>プライバシーのために、Bluetoothアドレスをときどき変えるデバイスがあります。その場合、登録したデバイスが新しいデバイスとして表示されることがありますが、名前（送信している場合）は変わりません。</li>
+            <li>他社の探索ネットワーク用のトラッカー（AirTagやSmartTagなど）は、それぞれのアプリで探すのがいちばんです。ここでは 名前のないAppleデバイス や 名前のないSamsungデバイス と表示されることがあります。</li>
         </ul>
 
         <h3>⚠️ できないこと</h3>
         <ul>
-            <li>電源が切れている、電池切れ、または範囲外のデバイスは見つけられません。また、地図上の位置を表示することもできません。</li>
-            <li>距離は測れません。信号のレベルは目安であって、距離ではありません。</li>
-            <li>デバイスを鳴らすことはできません。そのためには、デバイスのメーカーの専用アプリがあれば、それを使ってください。</li>
-            <li>検出できるのは、Bluetooth Low Energy のデバイス（近年作られた、ほとんどのイヤホン、腕時計、トラッカー、スピーカー、フィットネスバンド）だけです。</li>
+            <li>電源が切れている、電池が切れている、範囲外にあるデバイスは探せません。地図で場所を示すこともできません。</li>
+            <li>距離は測れません: 電波のレベルは目安であり、距離ではありません。</li>
+            <li>デバイスを鳴らすことはできません。それにはデバイスのメーカーのアプリがあれば、そちらを使ってください。</li>
+            <li>検出できるのはBluetooth Low Energyデバイスだけです（ここ数年に作られたイヤホン、腕時計、トラッカー、スピーカー、フィットネスバンドのほとんど）。</li>
         </ul>
 
-        <h3>📄 PDF のマニュアル</h3>
-        <p>📖 Manual タブの上部にある 📤 Share the manual は、このマニュアルを PDF にして、保存、メール送信、印刷ができるようにします。</p>
-        <p>📄 Paper：A4 または Letter は、Manual タブのこのセクションの下にあるボタンです。お住まいの地域に合わせて設定されていて、タップすると変更できます。PDF は、表示されている用紙サイズで作成されます。</p>
+        <h3>📄 PDF版マニュアル</h3>
+        <p>「📤 マニュアル共有」は 📖 マニュアル タブの一番上にあり、このマニュアルをPDFにして保存、メール、印刷できます。</p>
+        <p>「📄 用紙: A4またはLetter」は、マニュアル タブのこのセクションの下にあるボタンです。お住まいの地域に合わせて設定されます。タップすると変更できます。PDFにはボタンに表示されている用紙が使われます。</p>
 
         <h3>⭐ Pro</h3>
-        <p>Pro は買い切りです。サブスクリプションはありません。</p>
+        <p>Proは買い切りの1回払いです。サブスクリプションではありません。</p>
         <ul>
-            <li>🎯 Find の 🔊 Sound guide</li>
-            <li>デバイスを好きなだけ記憶（無料：2 台）</li>
-            <li>90 日間の Seen の履歴を、スプレッドシート（CSV）で共有</li>
+            <li>🎯 探す の 🔊 サウンドガイド</li>
+            <li>何台でもデバイスを登録（無料版: 2台）</li>
+            <li>90日間の検出履歴、スプレッドシート (CSV) で共有</li>
         </ul>
-        <p>上部の GO PRO をタップしてください。すでに購入済みの場合や、同じ Google アカウントで新しいスマートフォンを使う場合は、Restore purchase をタップしてください。</p>
+        <p>上部の Pro版へ をタップしてください。すでに購入済みの場合や、同じGoogleアカウントの新しいスマホでは、購入を復元 をタップしてください。</p>
 
         <h3>🔒 プライバシー</h3>
-        <p>アカウントもサインインもありません。記憶したデバイスとその履歴は、このスマートフォンの中だけに保存され、バックアップされず、アプリがどこかに送信することもありません。Nearby devices は、近くの Bluetooth デバイスを検出するためだけに使われ、位置情報には使われません。スプレッドシートやマニュアルをご自身で共有しない限り、何もスマートフォンの外に出ません。</p>
+        <p>アカウントもサインインもありません。登録したデバイスとその履歴はこのスマホにだけ保存されます: バックアップされず、アプリがどこかに送ることもありません。「付近のデバイス」は周辺のBluetoothデバイスの検出だけに使い、あなたの位置情報には使いません。あなたが自分でスプレッドシートやマニュアルを共有しない限り、何もスマホの外に出ません。</p>
 
-        <h3>アプリについて</h3>
-        <p>Bluetooth Finder Buddy v1.5 (Build 6)</p>
-        <p>発行元：AppStack Studio</p>
+        <h3>このアプリについて</h3>
+        <p>Bluetooth Finder Buddy v1.6 (ビルド 7)</p>
+        <p>発行元: AppStack Studio</p>
 
         <h3>📡 BLUETOOTH FINDER BUDDY が選ばれる理由</h3>
         <table class="rival-table">
             <tr><th>項目</th><th>多くの Bluetooth 探しアプリ</th><th>Bluetooth Finder Buddy</th></tr>
-            <tr><td>距離</td><td>推測から計算した、メートルまたはフィートでの距離</td><td><strong>スマートフォンが測定した信号（dBm）と、レベル：Hot、Warm、Cool、Cold。作り出した距離はなし</strong></td></tr>
+            <tr><td>距離</td><td>推測から計算した、メートルまたはフィートでの距離</td><td><strong>スマートフォンが測定した信号（dBm）と、レベル：熱い、暖かい、涼しい、冷たい。作り出した距離はなし</strong></td></tr>
             <tr><td>近づいている？ 遠ざかっている？</td><td>ころころ変わる数字</td><td><strong>過去 4 秒間の中央値、4 dB 以上の変化を示す矢印、60 秒のグラフ</strong></td></tr>
-            <tr><td>権限</td><td>位置情報（バックグラウンドで使うことも多い）</td><td><strong>Nearby devices のみ（位置情報には使いません）。スキャンしている間だけ</strong></td></tr>
+            <tr><td>権限</td><td>位置情報（バックグラウンドで使うことも多い）</td><td><strong>付近のデバイス のみ（位置情報には使いません）。スキャンしている間だけ</strong></td></tr>
             <tr><td>広告とアカウント</td><td>全画面広告が多い</td><td><strong>広告なし、アカウントなし：すべてスマートフォンの中だけ</strong></td></tr>
             <tr><td>料金</td><td>サブスクリプション</td><td><strong>無料で使えます。Pro は買い切りです（サブスクリプションなし）</strong></td></tr>
         </table>
@@ -207,12 +208,15 @@
         </ul>
     </div>
 
+    <h2>紹介動画</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/ja-bluetooth-finder-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/ja-bluetooth-finder-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>アプリのスクリーンショット ギャラリー</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/ja-bluetooth-finder-buddy-nearby.jpg" alt="近くの Bluetooth デバイス"><p><strong>1. Nearby</strong><br>スマートフォンが検出したデバイスを、強い順に表示。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/bluetooth-finder-buddy-find.jpg" alt="近づいている？ 遠ざかっている？"><p><strong>2. Find</strong><br>Hot、Warm、Cool、Cold、warmer または colder、60 秒のグラフ。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/ja-bluetooth-finder-buddy-seen.jpg" alt="あなたのデバイス"><p><strong>3. Seen</strong><br>このスマートフォンがご自身のデバイスを最後に検出した時刻。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/ja-bluetooth-finder-buddy-manual.jpg" alt="マニュアル"><p><strong>4. The manual</strong><br>すべてを説明。アプリ内でも PDF でも読めます。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/ja-bluetooth-finder-buddy-nearby.jpg" alt="近くの Bluetooth デバイス"><p><strong>1. 周辺</strong><br>スマートフォンが検出したデバイスを、強い順に表示。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/ja-bluetooth-finder-buddy-find.jpg" alt="近づいている？ 遠ざかっている？"><p><strong>2. 探す</strong><br>熱い、暖かい、涼しい、冷たい、暖かくなったか冷たくなったか、60 秒のグラフ。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/ja-bluetooth-finder-buddy-seen.jpg" alt="あなたのデバイス"><p><strong>3. 検出済み</strong><br>このスマートフォンがご自身のデバイスを最後に検出した時刻。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/ja-bluetooth-finder-buddy-manual.jpg" alt="マニュアル"><p><strong>4. マニュアル</strong><br>すべてを説明。アプリ内でも PDF でも読めます。</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">スクリーンショット：Samsung Galaxy スマートフォン上の Bluetooth Finder Buddy 1.0。実際に検出した Bluetooth デバイスを表示しています。</p>
 

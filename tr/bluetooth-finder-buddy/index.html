@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #C7D2FE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #A5B4FC; border: 1px solid #A5B4FC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #A5B4FC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>📡 Bluetooth Finder Buddy — Kullanım Kılavuzu</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Uluslararası sürüm</p>
-    <p class="app-lang-note">Uygulama İngilizcedir. Düğme ve sekme adları burada uygulamada göreceğiniz gibi İngilizce gösterilir.</p>
+    <p class="app-lang-note">Bu uygulama Türkçedir: telefonunuzu veya yalnızca bu uygulamayı Türkçeye ayarlayın (Ayarlar › Uygulamalar › Bluetooth Finder Buddy › Dil). Düğme ve ekran adları burada uygulamada gördüğünüz gibi gösterilir.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/bluetooth-finder-buddy-feature-banner.png" alt="Bluetooth Finder Buddy: kulaklıkları, saatleri ve izleyicileri bulun" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">&larr; AppStack Studio'ya geri dön</a></p>
     <div>
@@ -117,84 +118,84 @@
 
     <div class="section-box">
         <h2>📖 Bluetooth Finder Buddy Kılavuzu</h2>
-        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Manual sekmesi) çevrilmiş metnidir.</p>
-        <h3>👋 Bluetooth Finder Buddy ne yapar?</h3>
-        <p>Telefonunuzun şu anda duyabildiği Bluetooth cihazlarını her sinyalin ne kadar güçlü olduğuyla listeler ve kayıp bir cihaza doğru yürümenize yardım eder: daha güçlü bir sinyal çoğunlukla daha yakın olduğunuz anlamına gelir.</p>
-        <p>Uygulamadaki her sinyal telefonunuzun ölçtüğü bir sinyaldir. Bluetooth mesafe ölçemez, bu yüzden uygulama asla metre veya fit göstermez: sinyali dBm olarak ve bir düzey olarak (Hot, Warm, Cool veya Cold) gösterir.</p>
+        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Kılavuz sekmesi) çevrilmiş metnidir.</p>
+        <h3>👋 Bluetooth Finder Buddy ne yapar</h3>
+        <p>Telefonunuzun şu anda algılayabildiği Bluetooth cihazlarını her sinyalin ne kadar güçlü olduğuyla birlikte listeler ve kayıp olana doğru yürümenize yardım eder: daha güçlü bir sinyal genellikle daha yakın olduğunuz anlamına gelir.</p>
+        <p>Uygulamadaki her sinyal telefonunuzun ölçtüğü bir sinyaldir. Bluetooth mesafe ölçemez, bu yüzden uygulama asla metre veya fit göstermez: sinyali dBm cinsinden ve bir seviye (Sıcak, Ilık, Serin veya Soğuk) olarak gösterir.</p>
 
         <h3>✅ Başlamadan önce</h3>
         <ul>
-            <li>Bluetooth açık olmalı. Kapalıysa uygulama bunu söyler ve sizin için Bluetooth ayarlarını açar.</li>
-            <li>Android Nearby devices iznini sorar. Bluetooth Finder Buddy bunu yalnızca yakınınızdaki cihazları duymak için kullanır, asla nerede olduğunuzu bulmak için değil. Android 11 ve eski sürümlerde Android bunu Location olarak adlandırır ve taramanın çalışması için Location açık olmalıdır.</li>
-            <li>Kayıp cihaz açık olmalı, biraz pili olmalı ve Bluetooth menzilinde olmalıdır: iç mekanda çoğunlukla 10 ila 30 m (yaklaşık 30 ila 100 fit), duvarların arkasında daha az.</li>
+            <li>Bluetooth açık olmalıdır. Kapalıysa uygulama bunu söyler: açmak için Bluetooth ayarlarını aç'a dokunun.</li>
+            <li>Android Yakındaki cihazlar iznini ister. Bluetooth Finder Buddy bu izni yalnızca yakınınızdaki cihazları algılamak için kullanır, nerede olduğunuzu bulmak için asla kullanmaz. Android 11 ve önceki sürümlerde Android buna Konum der ve taramanın çalışması için Konum açık olmalıdır.</li>
+            <li>Kayıp cihaz açık olmalı, biraz pili kalmış olmalı ve Bluetooth menzili içinde olmalıdır: iç mekânda genellikle 10 ila 30 m (yaklaşık 30 ila 100 fit), duvarların ardında daha az.</li>
         </ul>
 
-        <h3>📡 Nearby</h3>
-        <p>Uygulama taramadan açılır. ▶️ Start'a dokunun ve telefonunuzun duyduğu cihazlar, en güçlüsü başta, her biri adı, dBm cinsinden sinyali, düzeyi ve en son ne zaman duyulduğuyla görünür. İşiniz bitince ⏹ Stop'a dokunun; uygulamadan çıkmak da durdurur, dokunmadan geçen 10 dakika da (pil tasarrufu için). Tararken ekran açık kalır.</p>
-        <p>Birçok cihaz ad göndermez. Unnamed device olarak veya cihaz üreticisinin Bluetooth kodunu gönderiyorsa Unnamed Apple device (veya Samsung, Google ve diğerleri) olarak görünür. Hide unnamed devices bunları gizler; Show unnamed devices geri getirir.</p>
-        <p>10 saniyedir duyulmamış bir cihaz ne kadar önce duyulduğuyla birlikte soluk gri gösterilir: eski bir sayı güncelmiş gibi gösterilmez.</p>
-        <p>Paired with this phone, Android'in Bluetooth ayarlarında eşleştirdiğiniz cihazları listeler. Telefonunuza bağlı bir cihaz çoğunlukla yayın yapmayı bırakır, bu yüzden bağlantısını kesene kadar taramada görünmeyebilir.</p>
+        <h3>📡 Çevrede</h3>
+        <p>Uygulama tarama yapmadan açılır. ▶️ Başlat'a dokunun; telefonunuzun algıladığı cihazlar en güçlüsü önce olmak üzere, her biri adı, dBm cinsinden sinyali, seviyesi ve en son ne zaman algılandığıyla birlikte görünür. İşiniz bitince ⏹ Durdur'a dokunun; uygulamadan çıkmak da taramayı durdurur, 10 dakika dokunulmaması da (pil tasarrufu için). Tarama sırasında ekran açık kalır.</p>
+        <p>Birçok cihaz ad göndermez. Bu cihazlar Adsız cihaz olarak ya da cihaz, üreticisinin Bluetooth kodunu gönderiyorsa Adsız Apple cihazı (veya Samsung, Google ve diğerleri) olarak görünür. Adsız cihazları gizle bunları gizler; Adsız cihazları göster geri getirir.</p>
+        <p>10 saniyedir algılanmayan bir cihaz, ne kadar önce algılandığıyla birlikte gri gösterilir: hiçbir eski sayı güncelmiş gibi gösterilmez. Uygulama tararken, 10 dakikadır algılanmayan bir cihaz listeden çıkar. Hatırlanan ve eşlenmiş cihazlar ile 🎯 Bul sekmesindeki cihaz listede kalır.</p>
+        <p>Bu telefonla eşlenmiş bölümü, Android'in Bluetooth ayarlarında eşlediğiniz cihazları listeler. Telefonunuza bağlı bir cihaz çoğu zaman sinyal yayınlamayı bırakır; bu yüzden bağlantısını kesene kadar taramada görünmeyebilir.</p>
 
-        <h3>🎯 Find: daha sıcak veya daha soğuk</h3>
-        <p>Sinyalini izlemek için 📡 Nearby üzerinde bir cihaza dokunun (veya hatırlanan bir cihazda 🎯 Find).</p>
+        <h3>🎯 Bul: daha sıcak veya daha soğuk</h3>
+        <p>Sinyalini takip etmek için 📡 Çevrede'de bir cihaza (veya hatırlanan bir cihazda 🎯 Bul'a) dokunun.</p>
         <ul>
-            <li>Büyük sayı son 4 saniyedeki okumaların orta değeridir, böylece tek bir tuhaf okuma onu oynatmaz. Bu 4 saniyede hiçbir şey duyulmadıysa, son okumayı en fazla 10 saniye boyunca gösterir.</li>
-            <li>Düzey: 🔥 Hot (-60 dBm veya daha güçlü), 🟠 Warm (-61 ila -72), 🔵 Cool (-73 ila -85), 🧊 Cold (-85'ten zayıf).</li>
-            <li>Ok son 3 saniyeyi ondan önceki 3 saniyeyle karşılaştırır: 4 dB veya daha fazla değişimde ↑ Warmer veya ↓ Colder, aksi takdirde About the same. İkisinde de okuma olana kadar Keep moving slowly yazar.</li>
-            <li>Grafik son 60 saniyeyi gösterir: her soluk nokta bir okumadır ve çizgi bunların 2 saniyelik orta değeridir. Boşluklar telefonun o sırada hiçbir şey duymadığı anlamına gelir.</li>
+            <li>Büyük sayı son 4 saniyedeki ölçümlerin orta değeridir; bu yüzden tek bir tuhaf ölçüm onu değiştirmez. Bu 4 saniyede hiçbir şey algılanmadıysa, en fazla 10 saniye boyunca son ölçümü gösterir.</li>
+            <li>Seviye: 🔥 Sıcak (-60 dBm veya daha güçlü), 🟠 Ilık (-61 ile -72 arası), 🔵 Serin (-73 ile -85 arası), 🧊 Soğuk (-85'ten zayıf).</li>
+            <li>Ok, son 3 saniyeyi önceki 3 saniyeyle karşılaştırır: 4 dB veya daha fazla değişimde ↑ Daha sıcak ya da ↓ Daha soğuk, aksi halde Aşağı yukarı aynı. İkisinde de ölçüm olana kadar Yavaşça ilerlemeye devam edin yazar.</li>
+            <li>Grafik son 60 saniyeyi gösterir: her soluk nokta bir ölçümdür, çizgi ise 2 saniyelik orta değerlerdir. Boşluklar, telefonun o sırada hiçbir şey algılamadığı anlamına gelir.</li>
         </ul>
-        <p>Nasıl aranır: telefonu önünüzde tutun ve yavaşça yürüyün. Yavaşça dönün de: vücudunuz sinyalin bir kısmını engeller. Hot dediğinde alçağa ve yükseğe bakın (yastıkların altı, çantalar, mobilyaların arkası). Duvarlar, vücutlar ve metal sinyali zayıflatır, bu yüzden Cool bir okuma yine de yan odada olabilir.</p>
+        <p>Nasıl aranır: telefonu önünüzde tutun ve yavaşça yürüyün. Yavaşça dönün de: vücudunuz sinyalin bir kısmını engeller. Sıcak dediğinde aşağıya ve yukarıya bakın (minderlerin altına, çantaların içine, mobilyaların arkasına). Duvarlar, vücutlar ve metal sinyali zayıflatır; bu yüzden Serin okunan bir cihaz yan odada da olabilir.</p>
 
-        <h3>🔊 Sound guide (Pro)</h3>
-        <p>🎯 Find üzerinde 🔊 Sound guide'ı açın; sinyal güçlendikçe telefon daha hızlı bip sesi çıkarır, böylece ekrana bakmadan arayabilirsiniz. Cihaz duyulmadığında sessizdir. Telefonun medya ses düzeyini kullanır.</p>
+        <h3>🔊 Sesli rehber (Pro)</h3>
+        <p>🎯 Bul'da 🔊 Sesli rehber'i açın; sinyal güçlendikçe telefon daha hızlı bip sesi çıkarır, böylece ekrana bakmadan arayabilirsiniz. Cihaz algılanmadığında sessiz kalır. Telefonun medya ses düzeyini kullanır.</p>
 
-        <h3>🕘 Seen: cihazlarınızı hatırlayın</h3>
-        <p>Bir cihazı 🕘 Seen içinde tutmak için ⭐ Remember'a dokunun. Uygulama taradığı ve onu duyduğu her an ne zaman ve ne kadar güçlü olduğunu kaydeder, böylece bu telefonun kulaklıklarınızı en son ne zaman duyduğunu görebilirsiniz, örneğin "Last heard 2 h ago, -71 dBm".</p>
-        <p>Ücretsiz sürüm 2 cihaz hatırlar; Pro istediğiniz kadarını hatırlar ve her birinin ne zaman duyulduğunun geçmişini tutar (en fazla dakikada bir, 90 gün boyunca); bunu elektronik tablo (CSV) olarak paylaşabilirsiniz.</p>
-        <p>Arka planda hiçbir şey kaydedilmez: yalnızca uygulama açıkken ve tararken. Rename gösterilen adı değiştirir; Forget cihazı ve geçmişini kaldırır.</p>
+        <h3>🕘 Görülen: cihazlarınızı hatırlayın</h3>
+        <p>Bir cihazı 🕘 Görülen'de tutmak için cihaza, ardından ⭐ Bu cihazı hatırla'ya dokunun. Uygulama tarama yaparken onu her algıladığında ne zaman ve ne kadar güçlü olduğunu kaydeder; böylece bu telefonun kulaklıklarınızı en son ne zaman algıladığını görebilirsiniz, örneğin "En son 2 sa önce algılandı (tarih ve saat) · -71 dBm".</p>
+        <p>Ücretsiz sürüm 2 cihaz hatırlar; Pro istediğiniz kadar cihaz hatırlar ve her birinin ne zaman algılandığının geçmişini (en fazla dakikada bir, 90 gün boyunca) tutar; bunu tablo (CSV) olarak paylaşabilirsiniz.</p>
+        <p>Arka planda hiçbir şey kaydedilmez: yalnızca uygulama açıkken ve tarama yaparken. Ad değiştir, gösterilen adı değiştirir; Unut, cihazı ve geçmişini kaldırır.</p>
 
-        <h3>💡 Kulaklıklar, saatler ve izleyiciler için ipuçları</h3>
+        <h3>💡 Kulaklık, saat ve takip cihazları için ipuçları</h3>
         <ul>
-            <li>Kulaklıklar: birçoğu kapalı bir kutu içinde sinyal göndermeyi bırakır. Kutuyu açın veya bir kulaklığı çıkarın ve yeniden deneyin.</li>
-            <li>Başka bir telefona veya tablete bağlı bir cihaz sessiz kalabilir: onda Bluetooth'u kapatın.</li>
-            <li>Bazı cihazlar gizlilik için Bluetooth adreslerini zaman zaman değiştirir. Hatırlanan bir cihaz o zaman yeni biri gibi görünebilir; adı (gönderiyorsa) aynı kalır.</li>
-            <li>Başka bir şirketin bulma ağı için yapılmış izleyiciler (AirTag veya SmartTag gibi) en iyi kendi uygulamalarıyla bulunur. Burada Unnamed Apple veya Samsung device olarak görünebilirler.</li>
+            <li>Kulaklıklar: birçoğu kapalı kutunun içinde sinyal göndermeyi bırakır. Kutuyu açın ya da bir kulaklığı çıkarın ve tekrar deneyin.</li>
+            <li>Başka bir telefona veya tablete bağlı bir cihaz sessiz kalabilir: o cihazda Bluetooth'u kapatın.</li>
+            <li>Bazı cihazlar gizlilik için Bluetooth adreslerini zaman zaman değiştirir. Bu durumda hatırlanan bir cihaz yeni bir cihaz gibi görünebilir; adı (gönderiyorsa) aynı kalır.</li>
+            <li>Başka bir şirketin bulma ağı için yapılmış takip cihazları (AirTag veya SmartTag gibi) en iyi kendi uygulamalarıyla bulunur. Burada Adsız Apple veya Samsung cihazı olarak görünebilirler.</li>
         </ul>
 
-        <h3>⚠️ Neleri yapamaz</h3>
+        <h3>⚠️ Neler yapamaz</h3>
         <ul>
-            <li>Kapalı, bitmiş pilli veya menzil dışındaki bir cihazı bulamaz veya nerede olduğunu haritada gösteremez.</li>
-            <li>Mesafe ölçemez: bir sinyal düzeyi bir rehberdir, mesafe değil.</li>
-            <li>Bir cihazı çaldıramaz. Varsa bunun için cihaz üreticisinin kendi uygulamasını kullanın.</li>
-            <li>Yalnızca Bluetooth Low Energy cihazlarını duyar (son yıllarda yapılmış çoğu kulaklık, saat, izleyici, hoparlör ve fitness bilekliği).</li>
+            <li>Kapalı, şarjı bitmiş veya menzil dışındaki bir cihazı bulamaz ya da nerede olduğunu haritada gösteremez.</li>
+            <li>Mesafe ölçemez: sinyal seviyesi bir mesafe değil, bir yol göstericidir.</li>
+            <li>Bir cihazı çaldıramaz. Bunun için, varsa cihaz üreticisinin kendi uygulamasını kullanın.</li>
+            <li>Yalnızca Bluetooth Low Energy cihazlarını algılar (son yıllarda üretilen çoğu kulaklık, saat, takip cihazı, hoparlör ve akıllı bileklik).</li>
         </ul>
 
         <h3>📄 PDF olarak kılavuz</h3>
-        <p>📖 Manual sekmesinin üstündeki 📤 Share the manual, bu kılavuzu kaydedebileceğiniz, e-postayla gönderebileceğiniz veya yazdırabileceğiniz bir PDF yapar.</p>
-        <p>📄 Paper: A4 veya Letter, Manual sekmesinde bu bölümün altındaki düğmedir. Bölgenize göre ayarlanır; değiştirmek için dokunun. PDF gösterdiği kağıdı kullanır.</p>
+        <p>📤 Kılavuzu paylaş (📖 Kılavuz sekmesinin üstünde), bu kılavuzu kaydetmek, e-postayla göndermek veya yazdırmak için PDF olarak oluşturur.</p>
+        <p>📄 Kâğıt: A4 veya Letter, Kılavuz sekmesinde bu bölümün altındaki düğmedir. Bölgenize göre ayarlanır; değiştirmek için ona dokunun. PDF, düğmede gösterilen kâğıdı kullanır.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Pro, ömür boyu tek ödemedir. Abonelik yok.</p>
+        <p>Pro ömür boyu tek ödemedir. Abonelik yok.</p>
         <ul>
-            <li>🎯 Find üzerinde 🔊 Sound guide</li>
-            <li>İstediğiniz kadar cihaz hatırlayın (ücretsiz: 2)</li>
-            <li>90 gün Seen geçmişi, elektronik tablo (CSV) olarak paylaşılır</li>
+            <li>🎯 Bul'da 🔊 Sesli rehber</li>
+            <li>İstediğiniz kadar cihazı hatırlayın (ücretsiz: 2)</li>
+            <li>90 günlük görülme geçmişi, tablo (CSV) olarak paylaşılır</li>
         </ul>
-        <p>En üstteki GO PRO düğmesine dokunun. Zaten satın aldınız mı veya aynı Google hesabıyla yeni bir telefondasınız? Restore purchase'a dokunun.</p>
+        <p>Üstteki PRO'YA GEÇ'e dokunun. Zaten satın aldınız mı, ya da aynı Google hesabıyla yeni bir telefonda mısınız? Satın alımı geri yükle'ye dokunun.</p>
 
         <h3>🔒 Gizliliğiniz</h3>
-        <p>Hesap yok, oturum açma yok. Hatırladığınız cihazlar ve geçmişleri yalnızca bu telefonda saklanır: yedeklenmez ve uygulama onları hiçbir yere göndermez. Nearby devices yalnızca yakınınızdaki Bluetooth cihazlarını duymak için kullanılır, asla konumunuz için değil. Elektronik tabloyu veya kılavuzu kendiniz paylaşmadıkça hiçbir şey telefonunuzdan çıkmaz.</p>
+        <p>Hesap yok, oturum açma yok. Hatırladığınız cihazlar ve geçmişleri yalnızca bu telefonda saklanır: yedeklenmez ve uygulama bunları hiçbir yere göndermez. Yakındaki cihazlar izni yalnızca yakınınızdaki Bluetooth cihazlarını algılamak için kullanılır, konumunuz için asla kullanılmaz. Tabloyu veya kılavuzu kendiniz paylaşmadıkça hiçbir şey telefonunuzdan çıkmaz.</p>
 
         <h3>Hakkında</h3>
-        <p>Bluetooth Finder Buddy v1.5 (Build 6)</p>
+        <p>Bluetooth Finder Buddy v1.6 (Derleme 7)</p>
         <p>Yayıncı: AppStack Studio</p>
 
         <h3>📡 NEDEN BLUETOOTH FINDER BUDDY</h3>
         <table class="rival-table">
             <tr><th>Soru</th><th>Birçok Bluetooth bulucu uygulaması</th><th>Bluetooth Finder Buddy</th></tr>
-            <tr><td>Mesafe</td><td>Bir tahminden hesaplanan metre veya fit cinsinden mesafe</td><td><strong>Telefonunuzun ölçtüğü sinyal (dBm) ve bir düzey: Hot, Warm, Cool veya Cold. Uydurma mesafe yok</strong></td></tr>
+            <tr><td>Mesafe</td><td>Bir tahminden hesaplanan metre veya fit cinsinden mesafe</td><td><strong>Telefonunuzun ölçtüğü sinyal (dBm) ve bir düzey: Sıcak, Ilık, Serin veya Soğuk. Uydurma mesafe yok</strong></td></tr>
             <tr><td>Daha sıcak mı, daha soğuk mu?</td><td>Zıplayan bir sayı</td><td><strong>Son 4 saniyenin orta değeri, 4 dB veya daha fazla değişim için bir ok ve 60 saniyelik bir grafik</strong></td></tr>
-            <tr><td>İzinler</td><td>Konum, çoğunlukla arka planda</td><td><strong>Yalnızca Nearby devices (asla konum için kullanılmaz) ve yalnızca tararken</strong></td></tr>
+            <tr><td>İzinler</td><td>Konum, çoğunlukla arka planda</td><td><strong>Yalnızca Yakındaki cihazlar (asla konum için kullanılmaz) ve yalnızca tararken</strong></td></tr>
             <tr><td>Reklamlar ve hesap</td><td>Çoğunlukla tam ekran reklamlar</td><td><strong>Reklam yok, hesap yok: her şey telefonunuzda kalır</strong></td></tr>
             <tr><td>Fiyat</td><td>Abonelikler</td><td><strong>Kullanımı ücretsiz; Pro ömür boyu tek ödemedir (abonelik yok)</strong></td></tr>
         </table>
@@ -207,12 +208,15 @@
         </ul>
     </div>
 
+    <h2>Tanıtım videosu</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/tr-bluetooth-finder-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/tr-bluetooth-finder-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Uygulama Ekran Görüntüleri Galerisi</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/tr-bluetooth-finder-buddy-nearby.jpg" alt="Yakınınızdaki Bluetooth cihazları"><p><strong>1. Nearby</strong><br>Telefonunuzun duyduğu cihazlar, en güçlüsü başta.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/bluetooth-finder-buddy-find.jpg" alt="Daha sıcak veya daha soğuk"><p><strong>2. Find</strong><br>Hot, Warm, Cool veya Cold, daha sıcak veya daha soğuk ve 60 saniyelik bir grafik.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/tr-bluetooth-finder-buddy-seen.jpg" alt="Cihazlarınız"><p><strong>3. Seen</strong><br>Bu telefonun kendi cihazlarınızı en son ne zaman duyduğu.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/tr-bluetooth-finder-buddy-manual.jpg" alt="Kılavuz"><p><strong>4. The manual</strong><br>Her şey anlatılmış, uygulamada ve PDF olarak.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/tr-bluetooth-finder-buddy-nearby.jpg" alt="Yakınınızdaki Bluetooth cihazları"><p><strong>1. Çevrede</strong><br>Telefonunuzun duyduğu cihazlar, en güçlüsü başta.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/tr-bluetooth-finder-buddy-find.jpg" alt="Daha sıcak veya daha soğuk"><p><strong>2. Bul</strong><br>Sıcak, Ilık, Serin veya Soğuk, daha sıcak veya daha soğuk ve 60 saniyelik bir grafik.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/tr-bluetooth-finder-buddy-seen.jpg" alt="Cihazlarınız"><p><strong>3. Görülen</strong><br>Bu telefonun kendi cihazlarınızı en son ne zaman duyduğu.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/tr-bluetooth-finder-buddy-manual.jpg" alt="Kılavuz"><p><strong>4. Kılavuz</strong><br>Her şey anlatılmış, uygulamada ve PDF olarak.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Ekran görüntüleri: Samsung Galaxy telefonlarda Bluetooth Finder Buddy 1.0, duydukları gerçek Bluetooth cihazlarıyla.</p>
 

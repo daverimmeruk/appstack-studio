@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #C7D2FE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #A5B4FC; border: 1px solid #A5B4FC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #A5B4FC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>📡 Bluetooth Finder Buddy — 用户手册</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国际版</p>
-    <p class="app-lang-note">应用是英文的。按钮和标签页的名称在这里保持英文，与你在应用中看到的一样。</p>
+    <p class="app-lang-note">本应用提供中文版：将手机或仅将本应用设为中文（设置 › 应用 › Bluetooth Finder Buddy › 语言）。这里的按钮和画面名称与您在应用中看到的一致（应用使用繁体字）。</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/bluetooth-finder-buddy-feature-banner.png" alt="Bluetooth Finder Buddy：找耳机、手表和追踪器" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/zh/index.html">&larr; 返回 AppStack Studio</a></p>
     <div>
@@ -117,84 +118,84 @@
 
     <div class="section-box">
         <h2>📖 Bluetooth Finder Buddy 手册</h2>
-        <p>以下内容是应用内手册（📖 Manual 标签页）的翻译，文字内容相同。</p>
-        <h3>👋 Bluetooth Finder Buddy 能做什么</h3>
-        <p>它列出你的手机此刻能听到的蓝牙设备，并显示每个信号的强弱，帮你朝着丢失的设备走过去：信号越强，通常说明你离它越近。</p>
-        <p>应用中的每个信号都是你的手机测得的。蓝牙无法测量距离，所以应用从不显示米或英尺：它显示以 dBm 为单位的信号和一个等级（Hot、Warm、Cool 或 Cold）。</p>
+        <p>以下内容是应用内手册（📖 说明书 标签页）的翻译，文字内容相同。</p>
+        <h3>👋 Bluetooth Finder Buddy 的⁠功⁠能</h3>
+        <p>它会列出您的手机目前能侦测到的 Bluetooth 装置，以及每个讯号的强度，并协助您朝遗失的装置走去：讯号越强，通常代表您越近。</p>
+        <p>应用中的每个讯号都是您的手机实际测得的。Bluetooth 无法测量距离，因此应用绝不会显示公尺或英尺：它会以 dBm 显示讯号，并显示等级（热、温、凉或冷）。</p>
 
         <h3>✅ 开始之前</h3>
         <ul>
-            <li>蓝牙必须开着。如果关着，应用会告诉你，并为你打开蓝牙设置。</li>
-            <li>Android 会请求 Nearby devices。Bluetooth Finder Buddy 只用它来听你附近的设备，绝不用来确定你在哪里。在 Android 11 及更早版本上，Android 把它叫作 Location，必须开启 Location 才能扫描。</li>
-            <li>丢失的设备必须开着机、还有一些电量，并且在蓝牙范围内：室内通常是 10 到 30 米（约 30 到 100 英尺），隔墙则更短。</li>
+            <li>Bluetooth 必须开启。如果已关闭，应用会告诉您：轻触「开启 Bluetooth 设定」即可开启它。</li>
+            <li>Android 会询问「邻近装置」权限。Bluetooth Finder Buddy 只会用它来侦测您附近的装置，绝不会用来找出您的所在位置。在 Android 11 及更旧的版本上，Android 将它称为「定位」，而且必须开启定位才能扫描。</li>
+            <li>遗失的装置必须已开机、还有一些电量，并且在 Bluetooth 范围内：室内通常为 10 至 30 公尺（约 30 至 100 英尺），隔着墙壁会更短。</li>
         </ul>
 
-        <h3>📡 Nearby</h3>
-        <p>应用打开时不进行扫描。点 ▶️ Start，你的手机听到的设备就会出现，信号最强的在最前，每个设备显示名称、以 dBm 为单位的信号、等级以及上次听到的时间。完成后点 ⏹ Stop；离开应用也会停止，10 分钟内没有任何点按也会停止（为了省电）。扫描时屏幕保持亮着。</p>
-        <p>许多设备不发送名称。它们会显示为 Unnamed device，或当设备发送其厂商的蓝牙代码时显示为 Unnamed Apple device（或 Samsung、Google 等）。Hide unnamed devices 会隐藏它们；Show unnamed devices 会把它们找回来。</p>
-        <p>10 秒内没有听到的设备会显示为灰色，并注明多久前听到的：不会把旧数字当作当前数字显示。</p>
-        <p>Paired with this phone 会列出你在 Android 蓝牙设置中配对过的设备。已连接到你手机的设备往往会停止广播，所以在你断开它之前，它可能不会出现在扫描结果中。</p>
+        <h3>📡 附近</h3>
+        <p>应用开启时不会扫描。轻触「▶️ 开始」后，手机侦测到的装置就会出现，讯号最强的排在最前面，每个装置都会显示名称、以 dBm 表示的讯号、等级，以及最后一次侦测到的时间。完成后请轻触「⏹ 停止」；离开应用时也会停止，10 分钟没有轻触也会停止（为了节省电量）。扫描时屏幕会保持开启。</p>
+        <p>许多装置不会发送名称。它们会显示为「未命名装置」，或在装置发送制造商的 Bluetooth 代码时，显示为「未命名的 Apple 装置」（或 Samsung、Google 等）。「隐藏未命名装置」会将它们隐藏；「显示未命名装置」会让它们重新出现。</p>
+        <p>超过 10 秒未侦测到的装置会以灰色显示，并注明多久前侦测到：绝不会把旧的数值当成目前的数值显示。扫描期间，超过 10 分钟未侦测到的装置会从清单中移除。已记住和已配对的装置，以及「🎯 寻找」中的装置会保留。</p>
+        <p>「已与这支手机配对」会列出您在 Android 的 Bluetooth 设定中配对过的装置。已连线至手机的装置常常会停止广播讯号，因此在您中断连线之前，它可能不会出现在扫描结果中。</p>
 
-        <h3>🎯 Find：更近还是更远</h3>
-        <p>在 📡 Nearby 上点一个设备（或在已记住的设备上点 🎯 Find），即可跟踪它的信号。</p>
+        <h3>🎯 寻找：更暖或更冷</h3>
+        <p>在「📡 附近」中轻触一个装置（或在已记住的装置上轻触「🎯 寻找」），即可追踪它的讯号。</p>
         <ul>
-            <li>大数字是最近 4 秒内读数的中间值，所以一次异常读数不会让它跳动。如果这 4 秒内什么都没收到，它会继续显示最后一次读数，最多 10 秒。</li>
-            <li>等级：🔥 Hot（-60 dBm 或更强）、🟠 Warm（-61 到 -72）、🔵 Cool（-73 到 -85）、🧊 Cold（弱于 -85）。</li>
-            <li>箭头把最近 3 秒与之前的 3 秒做比较：变化达到 4 dB 或更多时显示 ↑ Warmer 或 ↓ Colder，否则显示 About the same。在两段时间都有读数之前，它会显示 Keep moving slowly。</li>
-            <li>曲线图显示最近 60 秒：每个淡淡的点是一次读数，线是它们在 2 秒内的中间值。出现空白表示手机当时什么也没听到。</li>
+            <li>大数字是最近 4 秒读数的中位数，因此单一异常读数不会让它变动。如果这 4 秒内没有侦测到任何讯号，则显示最后一次读数，最多 10 秒。</li>
+            <li>等级：🔥 热（-60 dBm 或更强）、🟠 温（-61 至 -72）、🔵 凉（-73 至 -85）、🧊 冷（弱于 -85）。</li>
+            <li>箭头会比较最近 3 秒与之前的 3 秒：变化达 4 dB 或以上时显示「↑ 更暖」或「↓ 更冷」，否则显示「差不多」。两段时间都有读数之前，会显示「继续慢慢移动」。</li>
+            <li>图表显示最近 60 秒：每个淡色点是一次读数，线条是每 2 秒的中位数。空白处代表当时手机没有侦测到任何讯号。</li>
         </ul>
-        <p>怎么找：把手机拿在身前，慢慢走。转身也要慢：你的身体会挡住一部分信号。当它显示 Hot 时，上下都看看（垫子下面、包里、家具后面）。墙壁、人体和金属会让信号变弱，所以显示 Cool 时它仍可能在隔壁房间。</p>
+        <p>如何寻找：将手机拿在身体前方并慢慢走动。也请慢慢转身：您的身体会挡住部分讯号。显示「热」时，请往低处和高处找（坐垫下、包包里、家具后面）。墙壁、人体和金属会减弱讯号，因此显示「凉」的装置也可能就在隔壁房间。</p>
 
-        <h3>🔊 Sound guide (Pro)</h3>
-        <p>在 🎯 Find 上打开 🔊 Sound guide，信号越强，手机的哔声越快，这样你不用看屏幕也能搜索。没听到设备时是静音的。它使用手机的媒体音量。</p>
+        <h3>🔊 声音导引（Pro）</h3>
+        <p>在「🎯 寻找」中开启「🔊 声音导引」，讯号越强，手机哔声就越快，让您不必看屏幕也能寻找。侦测不到装置时不会发出声音。它使用手机的媒体音量。</p>
 
-        <h3>🕘 Seen：记住你的设备</h3>
-        <p>在设备上点 ⭐ Remember，把它保存在 🕘 Seen 里。只要应用在扫描并听到它，就会保存时间和信号强度，这样你就能看到这部手机上次什么时候听到你的耳机，例如“Last heard 2 h ago, -71 dBm”。</p>
-        <p>免费版可记住 2 个设备；Pro 可记住任意多个，并保存每个设备被听到的历史记录（最多每分钟一次，保留 90 天），可以分享为电子表格（CSV）。</p>
-        <p>不会在后台记录任何内容：只在应用打开并扫描时记录。Rename 更改显示的名称；Forget 删除该设备及其历史记录。</p>
+        <h3>🕘 已侦测：记住您的装置</h3>
+        <p>轻触装置，再轻触「⭐ 记住这个装置」，就能把它保留在「🕘 已侦测」中。每当应用在扫描时侦测到它，就会储存时间和讯号强度，让您知道这支手机最后一次侦测到您的耳机是什么时候，例如「最后侦测 2 小时前（日期和时间）· -71 dBm」。</p>
+        <p>免费版可记住 2 个装置；Pro 版想记住多少个都可以，并保留每个装置被侦测到的纪录（最多每分钟一次，保留 90 天），您可以将纪录分享为试算表（CSV）。</p>
+        <p>不会在背景记录任何内容：只有在应用开启并扫描时才会记录。「重新命名」可变更显示的名称；「忘记」会移除装置及其纪录。</p>
 
         <h3>💡 耳机、手表和追踪器的小提示</h3>
         <ul>
-            <li>耳机：许多耳机在合上的充电盒里会停止发送信号。打开盒盖，或取出一只耳机，再试一次。</li>
-            <li>已连接到另一部手机或平板的设备可能保持安静：请在那一台上关闭蓝牙。</li>
-            <li>有些设备为了隐私会不时更改它的蓝牙地址。这时已记住的设备可能显示为一个新设备；它的名称（如果发送了名称的话）保持不变。</li>
-            <li>为其他公司的查找网络设计的追踪器（例如 AirTag 或 SmartTag），最好用它们自己的应用来找。它们在这里可能显示为 Unnamed Apple 或 Samsung device。</li>
+            <li>耳机：许多耳机放在关闭的充电盒内时会停止发送讯号。请打开充电盒，或取出一只耳机，然后再试一次。</li>
+            <li>已连线至其他手机或平板的装置可能不会发出讯号：请在那台装置上关闭 Bluetooth。</li>
+            <li>有些装置为了保护隐私，会不时变更 Bluetooth 位址。这时已记住的装置可能会显示为新装置；它的名称（如果有发送）不会改变。</li>
+            <li>专为其他公司寻物网络设计的追踪器（例如 AirTag 或 SmartTag）最好用它们自己的应用来寻找。它们在这里可能会显示为「未命名的 Apple 装置」或「未命名的 Samsung 装置」。</li>
         </ul>
 
-        <h3>⚠️ 它不能做的事</h3>
+        <h3>⚠️ 它做不到的事</h3>
         <ul>
-            <li>它无法找到已关机、没电或超出范围的设备，也无法在地图上显示它在哪里。</li>
-            <li>它无法测量距离：信号等级只是一个参考，不是距离。</li>
-            <li>它无法让设备响铃。如果设备厂商有自己的应用，请用那个应用。</li>
-            <li>它只能听到低功耗蓝牙（Bluetooth Low Energy）设备（近年生产的大多数耳机、手表、追踪器、音箱和健身手环）。</li>
+            <li>它无法找到已关机、没电或超出范围的装置，也无法在地图上显示装置的位置。</li>
+            <li>它无法测量距离：讯号等级只是参考，不是距离。</li>
+            <li>它无法让装置响铃。如果装置制造商有自己的应用，请使用该应用。</li>
+            <li>它只能侦测 Bluetooth Low Energy 装置（近几年生产的大多数耳机、手表、追踪器、喇叭和健身手环）。</li>
         </ul>
 
-        <h3>📄 PDF 版手册</h3>
-        <p>📖 Manual 标签页顶部的 📤 Share the manual 会把这份手册做成 PDF，可保存、发邮件或打印。</p>
-        <p>📄 Paper：A4 或 Letter 是 Manual 标签页上本节下方的按钮。它根据你所在的地区设定；点一下即可更改。PDF 使用它所显示的纸张。</p>
+        <h3>📄 PDF 版说明书</h3>
+        <p>「📤 分享说明书」位于「📖 说明书」分页顶端，可将本说明书制作成 PDF，以便储存、寄送电子邮件或列印。</p>
+        <p>「📄 纸张：A4 或 Letter」是说明书分页中本节下方的按钮。它会依您的地区设定；轻触即可变更。PDF 会使用按钮上显示的纸张。</p>
 
         <h3>⭐ Pro</h3>
-        <p>Pro 一次付费，终身使用。没有订阅。</p>
+        <p>Pro 是终身单次付款，无需订阅。</p>
         <ul>
-            <li>🎯 Find 上的 🔊 Sound guide</li>
-            <li>记住任意多个设备（免费版：2 个）</li>
-            <li>保留 90 天的 Seen 历史，可分享为电子表格（CSV）</li>
+            <li>「🎯 寻找」中的「🔊 声音导引」</li>
+            <li>想记住多少个装置都可以（免费版：2 个）</li>
+            <li>保留 90 天的侦测纪录，可分享为试算表（CSV）</li>
         </ul>
-        <p>点顶部的 GO PRO。已经买过，或者在使用同一个 Google 账号的新手机上？请点 Restore purchase。</p>
+        <p>轻触顶端的「升级 Pro」。已经购买过，或在使用相同 Google 帐户的新手机上？轻触「恢复购买」。</p>
 
-        <h3>🔒 你的隐私</h3>
-        <p>无需账号，无需登录。你记住的设备及其历史记录只保存在这部手机上：不会被备份，应用也不会把它们发送到任何地方。Nearby devices 只用来听你附近的蓝牙设备，绝不用于你的位置。除非你自己分享电子表格或手册，否则不会有任何内容离开你的手机。</p>
+        <h3>🔒 您的隐私</h3>
+        <p>不需要帐户，也不需要登入。您记住的装置及其纪录只会储存在这支手机上：不会备份，应用也绝不会将它们传送到任何地方。「邻近装置」权限只用来侦测您附近的 Bluetooth 装置，绝不会用于您的位置。除非您自己分享试算表或说明书，否则任何资料都不会离开您的手机。</p>
 
         <h3>关于</h3>
-        <p>Bluetooth Finder Buddy v1.5 (Build 6)</p>
-        <p>发布者：AppStack Studio</p>
+        <p>Bluetooth Finder Buddy v1.6（建置 7）</p>
+        <p>发行者：AppStack Studio</p>
 
         <h3>📡 为什么选择 BLUETOOTH FINDER BUDDY</h3>
         <table class="rival-table">
             <tr><th>问题</th><th>许多蓝牙查找应用</th><th>Bluetooth Finder Buddy</th></tr>
-            <tr><td>距离</td><td>根据猜测算出的以米或英尺表示的距离</td><td><strong>你的手机测得的信号 (dBm) 和一个等级：Hot、Warm、Cool 或 Cold。不编造距离</strong></td></tr>
+            <tr><td>距离</td><td>根据猜测算出的以米或英尺表示的距离</td><td><strong>你的手机测得的信号 (dBm) 和一个等级：热、温、凉或冷。不编造距离</strong></td></tr>
             <tr><td>更近还是更远？</td><td>跳动不定的数字</td><td><strong>最近 4 秒的中间值，变化达到 4 dB 或更多时显示箭头，外加 60 秒曲线图</strong></td></tr>
-            <tr><td>权限</td><td>位置信息，往往还在后台使用</td><td><strong>只用 Nearby devices（绝不用于位置），而且只在你扫描时使用</strong></td></tr>
+            <tr><td>权限</td><td>位置信息，往往还在后台使用</td><td><strong>只用 附近的设备（绝不用于位置），而且只在你扫描时使用</strong></td></tr>
             <tr><td>广告和账号</td><td>往往有全屏广告</td><td><strong>没有广告，无需账号：所有内容都留在你的手机上</strong></td></tr>
             <tr><td>价格</td><td>订阅</td><td><strong>免费使用；Pro 一次付费，终身使用（无需订阅）</strong></td></tr>
         </table>
@@ -207,11 +208,14 @@
         </ul>
     </div>
 
+    <h2>介绍视频</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/zh-bluetooth-finder-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/zh-bluetooth-finder-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>应用截图展示</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/zh-bluetooth-finder-buddy-nearby.jpg" alt="你附近的蓝牙设备"><p><strong>1. Nearby</strong><br>你的手机听到的设备，信号最强的在最前。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/bluetooth-finder-buddy-find.jpg" alt="更近或更远"><p><strong>2. Find</strong><br>Hot、Warm、Cool 或 Cold，更近或更远，以及 60 秒曲线图。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/zh-bluetooth-finder-buddy-seen.jpg" alt="你的设备"><p><strong>3. Seen</strong><br>这部手机上次听到你自己设备的时间。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/zh-bluetooth-finder-buddy-nearby.jpg" alt="你附近的蓝牙设备"><p><strong>1. 附近</strong><br>你的手机听到的设备，信号最强的在最前。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/zh-bluetooth-finder-buddy-find.jpg" alt="更近或更远"><p><strong>2. 寻找</strong><br>热、温、凉或冷，更近或更远，以及 60 秒曲线图。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/zh-bluetooth-finder-buddy-seen.jpg" alt="你的设备"><p><strong>3. 已侦测</strong><br>这部手机上次听到你自己设备的时间。</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/bluetooth-finder-buddy/zh-bluetooth-finder-buddy-manual.jpg" alt="手册"><p><strong>4. 手册</strong><br>一切都有说明，在应用里，也有 PDF 版。</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">截图：Samsung Galaxy 手机上的 Bluetooth Finder Buddy 1.0，显示它们听到的真实蓝牙设备。</p>
