@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BAE6FD; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #38BDF8; border: 1px solid #38BDF8; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #38BDF8; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🌡️ Barometer &amp; Altitude Buddy — Manual de usuario</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versión internacional</p>
-    <p class="app-lang-note">La app está en inglés. Los nombres de botones y pestañas se muestran aquí en inglés, tal como los verás en la app.</p>
+    <p class="app-lang-note">Esta app está en español: pon tu teléfono, o solo esta app, en español (Ajustes › Aplicaciones › Barometer & Altitude Buddy › Idioma). Los nombres de los botones y de las pantallas aparecen aquí tal como los ves en la app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/barometer-altitude-buddy-feature-banner.png" alt="Barometer &amp; Altitude Buddy: presión del aire, tendencia y altura" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/es/index.html">&larr; Volver a AppStack Studio</a></p>
     <div>
@@ -119,52 +120,52 @@
         <h2>📖 Manual de Barometer &amp; Altitude Buddy</h2>
         <p>Todo lo que sigue es el mismo texto del Manual de la app (pestaña 📖 Manual), traducido.</p>
         <h3>👋 Qué hace Barometer &amp; Altitude Buddy</h3>
-        <p>Lee la presión del aire con el sensor de presión de tu teléfono (barómetro), muestra cómo ha cambiado la presión en las últimas 3 horas y en los últimos días, y calcula cuánto has subido o bajado desde donde pusiste el cero.</p>
-        <p>Toda presión que aparece en la app es una que midió el teléfono. La presión a nivel del mar y la altura se calculan a partir de esas mediciones y se indican como tales. Los teléfonos sin sensor de presión no pueden medir: la app lo dice.</p>
+        <p>Lee la presión del aire con el sensor de presión (barómetro) de tu propio teléfono, muestra cómo ha cambiado la presión en las últimas 3 horas y en los últimos días, y calcula cuánto has subido o bajado desde donde fijaste el cero.</p>
+        <p>Todas las presiones de la app las ha medido el teléfono. La presión a nivel del mar y la altura se calculan a partir de esas mediciones y se indican como tales. Los teléfonos sin sensor de presión no pueden medir: la app te lo dice.</p>
 
-        <h3>🌡️ Now</h3>
-        <p>La app se abre sin medir. Toca ▶️ Start y aparece la presión, el promedio de las últimas 20 lecturas para que el último dígito se mantenga estable. La pantalla se queda encendida mientras mide. Toca ⏹ Stop cuando termines; salir de la app también la detiene.</p>
-        <p>The last 3 hours muestra el cambio, por ejemplo -1.2 hPa · Falling slowly. Necesita 3 horas de lecturas guardadas mientras mide (mira 📈 Trend). Las palabras son las habituales de los pronósticos del tiempo: steady (menos de 0.1 hPa), slowly (de 0.1 a 1.5 hPa), rising o falling (de 1.6 a 3.5 hPa), quickly (de 3.6 a 6 hPa) y very rapidly (más de 6 hPa).</p>
+        <h3>🌡️ Ahora</h3>
+        <p>La app se abre sin medir. Toca ▶️ Iniciar y aparece la presión, el promedio de las últimas 20 lecturas para que la última cifra se mantenga estable. La pantalla sigue encendida mientras mide. Toca ⏹ Detener cuando termines; al salir de la app también se detiene.</p>
+        <p>La sección «Las últimas 3 horas» muestra el cambio, por ejemplo -1.2 hPa · Baja despacio. Necesita 3 horas de lecturas guardadas al medir (consulta 📈 Tendencia). Las palabras son las habituales en los pronósticos del tiempo: estable (menos de 0.1 hPa), despacio (de 0.1 a 1.5 hPa), sube o baja (de 1.6 a 3.5 hPa), rápido (de 3.6 a 6 hPa) y muy rápido (más de 6 hPa). Corresponden al cambio tal como se muestra: un cambio que en tu unidad se muestra como cero es estable.</p>
 
         <h3>🌊 Presión a nivel del mar</h3>
-        <p>Los partes meteorológicos dan la presión a nivel del mar, así que es más alta de lo que mides en una colina. Toca ⛰️ Set your height y escribe tu altura sobre el nivel del mar según un mapa o una app de GPS. Entonces la app calcula la presión a nivel del mar a partir de lo que mide (atmósfera estándar), para que puedas compararla con tu parte meteorológico.</p>
+        <p>Los informes del tiempo dan la presión a nivel del mar, por eso es más alta que la que mides en una colina. Toca ⛰️ Fijar altitud y escribe tu altitud sobre el nivel del mar, de un mapa o de una app de GPS. La app calcula entonces la presión a nivel del mar a partir de lo que mide (atmósfera estándar), para que puedas compararla con tu informe del tiempo.</p>
 
-        <h3>🌦️ Qué te dice la presión</h3>
-        <p>Una presión que sube suele anticipar tiempo estable, y una que baja, tiempo inestable. Una caída de 3 hPa (unos 0.09 inHg) o más en 3 horas suele significar que vienen viento y lluvia. Es una guía, no un pronóstico.</p>
+        <h3>🌦️ Lo que te dice la presión</h3>
+        <p>La presión que sube suele preceder a un tiempo estable, y la que baja, a un tiempo inestable. Una caída de 3 hPa (unos 0.09 inHg) o más en 3 horas suele significar que se acercan viento y lluvia. Es una orientación, no un pronóstico.</p>
 
-        <h3>📈 Trend y el registro de presión</h3>
-        <p>Mientras la app mide, guarda una lectura cada 5 minutos en el registro de presión. Solo mide mientras está abierta en pantalla (la pantalla se queda encendida), nunca en segundo plano, así que para seguir la presión durante horas o días déjala midiendo, por ejemplo en su cargador como barómetro de escritorio. Donde no estuvo midiendo durante más de 2 horas, el gráfico deja un hueco. Se conservan en tu teléfono los últimos 31 días.</p>
-        <p>El gráfico muestra las últimas 24 horas, con las lecturas más reciente, más alta y más baja. Pro añade 7 y 30 días. 🗑 Clear the log borra todas las lecturas.</p>
+        <h3>📈 Tendencia y registro de presión</h3>
+        <p>Mientras la app mide, guarda una lectura cada 5 minutos en el registro de presión. Solo mide mientras está abierta en la pantalla (la pantalla sigue encendida), nunca en segundo plano; para seguir la presión durante horas o días, déjala midiendo, por ejemplo en el cargador como barómetro de escritorio. Donde estuvo más de 2 horas sin medir, el gráfico deja un hueco. Los últimos 31 días se guardan en tu teléfono.</p>
+        <p>El gráfico muestra las últimas 24 horas, con la lectura última, la máxima y la mínima. Pro añade 7 y 30 días. 🗑 Borrar registro elimina todas las lecturas.</p>
 
         <h3>🏢 Altura</h3>
-        <p>Ponte donde quieras el cero, por ejemplo la planta baja o el nivel de tu coche, y toca 📍 Set zero here (mantén el teléfono quieto un momento). Entonces la app muestra cuánto has subido o bajado, en metros o pies, y aproximadamente cuántos pisos. Cambia la altura de un piso en Settings (3 m, unos 10 pies, al principio).</p>
-        <p>La presión del aire baja unos 0.12 hPa por cada metro cerca del nivel del mar (unos 0.11 inHg por cada 100 pies), y el tiempo también la cambia, poco a poco. Por eso, vuelve a poner el cero justo antes de usarlo: sirve durante unos minutos (escaleras, ascensores, aparcamientos), no durante horas.</p>
+        <p>Colócate donde quieras el cero, por ejemplo en la planta baja o en el nivel donde está tu vehículo, y toca 📍 Fijar cero aquí (mantén quieto el teléfono un momento). La app muestra entonces cuánto has subido o bajado, en metros o pies, y cuántos pisos son aproximadamente. Cambia la altura de un piso en Ajustes (3 m, unos 10 pies, al principio).</p>
+        <p>La presión del aire baja unos 0.12 hPa por cada metro cerca del nivel del mar (unos 0.11 inHg por cada 100 pies), y el tiempo también la cambia, poco a poco. Por eso, vuelve a fijar el cero justo antes de usarlo: sirve durante unos minutos (escaleras, ascensores, estacionamientos), no durante horas.</p>
 
         <h3>🌍 Unidades</h3>
-        <p>La presión empieza en la unidad habitual del lugar donde está configurado tu teléfono: pulgadas de mercurio en EE. UU. y Liberia, kilopascales en Canadá, milímetros de mercurio en Rusia, Bielorrusia y Kazajistán, y hectopascales en el resto (hPa, lo mismo que milibares). Las alturas empiezan en pies en EE. UU., Liberia y Myanmar y en metros en el resto. Cambia ambas en 📈 Trend › Units. Los números se escriben con el separador decimal de tu teléfono.</p>
+        <p>La presión empieza en la unidad habitual de la región de tu teléfono: pulgadas de mercurio en EE. UU. y Liberia, kilopascales en Canadá, milímetros de mercurio en Rusia, Bielorrusia y Kazajistán, y hectopascales en los demás países (hPa, lo mismo que milibares). Las alturas empiezan en pies en EE. UU., Liberia y Myanmar, y en metros en los demás países. Cambia ambas en 📈 Tendencia › Unidades. Los números se escriben con el signo decimal de tu teléfono.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Gratis: la presión en vivo, el cambio de 3 horas, el gráfico de 24 horas, la presión a nivel del mar y el cambio de altura. Sin anuncios.</p>
-        <p>Pro, un solo pago para siempre (sin suscripción): los gráficos de 7 y 30 días, el informe de presión (PDF) y la hoja de cálculo (CSV). Toca GO PRO en el banner. ¿Ya lo compraste con esta cuenta de Google? Toca Restore purchase en la misma ventana emergente.</p>
+        <p>Gratis: la presión en vivo, el cambio de 3 horas, el gráfico de 24 horas, la presión a nivel del mar y el cambio de altura. Sin anuncios.</p>
+        <p>Pro, un pago único (sin suscripción): los gráficos de 7 y 30 días, el informe de presión (PDF) y la tabla (CSV). Toca HAZTE PRO en el banner. ¿Ya lo compraste con esta cuenta de Google? Toca Restaurar compra en la misma ventana.</p>
 
         <h3>📄 Informes (Pro)</h3>
-        <p>📄 Pressure report: los últimos 7 días como PDF, con el gráfico, las lecturas más reciente, más alta y más baja, el cambio de 3 horas y una lectura de aproximadamente cada 3 horas (la lectura guardada más cercana a cada marca de 3 horas).</p>
-        <p>📊 Spreadsheet (CSV): cada lectura del registro, con la fecha y la hora y la presión en hPa y en tu unidad.</p>
-        <p>📄 Paper: A4 o Letter, en 📈 Trend bajo Reports y en la pestaña Manual. Se establece según tu región; tócalo para cambiarlo. Todos los PDF usan el papel que muestra.</p>
-        <p>Compartir un archivo cuenta como salir de la app, así que la medición se detiene. Toca ▶️ Start de nuevo cuando vuelvas.</p>
+        <p>📄 Informe (PDF): los últimos 7 días en PDF, con el gráfico, la lectura última, la máxima y la mínima, el cambio de 3 horas y una lectura cada 3 horas aproximadamente (la lectura guardada más cercana a cada marca de 3 horas).</p>
+        <p>📊 Tabla (CSV): todas las lecturas del registro, con la fecha y la hora y la presión en hPa y en tu unidad.</p>
+        <p>📄 Papel: A4 o Letter, en 📈 Tendencia, debajo de Informes, y en la pestaña Manual. Se ajusta según tu región; tócalo para cambiarlo. Todos los PDF usan el papel que se muestra aquí.</p>
+        <p>Compartir un archivo cuenta como salir de la app, así que la medición se detiene. Toca ▶️ Iniciar de nuevo cuando vuelvas.</p>
 
         <h3>🔒 Privacidad</h3>
-        <p>Sin cuenta y sin inicio de sesión. Las lecturas se quedan en este teléfono: Barometer &amp; Altitude Buddy no tiene servidores y no envía nada a ningún sitio. Los PDF y la hoja de cálculo solo salen del teléfono cuando los compartes. El sensor de presión no necesita permiso, y la app no pide ninguno. Al desinstalar la app se borra todo lo que contiene.</p>
+        <p>Sin cuenta y sin inicio de sesión. Las lecturas se quedan en este teléfono: Barometer &amp; Altitude Buddy no tiene servidores y no envía nada a ningún sitio. Los PDF y la tabla solo salen del teléfono cuando los compartes. El sensor de presión no necesita permisos, y la app no pide ninguno. Al desinstalar la app se elimina todo su contenido.</p>
         <h3>Acerca de</h3>
-        <p>Barometer &amp; Altitude Buddy v1.4 (Build 5)</p>
+        <p>Barometer &amp; Altitude Buddy v1.5 (compilación 6)</p>
         <p>Editor: AppStack Studio</p>
 
         <h3>🌡️ POR QUÉ BAROMETER &amp; ALTITUDE BUDDY</h3>
         <table class="rival-table">
             <tr><th>Pregunta</th><th>Muchas apps de barómetro</th><th>Barometer &amp; Altitude Buddy</th></tr>
             <tr><td>De dónde salen los números</td><td>A menudo se mezclan cifras de servicios meteorológicos</td><td><strong>Solo lo que mide el sensor de tu teléfono; los valores calculados se indican como tales</strong></td></tr>
-            <tr><td>¿Sube o baja?</td><td>Una flecha sin ninguna regla</td><td><strong>El cambio de 3 horas con las palabras habituales de los pronósticos del tiempo, de steady a very rapidly</strong></td></tr>
-            <tr><td>Batería y permisos</td><td>Ubicación y seguimiento en segundo plano</td><td><strong>Sin permisos; mide solo mientras la usas (▶️ Start a ⏹ Stop)</strong></td></tr>
+            <tr><td>¿Sube o baja?</td><td>Una flecha sin ninguna regla</td><td><strong>El cambio de 3 horas con las palabras habituales de los pronósticos del tiempo, de «estable» a «muy rápido»</strong></td></tr>
+            <tr><td>Batería y permisos</td><td>Ubicación y seguimiento en segundo plano</td><td><strong>Sin permisos; mide solo mientras la usas (▶️ Iniciar a ⏹ Detener)</strong></td></tr>
             <tr><td>Anuncios y cuenta</td><td>A menudo anuncios o inicio de sesión</td><td><strong>Sin anuncios y sin cuenta: todo se queda en tu teléfono</strong></td></tr>
             <tr><td>Precio</td><td>Suscripciones o extras de pago</td><td><strong>Se puede usar gratis; Pro es un solo pago para siempre (sin suscripción)</strong></td></tr>
         </table>
@@ -184,12 +185,15 @@
         </ul>
     </div>
 
+    <h2>Vídeo de presentación</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/es-barometer-altitude-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/es-barometer-altitude-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galería de capturas de la app</h2>
     <div class="screenshot-grid">
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/es-barometer-altitude-buddy-now.jpg" alt="La presión del aire ahora"><p><strong>1. La presión del aire ahora</strong><br>Medida por el sensor del teléfono, en tu unidad.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/es-barometer-altitude-buddy-trend.jpg" alt="El gráfico de presión"><p><strong>2. Subiendo o bajando</strong><br>El gráfico de las lecturas guardadas mientras mide.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/es-barometer-altitude-buddy-height.jpg" alt="Cambio de altura desde el cero"><p><strong>3. Cambio de altura</strong><br>Cuánto has subido o bajado desde donde pusiste el cero, y pisos.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/es-barometer-altitude-buddy-manual.jpg" alt="El manual"><p><strong>4. The manual</strong><br>Todo explicado, en la app y como PDF.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/es-barometer-altitude-buddy-manual.jpg" alt="El manual"><p><strong>4. El manual</strong><br>Todo explicado, en la app y como PDF.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Capturas: Barometer &amp; Altitude Buddy 1.0 (imagen 4: versión 1.3) en teléfonos Samsung Galaxy, con lecturas medidas por sus propios sensores.</p>
 

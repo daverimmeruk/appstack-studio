@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BAE6FD; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #38BDF8; border: 1px solid #38BDF8; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #38BDF8; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🌡️ Barometer &amp; Altitude Buddy — 用户手册</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国际版</p>
-    <p class="app-lang-note">应用是英文的。按钮和标签页的名称在这里保持英文，与你在应用中看到的一样。</p>
+    <p class="app-lang-note">本应用提供中文版：将手机或仅将本应用设为中文（设置 › 应用 › Barometer & Altitude Buddy › 语言）。这里的按钮和画面名称与您在应用中看到的一致（应用使用繁体字）。</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/barometer-altitude-buddy-feature-banner.png" alt="Barometer &amp; Altitude Buddy：气压、趋势和高度" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/zh/index.html">&larr; 返回 AppStack Studio</a></p>
     <div>
@@ -117,54 +118,54 @@
 
     <div class="section-box">
         <h2>📖 Barometer &amp; Altitude Buddy 手册</h2>
-        <p>以下内容是应用内手册（📖 Manual 标签页）的翻译，文字内容相同。</p>
-        <h3>👋 Barometer &amp; Altitude Buddy 能做什么</h3>
-        <p>它用手机自带的气压传感器（气压计）读取气压，显示过去 3 小时和几天里气压的变化，并算出你相对于设定的零点上升或下降了多少。</p>
-        <p>应用中的每个气压值都是手机测得的。海平面气压和高度是根据这些测量值算出来的，并会如此标注。没有气压传感器的手机无法测量：应用会告诉你。</p>
+        <p>以下内容是应用内手册（📖 说明书 标签页）的翻译，文字内容相同。</p>
+        <h3>👋 Barometer &amp; Altitude Buddy 的⁠功⁠能</h3>
+        <p>它使用手机本身的气压感应器（气压计）读取气压，显示气压在最近 3 小时和数天内的变化，并算出您从设定零点的位置往上或往下移动了多少。</p>
+        <p>应用中的每个气压值都是手机实际测得的。海平面气压和高度是根据这些测量值计算的，并会如此标示。没有气压感应器的手机无法测量：应用会告诉您。</p>
 
-        <h3>🌡️ Now</h3>
-        <p>应用打开时不进行测量。点 ▶️ Start，气压就会出现，它是最近 20 次读数的平均值，所以最后一位数字很稳定。测量时屏幕保持亮着。完成后点 ⏹ Stop；离开应用也会停止测量。</p>
-        <p>The last 3 hours 会显示变化，例如 -1.2 hPa · Falling slowly。它需要测量期间保存的 3 小时读数（见 📈 Trend）。这些用词是天气预报使用的标准用语：steady（小于 0.1 hPa）、slowly（0.1 到 1.5 hPa）、rising 或 falling（1.6 到 3.5 hPa）、quickly（3.6 到 6 hPa）和 very rapidly（大于 6 hPa）。</p>
+        <h3>🌡️ 现在</h3>
+        <p>应用开启时不会测量。轻触「▶️ 开始」就会显示气压，这是最近 20 次读数的平均值，让最后一位数字保持稳定。测量时屏幕会保持开启。完成后请轻触「⏹ 停止」；离开应用也会停止测量。</p>
+        <p>「最近 3 小时」会显示变化，例如 -1.2 hPa · 缓慢下降。它需要测量期间储存的 3 小时读数（请参阅「📈 趋势」）。这些用语是天气预报使用的标准用语：稳定（低于 0.1 hPa）、缓慢（0.1 至 1.5 hPa）、上升或下降（1.6 至 3.5 hPa）、快速（3.6 至 6 hPa）和极快速（超过 6 hPa）。用语依照显示的变化而定：以您的单位显示为零的变化就是稳定。</p>
 
         <h3>🌊 海平面气压</h3>
-        <p>天气报告给出的是海平面气压，所以比你在山上测到的要高。点 ⛰️ Set your height，输入你从地图或 GPS 应用上得到的海拔高度。应用随后会根据它测得的气压（标准大气）算出海平面气压，这样你就可以和天气报告对比。</p>
+        <p>天气报告提供的是海平面的气压，因此会比您在山丘上测得的数值高。轻触「⛰️ 设定海拔高度」，输入从地图或 GPS 应用取得的海拔高度。应用就会根据测得的数值算出海平面气压（标准大气），方便您与天气报告比较。</p>
 
-        <h3>🌦️ 气压能告诉你什么</h3>
-        <p>气压上升往往预示着天气稳定，气压下降则往往预示着天气多变。3 小时内下降 3 hPa（约 0.09 inHg）或更多，往往意味着大风和降雨即将到来。这只是参考，不是预报。</p>
+        <h3>🌦️ 气压透露的讯息</h3>
+        <p>气压上升之后往往是稳定的天气，气压下降之后则往往是不稳定的天气。3 小时内下降 3 hPa（约 0.09 inHg）或更多，通常表示风雨即将来临。这仅供参考，并非天气预报。</p>
 
-        <h3>📈 趋势和气压记录</h3>
-        <p>应用测量时，会每 5 分钟把一次读数保存进气压记录。它只在应用打开在屏幕上时才测量（屏幕保持亮着），绝不在后台测量，所以要连续跟踪几小时或几天的气压，请让它保持测量状态，比如接着充电器当作桌面气压计。超过 2 小时没有测量的时段，曲线图会留出空白。手机上会保留最近 31 天的记录。</p>
-        <p>曲线图显示最近 24 小时，以及最新、最高和最低的读数。Pro 可增加 7 天和 30 天。🗑 Clear the log 会删除所有读数。</p>
+        <h3>📈 趋势和气压纪录</h3>
+        <p>应用测量时，每 5 分钟会将一笔读数存入气压纪录。它只在画面上开启时测量（屏幕会保持开启），绝不会在背景测量，因此若要追踪数小时或数天的气压，请让它持续测量，例如接着充电器，当作桌上型气压计。超过 2 小时没有测量的时段，图表上会留下空白。最近 31 天的纪录会保存在您的手机上。</p>
+        <p>图表显示最近 24 小时，以及最新、最高和最低读数。Pro 另外提供 7 天和 30 天图表。「🗑 清除纪录」会删除所有读数。</p>
 
         <h3>🏢 高度</h3>
-        <p>站在你想作为零点的位置，例如一楼或你的车所在的层，然后点 📍 Set zero here（让手机静止片刻）。然后应用会显示你上升或下降了多少（米或英尺），以及大约多少层楼。可在 Settings 下更改一层楼的高度（起始为 3 m，约 10 英尺）。</p>
-        <p>在海平面附近，每上升一米气压大约下降 0.12 hPa（每 100 英尺约 0.11 inHg），天气也会让气压缓慢变化。所以请在使用前重新设定零点：它在几分钟内有效（楼梯、电梯、停车场），几个小时则不行。</p>
+        <p>站在您想设为零点的位置，例如地面层或您停车的楼层，然后轻触「📍 在此设定零点」（请让手机保持不动片刻）。应用接着会显示您往上或往下移动了多少，以公尺或英尺表示，以及大约几层楼。您可以在「设定」下变更每层楼的高度（初始值为 3 m，约 10 英尺）。</p>
+        <p>在海平面附近，气压每公尺约下降 0.12 hPa（每 100 英尺约 0.11 inHg），天气也会缓慢地改变气压。因此请在使用前重新设定零点：适合几分钟内的使用（楼梯、电梯、停车场），不适合长达数小时的使用。</p>
 
         <h3>🌍 单位</h3>
-        <p>气压一开始使用你手机所在地区的通用单位：美国和利比里亚用英寸汞柱，加拿大用千帕，俄罗斯、白俄罗斯和哈萨克斯坦用毫米汞柱，其他地方用百帕（hPa，与毫巴相同）。高度在美国、利比里亚和缅甸一开始用英尺，其他地方用米。两者都可以在 📈 Trend › Units 中更改。数字使用你手机的小数点写法。</p>
+        <p>气压一开始会使用您手机所在地区的常用单位：美国和赖比瑞亚为英寸汞柱，加拿大为千帕，俄罗斯、白俄罗斯和哈萨克为毫米汞柱，其他地区为百帕（hPa，与毫巴相同）。高度一开始在美国、赖比瑞亚和缅甸使用英尺，其他地区使用公尺。两者都可在「📈 趋势 › 单位」变更。数字会使用您手机的小数点符号。</p>
 
         <h3>⭐ Pro</h3>
-        <p>免费版：实时气压、3 小时变化、24 小时曲线图、海平面气压和高度变化。没有广告。</p>
-        <p>Pro，一次付费终身使用（无需订阅）：7 天和 30 天曲线图、气压报告（PDF）和电子表格（CSV）。点横幅上的 GO PRO。已经用这个 Google 账号买过了？在同一个弹窗里点 Restore purchase。</p>
+        <p>免费版：即时气压、3 小时变化、24 小时图表、海平面气压和高度变化。没有广告。</p>
+        <p>Pro，单次付款（无需订阅）：7 天和 30 天图表、气压报告（PDF）和试算表（CSV）。轻触横幅上的「升级 Pro」。已经用此 Google 帐户购买过？请在同一个弹出视窗中轻触「恢复购买」。</p>
 
-        <h3>📄 报告 (Pro)</h3>
-        <p>📄 Pressure report：最近 7 天的 PDF，包含曲线图、最新、最高和最低读数、3 小时变化，以及大约每 3 小时一个的读数（离每个 3 小时整点最近的已保存读数）。</p>
-        <p>📊 Spreadsheet (CSV)：记录中的每一次读数，包含日期和时间，以及以 hPa 和你所选单位表示的气压。</p>
-        <p>📄 Paper：A4 或 Letter，位于 📈 Trend 的 Reports 下方和 Manual 标签页。它根据你所在的地区设定；点一下即可更改。每份 PDF 都使用它所显示的纸张。</p>
-        <p>分享文件算作离开应用，所以测量会停止。回来后请再点一次 ▶️ Start。</p>
+        <h3>📄 报告（Pro）</h3>
+        <p>📄 气压报告：将最近 7 天制成 PDF，内含图表、最新、最高和最低读数、3 小时变化，以及大约每 3 小时一笔的读数（最接近每个 3 小时整点的已储存读数）。</p>
+        <p>📊 试算表（CSV）：纪录中的每一笔读数，附日期和时间，以及以 hPa 和您的单位表示的气压。</p>
+        <p>📄 纸张：A4 或 Letter，位于「📈 趋势」的「报告」下方和「说明书」分页上。它会依您的地区设定；轻触即可变更。每份 PDF 都会使用上面显示的纸张。</p>
+        <p>分享档案视同离开应用，因此测量会停止。回来后请再次轻触「▶️ 开始」。</p>
 
-        <h3>🔒 隐私</h3>
-        <p>无需账号，无需登录。读数保存在这部手机上：Barometer &amp; Altitude Buddy 没有服务器，不会向任何地方发送任何内容。PDF 和电子表格只有在你分享时才会离开手机。气压传感器不需要权限，应用也不会索要任何权限。卸载应用会删除其中的所有内容。</p>
+        <h3>🔒 隐私权</h3>
+        <p>不需帐户，也不需登入。读数会留在这支手机上：Barometer &amp; Altitude Buddy 没有伺服器，也不会将任何资料传送到任何地方。PDF 和试算表只有在您分享时才会离开手机。气压感应器不需要任何权限，应用也不会要求任何权限。解除安装应用会删除其中的所有内容。</p>
         <h3>关于</h3>
-        <p>Barometer &amp; Altitude Buddy v1.4 (Build 5)</p>
-        <p>发布者：AppStack Studio</p>
+        <p>Barometer &amp; Altitude Buddy v1.5（建⁠置 6）</p>
+        <p>发行者：AppStack Studio</p>
 
         <h3>🌡️ 为什么选择 BAROMETER &amp; ALTITUDE BUDDY</h3>
         <table class="rival-table">
             <tr><th>问题</th><th>许多气压计应用</th><th>Barometer &amp; Altitude Buddy</th></tr>
             <tr><td>数字从哪里来</td><td>往往混入了气象服务的数据</td><td><strong>只有你手机自带传感器测到的数据；算出来的数值都有标注</strong></td></tr>
-            <tr><td>是上升还是下降？</td><td>只有一个箭头，没有判断标准</td><td><strong>3 小时变化，使用天气预报的标准用语，从 steady 到 very rapidly</strong></td></tr>
-            <tr><td>电量和权限</td><td>位置信息和后台跟踪</td><td><strong>无需权限；只在你使用时测量（从 ▶️ Start 到 ⏹ Stop）</strong></td></tr>
+            <tr><td>是上升还是下降？</td><td>只有一个箭头，没有判断标准</td><td><strong>3 小时变化，使用天气预报的标准用语，从“稳定”到“极快速”</strong></td></tr>
+            <tr><td>电量和权限</td><td>位置信息和后台跟踪</td><td><strong>无需权限；只在你使用时测量（从 ▶️ 开始 到 ⏹ 停止）</strong></td></tr>
             <tr><td>广告和账号</td><td>往往有广告或要求登录</td><td><strong>没有广告，无需账号：所有内容都留在你的手机上</strong></td></tr>
             <tr><td>价格</td><td>订阅或付费附加项</td><td><strong>免费使用；Pro 一次付费，终身使用（无需订阅）</strong></td></tr>
         </table>
@@ -183,6 +184,9 @@
             <li>气压的上升或下降只是天气的参考，不是预报。根据气压得出的高度会随着天气变化而漂移，所以请在使用前设定零点。</li>
         </ul>
     </div>
+
+    <h2>介绍视频</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/zh-barometer-altitude-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/zh-barometer-altitude-buddy-presentation.mp4" type="video/mp4"></video>
 
     <h2>应用截图展示</h2>
     <div class="screenshot-grid">

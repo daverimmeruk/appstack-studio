@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BAE6FD; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #38BDF8; border: 1px solid #38BDF8; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #38BDF8; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🌡️ Barometer &amp; Altitude Buddy — 사용 설명서</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 국제 버전</p>
-    <p class="app-lang-note">앱은 영어로 되어 있습니다. 버튼과 탭 이름은 앱에서 보이는 그대로 영어로 표시했습니다.</p>
+    <p class="app-lang-note">이 앱은 한국어를 지원해요. 휴대전화 또는 이 앱만 한국어로 설정하세요(설정 › 애플리케이션 › Barometer & Altitude Buddy › 언어). 버튼과 화면 이름은 앱에 표시되는 그대로 적었어요.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/barometer-altitude-buddy-feature-banner.png" alt="Barometer &amp; Altitude Buddy: 기압, 추세, 높이" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">&larr; AppStack Studio로 돌아가기</a></p>
     <div>
@@ -117,54 +118,54 @@
 
     <div class="section-box">
         <h2>📖 Barometer &amp; Altitude Buddy 설명서</h2>
-        <p>아래 내용은 앱 안의 설명서(📖 Manual 탭)와 같은 글을 번역한 것입니다.</p>
-        <h3>👋 Barometer &amp; Altitude Buddy가 하는 일</h3>
-        <p>휴대폰의 자체 기압 센서(기압계)로 기압을 읽고, 최근 3시간과 며칠 동안 기압이 어떻게 변했는지 보여 주며, 0으로 설정한 곳에서 얼마나 올라가거나 내려갔는지 계산합니다.</p>
-        <p>앱에 표시되는 모든 기압은 휴대폰이 측정한 값입니다. 해수면 기압과 높이는 그 측정값으로 계산한 것이며 그렇게 표시됩니다. 기압 센서가 없는 휴대폰은 측정할 수 없으며, 앱이 그렇게 알려 드립니다.</p>
+        <p>아래 내용은 앱 안의 설명서(📖 설명서 탭)와 같은 글을 번역한 것입니다.</p>
+        <h3>👋 Barometer &amp; Altitude Buddy가 하는 일</h3>
+        <p>휴대폰에 내장된 기압 센서(기압계)로 기압을 측정하고, 최근 3시간과 며칠 동안 기압이 어떻게 변했는지 보여 주며, 영점을 설정한 곳에서 얼마나 올라가거나 내려왔는지 계산해요.</p>
+        <p>앱에 나오는 기압은 모두 휴대폰이 측정한 값이에요. 해면 기압과 높이는 그 측정값으로 계산하며, 계산한 값이라고 표시돼요. 기압 센서가 없는 휴대폰은 측정할 수 없고, 앱이 그 사실을 알려 줘요.</p>
 
-        <h3>🌡️ Now</h3>
-        <p>앱은 측정하지 않은 상태로 열립니다. ▶️ Start를 누르면 최근 20번 측정값의 평균으로 기압이 표시되어 마지막 자릿수가 안정적으로 유지됩니다. 측정하는 동안 화면은 켜진 상태로 유지됩니다. 끝나면 ⏹ Stop을 누르세요. 앱을 나가도 측정이 멈춥니다.</p>
-        <p>The last 3 hours에는 변화가 표시됩니다. 예: -1.2 hPa · Falling slowly. 측정하는 동안 저장된 3시간 분량의 기록이 필요합니다(📈 Trend 참고). 사용하는 표현은 일기예보의 표준 용어입니다. steady(0.1 hPa 미만), slowly(0.1~1.5 hPa), rising 또는 falling(1.6~3.5 hPa), quickly(3.6~6 hPa), very rapidly(6 hPa 초과).</p>
+        <h3>🌡️ 지금</h3>
+        <p>앱은 측정하지 않는 상태로 열려요. ▶️ 시작을 누르면 기압이 표시돼요. 마지막 자리가 흔들리지 않도록 최근 측정값 20개의 평균을 보여 줘요. 측정하는 동안 화면이 켜져 있어요. 다 되면 ⏹ 중지를 누르세요. 앱을 벗어나도 측정이 멈춰요.</p>
+        <p>최근 3시간에는 -1.2 hPa · 천천히 하강처럼 변화가 표시돼요. 측정 중에 저장된 3시간 분량의 측정값이 필요해요(📈 추세 참고). 표현은 일기예보에서 쓰는 표준 표현이에요: 안정(0.1 hPa 미만), 천천히(0.1~1.5 hPa), 상승 또는 하강(1.6~3.5 hPa), 빠르게(3.6~6 hPa), 매우 빠르게(6 hPa 초과). 표현은 표시된 변화에 맞춰져요: 사용하는 단위에서 0으로 표시되는 변화는 안정이에요.</p>
 
-        <h3>🌊 해수면 기압</h3>
-        <p>일기예보는 해수면 기준 기압을 알려 주므로, 언덕에서 측정한 값보다 높습니다. ⛰️ Set your height를 누르고 지도나 GPS 앱에서 확인한 해발 고도를 입력하세요. 그러면 앱이 측정값으로 해수면 기압(표준 대기 기준)을 계산하므로 일기예보와 비교할 수 있습니다.</p>
+        <h3>🌊 해면 기압</h3>
+        <p>날씨 정보에는 해수면 기준 기압이 나오므로 언덕에서 측정한 값보다 높아요. ⛰️ 해발고도 설정을 누르고 지도나 GPS 앱에서 확인한 해발고도를 입력하세요. 그러면 앱이 측정한 값으로 해면 기압을 계산하므로(표준 대기) 날씨 정보와 비교할 수 있어요.</p>
 
-        <h3>🌦️ 기압이 알려 주는 것</h3>
-        <p>기압이 오르면 날씨가 안정되는 경우가 많고, 기압이 내리면 날씨가 불안정해지는 경우가 많습니다. 3시간 동안 3 hPa(약 0.09 inHg) 이상 내려가면 바람과 비가 오고 있다는 뜻인 경우가 많습니다. 참고용이며 예보는 아닙니다.</p>
+        <h3>🌦️ 기압으로 알 수 있는 것</h3>
+        <p>기압이 상승하면 대개 안정된 날씨가, 하강하면 불안정한 날씨가 뒤따라요. 3시간 동안 3 hPa(약 0.09 inHg) 이상 떨어지면 비바람이 다가오고 있는 경우가 많아요. 참고용이며 일기예보가 아니에요.</p>
 
-        <h3>📈 Trend와 기압 기록</h3>
-        <p>앱이 측정하는 동안 5분마다 기압 기록에 한 번씩 저장합니다. 앱은 화면에 열려 있는 동안에만(화면이 켜진 상태로) 측정하고, 백그라운드에서는 절대 측정하지 않습니다. 몇 시간이나 며칠 동안 기압을 보려면 충전기에 꽂아 책상용 기압계처럼 계속 측정하게 두세요. 2시간 넘게 측정하지 않은 구간은 그래프에 빈 곳으로 나타납니다. 최근 31일의 기록이 휴대폰에 보관됩니다.</p>
-        <p>그래프는 최근 24시간과 최신, 최고, 최저 측정값을 보여 줍니다. Pro에서는 7일과 30일이 추가됩니다. 🗑 Clear the log를 누르면 모든 기록이 삭제됩니다.</p>
+        <h3>📈 추세와 기압 기록</h3>
+        <p>측정하는 동안 앱이 5분마다 측정값을 기압 기록에 저장해요. 앱이 화면에 열려 있을 때만 측정하고(화면은 켜져 있어요) 백그라운드에서는 측정하지 않아요. 그러니 몇 시간에서 며칠 동안의 기압을 살펴보려면 탁상용 기압계처럼 충전기에 연결해 두는 등 계속 측정하게 두세요. 2시간 넘게 측정하지 않은 동안은 그래프에 빈칸으로 남아요. 최근 31일 기록이 휴대폰에 보관돼요.</p>
+        <p>그래프는 최근 24시간과 최신, 최고, 최저 측정값을 보여 줘요. Pro에서는 7일과 30일도 볼 수 있어요. 🗑 기록 지우기를 누르면 모든 측정값이 삭제돼요.</p>
 
         <h3>🏢 높이</h3>
-        <p>1층이나 차가 있는 층 등 0으로 하고 싶은 곳에 서서 📍 Set zero here를 누르세요(잠시 휴대폰을 가만히 들고 있으세요). 그러면 앱이 올라가거나 내려간 높이를 미터나 피트로, 그리고 대략 몇 층인지 보여 줍니다. 한 층의 높이는 Settings에서 바꿀 수 있습니다(처음에는 3 m, 약 10피트).</p>
-        <p>기압은 해수면 근처에서 1미터마다 약 0.12 hPa씩 내려갑니다(100피트마다 약 0.11 inHg). 날씨도 기압을 천천히 바꿉니다. 그러므로 사용하기 직전에 0을 다시 설정하세요. 몇 분 동안(계단, 엘리베이터, 주차장)은 정확하지만 몇 시간 동안은 그렇지 않습니다.</p>
+        <p>1층이나 차를 세운 층처럼 영점으로 삼을 곳에 서서 📍 여기 영점 설정을 누르세요(잠시 휴대폰을 움직이지 마세요). 그러면 얼마나 위나 아래에 있는지 미터나 피트로, 그리고 대략 몇 층인지 표시돼요. 한 층의 높이는 설정에서 바꿀 수 있어요(처음에는 3 m, 약 10피트).</p>
+        <p>기압은 해수면 근처에서 1미터마다 약 0.12 hPa(100피트마다 약 0.11 inHg) 낮아지고, 날씨에 따라서도 천천히 변해요. 그러니 사용하기 직전에 영점을 다시 설정하세요. 몇 분 동안(계단, 엘리베이터, 주차장) 쓰기에 알맞고, 몇 시간 동안 쓰기에는 맞지 않아요.</p>
 
         <h3>🌍 단위</h3>
-        <p>기압은 휴대폰이 설정된 지역에서 흔히 쓰는 단위로 시작합니다. 미국과 라이베리아는 inHg(수은주 인치), 캐나다는 kPa(킬로파스칼), 러시아, 벨라루스, 카자흐스탄은 mmHg(수은주 밀리미터), 그 밖의 지역은 hPa(헥토파스칼, 밀리바와 같음)입니다. 높이는 미국, 라이베리아, 미얀마에서는 피트, 그 밖의 지역은 미터로 시작합니다. 둘 다 📈 Trend › Units에서 바꿀 수 있습니다. 숫자는 휴대폰의 소수점 표기로 쓰입니다.</p>
+        <p>기압은 처음에 휴대폰에 설정된 지역에서 흔히 쓰는 단위로 표시돼요. 미국과 라이베리아는 수은주 인치, 캐나다는 킬로파스칼, 러시아, 벨라루스, 카자흐스탄은 수은주 밀리미터, 그 밖의 지역은 헥토파스칼(hPa, 밀리바와 같음)이에요. 높이는 처음에 미국, 라이베리아, 미얀마에서는 피트로, 그 밖의 지역에서는 미터로 표시돼요. 둘 다 📈 추세 › 단위에서 바꿀 수 있어요. 숫자는 휴대폰의 소수점 기호로 표시돼요.</p>
 
         <h3>⭐ Pro</h3>
-        <p>무료: 실시간 기압, 3시간 변화, 24시간 그래프, 해수면 기압, 높이 변화. 광고 없음.</p>
-        <p>Pro, 한 번 결제로 평생 사용(구독 없음): 7일 및 30일 그래프, 기압 보고서(PDF), 스프레드시트(CSV). 배너의 GO PRO를 누르세요. 이 Google 계정으로 이미 구매했나요? 같은 팝업에서 Restore purchase를 누르세요.</p>
+        <p>무료 버전: 실시간 기압, 3시간 변화, 24시간 그래프, 해면 기압, 높이 변화. 광고 없음.</p>
+        <p>Pro, 한 번만 결제(구독 없음): 7일 및 30일 그래프, 기압 보고서(PDF), 시트(CSV). 배너의 PRO 구매를 누르세요. 이 Google 계정으로 이미 구매했나요? 같은 팝업에서 구매 복원을 누르세요.</p>
 
         <h3>📄 보고서 (Pro)</h3>
-        <p>📄 Pressure report: 최근 7일을 PDF로 만들며, 그래프, 최신/최고/최저 측정값, 3시간 변화, 약 3시간마다의 측정값(3시간 단위 시점에 가장 가까운 저장된 측정값)이 들어 있습니다.</p>
-        <p>📊 Spreadsheet (CSV): 기록에 있는 모든 측정값이 날짜와 시각, hPa 단위의 기압, 선택한 단위의 기압과 함께 들어 있습니다.</p>
-        <p>📄 Paper: A4 or Letter는 📈 Trend의 Reports 아래와 Manual 탭에 있습니다. 지역에 맞춰 설정되어 있으며 누르면 바꿀 수 있습니다. 모든 PDF는 표시된 용지 크기를 사용합니다.</p>
-        <p>파일을 공유하면 앱을 나간 것으로 처리되므로 측정이 멈춥니다. 돌아오면 ▶️ Start를 다시 누르세요.</p>
+        <p>📄 기압 보고서: 최근 7일을 담은 PDF로, 그래프, 최신, 최고, 최저 측정값, 3시간 변화, 약 3시간마다의 측정값(3시간 간격의 각 시각에 가장 가까운 저장된 측정값)이 들어 있어요.</p>
+        <p>📊 시트 (CSV): 기록의 모든 측정값을 날짜와 시간, hPa와 내 단위로 표시한 기압과 함께 담아요.</p>
+        <p>📄 용지: A4 또는 Letter. 📈 추세의 보고서 아래와 설명서 탭에 있어요. 지역에 맞춰 설정되며, 눌러서 바꿀 수 있어요. 모든 PDF는 여기에 표시된 용지를 사용해요.</p>
+        <p>파일을 공유하면 앱을 벗어난 것으로 처리되어 측정이 멈춰요. 돌아오면 ▶️ 시작을 다시 누르세요.</p>
 
         <h3>🔒 개인정보</h3>
-        <p>계정도 로그인도 없습니다. 측정값은 이 휴대폰에만 있습니다. Barometer &amp; Altitude Buddy에는 서버가 없고 어디로도 아무것도 전송하지 않습니다. PDF와 스프레드시트는 직접 공유할 때만 휴대폰 밖으로 나갑니다. 기압 센서에는 권한이 필요 없으며 앱도 권한을 요구하지 않습니다. 앱을 삭제하면 앱 안의 모든 것이 삭제됩니다.</p>
-        <h3>앱 정보</h3>
-        <p>Barometer &amp; Altitude Buddy v1.4 (Build 5)</p>
+        <p>계정도 로그인도 없어요. 측정값은 이 휴대폰에 남아요. Barometer &amp; Altitude Buddy는 서버가 없고 어디에도 아무것도 보내지 않아요. PDF와 시트는 직접 공유할 때만 휴대폰 밖으로 나가요. 기압 센서에는 권한이 필요 없고, 앱도 권한을 요청하지 않아요. 앱을 제거하면 그 안의 모든 것이 삭제돼요.</p>
+        <h3>정보</h3>
+        <p>Barometer &amp; Altitude Buddy v1.5 (빌드 6)</p>
         <p>게시자: AppStack Studio</p>
 
         <h3>🌡️ 왜 BAROMETER &amp; ALTITUDE BUDDY인가</h3>
         <table class="rival-table">
             <tr><th>항목</th><th>여러 기압계 앱</th><th>Barometer &amp; Altitude Buddy</th></tr>
             <tr><td>숫자의 출처</td><td>기상 서비스 수치가 섞여 있는 경우가 많음</td><td><strong>휴대폰 자체 센서가 측정한 값만 사용하고, 계산한 값에는 그렇게 표시합니다</strong></td></tr>
-            <tr><td>오르는 중일까 내리는 중일까?</td><td>기준 없는 화살표</td><td><strong>3시간 변화를 일기예보의 표준 용어로, steady부터 very rapidly까지</strong></td></tr>
-            <tr><td>배터리와 권한</td><td>위치 정보와 백그라운드 추적</td><td><strong>권한 없음, 사용하는 동안에만 측정(▶️ Start부터 ⏹ Stop까지)</strong></td></tr>
+            <tr><td>오르는 중일까 내리는 중일까?</td><td>기준 없는 화살표</td><td><strong>3시간 변화를 일기예보의 표준 용어로, ‘안정’부터 ‘매우 빠르게’까지</strong></td></tr>
+            <tr><td>배터리와 권한</td><td>위치 정보와 백그라운드 추적</td><td><strong>권한 없음, 사용하는 동안에만 측정(▶️ 시작부터 ⏹ 중지까지)</strong></td></tr>
             <tr><td>광고와 계정</td><td>광고나 로그인이 있는 경우가 많음</td><td><strong>광고 없음, 계정 없음: 모든 것이 내 휴대폰에만 있음</strong></td></tr>
             <tr><td>가격</td><td>구독 또는 유료 추가 기능</td><td><strong>무료로 사용 가능, Pro는 한 번 결제로 평생 사용(구독 없음)</strong></td></tr>
         </table>
@@ -184,12 +185,15 @@
         </ul>
     </div>
 
+    <h2>소개 영상</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/ko-barometer-altitude-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/ko-barometer-altitude-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>앱 스크린샷 갤러리</h2>
     <div class="screenshot-grid">
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/ko-barometer-altitude-buddy-now.jpg" alt="지금의 기압"><p><strong>1. 지금의 기압</strong><br>휴대폰 센서가 측정한 값을 내 단위로.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/ko-barometer-altitude-buddy-trend.jpg" alt="기압 그래프"><p><strong>2. 오르는 중인지 내리는 중인지</strong><br>측정하는 동안 저장된 측정값의 그래프.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/ko-barometer-altitude-buddy-height.jpg" alt="0 기준 높이 변화"><p><strong>3. 높이 변화</strong><br>0으로 설정한 곳에서 올라가거나 내려간 높이와 층수.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/ko-barometer-altitude-buddy-manual.jpg" alt="설명서"><p><strong>4. The manual</strong><br>앱 안에서도, PDF로도 모든 것을 설명합니다.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/ko-barometer-altitude-buddy-manual.jpg" alt="설명서"><p><strong>4. 설명서</strong><br>앱 안에서도, PDF로도 모든 것을 설명합니다.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">스크린샷: Samsung Galaxy 휴대폰의 Barometer &amp; Altitude Buddy 1.0(4번 사진: 버전 1.3), 각 휴대폰 센서가 직접 측정한 값입니다.</p>
 

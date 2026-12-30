@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BAE6FD; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #38BDF8; border: 1px solid #38BDF8; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #38BDF8; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🌡️ Barometer &amp; Altitude Buddy — Benutzerhandbuch</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Internationale Version</p>
-    <p class="app-lang-note">Die App ist auf Englisch. Schaltflächen- und Tab-Namen stehen hier auf Englisch, so wie du sie in der App siehst.</p>
+    <p class="app-lang-note">Diese App ist auf Deutsch: Stellen Sie Ihr Telefon oder nur diese App auf Deutsch ein (Einstellungen › Apps › Barometer & Altitude Buddy › Sprache). Schaltflächen und Bildschirmnamen sind hier so gezeigt, wie Sie sie in der App sehen.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/barometer-altitude-buddy-feature-banner.png" alt="Barometer &amp; Altitude Buddy: Luftdruck, Trend und Höhe" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/de/index.html">&larr; Zurück zu AppStack Studio</a></p>
     <div>
@@ -117,56 +118,56 @@
 
     <div class="section-box">
         <h2>📖 Barometer &amp; Altitude Buddy Handbuch</h2>
-        <p>Alles unten ist der Text der Anleitung aus der App (Tab 📖 Manual), übersetzt.</p>
+        <p>Alles unten ist der Text der Anleitung aus der App (Tab 📖 Anleitung), übersetzt.</p>
         <h3>👋 Was Barometer &amp; Altitude Buddy macht</h3>
-        <p>Die App liest den Luftdruck mit dem eigenen Drucksensor (Barometer) deines Handys, zeigt, wie sich der Druck in den letzten 3 Stunden und Tagen verändert hat, und berechnet, wie weit du nach oben oder unten gegangen bist, von dem Punkt aus, an dem du null gesetzt hast.</p>
-        <p>Jeder Druck in der App ist einer, den das Handy gemessen hat. Der Luftdruck auf Meereshöhe und die Höhe werden aus diesen Messungen berechnet und als solche gekennzeichnet. Handys ohne Drucksensor können nicht messen: Die App sagt das.</p>
+        <p>Die App misst den Luftdruck mit dem Drucksensor (Barometer) Ihres Telefons, zeigt, wie er sich in den letzten 3 Stunden und Tagen verändert hat, und berechnet, wie weit Sie seit dem Setzen des Nullpunkts nach oben oder unten gegangen sind.</p>
+        <p>Jeder Luftdruckwert in der App wurde vom Telefon gemessen. Der Luftdruck auf Meereshöhe und die Höhe werden aus diesen Messungen berechnet und sind so gekennzeichnet. Telefone ohne Drucksensor können nicht messen: Die App weist darauf hin.</p>
 
-        <h3>🌡️ Now</h3>
-        <p>Die App öffnet sich, ohne zu messen. Tippe auf ▶️ Start, und der Druck erscheint, als Durchschnitt der letzten 20 Messwerte, damit die letzte Ziffer ruhig bleibt. Der Bildschirm bleibt an, während sie misst. Tippe auf ⏹ Stop, wenn du fertig bist; auch das Verlassen der App beendet die Messung.</p>
-        <p>The last 3 hours zeigt die Veränderung, zum Beispiel -1.2 hPa · Falling slowly. Dafür braucht es 3 Stunden Messwerte, die beim Messen gespeichert wurden (siehe 📈 Trend). Die Wörter sind die üblichen, die Wettervorhersagen verwenden: steady (unter 0,1 hPa), slowly (0,1 bis 1,5 hPa), rising oder falling (1,6 bis 3,5 hPa), quickly (3,6 bis 6 hPa) und very rapidly (über 6 hPa).</p>
+        <h3>🌡️ Jetzt</h3>
+        <p>Die App öffnet sich, ohne zu messen. Tippen Sie auf ▶️ Starten, und der Luftdruck erscheint: der Durchschnitt der letzten 20 Messwerte, damit die letzte Ziffer ruhig bleibt. Das Display bleibt beim Messen an. Tippen Sie auf ⏹ Stoppen, wenn Sie fertig sind; auch das Verlassen der App beendet die Messung.</p>
+        <p>Der Abschnitt „Die letzten 3 Stunden“ zeigt die Veränderung, zum Beispiel -1.2 hPa · Langsam fallend. Dafür sind 3 Stunden an Messwerten nötig, die beim Messen gespeichert wurden (siehe 📈 Trend). Die Wörter sind die in Wettervorhersagen üblichen: gleichbleibend (unter 0.1 hPa), langsam (0.1 bis 1.5 hPa), steigend oder fallend (1.6 bis 3.5 hPa), schnell (3.6 bis 6 hPa) und sehr schnell (über 6 hPa). Sie passen zur Veränderung, wie sie angezeigt wird: Eine Veränderung, die in Ihrer Einheit als null angezeigt wird, ist gleichbleibend.</p>
 
-        <h3>🌊 Meeresspiegeldruck</h3>
-        <p>Wetterberichte nennen den Luftdruck auf Meereshöhe, daher ist er höher als das, was du auf einem Hügel misst. Tippe auf ⛰️ Set your height und gib deine Höhe über dem Meeresspiegel aus einer Karte oder einer GPS-App ein. Die App berechnet dann aus dem, was sie misst, den Luftdruck auf Meereshöhe (Standardatmosphäre), sodass du ihn mit deinem Wetterbericht vergleichen kannst.</p>
+        <h3>🌊 Luftdruck auf Meereshöhe</h3>
+        <p>Wetterberichte geben den Luftdruck auf Meereshöhe an, deshalb ist er höher als der, den Sie auf einem Berg messen. Tippen Sie auf ⛰️ Höhe eingeben und geben Sie Ihre Höhe über dem Meeresspiegel aus einer Karte oder einer GPS-App ein. Die App berechnet dann aus dem gemessenen Wert den Luftdruck auf Meereshöhe (Standardatmosphäre), damit Sie ihn mit Ihrem Wetterbericht vergleichen können.</p>
 
-        <h3>🌦️ Was der Luftdruck dir sagt</h3>
-        <p>Steigender Druck kommt oft vor beständigem Wetter, fallender Druck vor unbeständigem Wetter. Ein Fall um 3 hPa (etwa 0,09 inHg) oder mehr in 3 Stunden bedeutet oft, dass Wind und Regen kommen. Das ist ein Anhaltspunkt, keine Vorhersage.</p>
+        <h3>🌦️ Was Ihnen der Luftdruck sagt</h3>
+        <p>Steigender Luftdruck kommt oft vor beständigem Wetter, fallender vor unbeständigem Wetter. Fällt er in 3 Stunden um 3 hPa (etwa 0.09 inHg) oder mehr, sind oft Wind und Regen im Anzug. Das ist ein Anhaltspunkt, keine Vorhersage.</p>
 
-        <h3>📈 Trend und das Drucklogbuch</h3>
-        <p>Während die App misst, speichert sie alle 5 Minuten einen Messwert im Drucklogbuch. Sie misst nur, solange sie auf dem Bildschirm geöffnet ist (der Bildschirm bleibt an), nie im Hintergrund. Um den Druck über Stunden oder Tage zu verfolgen, lass sie also messen, zum Beispiel am Ladegerät als Tisch-Barometer. Wo sie mehr als 2 Stunden nicht gemessen hat, lässt das Diagramm eine Lücke. Die letzten 31 Tage bleiben auf deinem Handy.</p>
-        <p>Das Diagramm zeigt die letzten 24 Stunden, mit dem neuesten, dem höchsten und dem niedrigsten Messwert. Pro fügt 7 und 30 Tage hinzu. 🗑 Clear the log löscht alle Messwerte.</p>
+        <h3>📈 Trend und Luftdruckprotokoll</h3>
+        <p>Beim Messen speichert die App alle 5 Minuten einen Messwert im Luftdruckprotokoll. Sie misst nur, während sie auf dem Display geöffnet ist (das Display bleibt an), nie im Hintergrund. Um den Luftdruck über Stunden oder Tage zu verfolgen, lassen Sie sie also weiter messen, zum Beispiel am Ladegerät als Tischbarometer. Wo länger als 2 Stunden nicht gemessen wurde, bleibt im Diagramm eine Lücke. Die letzten 31 Tage bleiben auf Ihrem Telefon gespeichert.</p>
+        <p>Das Diagramm zeigt die letzten 24 Stunden mit dem letzten, dem höchsten und dem niedrigsten Wert. Pro ergänzt 7 und 30 Tage. 🗑 Protokoll leeren löscht alle Messwerte.</p>
 
         <h3>🏢 Höhe</h3>
-        <p>Stell dich dorthin, wo du null haben willst, zum Beispiel ins Erdgeschoss oder auf die Höhe deines Autos, und tippe auf 📍 Set zero here (halte das Handy einen Moment still). Dann zeigt die App, wie weit du nach oben oder unten bist, in Metern oder Fuß, und ungefähr wie viele Stockwerke. Ändere die Höhe eines Stockwerks unter Settings (zu Beginn 3 m, etwa 10 Fuß).</p>
-        <p>Der Luftdruck fällt in der Nähe des Meeresspiegels um etwa 0,12 hPa pro Meter (etwa 0,11 inHg pro 100 Fuß), und auch das Wetter verändert ihn, langsam. Setze also kurz vor der Nutzung noch einmal null: Es gilt für ein paar Minuten (Treppen, Aufzüge, Parkhäuser), nicht für Stunden.</p>
+        <p>Stellen Sie sich dorthin, wo der Nullpunkt sein soll, zum Beispiel ins Erdgeschoss oder auf die Parkebene Ihres Autos, und tippen Sie auf 📍 Nullpunkt setzen (halten Sie das Telefon einen Moment ruhig). Dann zeigt die App, wie weit Sie nach oben oder unten gegangen sind, in Metern oder Fuß, und wie viele Stockwerke das etwa sind. Die Höhe eines Stockwerks ändern Sie unter Einstellungen (anfangs 3 m, etwa 10 Fuß).</p>
+        <p>Der Luftdruck sinkt nahe dem Meeresspiegel um etwa 0.12 hPa pro Meter (etwa 0.11 inHg pro 100 Fuß), und auch das Wetter verändert ihn, langsam. Setzen Sie den Nullpunkt deshalb direkt vor der Nutzung neu: Er eignet sich für einige Minuten (Treppen, Aufzüge, Parkhäuser), nicht für Stunden.</p>
 
         <h3>🌍 Einheiten</h3>
-        <p>Der Druck beginnt in der üblichen Einheit dort, wo dein Handy eingestellt ist: Zoll Quecksilbersäule in den USA und Liberia, Kilopascal in Kanada, Millimeter Quecksilbersäule in Russland, Belarus und Kasachstan und Hektopascal anderswo (hPa, dasselbe wie Millibar). Höhen beginnen in Fuß in den USA, Liberia und Myanmar und sonst in Metern. Ändere beides auf 📈 Trend › Units. Zahlen werden mit dem Dezimalzeichen deines Handys geschrieben.</p>
+        <p>Der Luftdruck wird anfangs in der Einheit angezeigt, die in der Region Ihres Telefons üblich ist: Zoll Quecksilbersäule in den USA und Liberia, Kilopascal in Kanada, Millimeter Quecksilbersäule in Russland, Belarus und Kasachstan, sonst Hektopascal (hPa, gleich Millibar). Höhen werden anfangs in den USA, Liberia und Myanmar in Fuß angezeigt, sonst in Metern. Beides ändern Sie unter 📈 Trend › Einheiten. Zahlen werden mit dem Dezimalzeichen Ihres Telefons geschrieben.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Kostenlos: der aktuelle Druck, die Veränderung in 3 Stunden, das 24-Stunden-Diagramm, der Luftdruck auf Meereshöhe und die Höhenänderung. Keine Werbung.</p>
-        <p>Pro, eine Einmalzahlung, für immer (kein Abo): die Diagramme für 7 und 30 Tage, der Druckbericht (PDF) und die Tabelle (CSV). Tippe auf dem Banner auf GO PRO. Hast du es mit diesem Google-Konto schon gekauft? Tippe im selben Pop-up auf Restore purchase.</p>
+        <p>Kostenlos: der aktuelle Luftdruck, die Veränderung über 3 Stunden, das 24-Stunden-Diagramm, der Luftdruck auf Meereshöhe und die Höhenänderung. Keine Werbung.</p>
+        <p>Pro, eine einmalige Zahlung (kein Abo): die Diagramme über 7 und 30 Tage, der Luftdruckbericht (PDF) und die Tabelle (CSV). Tippen Sie im Banner auf PRO HOLEN. Mit diesem Google-Konto schon gekauft? Tippen Sie im selben Fenster auf Kauf wiederherstellen.</p>
 
         <h3>📄 Berichte (Pro)</h3>
-        <p>📄 Pressure report: die letzten 7 Tage als PDF, mit dem Diagramm, dem neuesten, dem höchsten und dem niedrigsten Messwert, der Veränderung in 3 Stunden und einem Messwert für etwa alle 3 Stunden (der gespeicherte Messwert, der jeder 3-Stunden-Marke am nächsten liegt).</p>
-        <p>📊 Spreadsheet (CSV): jeder Messwert im Logbuch, mit Datum und Uhrzeit und dem Druck in hPa und in deiner Einheit.</p>
-        <p>📄 Paper: A4 oder Letter, auf 📈 Trend unter Reports und auf dem Tab Manual. Es wird nach deiner Region eingestellt; tippe darauf, um es zu ändern. Jedes PDF nutzt das Papier, das dort steht.</p>
-        <p>Das Teilen einer Datei zählt als Verlassen der App, daher endet die Messung. Tippe auf ▶️ Start, wenn du zurück bist.</p>
+        <p>📄 Bericht (PDF): die letzten 7 Tage als PDF, mit dem Diagramm, dem letzten, dem höchsten und dem niedrigsten Wert, der Veränderung über 3 Stunden und etwa alle 3 Stunden einem Messwert (dem gespeicherten Messwert, der jeder 3-Stunden-Marke am nächsten liegt).</p>
+        <p>📊 Tabelle (CSV): jeder Messwert im Protokoll, mit Datum und Uhrzeit und dem Luftdruck in hPa und in Ihrer Einheit.</p>
+        <p>📄 Papier: A4 oder Letter, unter 📈 Trend bei Berichte und im Tab Anleitung. Es richtet sich nach Ihrer Region; tippen Sie darauf, um es zu ändern. Jedes PDF verwendet das angezeigte Papier.</p>
+        <p>Das Teilen einer Datei zählt als Verlassen der App, deshalb stoppt die Messung. Tippen Sie nach Ihrer Rückkehr wieder auf ▶️ Starten.</p>
 
         <h3>🔒 Datenschutz</h3>
-        <p>Kein Konto und keine Anmeldung. Die Messwerte bleiben auf diesem Handy: Barometer &amp; Altitude Buddy hat keine Server und sendet nichts irgendwohin. Die PDFs und die Tabelle verlassen das Handy nur, wenn du sie teilst. Der Drucksensor braucht keine Berechtigung, und die App fragt nach keiner. Wenn du die App deinstallierst, wird alles darin gelöscht.</p>
-        <h3>Über uns</h3>
-        <p>Barometer &amp; Altitude Buddy v1.4 (Build 5)</p>
+        <p>Kein Konto und keine Anmeldung. Die Messwerte bleiben auf diesem Telefon: Barometer &amp; Altitude Buddy hat keine Server und sendet nichts. Die PDFs und die Tabelle verlassen das Telefon nur, wenn Sie sie teilen. Der Drucksensor braucht keine Berechtigung, und die App fragt nach keiner. Beim Deinstallieren der App wird alles darin gelöscht.</p>
+        <h3>Über</h3>
+        <p>Barometer &amp; Altitude Buddy v1.5 (Build 6)</p>
         <p>Herausgeber: AppStack Studio</p>
 
         <h3>🌡️ WARUM BAROMETER &amp; ALTITUDE BUDDY</h3>
         <table class="rival-table">
             <tr><th>Frage</th><th>Viele Barometer-Apps</th><th>Barometer &amp; Altitude Buddy</th></tr>
             <tr><td>Woher die Zahlen kommen</td><td>Oft Werte des Wetterdienstes eingemischt</td><td><strong>Nur das, was der eigene Sensor deines Handys misst; berechnete Werte sind gekennzeichnet</strong></td></tr>
-            <tr><td>Steigt oder fällt er?</td><td>Ein Pfeil ohne Regel</td><td><strong>Die Veränderung in 3 Stunden in den üblichen Wörtern der Wettervorhersagen, von steady bis very rapidly</strong></td></tr>
-            <tr><td>Akku und Berechtigungen</td><td>Standort und Tracking im Hintergrund</td><td><strong>Keine Berechtigungen; sie misst nur, während du sie nutzt (▶️ Start bis ⏹ Stop)</strong></td></tr>
+            <tr><td>Steigt oder fällt er?</td><td>Ein Pfeil ohne Regel</td><td><strong>Die Veränderung in 3 Stunden in den üblichen Wörtern der Wetterberichte, von „gleichbleibend“ bis „sehr schnell“</strong></td></tr>
+            <tr><td>Akku und Rechte</td><td>Standort und Tracking im Hintergrund</td><td><strong>Keine Berechtigungen; sie misst nur, während du sie nutzt (▶️ Starten bis ⏹ Stoppen)</strong></td></tr>
             <tr><td>Werbung und Konto</td><td>Oft Werbung oder eine Anmeldung</td><td><strong>Keine Werbung, kein Konto: alles bleibt auf deinem Handy</strong></td></tr>
-            <tr><td>Preis</td><td>Abos oder kostenpflichtige Extras</td><td><strong>Kostenlos nutzbar; Pro ist eine Einmalzahlung, für immer (kein Abo)</strong></td></tr>
+            <tr><td>Preis</td><td>Abos oder bezahlte Extras</td><td><strong>Kostenlos nutzbar; Pro ist eine Einmalzahlung, für immer (kein Abo)</strong></td></tr>
         </table>
         <ul>
             <li>🌡️ Der Luftdruck jetzt, bis zur letzten Ziffer ruhig (der Durchschnitt aus 20 Messwerten).</li>
@@ -183,6 +184,9 @@
             <li>Steigender oder fallender Druck ist ein Anhaltspunkt für das Wetter, keine Vorhersage. Die aus dem Druck berechnete Höhe driftet, wenn sich das Wetter ändert, setze also kurz vor der Nutzung null.</li>
         </ul>
     </div>
+
+    <h2>Präsentationsvideo</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/de-barometer-altitude-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/de-barometer-altitude-buddy-presentation.mp4" type="video/mp4"></video>
 
     <h2>App-Screenshots</h2>
     <div class="screenshot-grid">

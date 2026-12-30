@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BAE6FD; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #38BDF8; border: 1px solid #38BDF8; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #38BDF8; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🌡️ Barometer &amp; Altitude Buddy — Kullanım Kılavuzu</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Uluslararası sürüm</p>
-    <p class="app-lang-note">Uygulama İngilizcedir. Düğme ve sekme adları burada uygulamada göreceğiniz gibi İngilizce gösterilir.</p>
+    <p class="app-lang-note">Bu uygulama Türkçedir: telefonunuzu veya yalnızca bu uygulamayı Türkçeye ayarlayın (Ayarlar › Uygulamalar › Barometer & Altitude Buddy › Dil). Düğme ve ekran adları burada uygulamada gördüğünüz gibi gösterilir.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/barometer-altitude-buddy-feature-banner.png" alt="Barometer &amp; Altitude Buddy: hava basıncı, eğilim ve yükseklik" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">&larr; AppStack Studio'ya geri dön</a></p>
     <div>
@@ -117,54 +118,54 @@
 
     <div class="section-box">
         <h2>📖 Barometer &amp; Altitude Buddy Kılavuzu</h2>
-        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Manual sekmesi) çevrilmiş metnidir.</p>
-        <h3>👋 Barometer &amp; Altitude Buddy ne yapar?</h3>
-        <p>Telefonunuzun kendi basınç sensörüyle (barometre) hava basıncını okur, basıncın son 3 saatte ve günlerde nasıl değiştiğini gösterir ve sıfırı belirlediğiniz yerden ne kadar yukarı veya aşağı çıktığınızı hesaplar.</p>
-        <p>Uygulamadaki her basınç, telefonun ölçtüğü bir basınçtır. Deniz seviyesi basıncı ve yükseklik bu ölçümlerden hesaplanır ve öyle etiketlenir. Basınç sensörü olmayan telefonlar ölçemez: uygulama bunu söyler.</p>
+        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Kılavuz sekmesi) çevrilmiş metnidir.</p>
+        <h3>👋 Barometer &amp; Altitude Buddy ne yapar</h3>
+        <p>Hava basıncını telefonunuzun kendi basınç sensörüyle (barometre) okur, basıncın son 3 saatte ve son günlerde nasıl değiştiğini gösterir ve sıfır noktasını ayarladığınız yere göre ne kadar yukarı veya aşağı gittiğinizi hesaplar.</p>
+        <p>Uygulamadaki her basınç, telefonun ölçtüğü bir değerdir. Deniz seviyesi basıncı ve yükseklik bu ölçümlerden hesaplanır ve böyle oldukları belirtilir. Basınç sensörü olmayan telefonlar ölçüm yapamaz: uygulama bunu bildirir.</p>
 
-        <h3>🌡️ Now</h3>
-        <p>Uygulama ölçmeden açılır. ▶️ Start'a dokunun ve basınç görünür; son rakam sabit kalsın diye son 20 okumanın ortalamasıdır. Ölçerken ekran açık kalır. İşiniz bitince ⏹ Stop'a dokunun; uygulamadan çıkmak da durdurur.</p>
-        <p>Son 3 saat değişimi gösterir, örneğin -1.2 hPa · Falling slowly. Ölçerken kaydedilmiş 3 saatlik okuma gerekir (bkz. 📈 Trend). Sözcükler hava tahminlerinin kullandığı standart olanlardır: steady (0,1 hPa altı), slowly (0,1 ila 1,5 hPa), rising veya falling (1,6 ila 3,5 hPa), quickly (3,6 ila 6 hPa) ve very rapidly (6 hPa üzeri).</p>
+        <h3>🌡️ Şimdi</h3>
+        <p>Uygulama ölçüm yapmadan açılır. ▶️ Başlat'a dokunun, basınç görünür: son 20 ölçümün ortalamasıdır, böylece son basamak sabit kalır. Ölçüm sırasında ekran açık kalır. İşiniz bitince ⏹ Durdur'a dokunun; uygulamadan çıkmak da ölçümü durdurur.</p>
+        <p>Son 3 saat bölümü değişimi gösterir, örneğin -1.2 hPa · Yavaşça düşüyor. Bunun için ölçüm sırasında kaydedilmiş 3 saatlik ölçüm gerekir (📈 Eğilim sekmesine bakın). Sözcükler hava tahminlerinde kullanılan standart sözcüklerdir: sabit (0.1 hPa'dan az), yavaşça (0.1 ile 1.5 hPa arası), yükseliyor veya düşüyor (1.6 ile 3.5 hPa arası), hızla (3.6 ile 6 hPa arası) ve çok hızlı (6 hPa'dan fazla). Sözcükler değişimin yazıldığı değere göredir: biriminizde sıfır olarak yazılan bir değişim sabittir.</p>
 
         <h3>🌊 Deniz seviyesi basıncı</h3>
-        <p>Hava durumu raporları deniz seviyesindeki basıncı verir, bu yüzden bir tepede ölçtüğünüzden yüksektir. ⛰️ Set your height'a dokunun ve deniz seviyesinden yüksekliğinizi bir haritadan veya GPS uygulamasından yazın. Uygulama ölçtüğünden deniz seviyesi basıncını hesaplar (standart atmosfer), böylece hava durumu raporunuzla karşılaştırabilirsiniz.</p>
+        <p>Hava durumu raporları deniz seviyesindeki basıncı verir, bu yüzden bir tepede ölçtüğünüzden daha yüksektir. ⛰️ Rakımı ayarla'ya dokunun ve deniz seviyesinden yüksekliğinizi bir haritadan veya GPS uygulamasından bakıp yazın. Uygulama deniz seviyesi basıncını ölçtüğü değerden hesaplar (standart atmosfer); böylece hava durumu raporunuzla karşılaştırabilirsiniz.</p>
 
         <h3>🌦️ Basınç size ne söyler</h3>
-        <p>Yükselen basınç çoğunlukla durağan havadan, düşen basınç çoğunlukla değişken havadan önce gelir. 3 saatte 3 hPa (yaklaşık 0,09 inHg) veya daha fazla düşüş çoğunlukla rüzgar ve yağmurun geldiği anlamına gelir. Bu bir rehberdir, tahmin değil.</p>
+        <p>Yükselen basınç çoğunlukla sakin havadan önce, düşen basınç ise değişken havadan önce gelir. 3 saatte 3 hPa (yaklaşık 0.09 inHg) veya daha fazla düşüş çoğunlukla rüzgâr ve yağmurun yolda olduğu anlamına gelir. Bu bir yol göstericidir, hava tahmini değildir.</p>
 
-        <h3>📈 Trend ve basınç kaydı</h3>
-        <p>Uygulama ölçerken her 5 dakikada bir okumayı basınç kaydına kaydeder. Yalnızca ekranda açıkken ölçer (ekran açık kalır), asla arka planda ölçmez; bu yüzden basıncı saatlerce veya günlerce izlemek için ölçer durumda bırakın, örneğin bir masa barometresi olarak şarjda. 2 saatten uzun süre ölçmediği yerlerde grafikte boşluk kalır. Son 31 gün telefonunuzda saklanır.</p>
-        <p>Grafik son 24 saati, en son, en yüksek ve en düşük okumalarla gösterir. Pro 7 ve 30 gün ekler. 🗑 Clear the log tüm okumaları siler.</p>
+        <h3>📈 Eğilim ve basınç günlüğü</h3>
+        <p>Uygulama ölçüm yaparken her 5 dakikada bir ölçümü basınç günlüğüne kaydeder. Yalnızca ekranda açıkken ölçer (ekran açık kalır), arka planda asla ölçmez; bu yüzden basıncı saatlerce veya günlerce izlemek için, örneğin şarjda bir masa barometresi gibi, ölçmeye bırakın. 2 saatten uzun süre ölçüm yapılmayan yerlerde grafikte boşluk kalır. Son 31 gün telefonunuzda saklanır.</p>
+        <p>Grafik son 24 saati en son, en yüksek ve en düşük ölçümlerle gösterir. Pro, 7 ve 30 günü ekler. 🗑 Günlüğü temizle tüm ölçümleri siler.</p>
 
-        <h3>🏢 Yükseklik</h3>
-        <p>Sıfır olmasını istediğiniz yerde durun, örneğin zemin kat veya arabanızın seviyesi, ve 📍 Set zero here'a dokunun (telefonu bir an sabit tutun). Sonra uygulama ne kadar yukarı veya aşağıda olduğunuzu, metre veya fit cinsinden ve yaklaşık kaç kat olduğunu gösterir. Bir katın yüksekliğini Settings altında değiştirin (başlangıçta 3 m, yaklaşık 10 fit).</p>
-        <p>Deniz seviyesi yakınında hava basıncı her metrede yaklaşık 0,12 hPa düşer (her 100 fitte yaklaşık 0,11 inHg) ve hava durumu da onu yavaşça değiştirir. Bu yüzden kullanmadan hemen önce sıfırı yeniden ayarlayın: birkaç dakika için iyidir (merdivenler, asansörler, otoparklar), saatler için değil.</p>
+        <h3>🏢 Yükselti</h3>
+        <p>Sıfır noktasının olmasını istediğiniz yerde, örneğin zemin katta veya arabanızın bulunduğu seviyede durun ve 📍 Burada sıfırla'ya dokunun (telefonu bir an sabit tutun). Ardından uygulama ne kadar yukarıda veya aşağıda olduğunuzu metre veya fit olarak ve yaklaşık kaç kat olduğunu gösterir. Bir katın yüksekliğini Ayarlar'da değiştirin (başlangıçta 3 m, yaklaşık 10 fit).</p>
+        <p>Hava basıncı deniz seviyesine yakın yerlerde her metre için yaklaşık 0.12 hPa düşer (her 100 fit için yaklaşık 0.11 inHg) ve hava durumu da onu yavaşça değiştirir. Bu yüzden kullanmadan hemen önce sıfır noktasını yeniden ayarlayın: birkaç dakika boyunca iyi sonuç verir (merdivenler, asansörler, otoparklar), saatlerce değil.</p>
 
         <h3>🌍 Birimler</h3>
-        <p>Basınç, telefonunuzun ayarlandığı yerin olağan birimiyle başlar: ABD ve Liberya'da inç cıva, Kanada'da kilopaskal, Rusya, Belarus ve Kazakistan'da milimetre cıva, başka yerlerde hektopaskal (hPa, milibarla aynı). Yükseklikler ABD, Liberya ve Myanmar'da fitle, başka yerlerde metreyle başlar. İkisini de 📈 Trend › Units'ten değiştirin. Sayılar telefonunuzun ondalık işaretiyle yazılır.</p>
+        <p>Basınç, başlangıçta telefonunuzun ayarlı olduğu yerde yaygın olan birimle gösterilir: ABD ve Liberya'da inç cıva, Kanada'da kilopaskal, Rusya, Belarus ve Kazakistan'da milimetre cıva, diğer yerlerde hektopaskal (hPa, milibar ile aynı). Yükseklikler başlangıçta ABD, Liberya ve Myanmar'da fit, diğer yerlerde metre cinsindendir. İkisini de 📈 Eğilim › Birimler bölümünde değiştirin. Sayılar telefonunuzun ondalık işaretiyle yazılır.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Free: canlı basınç, 3 saatlik değişim, 24 saatlik grafik, deniz seviyesi basıncı ve yükseklik değişimi. Reklam yok.</p>
-        <p>Pro, ömür boyu tek ödeme (abonelik yok): 7 günlük ve 30 günlük grafikler, basınç raporu (PDF) ve elektronik tablo (CSV). Afişteki GO PRO'ya dokunun. Bu Google hesabıyla zaten satın aldınız mı? Aynı pencerede Restore purchase'a dokunun.</p>
+        <p>Ücretsiz: canlı basınç, 3 saatlik değişim, 24 saatlik grafik, deniz seviyesi basıncı ve yükseklik farkı. Reklam yok.</p>
+        <p>Pro, tek ödeme (abonelik yok): 7 ve 30 günlük grafikler, basınç raporu (PDF) ve tablo (CSV). Üstteki şeritte PRO'YA GEÇ'e dokunun. Bu Google hesabıyla zaten satın aldınız mı? Aynı pencerede Satın alımı geri yükle'ye dokunun.</p>
 
         <h3>📄 Raporlar (Pro)</h3>
-        <p>📄 Pressure report: son 7 günün PDF'i; grafik, en son, en yüksek ve en düşük okumalar, 3 saatlik değişim ve yaklaşık her 3 saat için bir okuma (her 3 saatlik işarete en yakın kayıtlı okuma) ile.</p>
-        <p>📊 Spreadsheet (CSV): kayıttaki her okuma; tarih ve saat ile hPa ve sizin biriminizdeki basınçla.</p>
-        <p>📄 Paper: A4 veya Letter, Reports altındaki 📈 Trend'de ve Manual sekmesinde. Bölgenize göre ayarlanır; değiştirmek için dokunun. Her PDF gösterdiği kağıdı kullanır.</p>
-        <p>Bir dosyayı paylaşmak uygulamadan çıkmak sayılır, bu yüzden ölçüm durur. Geri döndüğünüzde ▶️ Start'a yeniden dokunun.</p>
+        <p>📄 Rapor (PDF): son 7 günün basıncı PDF olarak; grafik, en son, en yüksek ve en düşük ölçümler, 3 saatlik değişim ve yaklaşık her 3 saat için bir ölçümle (3 saatte bir gelen her saate en yakın kayıtlı ölçüm).</p>
+        <p>📊 Tablo (CSV): günlükteki her ölçüm, tarih ve saatle; basınç hem hPa hem de sizin biriminizle.</p>
+        <p>📄 Kâğıt: A4 veya Letter, 📈 Eğilim sekmesinde Raporlar'ın altında ve Kılavuz sekmesinde. Bölgenize göre ayarlanır; değiştirmek için ona dokunun. Her PDF burada gösterilen kâğıdı kullanır.</p>
+        <p>Bir dosyayı paylaşmak uygulamadan çıkmak sayılır, bu yüzden ölçüm durur. Geri döndüğünüzde yeniden ▶️ Başlat'a dokunun.</p>
 
         <h3>🔒 Gizlilik</h3>
-        <p>Hesap yok, oturum açma yok. Okumalar bu telefonda kalır: Barometer &amp; Altitude Buddy'nin sunucusu yoktur ve hiçbir yere bir şey göndermez. PDF'ler ve elektronik tablo yalnızca siz paylaştığınızda telefondan çıkar. Basınç sensörü izin gerektirmez ve uygulama izin istemez. Uygulamayı kaldırmak içindeki her şeyi siler.</p>
+        <p>Hesap yok, oturum açma yok. Ölçümler bu telefonda kalır: Barometer &amp; Altitude Buddy'nin sunucusu yoktur ve hiçbir yere bir şey göndermez. PDF'ler ve tablo telefondan yalnızca siz paylaştığınızda çıkar. Basınç sensörü izin gerektirmez ve uygulama hiçbir izin istemez. Uygulamayı kaldırmak içindeki her şeyi siler.</p>
         <h3>Hakkında</h3>
-        <p>Barometer &amp; Altitude Buddy v1.4 (Build 5)</p>
+        <p>Barometer &amp; Altitude Buddy v1.5 (Derleme 6)</p>
         <p>Yayıncı: AppStack Studio</p>
 
         <h3>🌡️ NEDEN BAROMETER &amp; ALTITUDE BUDDY</h3>
         <table class="rival-table">
             <tr><th>Soru</th><th>Birçok barometre uygulaması</th><th>Barometer &amp; Altitude Buddy</th></tr>
             <tr><td>Sayılar nereden geliyor</td><td>Çoğunlukla hava durumu servisi verileri karıştırılır</td><td><strong>Yalnızca telefonunuzun kendi sensörünün ölçtüğü; hesaplanan değerler etiketlenir</strong></td></tr>
-            <tr><td>Yükseliyor mu, düşüyor mu?</td><td>Kuralı olmayan bir ok</td><td><strong>3 saatlik değişim, hava tahminlerinin kullandığı standart sözcüklerle, steady'den very rapidly'ye</strong></td></tr>
-            <tr><td>Pil ve izinler</td><td>Konum ve arka planda izleme</td><td><strong>İzin yok; yalnızca kullandığınız sürece ölçer (▶️ Start'tan ⏹ Stop'a)</strong></td></tr>
+            <tr><td>Yükseliyor mu, düşüyor mu?</td><td>Kuralı olmayan bir ok</td><td><strong>3 saatlik değişim, hava tahminlerinin kullandığı standart sözcüklerle, “sabit”ten “çok hızlı”ya</strong></td></tr>
+            <tr><td>Pil ve izinler</td><td>Konum ve arka planda izleme</td><td><strong>İzin yok; yalnızca kullandığınız sürece ölçer (▶️ Başlat'tan ⏹ Durdur'a)</strong></td></tr>
             <tr><td>Reklamlar ve hesap</td><td>Çoğunlukla reklam veya oturum açma</td><td><strong>Reklam yok, hesap yok: her şey telefonunuzda kalır</strong></td></tr>
             <tr><td>Fiyat</td><td>Abonelikler veya ücretli eklentiler</td><td><strong>Kullanımı ücretsiz; Pro ömür boyu tek ödemedir (abonelik yok)</strong></td></tr>
         </table>
@@ -184,12 +185,15 @@
         </ul>
     </div>
 
+    <h2>Tanıtım videosu</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/tr-barometer-altitude-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/tr-barometer-altitude-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Uygulama Ekran Görüntüleri Galerisi</h2>
     <div class="screenshot-grid">
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/tr-barometer-altitude-buddy-now.jpg" alt="Şu anki hava basıncı"><p><strong>1. Şu anki hava basıncı</strong><br>Telefonun sensörüyle ölçülür, sizin biriminizde.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/tr-barometer-altitude-buddy-trend.jpg" alt="Basınç grafiği"><p><strong>2. Yükseliyor mu, düşüyor mu</strong><br>Ölçerken kaydedilen okumaların grafiği.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/tr-barometer-altitude-buddy-height.jpg" alt="Sıfırdan yükseklik değişimi"><p><strong>3. Yükseklik değişimi</strong><br>Sıfırı belirlediğiniz yerden ne kadar yukarı veya aşağı, ve katlar.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/tr-barometer-altitude-buddy-manual.jpg" alt="Kılavuz"><p><strong>4. The manual</strong><br>Her şey anlatılmış, uygulamada ve PDF olarak.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/barometer-altitude-buddy/tr-barometer-altitude-buddy-manual.jpg" alt="Kılavuz"><p><strong>4. Kılavuz</strong><br>Her şey anlatılmış, uygulamada ve PDF olarak.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Ekran görüntüleri: Samsung Galaxy telefonlarda Barometer &amp; Altitude Buddy 1.0 (4. resim: sürüm 1.3), kendi sensörlerinin ölçtüğü okumalarla.</p>
 
