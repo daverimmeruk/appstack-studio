@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #BBF7D0; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #86EFAC; border: 1px solid #86EFAC; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #86EFAC; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>⚡ EV Charge Log Buddy — Manual de usuario</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versión internacional</p>
-    <p class="app-lang-note">La app está en inglés. Los nombres de botones y pestañas se muestran aquí en inglés, tal como los verás en la app.</p>
+    <p class="app-lang-note">Esta app está en español: pon tu teléfono, o solo esta app, en español (Ajustes › Aplicaciones › EV Charge Log Buddy › Idioma). Los nombres de los botones y de las pantallas aparecen aquí tal como los ves en la app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/ev-charge-log-buddy-feature-banner.png" alt="EV Charge Log Buddy: un registro de cada carga de tu coche eléctrico" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/es/index.html">&larr; Volver a AppStack Studio</a></p>
     <div>
@@ -119,64 +120,64 @@
         <h2>📖 Manual de EV Charge Log Buddy</h2>
         <p>Todo lo que sigue es el mismo texto del Manual de la app (pestaña 📖 Manual), traducido.</p>
         <h3>👋 Qué hace EV Charge Log Buddy</h3>
-        <p>Lleva un registro de tus cargas: cuántos kWh, cuándo, dónde y cuánto costó cada una. Para las cargas en casa calcula el coste con tu propia tarifa, incluidas las horas nocturnas más baratas. 📊 Costs lo suma todo por mes y, si escribes tu cuentakilómetros cuando cargas, muestra cuánto recorres por kWh y el coste por milla o km.</p>
-        <p>La app no se conecta a tu coche ni a tu cargador: tú escribes los kWh que muestra el cargador o el coche.</p>
+        <p>Lleva un registro de tus cargas: cuántos kWh, cuándo, dónde y cuánto costó cada una. Para las cargas en casa calcula el costo con tu propia tarifa, incluidas las horas nocturnas más baratas. 📊 Gastos lo suma todo por mes y, si escribes el odómetro al cargar, muestra cuánto recorres por kWh y el costo por milla o km.</p>
+        <p>La app no se conecta a tu auto ni a tu cargador: tú escribes los kWh que muestra el cargador o el auto.</p>
 
         <h3>🏠 Tu tarifa de casa</h3>
-        <p>En ⚡ Charge, toca Set the home tariff: tu precio normal por kWh y, si tu tarifa lo tiene, un precio más barato y sus horas (por ejemplo de 00:30 a 05:30; las horas pueden cruzar la medianoche). El cargo fijo no se incluye, porque se paga cargues o no.</p>
+        <p>En ⚡ Carga, toca Configurar la tarifa de casa: tu precio normal por kWh y, si tu tarifa lo tiene, un precio más barato y sus horas (por ejemplo, de 00:30 a 05:30; las horas pueden pasar de la medianoche). El cargo fijo no está incluido, ya que se paga cargues o no.</p>
 
         <h3>⚡ Añadir una carga</h3>
-        <p>Toca ＋ Add a charge y rellena:</p>
+        <p>Toca ＋ Añadir una carga y completa:</p>
         <ul>
-            <li>kWh: la energía añadida, según el cargador, su app o el coche</li>
+            <li>kWh: la energía añadida, del cargador, su app o el auto</li>
             <li>Cuándo empezó y, si lo sabes, cuándo terminó</li>
-            <li>Dónde: 🏠 Home, 🏢 Work, 🔌 Public charger o 🆓 Free charger</li>
-            <li>El coste: Home tariff (calculado), Price per kWh, Total paid o Free</li>
-            <li>Odometer (opcional): la lectura del coche cuando lo enchufaste</li>
+            <li>Dónde: 🏠 Casa, 🏢 Trabajo, 🔌 Cargador público o 🆓 Cargador gratuito</li>
+            <li>El costo: Tarifa de casa (calculada), Precio por kWh, Total pagado o Gratis</li>
+            <li>Odómetro (opcional): la lectura del auto al enchufarlo</li>
             <li>Una nota (opcional), por ejemplo el nombre del cargador</li>
         </ul>
-        <p>Los números se pueden escribir a la manera de tu teléfono (12.5 o 12,5).</p>
+        <p>Los números se pueden escribir como en tu teléfono (12.5 o 12,5).</p>
 
-        <h3>🌙 Cómo se calcula el coste de una carga en casa</h3>
-        <p>Con una hora de inicio y una de fin, los kWh se reparten por igual durante la carga (un coche carga con más o menos la misma potencia durante la mayor parte de una carga), y cada minuto se calcula con la tarifa de esa hora. Así, una carga de 22:30 a 02:30 con una tarifa más barata de 00:30 a 05:30 muestra que el 50% se hizo a la tarifa más barata. Sin hora de fin, toda la carga se calcula con la tarifa vigente cuando empezó.</p>
-        <p>El coste se calcula al guardar la carga y se guarda con ella, así que cambiar la tarifa más tarde no cambia las cargas antiguas (✏️ Edit y guarda una carga para calcularla de nuevo).</p>
+        <h3>🌙 Cómo se calcula el costo de una carga en casa</h3>
+        <p>Con una hora de inicio y una de fin, los kWh se reparten por igual a lo largo de la carga (un auto carga a casi la misma potencia durante la mayor parte de la carga) y cada minuto se calcula con la tarifa de esa hora. Así, una carga de 22:30 a 02:30 con una tarifa más barata de 00:30 a 05:30 muestra que el 50 % fue con la tarifa más barata. Sin hora de fin, toda la carga se calcula con la tarifa vigente al empezar.</p>
+        <p>El costo se calcula al guardar la carga y se guarda con ella, así que cambiar la tarifa después no cambia las cargas anteriores (con ✏️ Editar y guardar, el costo de una carga se vuelve a calcular).</p>
 
-        <h3>📋 Log</h3>
-        <p>Las cargas del mes mostrado, las más nuevas primero, con ◀ y ▶ para otros meses. Cada una muestra dónde, los kWh, el coste, las horas y, en las cargas en casa, cuánto fue a la tarifa más barata. Toca una carga para ✏️ Edit o 🗑 Delete. La versión gratis guarda 30 cargas; Pro guarda las que quieras.</p>
+        <h3>📋 Registro</h3>
+        <p>Las cargas del mes mostrado, de la más reciente a la más antigua, con ◀ y ▶ para otros meses. Cada una muestra el lugar, los kWh, el costo, las horas y, en las cargas en casa, cuánto fue con la tarifa más barata. Toca una carga para ✏️ Editar o 🗑 Eliminar. La versión gratuita guarda 30 cargas; Pro guarda todas las que quieras.</p>
 
-        <h3>📊 Costs</h3>
-        <p>Para el mes mostrado: los kWh, el coste, el precio medio por kWh y las cargas por lugar. Después, todos los meses juntos.</p>
-        <p>Efficiency: cuando al menos dos cargas tienen una lectura del cuentakilómetros, la app toma la distancia desde la primera lectura hasta la última y los kWh cargados después de la primera: esa es tu distancia por kWh y tu coste por milla o km. Los kWh de un cargador de pared incluyen las pérdidas de carga, así que es algo menor que la cifra del propio coche.</p>
-        <p>Pro: compara con un coche de combustible: escribe su consumo de combustible y el precio del combustible, y mira su coste de combustible por milla o km junto al tuyo.</p>
+        <h3>📊 Gastos</h3>
+        <p>Para el mes mostrado: los kWh, el costo, el precio promedio por kWh y las cargas por lugar. Luego, todos los meses juntos.</p>
+        <p>Eficiencia: cuando al menos dos cargas tienen una lectura del odómetro, la app toma la distancia de la primera lectura a la última y los kWh cargados después de la primera: esa es tu distancia por kWh y tu costo por milla o km. Los kWh de un cargador de pared incluyen las pérdidas de carga, así que la cifra es un poco más baja que la del propio auto.</p>
+        <p>Pro: compara con un auto de combustible: escribe su rendimiento y el precio del combustible, y mira su costo de combustible por milla o km junto al tuyo.</p>
 
-        <h3>⚙️ Settings</h3>
-        <p>En 📊 Costs:</p>
+        <h3>⚙️ Ajustes</h3>
+        <p>En 📊 Gastos:</p>
         <ul>
-            <li>Tu país: se encuentra en tu teléfono al principio (por la SIM o, si no, por los ajustes del teléfono). Cambiarlo fija la unidad de distancia y la unidad de consumo habituales de ese país; aun así puedes cambiar cada una.</li>
-            <li>Distance: millas o km (el cuentakilómetros y el coste por distancia).</li>
-            <li>Currency: la moneda de tu teléfono al principio; cámbiala a cualquier otra.</li>
-            <li>Paper for the PDFs: A4 o Letter (mira más abajo).</li>
+            <li>Tu país: al principio se detecta en tu teléfono (por la SIM o la red móvil o, si no, por los ajustes del teléfono). Al cambiarlo se usa la unidad de distancia habitual de ese país y, si aún no has configurado un auto de combustible, también su unidad de rendimiento habitual; aún puedes cambiar cada una.</li>
+            <li>Distancia: millas o km (el odómetro y el costo por distancia).</li>
+            <li>Moneda: la de tu teléfono al principio; cámbiala por cualquier otra.</li>
+            <li>Papel para los PDF: A4 o Letter (ver más abajo).</li>
         </ul>
 
         <h3>📄 Hoja de cálculo y PDF</h3>
-        <p>Pro: 📊 Every charge as a spreadsheet (CSV) tiene cada carga, una fila cada una. 📄 Charging report for the month (PDF) tiene las cargas y los totales del mes. Ambos abren el menú de compartir: guarda, envía por correo o imprime. Útil para un empleador que reembolsa la carga en casa.</p>
-        <p>Los PDF (el informe y el manual) son en papel A4 o Letter, según el país de tu teléfono (Letter en EE. UU., Canadá, México y algunos más). 📊 Costs › 📄 Paper for the PDFs lo cambia, y se guarda tu elección.</p>
+        <p>Pro: 📊 Todas las cargas en una hoja de cálculo (CSV) tiene todas las cargas, una fila por carga. 📄 Informe de carga del mes (PDF) tiene las cargas y los totales del mes. Ambos abren el menú para compartir: guardar, enviar por correo o imprimir. Útil si tu empleador te reembolsa la carga en casa.</p>
+        <p>Los PDF (el informe y el manual) usan papel A4 o Letter, según el país de tu teléfono (Letter en EE. UU., Canadá, México y algunos otros). 📊 Gastos › 📄 Papel para los PDF lo cambia, y tu elección se conserva.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Un solo pago para siempre, sin suscripción:</p>
+        <p>Un solo pago de por vida, sin suscripción:</p>
         <ul>
-            <li>📋 Guarda tantas cargas como quieras (gratis: 30)</li>
-            <li>⛽ Compara con un coche de combustible</li>
+            <li>📋 Guarda todas las cargas que quieras (gratis: 30)</li>
+            <li>⛽ Compara con un auto de combustible</li>
             <li>📄 Informe de carga del mes (PDF)</li>
-            <li>📊 Cada carga como hoja de cálculo (CSV)</li>
+            <li>📊 Todas las cargas en una hoja de cálculo (CSV)</li>
         </ul>
-        <p>Toca GO PRO en la parte superior. Restore purchase recupera Pro en un teléfono nuevo con la misma cuenta de Google.</p>
+        <p>Toca HAZTE PRO arriba. Restaurar compra recupera Pro en un teléfono nuevo con la misma cuenta de Google.</p>
 
         <h3>🔒 Privacidad</h3>
-        <p>Sin cuenta y sin anuncios. La app no usa internet por sí misma y no necesita permisos aparte de Google Play Billing. Tu registro se queda en este teléfono; algo solo sale de él cuando lo compartes (una hoja de cálculo, un PDF o el manual).</p>
+        <p>Sin cuenta y sin anuncios. La app no usa internet por su cuenta y no necesita permisos aparte de Google Play Billing. Tu registro se queda en este teléfono; algo solo sale de él cuando lo compartes (una hoja de cálculo, un PDF o el manual).</p>
 
         <h3>Acerca de</h3>
-        <p>EV Charge Log Buddy v1.2 (Build 3)</p>
+        <p>EV Charge Log Buddy v1.3 (compilación 4)</p>
         <p>Editor: AppStack Studio</p>
 
         <h3>⚡ POR QUÉ EV CHARGE LOG BUDDY</h3>
@@ -197,12 +198,15 @@
         </ul>
     </div>
 
+    <h2>Vídeo de presentación</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/es-ev-charge-log-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/es-ev-charge-log-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galería de capturas de la app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/es-ev-charge-log-buddy-charge.jpg" alt="Charge"><p><strong>1. Charge</strong><br>Añade una carga, tu tarifa de casa y las últimas cargas.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/es-ev-charge-log-buddy-log.jpg" alt="Log"><p><strong>2. Log</strong><br>Cada carga del mes, con su coste.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/es-ev-charge-log-buddy-costs.jpg" alt="Costs"><p><strong>3. Costs</strong><br>El mes, por lugar, la eficiencia y un coche de combustible.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/es-ev-charge-log-buddy-manual.jpg" alt="El manual"><p><strong>4. The manual</strong><br>Todo explicado, en la app y como PDF.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/es-ev-charge-log-buddy-charge.jpg" alt="Carga"><p><strong>1. Carga</strong><br>Añade una carga, tu tarifa de casa y las últimas cargas.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/es-ev-charge-log-buddy-log.jpg" alt="Registro"><p><strong>2. Registro</strong><br>Cada carga del mes, con su coste.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/es-ev-charge-log-buddy-costs.jpg" alt="Gastos"><p><strong>3. Gastos</strong><br>El mes, por lugar, la eficiencia y un coche de combustible.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/ev-charge-log-buddy/es-ev-charge-log-buddy-manual.jpg" alt="El manual"><p><strong>4. Manual</strong><br>Todo explicado, en la app y como PDF.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Capturas: EV Charge Log Buddy 1.0 en teléfonos Samsung Galaxy, con cargas de prueba escritas para las imágenes.</p>
 
