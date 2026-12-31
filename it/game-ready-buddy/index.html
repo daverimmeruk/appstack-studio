@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #C4B5FD; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #A78BFA; border: 1px solid #A78BFA; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #A78BFA; color: #0A192F; }
@@ -105,8 +106,8 @@
     </script>
     <h1>🎮 Game Ready Buddy — Manuale utente</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versione internazionale</p>
-    <p class="app-lang-note">L'app è in inglese. I nomi dei pulsanti e delle schede sono mostrati qui in inglese, come li vedrai nell'app.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/game-ready-buddy-feature-banner.png" alt="Game Ready Buddy: test di ping, lag, tocco, schermo e calore" class="banner-img">
+    <p class="app-lang-note">Questa app è in italiano: imposta il telefono, o solo questa app, in italiano (Impostazioni › App › Game Ready Buddy › Lingua). I nomi dei pulsanti e delle schermate sono indicati qui come li vedi nell'app.</p>
+    <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/it-game-ready-buddy-feature-banner.png" alt="Game Ready Buddy: test di ping, lag, tocco, schermo e calore" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/it/index.html">&larr; Torna a AppStack Studio</a></p>
     <div class="btn-group">
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.gamereadybuddy&amp;hl=it" class="btn">▶️ Scaricalo su Google Play</a>
@@ -120,108 +121,108 @@
         <p>Come funziona ogni test e cosa significano i voti</p>
 
         <h3>Cosa fa Game Ready Buddy</h3>
-        <p>Game Ready Buddy misura le cose che rendono fluidi o lenti i giochi online: la tua connessione, il touch screen, la frequenza dei fotogrammi dello schermo e come il telefono gestisce il calore. Ogni numero è misurato da questo telefono mentre guardi.</p>
-        <p>Non cambia nessuna impostazione e non funziona in background. Non può rendere da solo più veloce il tuo telefono o la tua connessione: ti mostra dove sta il problema, così sai cosa cambiare.</p>
-        <p>Per conservare questo manuale, tocca 📤 Share the manual in alto nella scheda Manual: crea un PDF da salvare, inviare per email o stampare.</p>
+        <p>Game Ready Buddy misura ciò che rende i giochi online fluidi o pieni di lag: la connessione, il touch screen, la frequenza dei fotogrammi dello schermo e come il telefono gestisce il calore. Ogni numero è misurato da questo telefono sotto i tuoi occhi.</p>
+        <p>Non cambia nessuna impostazione e non funziona in background. Non può rendere da solo più veloce il telefono o la connessione: ti mostra dove sta il problema, così sai cosa cambiare.</p>
+        <p>Per conservare questo manuale, tocca 📤 Condividi in cima alla scheda Manuale: crea un PDF da salvare, inviare per email o stampare.</p>
 
         <h3>Scheda Ping: test della connessione</h3>
         <ul>
-            <li>Tocca ▶ 30-second test. Game Ready Buddy invia 10 piccoli pacchetti al secondo a un server pubblico e misura il tempo di ogni risposta, come fa un gioco che invia piccoli aggiornamenti molte volte al secondo.</li>
-            <li>Il primo secondo è un riscaldamento e non viene contato: sveglia la radio del telefono dal risparmio energetico, come fa un gioco in esecuzione che la tiene sveglia.</li>
-            <li>Il ping è il valore centrale di tutti i tempi di risposta (metà erano più veloci, metà più lenti).</li>
-            <li>Il jitter è quanto il tempo cambia da una risposta alla successiva. Un jitter alto dà la sensazione di movimenti a scatti.</li>
-            <li>La perdita di pacchetti conta i pacchetti senza risposta entro 1 secondo. I pacchetti persi danno la sensazione di giocatori che si teletrasportano.</li>
-            <li>I picchi di lag contano le risposte più lente di oltre 50&nbsp;ms rispetto al valore centrale.</li>
+            <li>Tocca ▶ Test 30 secondi. Game Ready Buddy invia 10 piccoli pacchetti al secondo a un server pubblico e cronometra ogni risposta, come un gioco che invia piccoli aggiornamenti molte volte al secondo.</li>
+            <li>Il primo secondo è di riscaldamento e non viene conteggiato: risveglia la radio del telefono dal risparmio energetico, come un gioco in corso che la tiene sveglia.</li>
+            <li>Il ping è il valore centrale di tutti i tempi di risposta (metà più veloci, metà più lenti).</li>
+            <li>Il jitter è quanto cambia il tempo da una risposta all'altra. Un jitter alto si avverte come movimenti a scatti.</li>
+            <li>La perdita di pacchetti conta i pacchetti senza risposta entro 1 secondo. I pacchetti persi si avvertono come giocatori che si teletrasportano.</li>
+            <li>I picchi di lag contano le risposte più lente del valore centrale di oltre 50 ms.</li>
             <li>Il grafico mostra ogni risposta; un segno rosso in alto è un pacchetto perso.</li>
-            <li>Scegli il server con i pulsanti: Cloudflare o Google. Entrambi rispondono dalla loro sede più vicina. I pacchetti sono richieste STUN: i piccoli pacchetti UDP «qual è il mio indirizzo» usati da giochi e videochiamate.</li>
-            <li>La scheda in alto mostra cosa sta usando il telefono ora: Wi-Fi con il suo segnale e la sua banda, oppure i dati mobili.</li>
+            <li>Scegli il server con i pulsanti: Cloudflare o Google. Entrambi rispondono dalla loro sede più vicina. I pacchetti sono richieste STUN: i piccoli pacchetti UDP "qual è il mio indirizzo" usati da giochi e videochiamate.</li>
+            <li>Il riquadro in alto mostra cosa sta usando ora il telefono: il Wi-Fi con il suo segnale e la sua banda, oppure i dati mobili.</li>
         </ul>
-        <p>Da sapere: questo misura solo il viaggio fino a quel server. Il server di un gioco è altrove, quindi il tuo ping dentro un gioco può essere più alto. Un test di 30 secondi usa circa 40&nbsp;KB di dati.</p>
+        <p>Da sapere: questo misura solo il percorso fino a quel server. Il server di un gioco si trova altrove, quindi il ping in un gioco può essere più alto. Un test di 30 secondi usa circa 40 KB di dati.</p>
 
         <h3>Wi-Fi vs dati mobili (Pro)</h3>
         <ul>
-            <li>Prova Wi-Fi e dati mobili nello stesso momento per 30 secondi, verso lo stesso server, e dice quale era meglio per i giochi in questo momento.</li>
-            <li>Mentre sei sul Wi-Fi, Android attiva i dati mobili accanto ad esso per la durata del test, poi li spegne di nuovo. I dati mobili devono essere attivi e il telefono deve avere una SIM.</li>
+            <li>Testa Wi-Fi e dati mobili nello stesso momento per 30 secondi, verso lo stesso server, e dice quale è migliore per i giochi in questo momento.</li>
+            <li>Mentre usi il Wi-Fi, Android attiva anche i dati mobili per la durata del test, poi li disattiva di nuovo. I dati mobili devono essere attivi nelle impostazioni e il telefono deve avere una SIM.</li>
             <li>Se uno dei due non è raggiungibile, il risultato lo dice e viene mostrato solo l'altro.</li>
-            <li>Alcune reti mobili all'inizio non riescono a raggiungere l'indirizzo IPv4 del server. Game Ready Buddy usa allora l'indirizzo IPv6 del server e il risultato dice «over IPv6».</li>
-            <li>Dati mobili usati: circa 40&nbsp;KB.</li>
+            <li>Alcune reti mobili all'inizio non riescono a raggiungere l'indirizzo IPv4 del server. In quel caso Game Ready Buddy usa l'indirizzo IPv6 del server e il risultato dice "su IPv6".</li>
+            <li>Dati mobili usati: circa 40 KB.</li>
         </ul>
 
-        <h3>Scheda Touch</h3>
+        <h3>Scheda Tocco</h3>
         <ul>
-            <li>Tocca ▶ Start touch test. L'intero schermo diventa una griglia.</li>
-            <li>Fai scorrere le dita su ogni parte dello schermo, anche i bordi. Ogni quadrato si illumina di verde quando lo schermo sente un tocco lì. Un quadrato che non si illumina mai, per quante volte ci passi, può essere un punto morto.</li>
-            <li>Touch samples: quante volte al secondo lo schermo riporta la posizione di un dito in movimento. Tieni un dito in movimento per qualche secondo per misurarlo.</li>
-            <li>Most fingers at once: appoggia da 2 a 5 dita insieme per vedere quante ne segue lo schermo.</li>
-            <li>Tocca ✅ Done (o Indietro) per salvare il risultato. Start again cancella la griglia.</li>
+            <li>Tocca ▶ Avvia test tocco. Tutto lo schermo diventa una griglia.</li>
+            <li>Fai scorrere le dita su ogni parte dello schermo, anche sui bordi. Ogni quadrato si illumina di verde quando lo schermo sente un tocco in quel punto. Un quadrato che non si illumina mai, per quante volte ci passi sopra, potrebbe essere un punto morto.</li>
+            <li>Campioni di tocco: quante volte al secondo lo schermo segnala la posizione di un dito in movimento. Tieni un dito in movimento per qualche secondo per misurarlo.</li>
+            <li>Massimo di dita insieme: appoggia da 2 a 5 dita insieme per vedere quante ne rileva lo schermo.</li>
+            <li>Tocca ✅ Fatto (o Indietro) per salvare il risultato. Ricomincia svuota la griglia.</li>
         </ul>
-        <p>Da sapere: alcuni telefoni usano una frequenza di tocco più alta solo dentro i giochi, per esempio tramite un game booster o la modalità gioco. Game Ready Buddy mostra la frequenza che il telefono dà a un'app normale.</p>
+        <p>Da sapere: alcuni telefoni usano una frequenza di tocco più alta solo nei giochi, per esempio tramite un game booster o la modalità gioco. Game Ready Buddy mostra la frequenza che il telefono dà a un'app normale.</p>
 
-        <h3>Scheda Screen</h3>
+        <h3>Scheda Schermo</h3>
         <ul>
-            <li>La scheda mostra le frequenze di aggiornamento che il tuo schermo offre nell'impostazione attuale (per esempio 60, 120&nbsp;Hz) e la frequenza a cui funziona ora.</li>
-            <li>Tocca ▶ Start screen test. Per 10 secondi un'immagine in movimento gira alla frequenza più alta consentita dall'impostazione, e viene registrato il tempo di ogni fotogramma.</li>
-            <li>Frames per second: quanti fotogrammi lo schermo ha mostrato davvero ogni secondo.</li>
-            <li>Frames on time: i fotogrammi che hanno impiegato più di una volta e mezza il tempo normale di un fotogramma sono contati come in ritardo. I fotogrammi in ritardo sono ciò che vedi come scatti.</li>
-            <li>Se è elencata una sola frequenza, lo schermo può essere impostato a una frequenza fissa: guarda in Settings › Display (Motion smoothness o Smooth display).</li>
-            <li>Il risparmio energetico spesso limita lo schermo a 60&nbsp;Hz: la scheda ti avvisa quando è attivo.</li>
+            <li>Il riquadro mostra le frequenze di aggiornamento che lo schermo offre con l'impostazione attuale (per esempio 60, 120 Hz) e la frequenza in uso ora.</li>
+            <li>Tocca ▶ Avvia test schermo. Per 10 secondi un'immagine si muove alla frequenza più alta consentita dall'impostazione e viene registrato il tempo di ogni fotogramma.</li>
+            <li>Fotogrammi al secondo: quanti fotogrammi lo schermo ha mostrato davvero ogni secondo.</li>
+            <li>Fotogrammi puntuali: i fotogrammi che hanno richiesto più di una volta e mezza la durata normale sono contati come in ritardo. I fotogrammi in ritardo sono quelli che vedi come scatti.</li>
+            <li>Se è indicata una sola frequenza, lo schermo potrebbe essere impostato su una frequenza fissa: guarda in Impostazioni › Schermo o Display (Uniformità di movimento o Display fluido).</li>
+            <li>Il risparmio energetico spesso limita lo schermo a 60 Hz: il riquadro ti avvisa quando è attivo.</li>
         </ul>
-        <p>Da sapere: l'immagine in movimento è leggera di proposito, quindi questo mostra la fluidità dello schermo stesso, non la potenza grafica per giochi pesanti.</p>
+        <p>Da sapere: l'immagine in movimento è leggera di proposito, quindi questo mostra la fluidità dello schermo, non la potenza grafica per i giochi pesanti.</p>
 
-        <h3>Scheda Heat</h3>
+        <h3>Scheda Calore</h3>
         <ul>
-            <li>Tocca ▶ 5-minute test e poi Start. Ogni core del processore fa lo stesso pezzo di calcolo più e più volte, e Game Ready Buddy conta quanto lavoro viene fatto ogni 5 secondi.</li>
-            <li>La velocità iniziale viene misurata dal secondo 5 al secondo 30. Dopo, la velocità è mostrata come percentuale della velocità iniziale.</li>
+            <li>Tocca ▶ Test 5 minuti e poi Avvia. Tutti i core del processore ripetono di continuo lo stesso calcolo e Game Ready Buddy conta quanto lavoro viene svolto ogni 5 secondi.</li>
+            <li>La velocità iniziale viene misurata tra i 5 e i 30 secondi dall'avvio. Dopo, la velocità è mostrata come percentuale di quella iniziale.</li>
             <li>Quando un telefono si scalda, rallenta il processore per proteggersi. Il grafico mostra quando e di quanto (la linea tratteggiata è il 90%).</li>
-            <li>Il risultato mostra la velocità alla fine (media degli ultimi 30 secondi), la velocità più bassa, quando è scesa per la prima volta sotto il 90%, la temperatura della batteria all'inizio e alla fine e il livello di calore più alto riportato da Android.</li>
-            <li>Tieni aperto Game Ready Buddy: uscire dall'app ferma il test. I risultati sotto i 30 secondi non si possono salvare.</li>
-            <li>Per la sicurezza del tuo telefono il test si ferma da solo se la batteria raggiunge 46&nbsp;°C (115&nbsp;°F) o Android riporta che il telefono è molto caldo. Non parte sotto il 20% di batteria a meno che il telefono sia in carica.</li>
+            <li>Il risultato mostra la velocità alla fine (media degli ultimi 30 secondi), la velocità minima, quando è scesa per la prima volta sotto il 90%, la temperatura della batteria all'inizio e alla fine e il livello di calore più alto segnalato da Android.</li>
+            <li>Tieni aperto Game Ready Buddy: se esci dall'app, il test si interrompe. I risultati sotto i 30 secondi non possono essere salvati.</li>
+            <li>Per la sicurezza del telefono il test si ferma da solo se la batteria raggiunge 46 °C (115 °F) o se Android segnala che il telefono è molto caldo. Non parte con la batteria sotto il 20%, a meno che il telefono non sia in carica.</li>
             <li>La ricarica aggiunge calore: il risultato dice se il telefono era in carica.</li>
-            <li>Temperature: le temperature sono mostrate in °C o °F. L'app parte con l'unità usata nel paese in cui è impostato il tuo telefono; tocca 🌡️ Temperature per cambiarla. I risultati mostrano anche l'altra unità tra parentesi, per esempio 31.2&nbsp;°C (88.2&nbsp;°F), così un report condiviso è chiaro ovunque venga letto. I risultati salvati in precedenza mantengono l'unità con cui sono stati salvati.</li>
+            <li>Temperatura: le temperature sono mostrate in °C o °F. L'app parte con l'unità usata nella regione impostata sul telefono; tocca 🌡️ Temperatura per cambiarla. I risultati mostrano tra parentesi anche l'altra unità, per esempio 31,2 °C (88,2 °F), così un report condiviso è chiaro ovunque venga letto. I risultati salvati in precedenza mantengono l'unità con cui sono stati salvati.</li>
         </ul>
-        <p>Da sapere: questo carica solo il processore. I giochi caricano anche il chip grafico, quindi un gioco può scaldare il telefono prima di quanto mostri questo test.</p>
+        <p>Da sapere: questo test carica solo il processore. I giochi caricano anche il chip grafico, quindi un gioco può scaldare il telefono prima di quanto mostri questo test.</p>
 
         <h3>Scheda Report e voti</h3>
-        <p>La scheda Report mostra il risultato più recente di ogni test con un voto e indica l'area più debole con alcuni consigli. I consigli sono indicazioni generali, non misurazioni.</p>
+        <p>La scheda Report mostra il risultato più recente di ogni test con un voto e indica il punto più debole con alcuni consigli. I consigli sono indicazioni generali, non misurazioni.</p>
         <p>I voti sono la guida di Game Ready Buddy per i giochi online veloci:</p>
         <ul>
-            <li>Ping: 🌟 Excellent fino a 30&nbsp;ms · 🟢 Good fino a 60&nbsp;ms · 🟡 Fair fino a 100&nbsp;ms · 🔴 Poor oltre 100&nbsp;ms</li>
-            <li>Jitter: 🌟 fino a 5&nbsp;ms · 🟢 fino a 15&nbsp;ms · 🟡 fino a 30&nbsp;ms · 🔴 oltre 30&nbsp;ms</li>
+            <li>Ping: 🌟 Eccellente fino a 30 ms · 🟢 Buono fino a 60 ms · 🟡 Discreto fino a 100 ms · 🔴 Scarso oltre 100 ms</li>
+            <li>Jitter: 🌟 fino a 5 ms · 🟢 fino a 15 ms · 🟡 fino a 30 ms · 🔴 oltre 30 ms</li>
             <li>Perdita di pacchetti: 🌟 nessuna · 🟢 fino all'1% · 🟡 fino al 3% · 🔴 oltre il 3%</li>
             <li>Picchi di lag: 🌟 nessuno · 🟢 fino all'1% delle risposte · 🟡 fino al 5% · 🔴 oltre il 5%</li>
             <li>Il voto della connessione è il più basso di questi quattro.</li>
-            <li>Touch samples: 🌟 240 al secondo o più · 🟢 120 o più · 🟡 60 o più · 🔴 sotto 60</li>
-            <li>Frames per second: 🌟 110 o più · 🟢 85 o più · 🟡 55 o più · 🔴 sotto 55</li>
-            <li>Frames on time: 🌟 99% o più · 🟢 97% o più · 🟡 90% o più · 🔴 sotto 90%. Il voto dello schermo è il più basso dei due.</li>
-            <li>Heat (velocità alla fine): 🌟 90% o più · 🟢 75% o più · 🟡 60% o più · 🔴 sotto 60%. Se il test ha dovuto fermarsi per proteggere il telefono dal calore, il voto del calore è al massimo 🟡 Fair. Se fermi il test o esci dall'app prima della fine, non c'è voto.</li>
+            <li>Campioni di tocco: 🌟 240 al secondo o più · 🟢 120 o più · 🟡 60 o più · 🔴 meno di 60</li>
+            <li>Fotogrammi al secondo: 🌟 110 o più · 🟢 85 o più · 🟡 55 o più · 🔴 meno di 55</li>
+            <li>Fotogrammi puntuali: 🌟 99% o più · 🟢 97% o più · 🟡 90% o più · 🔴 meno del 90%. Il voto dello schermo è il più basso dei due.</li>
+            <li>Calore (velocità alla fine): 🌟 90% o più · 🟢 75% o più · 🟡 60% o più · 🔴 meno del 60%. Se il test si è dovuto fermare per proteggere il telefono dal calore, il voto del calore è al massimo 🟡 Discreto. Se fermi il test o esci dall'app prima della fine, non c'è nessun voto.</li>
         </ul>
 
-        <h3>Formato carta del PDF: A4 o Letter</h3>
+        <h3>Carta del PDF: A4 o Letter</h3>
         <p>Il PDF del manuale e il report PDF di Pro sono creati su carta A4 o Letter.</p>
-        <p>📄 Paper: A4 o Letter è il pulsante sotto questa sezione nella scheda Manual. Viene impostato in base alla tua regione; toccalo per cambiarlo. Entrambi i PDF usano il formato carta mostrato.</p>
+        <p>📄 Carta: A4 o Letter è il pulsante sotto questa sezione nella scheda Manuale. È impostato in base alla tua regione; toccalo per cambiarlo. Entrambi i PDF usano la carta indicata qui.</p>
 
         <h3>Pro</h3>
-        <p>Pro è un unico pagamento per sempre, senza abbonamento. Aggiunge:</p>
+        <p>Pro è un unico pagamento a vita, senza abbonamento. Aggiunge:</p>
         <ul>
-            <li>⭐ Wi-Fi vs dati mobili, provati nello stesso momento</li>
-            <li>⭐ Test della connessione di 2 minuti (un test più lungo coglie più picchi di lag)</li>
-            <li>⭐ Test del calore di 15 minuti (come una lunga sessione di gioco)</li>
-            <li>⭐ History: i tuoi ultimi 200 test, con il risultato completo; elimina uno o cancella tutto</li>
-            <li>⭐ Report PDF del risultato più recente di ogni test, da salvare, inviare per email o stampare</li>
+            <li>⭐ Wi-Fi vs dati mobili, testati nello stesso momento</li>
+            <li>⭐ Test della connessione di 2 minuti (un test più lungo coglie più picchi di lag)</li>
+            <li>⭐ Test del calore di 15 minuti (come una lunga sessione di gioco)</li>
+            <li>⭐ Cronologia: i tuoi ultimi 200 test, con il risultato completo; eliminane uno o svuota tutto</li>
+            <li>⭐ Report PDF con il risultato più recente di ogni test, da salvare, inviare per email o stampare</li>
         </ul>
-        <p>Tutto il resto è gratis. Tocca GO PRO in alto per acquistare o per ripristinare un acquisto su un telefono nuovo.</p>
+        <p>Tutto il resto è gratis. Tocca PASSA A PRO in alto per acquistare o per ripristinare un acquisto su un telefono nuovo.</p>
 
         <h3>Privacy</h3>
         <ul>
             <li>Nessun account e nessun accesso.</li>
-            <li>I risultati dei test sono conservati solo su questo telefono. Non ne viene fatto il backup nel cloud e non vengono copiati su un telefono nuovo.</li>
-            <li>Il test della connessione invia piccole richieste STUN al server che hai scelto (stun.cloudflare.com di Cloudflare o stun.l.google.com di Google). Vedono il tuo indirizzo internet, come con qualsiasi connessione, e rispondono con quello. Nei pacchetti non c'è nulla su di te o sul tuo telefono.</li>
-            <li>Non servono posizione, contatti, file, overlay, VPN né usage access.</li>
-            <li>Un PDF lascia il telefono solo se lo condividi.</li>
+            <li>I risultati dei test restano solo su questo telefono. Non vengono salvati nel cloud e non vengono copiati su un telefono nuovo.</li>
+            <li>Il test della connessione invia piccole richieste STUN al server che hai scelto (stun.cloudflare.com di Cloudflare o stun.l.google.com di Google). Questi vedono il tuo indirizzo Internet, come con qualsiasi connessione, e rispondono con quello. Nei pacchetti non c'è nulla su di te o sul tuo telefono.</li>
+            <li>Non servono posizione, contatti, file, sovrapposizione, VPN né accesso ai dati di utilizzo.</li>
+            <li>Un PDF lascia il telefono solo se lo condividi tu.</li>
         </ul>
 
         <h3>Informazioni</h3>
-        <p>Game Ready Buddy v1.10 (Build 12)</p>
+        <p>Game Ready Buddy v1.11 (Build 13)</p>
         <p>Editore: AppStack Studio</p>
 
         <h3>⚡ PERCHÉ GAME READY BUDDY</h3>
@@ -245,7 +246,7 @@
             </tr>
             <tr>
                 <td>Il mio telefono rallenta quando è caldo?</td>
-                <td>Pulsanti «cooling» o «boost»</td>
+                <td>Pulsanti «raffredda» o «potenzia»</td>
                 <td><strong>Velocità misurata in 5 minuti, temperatura della batteria e livello di calore di Android</strong></td>
             </tr>
             <tr>
@@ -256,7 +257,7 @@
             <tr>
                 <td>Overlay, VPN o permessi extra</td>
                 <td>Spesso necessari</td>
-                <td><strong>Nessuno: nessun overlay, nessuna VPN, nessuna posizione, nessun usage access</strong></td>
+                <td><strong>Nessuno: nessun overlay, nessuna VPN, nessuna posizione, nessun accesso ai dati di utilizzo</strong></td>
             </tr>
             <tr>
                 <td>Prezzo</td>
@@ -274,33 +275,22 @@
         </ul>
     </div>
 
+    <h2>Video di presentazione</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/it-game-ready-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/it-game-ready-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galleria degli screenshot</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/it-game-ready-buddy-ping.jpg" alt="Scheda Ping">
-            <p><strong>1. Ping</strong><br>Ping, jitter, perdita di pacchetti e picchi di lag, con ogni risposta sul grafico.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/game-ready-buddy-touch.jpg" alt="Test Touch">
-            <p><strong>2. Touch</strong><br>L'intero schermo come griglia: ogni quadrato che risponde si illumina di verde.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/it-game-ready-buddy-screen.jpg" alt="Scheda Screen">
-            <p><strong>3. Screen</strong><br>Le frequenze di aggiornamento che il tuo schermo offre; il test poi misura ogni fotogramma.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/it-game-ready-buddy-heat.jpg" alt="Scheda Heat">
-            <p><strong>4. Heat</strong><br>Quanto il telefono rallenta mentre si scalda.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/it-game-ready-buddy-report.jpg" alt="Scheda Report">
-            <p><strong>5. Report</strong><br>Il risultato più recente di ogni test, con un voto.</p>
-        </div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/it-game-ready-buddy-ping.jpg" alt="Ping"><p><strong>1. Ping</strong><br>Ping, jitter, perdita di pacchetti e picchi di lag, con ogni risposta sul grafico.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/it-game-ready-buddy-touch.jpg" alt="Tocco"><p><strong>2. Tocco</strong><br>Tutto lo schermo come una griglia: ogni quadrato che risponde si accende di verde.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/it-game-ready-buddy-screen.jpg" alt="Schermo"><p><strong>3. Schermo</strong><br>Le frequenze di aggiornamento del tuo schermo; il test poi misura ogni fotogramma.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/it-game-ready-buddy-heat.jpg" alt="Calore"><p><strong>4. Calore</strong><br>Quanto il telefono rallenta mentre si scalda.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/it-game-ready-buddy-report.jpg" alt="Report"><p><strong>5. Report</strong><br>Il risultato più recente di ogni test, con un voto.</p></div>
     </div>
-    <p style="font-size: 13px; color: #94A3B8;">Schermate: misurazioni reali su un Samsung Galaxy S24.</p>
+    <p style="font-size: 13px; color: #94A3B8;">Screenshot: Game Ready Buddy in italiano. Ping, schermo e calore: misurazioni reali. Test del tocco: esempio.</p>
 
     <div class="section-box" style="margin-top: 20px;">
         <h3>📚 Articoli e guide</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/2-4-ghz-or-5-ghz-wifi-for-mobile-gaming.html" style="color: inherit; font-weight: bold; text-decoration: none;">Wi-Fi a 2,4 GHz o 5 GHz per giocare sul telefono: quale banda?</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/why-does-my-game-lag-ping-jitter-packet-loss.html" style="color: inherit; font-weight: bold; text-decoration: none;">Perché il mio gioco va a scatti? Ping, jitter e perdita di pacchetti spiegati</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" style="color: inherit; font-weight: bold; text-decoration: none;">Il tuo telefono è pronto per i giochi online? Ping, tocco, schermo e calore spiegati</a></p>
     </div>

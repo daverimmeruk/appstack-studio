@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Panduan Pengguna &amp; Tangkapan Layar — Game Ready Buddy: Uji Ping &amp; Lag</title>
-    <meta name="description" content="Game Ready Buddy mengukur ping, jitter, packet loss, dan lonjakan lag, laju sampel sentuh Anda, frame per detik layar, dan seberapa melambat ponsel Anda saat panas. Diukur di ponsel Anda, tanpa booster, tanpa overlay.">
+    <meta name="description" content="Game Ready Buddy mengukur ping, jitter, kehilangan paket, dan lonjakan lag, laju sampel sentuh Anda, frame per detik layar, dan seberapa melambat ponsel Anda saat panas. Diukur di ponsel Anda, tanpa booster, tanpa overlay.">
     <style>
         body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
         h1 { color: #A78BFA; }
@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #C4B5FD; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #A78BFA; border: 1px solid #A78BFA; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #A78BFA; color: #0A192F; }
@@ -105,8 +106,8 @@
     </script>
     <h1>🎮 Game Ready Buddy — Panduan Pengguna</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versi internasional</p>
-    <p class="app-lang-note">Aplikasinya berbahasa Inggris. Nama tombol dan tab ditampilkan di sini dalam bahasa Inggris, sama seperti yang akan Anda lihat di aplikasi.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/game-ready-buddy-feature-banner.png" alt="Game Ready Buddy: uji ping, lag, sentuhan, layar, dan panas" class="banner-img">
+    <p class="app-lang-note">Aplikasi ini tersedia dalam bahasa Indonesia: atur ponsel Anda, atau hanya aplikasi ini, ke bahasa Indonesia (Pengaturan › Aplikasi › Game Ready Buddy › Bahasa). Nama tombol dan layar di sini sama seperti yang Anda lihat di aplikasi.</p>
+    <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/id-game-ready-buddy-feature-banner.png" alt="Game Ready Buddy: uji ping, lag, sentuhan, layar, dan panas" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/id/index.html">&larr; Kembali ke AppStack Studio</a></p>
     <div class="btn-group">
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.gamereadybuddy&amp;hl=id" class="btn">▶️ Dapatkan di Google Play</a>
@@ -116,112 +117,112 @@
     </div>
 
     <div class="section-box" style="margin-top: 20px;">
-        <h2>📖 Manual Game Ready Buddy</h2>
+        <h2>📖 Panduan Game Ready Buddy</h2>
         <p>Cara kerja setiap uji dan arti nilainya</p>
 
         <h3>Fungsi Game Ready Buddy</h3>
-        <p>Game Ready Buddy mengukur hal-hal yang membuat game online terasa mulus atau lag: koneksi Anda, layar sentuh, frame rate layar, dan bagaimana ponsel menghadapi panas. Setiap angka diukur oleh ponsel ini saat Anda menonton.</p>
-        <p>Aplikasi tidak mengubah pengaturan apa pun dan tidak berjalan di latar belakang. Aplikasi tidak bisa membuat ponsel atau koneksi Anda lebih cepat sendiri: aplikasi menunjukkan di mana masalahnya, jadi Anda tahu apa yang harus diubah.</p>
-        <p>Untuk menyimpan manual ini, ketuk 📤 Share the manual di bagian atas tab Manual: manual akan dibuat menjadi PDF untuk disimpan, dikirim lewat email, atau dicetak.</p>
+        <p>Game Ready Buddy mengukur hal-hal yang membuat game online terasa mulus atau lag: koneksi Anda, layar sentuh, frame rate layar, dan cara ponsel menghadapi panas. Setiap angka diukur oleh ponsel ini di depan mata Anda.</p>
+        <p>Aplikasi tidak mengubah setelan apa pun dan tidak berjalan di latar belakang. Aplikasi tidak bisa membuat ponsel atau koneksi Anda lebih cepat dengan sendirinya: aplikasi menunjukkan di mana masalahnya, jadi Anda tahu apa yang harus diubah.</p>
+        <p>Untuk menyimpan panduan ini, ketuk 📤 Bagikan panduan di bagian atas tab Panduan: aplikasi membuat PDF untuk disimpan, dikirim lewat email, atau dicetak.</p>
 
-        <h3>Tab Ping: uji koneksi</h3>
+        <h3>Tab Ping: tes koneksi</h3>
         <ul>
-            <li>Ketuk ▶ 30-second test. Game Ready Buddy mengirim 10 paket kecil per detik ke server publik dan mengukur waktu setiap jawaban, seperti game mengirim pembaruan kecil berkali-kali per detik.</li>
-            <li>Detik pertama adalah pemanasan dan tidak dihitung: detik itu membangunkan radio ponsel dari mode hemat daya, seperti game yang berjalan menjaganya tetap aktif.</li>
-            <li>Ping adalah nilai tengah dari semua waktu jawaban (setengah lebih cepat, setengah lebih lambat).</li>
-            <li>Jitter adalah seberapa banyak waktu berubah dari satu jawaban ke jawaban berikutnya. Jitter tinggi terasa seperti gerakan tersendat.</li>
-            <li>Packet loss menghitung paket tanpa jawaban dalam 1 detik. Paket yang hilang terasa seperti pemain berteleportasi.</li>
-            <li>Lag spikes menghitung jawaban yang lebih lambat dari nilai tengah lebih dari 50&nbsp;ms.</li>
-            <li>Grafik menampilkan setiap jawaban; tanda merah di bagian atas adalah paket yang hilang.</li>
-            <li>Pilih server dengan tombol: Cloudflare atau Google. Keduanya menjawab dari situs terdekatnya. Paketnya adalah permintaan STUN: paket UDP kecil "alamat saya apa" yang dipakai game dan panggilan video.</li>
-            <li>Kartu di bagian atas menampilkan yang sedang dipakai ponsel: Wi-Fi dengan sinyal dan pitanya, atau data seluler.</li>
+            <li>Ketuk ▶ Tes 30 detik. Game Ready Buddy mengirim 10 paket kecil per detik ke server publik dan mengukur waktu setiap jawaban, seperti game yang mengirim pembaruan kecil berkali-kali per detik.</li>
+            <li>Detik pertama adalah pemanasan dan tidak dihitung: ini membangunkan radio ponsel dari mode hemat daya, seperti game yang berjalan membuatnya tetap aktif.</li>
+            <li>Ping adalah nilai tengah dari semua waktu jawaban (separuh lebih cepat, separuh lebih lambat).</li>
+            <li>Jitter adalah seberapa besar waktu berubah dari satu jawaban ke jawaban berikutnya. Jitter tinggi terasa seperti gerakan yang tersendat.</li>
+            <li>Kehilangan paket menghitung paket yang tidak dijawab dalam 1 detik. Paket yang hilang terasa seperti pemain yang berpindah tempat tiba-tiba.</li>
+            <li>Lonjakan lag menghitung jawaban yang lebih dari 50 ms lebih lambat dari nilai tengah.</li>
+            <li>Grafik menampilkan setiap jawaban; tanda merah di atas adalah paket yang hilang.</li>
+            <li>Pilih server dengan tombolnya: Cloudflare atau Google. Keduanya menjawab dari lokasi terdekatnya. Paketnya berupa permintaan STUN: paket UDP kecil "apa alamat saya" yang dipakai game dan panggilan video.</li>
+            <li>Kartu di bagian atas menampilkan apa yang sedang dipakai ponsel: Wi-Fi dengan sinyal dan pitanya, atau data seluler.</li>
         </ul>
-        <p>Perlu diketahui: ini mengukur perjalanan ke server itu saja. Server game sendiri ada di tempat lain, jadi ping Anda di dalam game bisa lebih tinggi. Uji 30 detik memakai sekitar 40&nbsp;KB data.</p>
+        <p>Perlu diketahui: ini hanya mengukur perjalanan ke server itu. Server game sendiri ada di tempat lain, jadi ping Anda di dalam game bisa lebih tinggi. Tes 30 detik memakai sekitar 40 KB data.</p>
 
         <h3>Wi-Fi vs data seluler (Pro)</h3>
         <ul>
-            <li>Menguji Wi-Fi dan data seluler pada saat yang sama selama 30 detik, ke server yang sama, dan mengatakan mana yang lebih baik untuk game saat ini.</li>
-            <li>Saat Anda memakai Wi-Fi, Android menyalakan data seluler di sampingnya selama uji, lalu mematikannya lagi. Data seluler harus aktif dan ponsel memerlukan SIM.</li>
-            <li>Jika salah satunya tidak bisa dijangkau, hasil mengatakannya dan hanya yang lain yang ditampilkan.</li>
-            <li>Beberapa jaringan seluler pada awalnya tidak bisa menjangkau alamat IPv4 server. Game Ready Buddy lalu memakai alamat IPv6 server dan hasil menyebut "over IPv6".</li>
-            <li>Data seluler terpakai: sekitar 40&nbsp;KB.</li>
+            <li>Mengetes Wi-Fi dan data seluler pada saat yang sama selama 30 detik, ke server yang sama, dan menyebutkan mana yang lebih baik untuk game saat tes.</li>
+            <li>Saat Anda memakai Wi-Fi, Android juga mengaktifkan data seluler selama tes, lalu mematikannya lagi. Data seluler harus aktif di setelan dan ponsel memerlukan SIM.</li>
+            <li>Jika salah satunya tidak dapat dijangkau, hasil menyebutkannya dan hanya yang lain yang ditampilkan.</li>
+            <li>Beberapa jaringan seluler awalnya tidak dapat menjangkau alamat IPv4 server. Game Ready Buddy lalu memakai alamat IPv6 server dan hasilnya bertuliskan "lewat IPv6".</li>
+            <li>Data seluler yang terpakai: sekitar 40 KB.</li>
         </ul>
 
-        <h3>Tab Touch</h3>
+        <h3>Tab Sentuh</h3>
         <ul>
-            <li>Ketuk ▶ Start touch test. Seluruh layar berubah menjadi grid.</li>
-            <li>Geser jari Anda ke setiap bagian layar, termasuk tepinya. Setiap kotak menyala hijau saat layar merasakan sentuhan di sana. Kotak yang tidak pernah menyala, seberapa sering pun Anda melewatinya, mungkin titik mati.</li>
-            <li>Touch samples: berapa kali per detik layar melaporkan posisi jari yang bergerak. Jaga satu jari tetap bergerak selama beberapa detik untuk mengukurnya.</li>
-            <li>Most fingers at once: letakkan 2 sampai 5 jari bersamaan untuk melihat berapa banyak yang dilacak layar.</li>
-            <li>Ketuk ✅ Done (atau Back) untuk menyimpan hasil. Start again mengosongkan grid.</li>
+            <li>Ketuk ▶ Mulai tes sentuh. Seluruh layar berubah menjadi kisi.</li>
+            <li>Usapkan jari Anda ke setiap bagian layar, termasuk tepinya. Setiap kotak menyala hijau saat layar merasakan sentuhan di sana. Kotak yang tidak pernah menyala, seberapa sering pun Anda mengusapnya, mungkin titik mati.</li>
+            <li>Sampel sentuhan: berapa kali per detik layar melaporkan posisi jari yang bergerak. Gerakkan satu jari terus selama beberapa detik untuk mengukurnya.</li>
+            <li>Jari terbanyak sekaligus: letakkan 2 sampai 5 jari bersamaan untuk melihat berapa yang dilacak layar.</li>
+            <li>Ketuk ✅ Selesai (atau Kembali) untuk menyimpan hasil. Mulai lagi mengosongkan kisi.</li>
         </ul>
         <p>Perlu diketahui: beberapa ponsel memakai laju sentuh yang lebih cepat hanya di dalam game, misalnya lewat game booster atau mode game. Game Ready Buddy menampilkan laju yang diberikan ponsel kepada aplikasi biasa.</p>
 
-        <h3>Tab Screen</h3>
+        <h3>Tab Layar</h3>
         <ul>
-            <li>Kartu menampilkan laju refresh yang ditawarkan layar Anda pada pengaturan saat ini (misalnya 60, 120&nbsp;Hz) dan laju yang sedang dijalankan.</li>
-            <li>Ketuk ▶ Start screen test. Selama 10 detik gambar bergerak berjalan pada laju tercepat yang diizinkan pengaturan, dan waktu setiap frame dicatat.</li>
-            <li>Frames per second: berapa banyak frame yang benar-benar ditampilkan layar setiap detik.</li>
-            <li>Frames on time: frame yang memakan waktu lebih dari satu setengah kali waktu frame normal dihitung terlambat. Frame yang terlambat adalah yang Anda lihat sebagai tersendat.</li>
-            <li>Jika hanya satu laju yang tercantum, layar mungkin diatur ke laju tetap: lihat di Settings › Display (Motion smoothness atau Smooth display).</li>
-            <li>Penghemat daya sering membatasi layar ke 60&nbsp;Hz: kartu memperingatkan Anda saat aktif.</li>
+            <li>Kartu menampilkan refresh rate yang ditawarkan layar Anda pada setelan saat ini (misalnya 60, 120 Hz) dan laju yang dipakai sekarang.</li>
+            <li>Ketuk ▶ Mulai tes layar. Selama 10 detik gambar bergerak diputar pada laju tercepat yang diizinkan setelan, dan waktu setiap frame dicatat.</li>
+            <li>Frame per detik: berapa frame yang benar-benar ditampilkan layar setiap detik.</li>
+            <li>Frame tepat waktu: frame yang butuh lebih dari satu setengah kali waktu frame normal dihitung terlambat. Frame yang terlambat itulah yang Anda lihat sebagai gerakan tersendat.</li>
+            <li>Jika hanya satu laju yang tercantum, layar mungkin diatur ke laju tetap: lihat di Setelan › Tampilan atau Layar (Kemulusan gerakan atau Smooth Display).</li>
+            <li>Hemat daya sering membatasi layar ke 60 Hz: kartu memperingatkan Anda saat hemat daya aktif.</li>
         </ul>
-        <p>Perlu diketahui: gambar bergerak sengaja dibuat ringan, jadi ini menunjukkan kemulusan layar sendiri, bukan tenaga grafis untuk game berat.</p>
+        <p>Perlu diketahui: gambar bergeraknya sengaja dibuat ringan, jadi yang ditunjukkan adalah kemulusan layar itu sendiri, bukan tenaga grafis untuk game berat.</p>
 
-        <h3>Tab Heat</h3>
+        <h3>Tab Panas</h3>
         <ul>
-            <li>Ketuk ▶ 5-minute test lalu Start. Setiap inti prosesor mengerjakan bagian hitungan yang sama berulang-ulang, dan Game Ready Buddy menghitung berapa banyak pekerjaan yang selesai setiap 5 detik.</li>
-            <li>Kecepatan awal diukur dari detik ke-5 sampai ke-30. Setelah itu, kecepatan ditampilkan sebagai persentase dari kecepatan awal.</li>
-            <li>Saat ponsel menjadi panas, ia memperlambat prosesornya untuk melindungi diri. Grafik menunjukkan kapan dan seberapa banyak (garis putus-putus adalah 90%).</li>
-            <li>Hasil menampilkan kecepatan di akhir (rata-rata 30 detik terakhir), kecepatan terendah, kapan pertama kali turun di bawah 90%, suhu baterai di awal dan akhir, dan tingkat panas tertinggi yang dilaporkan Android.</li>
-            <li>Biarkan Game Ready Buddy terbuka: meninggalkan aplikasi menghentikan uji. Hasil di bawah 30 detik tidak bisa disimpan.</li>
-            <li>Demi keselamatan ponsel Anda, uji berhenti sendiri jika baterai mencapai 46&nbsp;°C (115&nbsp;°F) atau Android melaporkan bahwa ponsel sangat panas. Uji tidak akan mulai di bawah baterai 20% kecuali ponsel sedang diisi daya.</li>
-            <li>Pengisian daya menambah panas: hasil menyebutkan jika ponsel sedang diisi.</li>
-            <li>Temperature: suhu ditampilkan dalam °C atau °F. Aplikasi dimulai dengan satuan yang dipakai di tempat ponsel Anda diatur; ketuk 🌡️ Temperature untuk mengubahnya. Hasil juga menampilkan satuan lain dalam tanda kurung, misalnya 31.2&nbsp;°C (88.2&nbsp;°F), jadi laporan yang dibagikan jelas di mana pun dibaca. Hasil yang disimpan sebelumnya tetap memakai satuan saat disimpan.</li>
+            <li>Ketuk ▶ Tes 5 menit lalu Mulai. Semua inti prosesor mengerjakan hitungan yang sama berulang-ulang, dan Game Ready Buddy menghitung berapa banyak pekerjaan yang selesai setiap 5 detik.</li>
+            <li>Kecepatan awal diukur dari detik ke-5 sampai detik ke-30. Setelah itu, kecepatan ditampilkan sebagai persentase dari kecepatan awal.</li>
+            <li>Saat ponsel panas, prosesornya melambat untuk melindungi diri. Grafik menunjukkan kapan dan seberapa banyak (garis putus-putus adalah 90%).</li>
+            <li>Hasil menampilkan kecepatan di akhir (rata-rata 30 detik terakhir), kecepatan terendah, kapan pertama kali turun di bawah 90%, suhu baterai di awal dan di akhir, serta tingkat panas tertinggi yang dilaporkan Android.</li>
+            <li>Biarkan Game Ready Buddy tetap terbuka: keluar dari aplikasi menghentikan tes. Hasil di bawah 30 detik tidak dapat disimpan.</li>
+            <li>Demi keamanan ponsel Anda, tes berhenti sendiri jika suhu baterai mencapai 46 °C (115 °F) atau Android melaporkan ponsel sangat panas. Tes tidak akan mulai jika baterai di bawah 20%, kecuali ponsel sedang mengisi daya.</li>
+            <li>Pengisian daya menambah panas: hasil menyebutkan apakah ponsel sedang mengisi daya.</li>
+            <li>Suhu: suhu ditampilkan dalam °C atau °F. Aplikasi mulai dengan satuan yang dipakai di wilayah yang diatur di ponsel Anda; ketuk 🌡️ Suhu untuk mengubahnya. Hasil juga menampilkan satuan lainnya dalam kurung, misalnya 31,2 °C (88,2 °F), jadi laporan yang dibagikan jelas di mana pun dibaca. Hasil yang disimpan sebelumnya tetap memakai satuan saat disimpan.</li>
         </ul>
-        <p>Perlu diketahui: ini hanya membebani prosesor. Game juga membebani chip grafis, jadi game bisa memanaskan ponsel lebih cepat daripada yang ditunjukkan uji ini.</p>
+        <p>Perlu diketahui: tes ini hanya membebani prosesor. Game juga membebani chip grafis, jadi game bisa memanaskan ponsel lebih cepat daripada yang ditunjukkan tes ini.</p>
 
-        <h3>Tab Report dan nilai</h3>
-        <p>Tab Report menampilkan hasil terbaru setiap uji dengan nilai, dan menyebut area terlemah dengan beberapa tips. Tips adalah saran umum, bukan pengukuran.</p>
+        <h3>Tab Laporan dan nilai</h3>
+        <p>Tab Laporan menampilkan hasil terbaru setiap tes dengan nilai, dan menyebutkan bagian terlemah dengan beberapa tips. Tips adalah saran umum, bukan hasil pengukuran.</p>
         <p>Nilai adalah panduan Game Ready Buddy untuk game online cepat:</p>
         <ul>
-            <li>Ping: 🌟 Excellent hingga 30&nbsp;ms · 🟢 Good hingga 60&nbsp;ms · 🟡 Fair hingga 100&nbsp;ms · 🔴 Poor di atas 100&nbsp;ms</li>
-            <li>Jitter: 🌟 hingga 5&nbsp;ms · 🟢 hingga 15&nbsp;ms · 🟡 hingga 30&nbsp;ms · 🔴 di atas 30&nbsp;ms</li>
-            <li>Packet loss: 🌟 tidak ada · 🟢 hingga 1% · 🟡 hingga 3% · 🔴 di atas 3%</li>
-            <li>Lag spikes: 🌟 tidak ada · 🟢 hingga 1% jawaban · 🟡 hingga 5% · 🔴 di atas 5%</li>
-            <li>Nilai koneksi adalah yang terendah dari keempat nilai itu.</li>
-            <li>Touch samples: 🌟 240 per detik atau lebih · 🟢 120 atau lebih · 🟡 60 atau lebih · 🔴 di bawah 60</li>
-            <li>Frames per second: 🌟 110 atau lebih · 🟢 85 atau lebih · 🟡 55 atau lebih · 🔴 di bawah 55</li>
-            <li>Frames on time: 🌟 99% atau lebih · 🟢 97% atau lebih · 🟡 90% atau lebih · 🔴 di bawah 90%. Nilai layar adalah yang lebih rendah dari keduanya.</li>
-            <li>Heat (kecepatan di akhir): 🌟 90% atau lebih · 🟢 75% atau lebih · 🟡 60% atau lebih · 🔴 di bawah 60%. Jika uji harus berhenti untuk melindungi ponsel dari panas, nilai panas paling banter 🟡 Fair. Jika Anda menghentikan uji atau keluar dari aplikasi sebelum selesai, tidak ada nilai.</li>
+            <li>Ping: 🌟 Sangat baik sampai 30 ms · 🟢 Baik sampai 60 ms · 🟡 Cukup sampai 100 ms · 🔴 Buruk di atas 100 ms</li>
+            <li>Jitter: 🌟 sampai 5 ms · 🟢 sampai 15 ms · 🟡 sampai 30 ms · 🔴 di atas 30 ms</li>
+            <li>Kehilangan paket: 🌟 tidak ada · 🟢 sampai 1% · 🟡 sampai 3% · 🔴 di atas 3%</li>
+            <li>Lonjakan lag: 🌟 tidak ada · 🟢 sampai 1% jawaban · 🟡 sampai 5% · 🔴 di atas 5%</li>
+            <li>Nilai koneksi adalah yang terendah dari keempatnya.</li>
+            <li>Sampel sentuhan: 🌟 240 per detik atau lebih · 🟢 120 atau lebih · 🟡 60 atau lebih · 🔴 di bawah 60</li>
+            <li>Frame per detik: 🌟 110 atau lebih · 🟢 85 atau lebih · 🟡 55 atau lebih · 🔴 di bawah 55</li>
+            <li>Frame tepat waktu: 🌟 99% atau lebih · 🟢 97% atau lebih · 🟡 90% atau lebih · 🔴 di bawah 90%. Nilai layar adalah yang lebih rendah dari keduanya.</li>
+            <li>Panas (kecepatan di akhir): 🌟 90% atau lebih · 🟢 75% atau lebih · 🟡 60% atau lebih · 🔴 di bawah 60%. Jika tes harus berhenti untuk melindungi ponsel dari panas, nilai panas paling tinggi 🟡 Cukup. Jika Anda menghentikan tes atau keluar dari aplikasi sebelum selesai, tidak ada nilai.</li>
         </ul>
 
         <h3>Kertas PDF: A4 atau Letter</h3>
-        <p>PDF manual dan laporan PDF Pro dibuat di kertas A4 atau Letter.</p>
-        <p>📄 Paper: A4 atau Letter adalah tombol di bawah bagian ini di tab Manual. Ukuran ini diatur dari wilayah Anda; ketuk untuk mengubahnya. Kedua PDF memakai ukuran kertas yang tertera.</p>
+        <p>PDF panduan dan laporan PDF Pro dibuat di kertas A4 atau Letter.</p>
+        <p>📄 Kertas: A4 atau Letter adalah tombol di bawah bagian ini pada tab Panduan. Ukurannya diatur dari wilayah Anda; ketuk untuk mengubahnya. Kedua PDF memakai kertas yang ditampilkan di sini.</p>
 
         <h3>Pro</h3>
-        <p>Pro adalah sekali bayar seumur hidup, tanpa langganan. Pro menambahkan:</p>
+        <p>Pro cukup sekali bayar untuk seumur hidup, tanpa langganan. Pro menambahkan:</p>
         <ul>
-            <li>⭐ Wi-Fi vs data seluler, diuji pada saat yang sama</li>
-            <li>⭐ Uji koneksi 2 menit (uji yang lebih panjang menangkap lebih banyak lonjakan lag)</li>
-            <li>⭐ Uji panas 15 menit (seperti sesi bermain game yang panjang)</li>
-            <li>⭐ History: 200 uji terakhir Anda, dengan hasil lengkap; hapus satu atau kosongkan semua</li>
-            <li>⭐ Laporan PDF hasil terbaru setiap uji, untuk disimpan, dikirim lewat email, atau dicetak</li>
+            <li>⭐ Wi-Fi vs data seluler, dites bersamaan</li>
+            <li>⭐ Tes koneksi 2 menit (tes yang lebih lama menangkap lebih banyak lonjakan lag)</li>
+            <li>⭐ Tes panas 15 menit (seperti sesi game yang panjang)</li>
+            <li>⭐ Riwayat: 200 tes terakhir Anda, dengan hasil lengkap; hapus satu atau kosongkan semua</li>
+            <li>⭐ Laporan PDF berisi hasil terbaru setiap tes, untuk disimpan, dikirim lewat email, atau dicetak</li>
         </ul>
-        <p>Semua yang lain gratis. Ketuk GO PRO di bagian atas untuk membeli atau memulihkan pembelian di ponsel baru.</p>
+        <p>Semua yang lain gratis. Ketuk BELI PRO di bagian atas untuk membeli atau memulihkan pembelian di ponsel baru.</p>
 
         <h3>Privasi</h3>
         <ul>
             <li>Tanpa akun dan tanpa login.</li>
-            <li>Hasil uji hanya disimpan di ponsel ini. Hasil tidak dicadangkan ke cloud dan tidak disalin ke ponsel baru.</li>
-            <li>Uji koneksi mengirim permintaan STUN kecil ke server yang Anda pilih (stun.cloudflare.com milik Cloudflare atau stun.l.google.com milik Google). Mereka melihat alamat internet Anda, seperti pada koneksi apa pun, dan menjawab dengannya. Tidak ada apa pun tentang Anda atau ponsel Anda di dalam paket.</li>
-            <li>Tidak memerlukan lokasi, kontak, file, overlay, VPN, atau usage access.</li>
+            <li>Hasil tes hanya disimpan di ponsel ini. Hasil tidak dicadangkan ke cloud dan tidak disalin ke ponsel baru.</li>
+            <li>Tes koneksi mengirim permintaan STUN kecil ke server yang Anda pilih (stun.cloudflare.com milik Cloudflare atau stun.l.google.com milik Google). Server itu melihat alamat internet Anda, seperti pada koneksi apa pun, dan menjawab dengan alamat itu. Tidak ada apa pun tentang Anda atau ponsel Anda di dalam paket.</li>
+            <li>Tidak memerlukan lokasi, kontak, file, overlay, VPN, atau akses penggunaan.</li>
             <li>PDF hanya keluar dari ponsel jika Anda membagikannya.</li>
         </ul>
 
         <h3>Tentang</h3>
-        <p>Game Ready Buddy v1.10 (Build 12)</p>
+        <p>Game Ready Buddy v1.11 (Build 13)</p>
         <p>Penerbit: AppStack Studio</p>
 
         <h3>⚡ MENGAPA GAME READY BUDDY</h3>
@@ -236,7 +237,7 @@
             <tr>
                 <td>Apakah koneksi saya lag?</td>
                 <td>Satu angka ping, sering hanya sekali coba</td>
-                <td><strong>300 paket dalam 30 detik: ping, jitter, packet loss, dan lonjakan lag, dengan grafik langsung</strong></td>
+                <td><strong>300 paket dalam 30 detik: ping, jitter, kehilangan paket, dan lonjakan lag, dengan grafik langsung</strong></td>
             </tr>
             <tr>
                 <td>Wi-Fi atau data seluler?</td>
@@ -256,7 +257,7 @@
             <tr>
                 <td>Overlay, VPN, atau izin tambahan</td>
                 <td>Sering diperlukan</td>
-                <td><strong>Tidak ada: tanpa overlay, tanpa VPN, tanpa lokasi, tanpa usage access</strong></td>
+                <td><strong>Tidak ada: tanpa overlay, tanpa VPN, tanpa lokasi, tanpa akses penggunaan</strong></td>
             </tr>
             <tr>
                 <td>Harga</td>
@@ -274,33 +275,22 @@
         </ul>
     </div>
 
+    <h2>Video presentasi</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/id-game-ready-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/id-game-ready-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galeri Tangkapan Layar Aplikasi</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/id-game-ready-buddy-ping.jpg" alt="Tab Ping">
-            <p><strong>1. Ping</strong><br>Ping, jitter, packet loss, dan lonjakan lag, dengan setiap jawaban di grafik.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/game-ready-buddy-touch.jpg" alt="Uji sentuhan">
-            <p><strong>2. Touch</strong><br>Seluruh layar sebagai grid: setiap kotak yang menjawab menyala hijau.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/id-game-ready-buddy-screen.jpg" alt="Tab Screen">
-            <p><strong>3. Screen</strong><br>Laju refresh yang ditawarkan layar Anda; uji lalu mengukur waktu setiap frame.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/id-game-ready-buddy-heat.jpg" alt="Tab Heat">
-            <p><strong>4. Heat</strong><br>Seberapa melambat ponsel saat memanas.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/id-game-ready-buddy-report.jpg" alt="Tab Report">
-            <p><strong>5. Report</strong><br>Hasil terbaru setiap uji, dengan nilai.</p>
-        </div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/id-game-ready-buddy-ping.jpg" alt="Ping"><p><strong>1. Ping</strong><br>Ping, jitter, kehilangan paket, dan lonjakan lag, dengan setiap jawaban di grafik.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/id-game-ready-buddy-touch.jpg" alt="Sentuh"><p><strong>2. Sentuh</strong><br>Seluruh layar sebagai kisi: setiap kotak yang merespons menyala hijau.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/id-game-ready-buddy-screen.jpg" alt="Layar"><p><strong>3. Layar</strong><br>Kecepatan refresh yang ditawarkan layar Anda; tes lalu mengukur setiap frame.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/id-game-ready-buddy-heat.jpg" alt="Panas"><p><strong>4. Panas</strong><br>Seberapa melambat ponsel saat memanas.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/id-game-ready-buddy-report.jpg" alt="Laporan"><p><strong>5. Laporan</strong><br>Hasil terbaru setiap tes, dengan nilai.</p></div>
     </div>
-    <p style="font-size: 13px; color: #94A3B8;">Tangkapan layar: pengukuran nyata di Samsung Galaxy S24.</p>
+    <p style="font-size: 13px; color: #94A3B8;">Tangkapan layar: Game Ready Buddy dalam bahasa Indonesia. Ping, layar, dan panas: pengukuran nyata. Tes sentuh: contoh.</p>
 
     <div class="section-box" style="margin-top: 20px;">
         <h3>📚 Artikel &amp; Panduan</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/2-4-ghz-or-5-ghz-wifi-for-mobile-gaming.html" style="color: inherit; font-weight: bold; text-decoration: none;">Wi-Fi 2,4 GHz atau 5 GHz untuk Game di Ponsel: Pakai Pita yang Mana?</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/why-does-my-game-lag-ping-jitter-packet-loss.html" style="color: inherit; font-weight: bold; text-decoration: none;">Mengapa Game Saya Lag? Ping, Jitter, dan Packet Loss Dijelaskan</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" style="color: inherit; font-weight: bold; text-decoration: none;">Apakah Ponsel Anda Siap untuk Game Online? Ping, Sentuhan, Layar, dan Panas Dijelaskan</a></p>
     </div>

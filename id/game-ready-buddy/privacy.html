@@ -46,7 +46,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/game-ready-buddy/privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/id/game-ready-buddy/privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -130,13 +130,13 @@
                 <strong>Pengembang:</strong> AppStack Studio</p>
 
             <h3>1. Gambaran umum</h3>
-            <p><strong>Game Ready Buddy</strong> mengukur koneksi Anda (ping, jitter, packet loss, lonjakan lag), layar sentuh Anda, frame rate layar Anda, dan seberapa besar ponsel Anda melambat saat panas. <strong>Semua yang disimpan aplikasi hanya disimpan di ponsel Anda.</strong> Kami tidak punya server, dan kami tidak mengumpulkan, menjual, atau membagikan data Anda. Aplikasi tidak memerlukan akun, dan tidak ada iklan maupun analitik.</p>
+            <p><strong>Game Ready Buddy</strong> mengukur koneksi Anda (ping, jitter, kehilangan paket, lonjakan lag), layar sentuh Anda, frame rate layar Anda, dan seberapa besar ponsel Anda melambat saat panas. <strong>Semua yang disimpan aplikasi hanya disimpan di ponsel Anda.</strong> Kami tidak punya server, dan kami tidak mengumpulkan, menjual, atau membagikan data Anda. Aplikasi tidak memerlukan akun, dan tidak ada iklan maupun analitik.</p>
 
             <h3>2. Uji Koneksi</h3>
             <ul>
                 <li>Uji koneksi mengirim permintaan STUN kecil (paket "apa alamat saya" yang digunakan game dan panggilan video) ke server yang Anda pilih: Cloudflare (<code>stun.cloudflare.com</code>) atau Google (<code>stun.l.google.com</code>). Server menjawab dengan alamat internet (IP) Anda, dan Game Ready Buddy mengukur waktu setiap jawaban.</li>
                 <li>Seperti koneksi internet mana pun, server itu melihat alamat internet (IP) Anda. Paket tidak berisi apa pun tentang Anda atau ponsel Anda: hanya nomor paket dan nomor acak untuk uji itu.</li>
-                <li>Uji Pro "Wi-Fi vs mobile data" meminta Android menyalakan data seluler di samping Wi-Fi selama pengujian (sekitar 30 detik) dan mengirim paket kecil yang sama melalui keduanya. Uji 30 detik menggunakan sekitar 40 KB data di setiap jaringan.</li>
+                <li>Uji Pro "Wi-Fi vs data seluler" meminta Android menyalakan data seluler di samping Wi-Fi selama pengujian (sekitar 30 detik) dan mengirim paket kecil yang sama melalui keduanya. Uji 30 detik menggunakan sekitar 40 KB data di setiap jaringan.</li>
                 <li>Lihat <a href="https://www.cloudflare.com/privacypolicy/">Kebijakan Privasi Cloudflare</a> dan <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</li>
             </ul>
 
@@ -150,7 +150,7 @@
             <h3>4. Izin dan Akses yang Digunakan</h3>
             <ul>
                 <li><strong>Internet (<code>INTERNET</code>):</strong> untuk mengirim paket uji koneksi, dan digunakan oleh pustaka penagihan Google Play untuk pembelian Pro.</li>
-                <li><strong>Status jaringan (<code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>):</strong> untuk melihat apakah Anda memakai Wi-Fi atau data seluler, dan (Pro) untuk meminta Android menyalakan data seluler di samping Wi-Fi selama uji Wi-Fi vs mobile data.</li>
+                <li><strong>Status jaringan (<code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>):</strong> untuk melihat apakah Anda memakai Wi-Fi atau data seluler, dan (Pro) untuk meminta Android menyalakan data seluler di samping Wi-Fi selama uji Wi-Fi vs data seluler.</li>
                 <li><strong>Status Wi-Fi (<code>ACCESS_WIFI_STATE</code>):</strong> untuk menampilkan sinyal, pita, dan kecepatan tautan Wi-Fi Anda. Game Ready Buddy tidak pernah menyambung ke, memutus dari, atau mengubah jaringan apa pun, dan tidak membaca nama jaringan.</li>
                 <li><strong>Google Play Billing:</strong> untuk menangani pembelian Pro.</li>
             </ul>
@@ -163,13 +163,13 @@
                 <li><strong>Permintaan rating Google Play:</strong> setelah beberapa pengujian selesai, aplikasi dapat meminta Google Play menampilkan kotak ulasannya. Google yang menentukan apakah kotak itu muncul; aplikasi tidak pernah melihat ulasan Anda.</li>
             </ul>
 
-            <h3>6. Laporan PDF dan Manual</h3>
-            <p>Hasil Anda hanya meninggalkan ponsel jika Anda mengetuk PDF report (Pro) atau Share the manual dan membagikan berkasnya. Berkas kemudian hanya dikirim kepada aplikasi atau orang yang Anda pilih di layar berbagi Android.</p>
+            <h3>6. Laporan PDF dan panduan</h3>
+            <p>Hasil Anda hanya meninggalkan ponsel jika Anda mengetuk Laporan PDF (Pro) atau Bagikan panduan dan membagikan berkasnya. Berkas kemudian hanya dikirim kepada aplikasi atau orang yang Anda pilih di layar berbagi Android.</p>
 
             <h3>7. Menyimpan dan Menghapus Data Anda</h3>
             <ul>
-                <li>Hapus satu hasil dari detailnya (ketuk kartu di tab Report, atau satu baris di History), atau semua hasil dengan History › Clear all.</li>
-                <li>Mencopot aplikasi, atau Android Settings › Apps › Game Ready Buddy › Storage › Clear storage, akan menghapus semua yang disimpan aplikasi.</li>
+                <li>Hapus satu hasil dari detailnya (ketuk kartu di tab Laporan, atau satu baris di Riwayat), atau semua hasil dengan Riwayat › Kosongkan semua.</li>
+                <li>Mencopot aplikasi, atau Setelan Android › Aplikasi › Game Ready Buddy › Penyimpanan › Hapus penyimpanan, akan menghapus semua yang disimpan aplikasi.</li>
                 <li>Data Game Ready Buddy tidak disertakan dalam pencadangan Android dan tidak disalin ke ponsel baru, sehingga hanya ada di ponsel ini.</li>
                 <li>Kami tidak pernah menerima data Anda, jadi kami tidak menyimpan apa pun tentang Anda untuk dihapus.</li>
             </ul>

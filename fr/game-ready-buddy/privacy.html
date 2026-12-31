@@ -46,7 +46,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/game-ready-buddy/privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/fr/game-ready-buddy/privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -130,13 +130,13 @@
                 <strong>Développeur :</strong> AppStack Studio</p>
 
             <h3>1. Vue d'ensemble</h3>
-            <p><strong>Game Ready Buddy</strong> mesure votre connexion (ping, gigue, perte de paquets, pics de latence), votre écran tactile, la fréquence d'images de votre écran et le ralentissement de votre téléphone quand il chauffe. <strong>Tout ce que l'application enregistre est stocké uniquement sur votre téléphone.</strong> Nous n'avons aucun serveur, et nous ne collectons, ne vendons ni ne partageons vos données. L'application ne demande aucun compte, et elle n'a ni publicités ni outils d'analyse.</p>
+            <p><strong>Game Ready Buddy</strong> mesure votre connexion (ping, gigue, perte de paquets, pics de lag), votre écran tactile, la fréquence d'images de votre écran et le ralentissement de votre téléphone quand il chauffe. <strong>Tout ce que l'application enregistre est stocké uniquement sur votre téléphone.</strong> Nous n'avons aucun serveur, et nous ne collectons, ne vendons ni ne partageons vos données. L'application ne demande aucun compte, et elle n'a ni publicités ni outils d'analyse.</p>
 
             <h3>2. Le test de connexion</h3>
             <ul>
                 <li>Le test de connexion envoie de petites requêtes STUN (les paquets « quelle est mon adresse » qu'utilisent les jeux et les appels vidéo) au serveur que vous choisissez : Cloudflare (<code>stun.cloudflare.com</code>) ou Google (<code>stun.l.google.com</code>). Ils répondent avec votre adresse Internet (IP), et Game Ready Buddy chronomètre chaque réponse.</li>
                 <li>Comme pour toute connexion Internet, ce serveur voit votre adresse Internet (IP). Les paquets ne contiennent rien sur vous ni sur votre téléphone : seulement un numéro de paquet et un nombre aléatoire propre à ce test.</li>
-                <li>Le test Pro « Wi-Fi vs mobile data » demande à Android d'activer les données mobiles en plus du Wi-Fi pendant la durée du test (environ 30 secondes) et envoie les mêmes petits paquets sur les deux. Un test de 30 secondes utilise environ 40 Ko de données sur chaque réseau.</li>
+                <li>Le test Pro « Wi-Fi ou données mobiles » demande à Android d'activer les données mobiles en plus du Wi-Fi pendant la durée du test (environ 30 secondes) et envoie les mêmes petits paquets sur les deux. Un test de 30 secondes utilise environ 40 Ko de données sur chaque réseau.</li>
                 <li>Consultez la <a href="https://www.cloudflare.com/privacypolicy/">Politique de confidentialité de Cloudflare</a> et la <a href="https://policies.google.com/privacy">Politique de confidentialité de Google</a>.</li>
             </ul>
 
@@ -150,7 +150,7 @@
             <h3>4. Autorisations et accès utilisés</h3>
             <ul>
                 <li><strong>Internet (<code>INTERNET</code>) :</strong> pour envoyer les paquets du test de connexion, et utilisé par la bibliothèque de facturation de Google Play pour l'achat Pro.</li>
-                <li><strong>État du réseau (<code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>) :</strong> pour voir si vous êtes en Wi-Fi ou en données mobiles, et (Pro) pour demander à Android les données mobiles en plus du Wi-Fi pendant le test Wi-Fi vs mobile data.</li>
+                <li><strong>État du réseau (<code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>) :</strong> pour voir si vous êtes en Wi-Fi ou en données mobiles, et (Pro) pour demander à Android les données mobiles en plus du Wi-Fi pendant le test Wi-Fi ou données mobiles.</li>
                 <li><strong>État du Wi-Fi (<code>ACCESS_WIFI_STATE</code>) :</strong> pour afficher votre signal Wi-Fi, sa bande et son débit de liaison. Game Ready Buddy ne se connecte jamais à un réseau, ne s'en déconnecte jamais et n'en modifie aucun, et ne lit pas les noms de réseau.</li>
                 <li><strong>Google Play Billing :</strong> pour gérer l'achat de Pro.</li>
             </ul>
@@ -164,12 +164,12 @@
             </ul>
 
             <h3>6. Rapport PDF et manuel</h3>
-            <p>Vos résultats ne quittent votre téléphone que lorsque vous appuyez sur PDF report (Pro) ou Share the manual et partagez le fichier. Ils sont alors envoyés uniquement à l'application ou à la personne que vous choisissez dans l'écran de partage d'Android.</p>
+            <p>Vos résultats ne quittent votre téléphone que lorsque vous appuyez sur Rapport PDF (Pro) ou Partager (dans l'onglet Manuel) et partagez le fichier. Ils sont alors envoyés uniquement à l'application ou à la personne que vous choisissez dans l'écran de partage d'Android.</p>
 
             <h3>7. Conservation et suppression de vos données</h3>
             <ul>
-                <li>Supprimez un résultat depuis ses détails (appuyez sur une carte de l'onglet Report, ou sur une ligne de History), ou tous les résultats avec History › Clear all.</li>
-                <li>Désinstaller l'application, ou aller dans Paramètres Android › Applications › Game Ready Buddy › Stockage › Clear storage, supprime tout ce que l'application a enregistré.</li>
+                <li>Supprimez un résultat depuis ses détails (appuyez sur une carte de l'onglet Rapport, ou sur une ligne de l'Historique), ou tous les résultats avec Historique › Tout effacer.</li>
+                <li>Désinstaller l'application, ou aller dans Paramètres Android › Applications › Game Ready Buddy › Stockage › Vider l'espace de stockage, supprime tout ce que l'application a enregistré.</li>
                 <li>Les données de Game Ready Buddy ne sont pas incluses dans les sauvegardes Android et ne sont pas copiées sur un nouveau téléphone : elles restent donc uniquement sur ce téléphone.</li>
                 <li>Nous ne recevons jamais vos données, nous ne détenons donc rien à votre sujet à supprimer.</li>
             </ul>

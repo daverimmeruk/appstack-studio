@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ユーザーマニュアルとスクリーンショット — Game Ready Buddy：ping &amp; ラグテスト</title>
-    <meta name="description" content="Game Ready Buddy は、ping、ジッター、パケット損失、ラグスパイク、タッチのサンプルレート、画面の 1 秒あたりのフレーム数、スマートフォンが熱くなったときにどれくらい遅くなるかを測定します。測定はお使いのスマートフォンで行い、ブースターもオーバーレイもありません。">
+    <meta name="description" content="Game Ready Buddy は、ping、ジッター、パケットロス、ラグスパイク、タッチのサンプルレート、画面の 1 秒あたりのフレーム数、スマートフォンが熱くなったときにどれくらい遅くなるかを測定します。測定はお使いのスマートフォンで行い、ブースターもオーバーレイもありません。">
     <style>
         body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
         h1 { color: #A78BFA; }
@@ -105,8 +105,8 @@
     </script>
     <h1>🎮 Game Ready Buddy — ユーザーマニュアル</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国際版</p>
-    <p class="app-lang-note">アプリは英語です。ボタン名とタブ名は、アプリで表示されるとおり英語のままで載せています。</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/game-ready-buddy-feature-banner.png" alt="Game Ready Buddy：ping、ラグ、タッチ、画面、熱のテスト" class="banner-img">
+    <p class="app-lang-note">このアプリは日本語に対応しています。スマートフォン、またはこのアプリだけを日本語に設定してください（設定 › アプリ › Game Ready Buddy › 言語）。ボタンや画面の名前は、アプリで表示されるとおりにここに記載しています。</p>
+    <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/ja-game-ready-buddy-feature-banner.png" alt="Game Ready Buddy：ping、ラグ、タッチ、画面、熱のテスト" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/ja/index.html">&larr; AppStack Studio に戻る</a></p>
     <div class="btn-group">
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.gamereadybuddy&amp;hl=ja" class="btn">▶️ Google Play で手に入れよう</a>
@@ -116,113 +116,113 @@
     </div>
 
     <div class="section-box" style="margin-top: 20px;">
-        <h2>📖 Game Ready Buddy マニュアル</h2>
-        <p>各テストのしくみと、グレードの意味</p>
+        <h2>📖 Game Ready Buddy 説明書</h2>
+        <p>各テストのしくみと、評価の意味</p>
 
-        <h3>Game Ready Buddy でできること</h3>
-        <p>Game Ready Buddy は、オンラインゲームがなめらかに感じるか、ラグく感じるかを左右するものを測定します。接続、タッチスクリーン、画面のフレームレート、スマートフォンが熱にどう対処するかです。すべての数値は、ご覧になっている間に、このスマートフォンが測定したものです。</p>
-        <p>設定は一切変更せず、バックグラウンドでも動作しません。スマートフォンや接続を、それだけで速くすることはできません。問題がどこにあるかを示すので、何を変えればよいかがわかります。</p>
-        <p>このマニュアルを保存するには、Manual タブの上部にある 📤 Share the manual をタップしてください。PDF が作成され、保存、メール送信、印刷ができます。</p>
+        <h3>Game Ready Buddyでできること</h3>
+        <p>Game Ready Buddyは、オンラインゲームの快適さやラグを左右するもの、つまり接続、タッチスクリーン、画面のフレームレート、熱への強さを測定します。数値はすべて、その場でこのスマートフォンが測定したものです。</p>
+        <p>設定を変更したり、バックグラウンドで動作したりすることはありません。アプリだけでスマートフォンや接続を速くすることはできませんが、問題の場所を示すので、何を変えればよいかがわかります。</p>
+        <p>この説明書を手元に残すには、「説明書」タブ上部の 📤 説明書を共有 をタップしてください。保存、メール、印刷用のPDFが作成されます。</p>
 
-        <h3>Ping タブ：接続テスト</h3>
+        <h3>「Ping」タブ: 接続テスト</h3>
         <ul>
-            <li>▶ 30-second test をタップします。Game Ready Buddy は、ゲームが小さな更新を 1 秒間に何度も送るのと同じように、1 秒間に 10 個の小さなパケットを公開サーバーに送り、すべての応答の時間を測ります。</li>
-            <li>最初の 1 秒はウォームアップで、数えません。実行中のゲームが無線を起こしたままにするのと同じように、スマートフォンの無線を省電力状態から起こすためです。</li>
-            <li>Ping は、すべての応答時間の中央値です（半分はそれより速く、半分は遅い）。</li>
-            <li>Jitter は、応答ごとに時間がどれだけ変わるかです。ジッターが大きいと、動きがカクつくように感じます。</li>
-            <li>Packet loss は、1 秒以内に応答がなかったパケットを数えます。失われたパケットは、プレイヤーが瞬間移動するように感じます。</li>
-            <li>Lag spikes は、中央値より 50&nbsp;ms 以上遅い応答を数えます。</li>
-            <li>グラフにはすべての応答が表示されます。上部の赤い印は、失われたパケットです。</li>
-            <li>サーバーは、ボタンで選びます。Cloudflare または Google です。どちらも、最寄りの拠点から応答します。パケットは STUN リクエストで、ゲームやビデオ通話が使う、小さな UDP の「自分のアドレスは何か」というパケットです。</li>
-            <li>上部のカードには、スマートフォンが今使っているものが表示されます。信号とバンドつきの Wi-Fi、またはモバイルデータです。</li>
+            <li>▶ 30秒テスト をタップします。ゲームが1秒間に何度も小さな更新を送るのと同じように、Game Ready Buddyは公開サーバーに毎秒10個の小さなパケットを送り、すべての応答の時間を計ります。</li>
+            <li>最初の1秒は準備のためで、結果には含めません。ゲームの実行中と同じように、スマートフォンの無線を省電力状態から起こします。</li>
+            <li>Pingは、すべての応答時間の中央値です (半分はそれより速く、半分は遅い)。</li>
+            <li>ジッターは、応答ごとの時間のばらつきです。ジッターが大きいと、動きがカクついて感じられます。</li>
+            <li>パケットロスは、1秒以内に応答がなかったパケットの数です。パケットが失われると、プレイヤーが瞬間移動するように感じられます。</li>
+            <li>ラグスパイクは、中央値より50 msを超えて遅い応答の数です。</li>
+            <li>グラフにはすべての応答が表示されます。上部の赤い印は失われたパケットです。</li>
+            <li>サーバーはボタンで選べます: CloudflareまたはGoogle。どちらも最寄りの拠点から応答します。パケットはSTUNリクエストで、ゲームやビデオ通話が使う「自分のアドレスは？」と尋ねる小さなUDPパケットです。</li>
+            <li>上部のカードには、スマートフォンが現在使っている接続が表示されます。Wi-Fi (電波の強さと周波数帯) またはモバイルデータです。</li>
         </ul>
-        <p>知っておくと便利なこと：これは、そのサーバーまでの往復だけを測定します。ゲーム自身のサーバーは別の場所にあるので、ゲーム内での ping は、より高いことがあります。30 秒のテストは、約 40&nbsp;KB のデータを使います。</p>
+        <p>補足: 測定するのはそのサーバーまでの往復だけです。ゲームのサーバーは別の場所にあるため、ゲーム内のPingはこれより高くなることがあります。30秒のテストで使うデータは約40 KBです。</p>
 
-        <h3>Wi-Fi とモバイルデータの比較 (Pro)</h3>
+        <h3>Wi-Fiとモバイルデータの比較 (Pro)</h3>
         <ul>
-            <li>Wi-Fi とモバイルデータを、同じ瞬間に、同じサーバーに対して 30 秒間テストし、今ゲームにはどちらのほうがよかったかを表示します。</li>
-            <li>Wi-Fi に接続している間、Android は、テストの間だけ、その横でモバイルデータをオンにし、終わったらまたオフにします。モバイルデータがオンになっていて、スマートフォンに SIM が入っている必要があります。</li>
+            <li>Wi-Fiとモバイルデータを同時に30秒間、同じサーバーに対してテストし、テスト時にどちらがゲームに向いていたかを示します。</li>
+            <li>Wi-Fiに接続している間、Androidはテスト中だけモバイルデータも同時にオンにし、その後オフにします。モバイルデータがオンになっていて、スマートフォンにSIMが入っている必要があります。</li>
             <li>どちらかに接続できない場合は、結果にその旨が表示され、もう一方だけが表示されます。</li>
-            <li>一部のモバイルネットワークは、最初はサーバーの IPv4 アドレスに接続できません。その場合、Game Ready Buddy はサーバーの IPv6 アドレスを使い、結果に "over IPv6" と表示されます。</li>
-            <li>使用するモバイルデータ：約 40&nbsp;KB。</li>
+            <li>一部のモバイルネットワークでは、最初にサーバーのIPv4アドレスに接続できないことがあります。その場合、Game Ready BuddyはサーバーのIPv6アドレスを使い、結果に「IPv6経由」と表示します。</li>
+            <li>モバイルデータの使用量: 約40 KB。</li>
         </ul>
 
-        <h3>Touch タブ</h3>
+        <h3>「タッチ」タブ</h3>
         <ul>
-            <li>▶ Start touch test をタップします。画面全体がグリッドになります。</li>
-            <li>画面のすべての部分、端も含めて、指をすべらせてください。画面がそこでのタッチを感知すると、各四角が緑に光ります。何度なぞっても光らない四角は、デッドスポットかもしれません。</li>
-            <li>Touch samples：画面が、動いている指の位置を 1 秒間に何回報告するか。測定するには、数秒間指を動かし続けてください。</li>
-            <li>Most fingers at once：2〜5 本の指を一緒に置いて、画面がいくつ追跡するかを確認します。</li>
-            <li>✅ Done（または戻る）をタップして、結果を保存します。Start again でグリッドが消去されます。</li>
+            <li>▶ タッチテストを開始 をタップします。画面全体がマス目に変わります。</li>
+            <li>端も含めて、画面のすみずみまで指でなぞってください。タッチを感じたマスは緑に点灯します。何度なぞっても点灯しないマスは、反応しない部分かもしれません。</li>
+            <li>タッチサンプル: 動く指の位置を画面が1秒間に何回報告するかです。測定するには、数秒間指を動かし続けてください。</li>
+            <li>同時に認識した指の最大数: 2～5本の指を同時に置くと、画面が何本認識するかがわかります。</li>
+            <li>✅ 完了 (または戻る) をタップすると結果が保存されます。「最初から」でマス目が消去されます。</li>
         </ul>
-        <p>知っておくと便利なこと：一部のスマートフォンは、ゲームブースターやゲームモードなどを通じて、ゲーム内でだけ、より速いタッチレートを使います。Game Ready Buddy は、通常のアプリにスマートフォンが与えるレートを表示します。</p>
+        <p>補足: 一部のスマートフォンは、ゲームブースターやゲームモードなどにより、ゲーム中だけタッチレートを上げます。Game Ready Buddyが表示するのは、通常のアプリに与えられるレートです。</p>
 
-        <h3>Screen タブ</h3>
+        <h3>「画面」タブ</h3>
         <ul>
-            <li>カードには、現在の設定で画面が提供するリフレッシュレート（たとえば 60、120&nbsp;Hz）と、今動作しているレートが表示されます。</li>
-            <li>▶ Start screen test をタップします。10 秒間、動く画像が、設定で許される最も速いレートで動き、すべてのフレームの時間が記録されます。</li>
-            <li>Frames per second：画面が、1 秒間に実際に表示したフレーム数。</li>
-            <li>Frames on time：通常のフレーム時間の 1.5 倍を超えたフレームは、遅れたものとして数えます。遅れたフレームが、カクつきとして見えるものです。</li>
-            <li>1 つのレートしか一覧にない場合、画面が固定のレートに設定されているかもしれません。Settings › Display（Motion smoothness または Smooth display）を確認してください。</li>
-            <li>省電力モードは、画面を 60&nbsp;Hz に制限することが多くあります。オンのときは、カードが警告します。</li>
+            <li>カードには、現在の設定で画面が使えるリフレッシュレート (例: 60、120 Hz) と、今動作しているレートが表示されます。</li>
+            <li>▶ 画面テストを開始 をタップします。設定で使える最速のレートで動く画像を10秒間表示し、すべてのフレームの時間を記録します。</li>
+            <li>1秒あたりのフレーム数: 画面が実際に1秒間に表示したフレームの数です。</li>
+            <li>時間どおりのフレーム: 通常のフレーム時間の1.5倍を超えたフレームは、遅れとして数えます。遅れたフレームがカクつきとして見えます。</li>
+            <li>レートが1つだけ表示される場合は、画面が固定レートに設定されている可能性があります。「設定 › ディスプレイ」(動きの滑らかさ、またはスムーズ ディスプレイ) を確認してください。</li>
+            <li>省電力がオンだと、画面が60 Hzに制限されることがよくあります。オンのときはカードに警告が出ます。</li>
         </ul>
-        <p>知っておくと便利なこと：動く画像は、意図的に軽くしてあります。そのため、これは画面自体のなめらかさを示すもので、重いゲームのためのグラフィックス性能ではありません。</p>
+        <p>補足: 動く画像はあえて軽くしてあります。重いゲーム向けのグラフィック性能ではなく、画面そのものの滑らかさを示します。</p>
 
-        <h3>Heat タブ</h3>
+        <h3>「発熱」タブ</h3>
         <ul>
-            <li>▶ 5-minute test をタップし、次に Start をタップします。すべてのプロセッサーコアが、同じ計算を何度も繰り返し、Game Ready Buddy は、5 秒ごとにどれだけの作業ができたかを数えます。</li>
-            <li>開始時の速度は、5 秒から 30 秒の間で測定されます。それ以降は、速度は開始時の速度に対する割合で表示されます。</li>
-            <li>スマートフォンが熱くなると、自分を守るためにプロセッサーの速度を落とします。グラフは、いつ、どれくらい落ちたかを示します（破線は 90%）。</li>
-            <li>結果には、終了時の速度（最後の 30 秒の平均）、最も低い速度、最初に 90% を下回った時刻、開始時と終了時のバッテリー温度、Android が報告した最も高い熱レベルが表示されます。</li>
-            <li>Game Ready Buddy を開いたままにしてください。アプリを離れると、テストが止まります。30 秒未満の結果は保存できません。</li>
-            <li>スマートフォンの安全のため、バッテリーが 46&nbsp;°C (115&nbsp;°F) に達するか、Android がスマートフォンが非常に熱いと報告すると、テストは自動で止まります。バッテリーが 20% 未満のときは、充電中でない限り、開始しません。</li>
-            <li>充電すると熱が加わります。スマートフォンが充電中だった場合は、結果にその旨が表示されます。</li>
-            <li>Temperature：温度は °C または °F で表示されます。アプリは、スマートフォンの設定地域で使われる単位から始まります。変更するには、🌡️ Temperature をタップします。結果には、もう一方の単位も括弧内に表示されます（例：31.2&nbsp;°C (88.2&nbsp;°F)）。共有したレポートが、どこで読まれても明確になるようにするためです。以前に保存した結果は、保存したときの単位のままです。</li>
+            <li>▶ 5分テスト をタップし、「開始」をタップします。すべてのプロセッサコアが同じ計算を繰り返し、Game Ready Buddyは5秒ごとにこなした作業量を数えます。</li>
+            <li>開始時の速度は、開始後5秒から30秒の間に測定します。その後の速度は、開始時の速度に対する割合で表示されます。</li>
+            <li>スマートフォンは熱くなると、自身を守るためにプロセッサの速度を落とします。グラフには、いつ、どれだけ落ちたかが表示されます (破線は90%)。</li>
+            <li>結果には、終了時の速度 (最後の30秒の平均)、最低速度、初めて90%を下回った時点、開始時と終了時のバッテリー温度、Androidが報告した最も高い発熱レベルが表示されます。</li>
+            <li>Game Ready Buddyを開いたままにしてください。アプリを離れるとテストは停止します。30秒未満の結果は保存できません。</li>
+            <li>スマートフォンの安全のため、バッテリーが46 °C (115 °F) に達するか、Androidがスマートフォンが非常に熱いと報告すると、テストは自動で停止します。充電中でない限り、バッテリー残量が20%未満では開始できません。</li>
+            <li>充電すると熱が加わります。充電中だったかどうかは結果に表示されます。</li>
+            <li>温度: 温度は°Cまたは°Fで表示されます。最初は、スマートフォンに設定された地域の単位になっています。変更するには 🌡️ 温度 をタップしてください。結果には、31.2 °C (88.2 °F) のようにもう一方の単位もかっこ内に表示されるので、共有したレポートはどこで読んでもわかります。以前に保存した結果は、保存時の単位のままです。</li>
         </ul>
-        <p>知っておくと便利なこと：これはプロセッサーだけに負荷をかけます。ゲームはグラフィックスチップにも負荷をかけるので、ゲームのほうが、このテストが示すよりも早くスマートフォンを熱くすることがあります。</p>
+        <p>補足: このテストが負荷をかけるのはプロセッサだけです。ゲームはグラフィックチップにも負荷をかけるため、このテストの結果より早くスマートフォンが熱くなることがあります。</p>
 
-        <h3>Report タブとグレード</h3>
-        <p>Report タブには、各テストの最新の結果がグレードつきで表示され、最も弱い部分と、いくつかのヒントが示されます。ヒントは一般的なアドバイスで、測定値ではありません。</p>
-        <p>グレードは、速いオンラインゲームのための Game Ready Buddy の目安です。</p>
+        <h3>「レポート」タブと評価</h3>
+        <p>「レポート」タブには、各テストの最新の結果が評価付きで表示され、最も弱い項目といくつかのヒントが示されます。ヒントは一般的なアドバイスで、測定結果ではありません。</p>
+        <p>評価は、動きの速いオンラインゲームに向けたGame Ready Buddyの目安です。</p>
         <ul>
-            <li>Ping：🌟 Excellent 30&nbsp;ms まで · 🟢 Good 60&nbsp;ms まで · 🟡 Fair 100&nbsp;ms まで · 🔴 Poor 100&nbsp;ms 超</li>
-            <li>Jitter：🌟 5&nbsp;ms まで · 🟢 15&nbsp;ms まで · 🟡 30&nbsp;ms まで · 🔴 30&nbsp;ms 超</li>
-            <li>Packet loss：🌟 なし · 🟢 1% まで · 🟡 3% まで · 🔴 3% 超</li>
-            <li>Lag spikes：🌟 なし · 🟢 応答の 1% まで · 🟡 5% まで · 🔴 5% 超</li>
-            <li>接続のグレードは、この 4 つのうち最も低いものです。</li>
-            <li>Touch samples：🌟 毎秒 240 以上 · 🟢 120 以上 · 🟡 60 以上 · 🔴 60 未満</li>
-            <li>Frames per second：🌟 110 以上 · 🟢 85 以上 · 🟡 55 以上 · 🔴 55 未満</li>
-            <li>Frames on time：🌟 99% 以上 · 🟢 97% 以上 · 🟡 90% 以上 · 🔴 90% 未満。画面のグレードは、2 つのうち低いほうです。</li>
-            <li>Heat（終了時の速度）：🌟 90% 以上 · 🟢 75% 以上 · 🟡 60% 以上 · 🔴 60% 未満。熱からスマートフォンを守るためにテストを止める必要があった場合、熱のグレードは、よくても 🟡 Fair です。最後まで終わる前にテストを止めたり、アプリを離れたりした場合、グレードはつきません。</li>
+            <li>Ping: 🌟 優秀 30 ms以下 · 🟢 良好 60 ms以下 · 🟡 普通 100 ms以下 · 🔴 不良 100 ms超</li>
+            <li>ジッター: 🌟 5 ms以下 · 🟢 15 ms以下 · 🟡 30 ms以下 · 🔴 30 ms超</li>
+            <li>パケットロス: 🌟 なし · 🟢 1%以下 · 🟡 3%以下 · 🔴 3%超</li>
+            <li>ラグスパイク: 🌟 なし · 🟢 応答の1%以下 · 🟡 5%以下 · 🔴 5%超</li>
+            <li>接続の評価は、この4つのうち最も低いものです。</li>
+            <li>タッチサンプル: 🌟 毎秒240回以上 · 🟢 120回以上 · 🟡 60回以上 · 🔴 60回未満</li>
+            <li>1秒あたりのフレーム数: 🌟 110以上 · 🟢 85以上 · 🟡 55以上 · 🔴 55未満</li>
+            <li>時間どおりのフレーム: 🌟 99%以上 · 🟢 97%以上 · 🟡 90%以上 · 🔴 90%未満。画面の評価は、2つのうち低いほうです。</li>
+            <li>発熱 (終了時の速度): 🌟 90%以上 · 🟢 75%以上 · 🟡 60%以上 · 🔴 60%未満。スマートフォンを熱から守るためにテストを停止した場合、発熱の評価は最高でも 🟡 普通です。テストを停止するか、終了前にアプリを離れた場合、評価はありません。</li>
         </ul>
 
-        <h3>PDF の用紙：A4 または Letter</h3>
-        <p>マニュアルの PDF と Pro の PDF レポートは、A4 または Letter の用紙サイズで作成されます。</p>
-        <p>📄 Paper：A4 または Letter は、Manual タブのこのセクションの下にあるボタンです。お住まいの地域に合わせて設定されていて、タップすると変更できます。どちらの PDF も、表示されている用紙サイズで作成されます。</p>
+        <h3>PDFの用紙: A4またはLetter</h3>
+        <p>説明書のPDFとProのPDFレポートは、A4またはLetterの用紙で作成されます。</p>
+        <p>「📄 用紙: A4またはLetter」は、説明書タブのこの項目の下にあるボタンです。地域に合わせて設定されており、タップすると変更できます。どちらのPDFも表示中の用紙を使います。</p>
 
         <h3>Pro</h3>
-        <p>Pro は買い切りで、サブスクリプションはありません。次の機能が加わります。</p>
+        <p>Proは1回の支払いでずっと使えます。サブスクリプションではありません。追加される機能:</p>
         <ul>
-            <li>⭐ Wi-Fi とモバイルデータを、同時にテスト</li>
-            <li>⭐ 2 分間の接続テスト（長いテストほど、ラグスパイクを多く検出できます）</li>
-            <li>⭐ 15 分間の熱テスト（長時間のゲームセッションのように）</li>
-            <li>⭐ History：直近の 200 件のテストを、完全な結果とともに。1 件ずつ削除することも、すべて消去することもできます</li>
-            <li>⭐ 各テストの最新の結果の PDF レポート。保存、メール送信、印刷ができます</li>
+            <li>⭐ Wi-Fiとモバイルデータの比較 (同時にテスト)</li>
+            <li>⭐ 2分間の接続テスト (長いテストほど多くのラグスパイクを捉えます)</li>
+            <li>⭐ 15分間の発熱テスト (長時間のゲームに相当)</li>
+            <li>⭐ 履歴: 直近200件のテストと詳しい結果。1件ずつの削除も、すべての消去もできます</li>
+            <li>⭐ 各テストの最新の結果をまとめたPDFレポート。保存、メール、印刷ができます</li>
         </ul>
-        <p>ほかはすべて無料です。上部の GO PRO をタップして購入するか、新しいスマートフォンで購入を復元してください。</p>
+        <p>ほかはすべて無料です。購入や、新しいスマートフォンでの購入の復元は、上部の「Pro版へ」をタップしてください。</p>
 
         <h3>プライバシー</h3>
         <ul>
-            <li>アカウントもサインインもありません。</li>
-            <li>テスト結果は、このスマートフォンの中だけに保存されます。クラウドにバックアップされず、新しいスマートフォンにコピーされることもありません。</li>
-            <li>接続テストは、選んだサーバー（Cloudflare の stun.cloudflare.com または Google の stun.l.google.com）に、小さな STUN リクエストを送ります。どの接続でもそうであるように、サーバーはあなたのインターネットアドレスを見て、それを返信します。あなたやスマートフォンに関する情報は、パケットに含まれていません。</li>
-            <li>位置情報、連絡先、ファイル、オーバーレイ、VPN、使用状況へのアクセスは、いずれも必要ありません。</li>
-            <li>PDF がスマートフォンの外に出るのは、共有したときだけです。</li>
+            <li>アカウントもログインも不要です。</li>
+            <li>テスト結果はこのスマートフォンにのみ保存されます。クラウドにバックアップされず、新しいスマートフォンにもコピーされません。</li>
+            <li>接続テストは、選んだサーバー (Cloudflareのstun.cloudflare.com、またはGoogleのstun.l.google.com) に小さなSTUNリクエストを送ります。どの接続でも同じように、サーバーにはインターネットアドレスが見え、そのアドレスを返します。パケットには、あなたやスマートフォンに関する情報は含まれません。</li>
+            <li>位置情報、連絡先、ファイル、オーバーレイ、VPN、使用状況へのアクセスは必要ありません。</li>
+            <li>PDFがスマートフォンの外に出るのは、共有したときだけです。</li>
         </ul>
 
-        <h3>アプリについて</h3>
-        <p>Game Ready Buddy v1.10 (Build 12)</p>
-        <p>発行元：AppStack Studio</p>
+        <h3>このアプリについて</h3>
+        <p>Game Ready Buddy v1.11 (ビルド 13)</p>
+        <p>発行元: AppStack Studio</p>
 
         <h3>⚡ GAME READY BUDDY が選ばれる理由</h3>
         <p>Game Ready Buddy は、お使いのスマートフォンで測定したものだけを表示し、各テストでわかること、わからないことを、はっきりお伝えします。</p>
@@ -236,7 +236,7 @@
             <tr>
                 <td>接続はラグい？</td>
                 <td>1 回だけ測った、1 つの ping の数字であることが多い</td>
-                <td><strong>30 秒間に 300 パケット：ping、ジッター、パケット損失、ラグスパイクを、リアルタイムのグラフとともに</strong></td>
+                <td><strong>30 秒間に 300 パケット：ping、ジッター、パケットロス、ラグスパイクを、リアルタイムのグラフとともに</strong></td>
             </tr>
             <tr>
                 <td>Wi-Fi か、モバイルデータか？</td>
@@ -268,40 +268,29 @@
         <h3>⚠️ 重要な免責事項</h3>
         <ul>
             <li>接続テストは、テストサーバー（Cloudflare または Google）までの往復を測定します。ゲーム自身のサーバーは別の場所にあるので、ゲーム内での ping は、より高いことも低いこともあります。</li>
-            <li>熱テストは、プロセッサーだけに負荷をかけます。ゲームはグラフィックスチップにも負荷をかけるので、ゲームのほうが早くスマートフォンを熱くすることがあります。</li>
-            <li>グレードは、速いオンラインゲームのための Game Ready Buddy 独自の目安で、上にすべて記載されています。Game Ready Buddy は、スマートフォンや接続を、それだけで速くすることはできません。</li>
+            <li>発熱テストは、プロセッサーだけに負荷をかけます。ゲームはグラフィックスチップにも負荷をかけるので、ゲームのほうが早くスマートフォンを熱くすることがあります。</li>
+            <li>評価は、速いオンラインゲームのための Game Ready Buddy 独自の目安で、上にすべて記載されています。Game Ready Buddy は、スマートフォンや接続を、それだけで速くすることはできません。</li>
             <li>Game Ready Buddy は、どのゲーム、ゲームメーカー、スマートフォンメーカー、通信事業者とも提携していません。</li>
         </ul>
     </div>
 
+    <h2>紹介動画</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/ja-game-ready-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/ja-game-ready-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>アプリのスクリーンショット ギャラリー</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/ja-game-ready-buddy-ping.jpg" alt="Ping タブ">
-            <p><strong>1. Ping</strong><br>ping、ジッター、パケット損失、ラグスパイクを、すべての応答をグラフにして表示。</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/game-ready-buddy-touch.jpg" alt="タッチテスト">
-            <p><strong>2. Touch</strong><br>画面全体がグリッドになり、応答する四角がすべて緑に光ります。</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/ja-game-ready-buddy-screen.jpg" alt="Screen タブ">
-            <p><strong>3. Screen</strong><br>画面が提供するリフレッシュレートを表示し、そのあとテストですべてのフレームを計測。</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/ja-game-ready-buddy-heat.jpg" alt="Heat タブ">
-            <p><strong>4. Heat</strong><br>熱くなるにつれて、スマートフォンがどれくらい遅くなるか。</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/ja-game-ready-buddy-report.jpg" alt="Report タブ">
-            <p><strong>5. Report</strong><br>すべてのテストの最新の結果を、グレードつきで表示。</p>
-        </div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/ja-game-ready-buddy-ping.jpg" alt="Ping"><p><strong>1. Ping</strong><br>ping、ジッター、パケットロス、ラグスパイクを、すべての応答のグラフとともに表示。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/ja-game-ready-buddy-touch.jpg" alt="タッチ"><p><strong>2. タッチ</strong><br>画面全体がマス目になり、反応したマスが緑に光ります。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/ja-game-ready-buddy-screen.jpg" alt="画面"><p><strong>3. 画面</strong><br>画面が対応するリフレッシュレート。テストではすべてのフレームの時間を測ります。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/ja-game-ready-buddy-heat.jpg" alt="発熱"><p><strong>4. 発熱</strong><br>熱くなるにつれて、スマートフォンがどれくらい遅くなるか。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/ja-game-ready-buddy-report.jpg" alt="レポート"><p><strong>5. レポート</strong><br>各テストの最新の結果を、評価つきで表示。</p></div>
     </div>
-    <p style="font-size: 13px; color: #94A3B8;">スクリーンショット：Samsung Galaxy S24 での実際の測定値。</p>
+    <p style="font-size: 13px; color: #94A3B8;">スクリーンショット：日本語の Game Ready Buddy。Ping、画面、発熱：実際の測定値。タッチテスト：例。</p>
 
     <div class="section-box" style="margin-top: 20px;">
         <h3>📚 記事とガイド</h3>
-        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/why-does-my-game-lag-ping-jitter-packet-loss.html" style="color: inherit; font-weight: bold; text-decoration: none;">なぜゲームはラグるの？ ping、ジッター、パケット損失を解説</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/2-4-ghz-or-5-ghz-wifi-for-mobile-gaming.html" style="color: inherit; font-weight: bold; text-decoration: none;">スマホゲームの Wi-Fi は 2.4 GHz と 5 GHz のどちら？</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/why-does-my-game-lag-ping-jitter-packet-loss.html" style="color: inherit; font-weight: bold; text-decoration: none;">なぜゲームはラグるの？ ping、ジッター、パケットロスを解説</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" style="color: inherit; font-weight: bold; text-decoration: none;">スマートフォンはオンラインゲームに対応できる？ ping、タッチ、画面、熱を解説</a></p>
     </div>
 

@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #C4B5FD; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #A78BFA; border: 1px solid #A78BFA; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #A78BFA; color: #0A192F; }
@@ -105,8 +106,8 @@
     </script>
     <h1>🎮 Game Ready Buddy — Kullanım Kılavuzu</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Uluslararası sürüm</p>
-    <p class="app-lang-note">Uygulama İngilizcedir. Düğme ve sekme adları burada uygulamada göreceğiniz gibi İngilizce gösterilir.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/game-ready-buddy-feature-banner.png" alt="Game Ready Buddy: ping, gecikme, dokunma, ekran ve ısı testleri" class="banner-img">
+    <p class="app-lang-note">Bu uygulama Türkçedir: telefonunuzu veya yalnızca bu uygulamayı Türkçeye ayarlayın (Ayarlar › Uygulamalar › Game Ready Buddy › Dil). Düğme ve ekran adları burada uygulamada gördüğünüz gibi gösterilir.</p>
+    <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/tr-game-ready-buddy-feature-banner.png" alt="Game Ready Buddy: ping, gecikme, dokunma, ekran ve ısı testleri" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">&larr; AppStack Studio'ya geri dön</a></p>
     <div class="btn-group">
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.gamereadybuddy&amp;hl=tr" class="btn">▶️ Google Play'den indirin</a>
@@ -122,106 +123,106 @@
         <h3>Game Ready Buddy ne yapar?</h3>
         <p>Game Ready Buddy çevrimiçi oyunları akıcı veya gecikmeli hissettiren şeyleri ölçer: bağlantınız, dokunmatik ekran, ekranın kare hızı ve telefonun ısıyla nasıl başa çıktığı. Her sayı siz izlerken bu telefon tarafından ölçülür.</p>
         <p>Hiçbir ayarı değiştirmez ve arka planda çalışmaz. Telefonunuzu veya bağlantınızı kendi başına hızlandıramaz: sorunun nerede olduğunu gösterir, böylece neyi değiştireceğinizi bilirsiniz.</p>
-        <p>Bu kılavuzu saklamak için Manual sekmesinin üstündeki 📤 Share the manual düğmesine dokunun: kaydedebileceğiniz, e-postayla gönderebileceğiniz veya yazdırabileceğiniz bir PDF oluşturur.</p>
+        <p>Bu kılavuzu saklamak için Kılavuz sekmesinin üstündeki 📤 Kılavuzu paylaş'a dokunun: kaydetmek, e-postayla göndermek veya yazdırmak için bir PDF oluşturur.</p>
 
         <h3>Ping sekmesi: bağlantı testi</h3>
         <ul>
-            <li>▶ 30-second test'e dokunun. Game Ready Buddy, bir oyunun saniyede birçok kez küçük güncellemeler göndermesi gibi, herkese açık bir sunucuya saniyede 10 küçük paket gönderir ve her yanıtı zamanlar.</li>
-            <li>İlk saniye bir ısınmadır ve sayılmaz: çalışan bir oyunun onu uyanık tutması gibi, telefonun radyosunu güç tasarrufundan uyandırır.</li>
+            <li>▶ 30 saniyelik test düğmesine dokunun. Game Ready Buddy herkese açık bir sunucuya saniyede 10 küçük paket gönderir ve her yanıtın süresini ölçer; oyunlar da saniyede birçok kez böyle küçük güncellemeler gönderir.</li>
+            <li>İlk saniye ısınmadır ve sayılmaz: çalışan bir oyunun telsizi uyanık tutması gibi, telefonun telsizini güç tasarrufundan uyandırır.</li>
             <li>Ping, tüm yanıt sürelerinin orta değeridir (yarısı daha hızlı, yarısı daha yavaştı).</li>
-            <li>Jitter, sürenin bir yanıttan diğerine ne kadar değiştiğidir. Yüksek jitter takılan hareket gibi hissedilir.</li>
-            <li>Packet loss, 1 saniye içinde yanıt gelmeyen paketleri sayar. Kaybolan paketler ışınlanan oyuncular gibi hissedilir.</li>
-            <li>Lag spikes, orta değerden 50&nbsp;ms'den fazla yavaş olan yanıtları sayar.</li>
-            <li>Grafik her yanıtı gösterir; üstteki kırmızı bir işaret kayıp pakettir.</li>
-            <li>Sunucuyu düğmelerle seçin: Cloudflare veya Google. İkisi de en yakın sitelerinden yanıt verir. Paketler STUN isteğidir: oyunların ve görüntülü aramaların kullandığı küçük UDP "adresim nedir" paketleri.</li>
-            <li>En üstteki kart telefonun şu anda ne kullandığını gösterir: sinyali ve bandıyla Wi-Fi veya mobil veri.</li>
+            <li>Jitter, sürenin bir yanıttan diğerine ne kadar değiştiğidir. Yüksek jitter, takılan hareketler gibi hissedilir.</li>
+            <li>Paket kaybı, 1 saniye içinde yanıt gelmeyen paketleri sayar. Kayıp paketler, oyuncular ışınlanıyormuş gibi hissedilir.</li>
+            <li>Gecikme sıçramaları, orta değerden 50 ms'den fazla yavaş olan yanıtları sayar.</li>
+            <li>Grafik her yanıtı gösterir; üstteki kırmızı işaret kayıp bir pakettir.</li>
+            <li>Sunucuyu düğmelerle seçin: Cloudflare veya Google. İkisi de size en yakın merkezinden yanıt verir. Paketler STUN istekleridir: oyunların ve görüntülü aramaların kullandığı küçük UDP "adresim ne" paketleri.</li>
+            <li>Üstteki kart telefonun şu anda ne kullandığını gösterir: sinyali ve bandıyla Wi-Fi veya mobil veri.</li>
         </ul>
-        <p>Bilmekte fayda var: bu yalnızca o sunucuya gidiş dönüşü ölçer. Bir oyunun kendi sunucusu başka bir yerdedir, bu yüzden oyun içindeki pinginiz daha yüksek olabilir. 30 saniyelik bir test yaklaşık 40&nbsp;KB veri kullanır.</p>
+        <p>Bilmekte fayda var: bu yalnızca o sunucuya olan yolu ölçer. Oyunun kendi sunucusu başka bir yerdedir, bu yüzden oyun içindeki ping'iniz daha yüksek olabilir. 30 saniyelik bir test yaklaşık 40 KB veri kullanır.</p>
 
-        <h3>Wi-Fi ve mobil veri (Pro)</h3>
+        <h3>Wi-Fi - mobil veri (Pro)</h3>
         <ul>
-            <li>Wi-Fi ve mobil veriyi aynı anda 30 saniye boyunca aynı sunucuya test eder ve şu anda oyunlar için hangisinin daha iyi olduğunu söyler.</li>
-            <li>Wi-Fi'dayken Android testin süresi boyunca yanında mobil veriyi açar, sonra yeniden kapatır. Mobil veri açık olmalı ve telefonda SIM bulunmalıdır.</li>
-            <li>Biri ulaşılamıyorsa sonuç bunu söyler ve yalnızca diğeri gösterilir.</li>
-            <li>Bazı mobil şebekeler sunucunun IPv4 adresine ilk başta ulaşamaz. Game Ready Buddy o zaman sunucunun IPv6 adresini kullanır ve sonuç "over IPv6" der.</li>
-            <li>Kullanılan mobil veri: yaklaşık 40&nbsp;KB.</li>
+            <li>Wi-Fi ve mobil veriyi aynı anda, aynı sunucuya karşı 30 saniye test eder ve şu anda oyunlar için hangisinin daha iyi olduğunu söyler.</li>
+            <li>Siz Wi-Fi'deyken Android test süresince yanında mobil veriyi de açar, sonra yeniden kapatır. Mobil veri ayarlarda açık olmalı ve telefonda SIM bulunmalıdır.</li>
+            <li>Birine ulaşılamazsa sonuç bunu belirtir ve yalnızca diğeri gösterilir.</li>
+            <li>Bazı mobil ağlar başta sunucunun IPv4 adresine ulaşamaz. Bu durumda Game Ready Buddy sunucunun IPv6 adresini kullanır ve sonuçta "IPv6 üzerinden" yazar.</li>
+            <li>Kullanılan mobil veri: yaklaşık 40 KB.</li>
         </ul>
 
-        <h3>Touch sekmesi</h3>
+        <h3>Dokunma sekmesi</h3>
         <ul>
-            <li>▶ Start touch test'e dokunun. Tüm ekran bir ızgaraya dönüşür.</li>
-            <li>Parmaklarınızı ekranın her yerinde, kenarlar dahil kaydırın. Ekran orada bir dokunuş hissettiğinde her kare yeşil yanar. Üzerinden ne kadar geçerseniz geçin hiç yanmayan bir kare ölü bir nokta olabilir.</li>
-            <li>Touch samples: ekranın hareket eden bir parmağın konumunu saniyede kaç kez bildirdiği. Ölçmek için bir parmağı birkaç saniye hareket ettirin.</li>
-            <li>Most fingers at once: ekranın kaçını izlediğini görmek için 2 ila 5 parmağı birlikte koyun.</li>
-            <li>Sonucu kaydetmek için ✅ Done'a (veya Back'e) dokunun. Start again ızgarayı temizler.</li>
+            <li>▶ Dokunma testini başlat düğmesine dokunun. Tüm ekran bir ızgaraya dönüşür.</li>
+            <li>Parmaklarınızı ekranın her bölümünde gezdirin, kenarlarda da. Ekran bir dokunma algıladığında o kare yeşil yanar. Üzerinden kaç kez geçerseniz geçin hiç yanmayan bir kare ölü nokta olabilir.</li>
+            <li>Dokunma örnekleri: ekranın hareket eden bir parmağın konumunu saniyede kaç kez bildirdiği. Ölçmek için bir parmağınızı birkaç saniye hareket ettirin.</li>
+            <li>Aynı anda en fazla parmak: ekranın kaç parmağı izlediğini görmek için 2 ila 5 parmağınızı birlikte koyun.</li>
+            <li>Sonucu kaydetmek için ✅ Yapıldı düğmesine (veya Geri'ye) dokunun. Yeniden başla ızgarayı temizler.</li>
         </ul>
-        <p>Bilmekte fayda var: bazı telefonlar daha hızlı dokunma hızını yalnızca oyunların içinde kullanır, örneğin bir oyun hızlandırıcı veya oyun modu aracılığıyla. Game Ready Buddy telefonun sıradan bir uygulamaya verdiği hızı gösterir.</p>
+        <p>Bilmekte fayda var: bazı telefonlar daha yüksek dokunma hızını yalnızca oyunların içinde kullanır, örneğin bir oyun hızlandırıcı veya oyun modu aracılığıyla. Game Ready Buddy telefonun sıradan bir uygulamaya verdiği hızı gösterir.</p>
 
-        <h3>Screen sekmesi</h3>
+        <h3>Ekran sekmesi</h3>
         <ul>
-            <li>Kart ekranınızın mevcut ayarında sunduğu yenileme hızlarını (örneğin 60, 120&nbsp;Hz) ve şu anda çalıştığı hızı gösterir.</li>
-            <li>▶ Start screen test'e dokunun. 10 saniye boyunca hareketli bir resim ayarın izin verdiği en yüksek hızda çalışır ve her karenin süresi kaydedilir.</li>
-            <li>Frames per second: ekranın her saniye gerçekten kaç kare gösterdiği.</li>
-            <li>Frames on time: normal kare süresinin bir buçuk katından fazla süren kareler geç sayılır. Geç kareler takılma olarak gördüğünüz şeydir.</li>
-            <li>Yalnızca bir hız listeleniyorsa ekran sabit bir hıza ayarlı olabilir: Settings › Display'e bakın (Motion smoothness veya Smooth display).</li>
-            <li>Güç tasarrufu çoğunlukla ekranı 60&nbsp;Hz ile sınırlar: açıkken kart sizi uyarır.</li>
+            <li>Kart, ekranınızın geçerli ayarında sunduğu yenileme hızlarını (örneğin 60, 120 Hz) ve şu anda çalıştığı hızı gösterir.</li>
+            <li>▶ Ekran testini başlat düğmesine dokunun. 10 saniye boyunca hareketli bir görüntü ayarın izin verdiği en yüksek hızda oynar ve her karenin süresi kaydedilir.</li>
+            <li>Saniyedeki kare: ekranın her saniye gerçekten kaç kare gösterdiği.</li>
+            <li>Zamanında gelen kareler: normal kare süresinin bir buçuk katından uzun süren kareler geç sayılır. Geç kareler, takılma olarak gördüğünüz şeydir.</li>
+            <li>Yalnızca bir hız görünüyorsa ekran sabit bir hıza ayarlanmış olabilir: Ayarlar › Ekran bölümüne bakın (Pürüzsüz hareket veya Smooth Display).</li>
+            <li>Güç tasarrufu ekranı çoğu zaman 60 Hz ile sınırlar: açık olduğunda kart sizi uyarır.</li>
         </ul>
-        <p>Bilmekte fayda var: hareketli resim bilerek hafiftir, bu yüzden bu ekranın kendi akıcılığını gösterir, ağır oyunlar için grafik gücünü değil.</p>
+        <p>Bilmekte fayda var: hareketli görüntü bilerek hafiftir, bu yüzden bu, ekranın kendi akıcılığını gösterir, ağır oyunlar için grafik gücünü değil.</p>
 
-        <h3>Heat sekmesi</h3>
+        <h3>Isı sekmesi</h3>
         <ul>
-            <li>▶ 5-minute test'e, sonra Start'a dokunun. Her işlemci çekirdeği aynı matematik parçasını tekrar tekrar yapar ve Game Ready Buddy her 5 saniyede ne kadar iş yapıldığını sayar.</li>
-            <li>Başlangıç hızı 5. ile 30. saniye arasında ölçülür. Sonrasında hız başlangıç hızının yüzdesi olarak gösterilir.</li>
-            <li>Bir telefon ısındığında kendini korumak için işlemcisini yavaşlatır. Grafik bunun ne zaman ve ne kadar olduğunu gösterir (kesikli çizgi %90'dır).</li>
-            <li>Sonuç, sonundaki hızı (son 30 saniyenin ortalaması), en düşük hızı, ilk kez %90'ın altına ne zaman düştüğünü, başlangıç ve bitişteki pil sıcaklığını ve Android'in bildirdiği en sıcak ısı düzeyini gösterir.</li>
-            <li>Game Ready Buddy'yi açık tutun: uygulamadan çıkmak testi durdurur. 30 saniyenin altındaki sonuçlar kaydedilemez.</li>
-            <li>Telefonunuzun güvenliği için pil 46&nbsp;°C (115&nbsp;°F)'ye ulaşırsa veya Android telefonun çok sıcak olduğunu bildirirse test kendiliğinden durur. Telefon şarj olmuyorsa %20 pilin altında başlamaz.</li>
-            <li>Şarj ısı ekler: sonuç telefonun şarj olup olmadığını söyler.</li>
-            <li>Temperature: sıcaklıklar °C veya °F olarak gösterilir. Uygulama telefonunuzun ayarlandığı yerde kullanılan birimle başlar; değiştirmek için 🌡️ Temperature'a dokunun. Sonuçlar diğer birimi de parantez içinde gösterir, örneğin 31.2&nbsp;°C (88.2&nbsp;°F), böylece paylaşılan bir rapor nerede okunursa okunsun açıktır. Daha önce kaydedilen sonuçlar kaydedildikleri birimi korur.</li>
+            <li>▶ 5 dakikalık test düğmesine, sonra Başlat'a dokunun. Tüm işlemci çekirdekleri aynı hesabı tekrar tekrar yapar ve Game Ready Buddy her 5 saniyede ne kadar iş yapıldığını sayar.</li>
+            <li>Başlangıç hızı 5. ile 30. saniye arasında ölçülür. Sonrasında hız, başlangıç hızının yüzdesi olarak gösterilir.</li>
+            <li>Telefon ısındığında kendini korumak için işlemcisini yavaşlatır. Grafik bunun ne zaman ve ne kadar olduğunu gösterir (kesik çizgi %90'dır).</li>
+            <li>Sonuç; sondaki hızı (son 30 saniyenin ortalaması), en düşük hızı, %90'ın altına ilk ne zaman düştüğünü, baştaki ve sondaki pil sıcaklığını ve Android'in bildirdiği en yüksek ısı düzeyini gösterir.</li>
+            <li>Game Ready Buddy'yi açık tutun: uygulamadan çıkmak testi durdurur. 30 saniyenin altındaki sonuçlar kaydedilemez.</li>
+            <li>Telefonunuzun güvenliği için, pil 46 °C'ye (115 °F) ulaşırsa veya Android telefonun çok sıcak olduğunu bildirirse test kendiliğinden durur. Telefon şarj olmuyorsa %20 pilin altında başlamaz.</li>
+            <li>Şarj ısıyı artırır: sonuç, telefonun şarj olup olmadığını belirtir.</li>
+            <li>Sıcaklık: sıcaklıklar °C veya °F olarak gösterilir. Uygulama, telefonunuzun ayarlı olduğu bölgede kullanılan birimle başlar; değiştirmek için 🌡️ Sıcaklık düğmesine dokunun. Sonuçlar diğer birimi de parantez içinde gösterir, örneğin 31,2 °C (88,2 °F); böylece paylaşılan rapor nerede okunursa okunsun anlaşılır. Daha önce kaydedilen sonuçlar kaydedildikleri birimi korur.</li>
         </ul>
-        <p>Bilmekte fayda var: bu yalnızca işlemciyi yükler. Oyunlar ayrıca grafik çipini de yükler, bu yüzden bir oyun telefonu bu testin gösterdiğinden daha erken ısıtabilir.</p>
+        <p>Bilmekte fayda var: bu test yalnızca işlemciyi zorlar. Oyunlar grafik çipini de zorlar, bu yüzden bir oyun telefonu bu testin gösterdiğinden daha erken ısıtabilir.</p>
 
-        <h3>Report sekmesi ve dereceler</h3>
-        <p>Report sekmesi her testin en yeni sonucunu bir dereceyle gösterir ve en zayıf alanı birkaç ipucuyla adlandırır. İpuçları genel tavsiyedir, ölçüm değildir.</p>
-        <p>Dereceler Game Ready Buddy'nin hızlı çevrimiçi oyunlar için rehberidir:</p>
+        <h3>Rapor sekmesi ve dereceler</h3>
+        <p>Rapor sekmesi her testin en yeni sonucunu bir dereceyle gösterir ve en zayıf alanı birkaç ipucuyla birlikte belirtir. İpuçları genel tavsiyedir, ölçüm değildir.</p>
+        <p>Dereceler, Game Ready Buddy'nin hızlı çevrimiçi oyunlar için rehberidir:</p>
         <ul>
-            <li>Ping: 🌟 Excellent 30&nbsp;ms'ye kadar · 🟢 Good 60&nbsp;ms'ye kadar · 🟡 Fair 100&nbsp;ms'ye kadar · 🔴 Poor 100&nbsp;ms üstü</li>
-            <li>Jitter: 🌟 5&nbsp;ms'ye kadar · 🟢 15&nbsp;ms'ye kadar · 🟡 30&nbsp;ms'ye kadar · 🔴 30&nbsp;ms üstü</li>
-            <li>Packet loss: 🌟 yok · 🟢 %1'e kadar · 🟡 %3'e kadar · 🔴 %3 üstü</li>
-            <li>Lag spikes: 🌟 yok · 🟢 yanıtların %1'ine kadar · 🟡 %5'e kadar · 🔴 %5 üstü</li>
+            <li>Ping: 🌟 Mükemmel: 30 ms'ye kadar · 🟢 İyi: 60 ms'ye kadar · 🟡 Orta: 100 ms'ye kadar · 🔴 Kötü: 100 ms'nin üstü</li>
+            <li>Jitter: 🌟 5 ms'ye kadar · 🟢 15 ms'ye kadar · 🟡 30 ms'ye kadar · 🔴 30 ms'nin üstü</li>
+            <li>Paket kaybı: 🌟 yok · 🟢 %1'e kadar · 🟡 %3'e kadar · 🔴 %3'ün üstü</li>
+            <li>Gecikme sıçramaları: 🌟 yok · 🟢 yanıtların %1'ine kadar · 🟡 %5'e kadar · 🔴 %5'in üstü</li>
             <li>Bağlantı derecesi bu dördünün en düşüğüdür.</li>
-            <li>Touch samples: 🌟 saniyede 240 veya daha fazla · 🟢 120 veya daha fazla · 🟡 60 veya daha fazla · 🔴 60 altı</li>
-            <li>Frames per second: 🌟 110 veya daha fazla · 🟢 85 veya daha fazla · 🟡 55 veya daha fazla · 🔴 55 altı</li>
-            <li>Frames on time: 🌟 %99 veya daha fazla · 🟢 %97 veya daha fazla · 🟡 %90 veya daha fazla · 🔴 %90 altı. Ekran derecesi ikisinin düşüğüdür.</li>
-            <li>Heat (sondaki hız): 🌟 %90 veya daha fazla · 🟢 %75 veya daha fazla · 🟡 %60 veya daha fazla · 🔴 %60 altı. Test telefonu ısıdan korumak için durmak zorunda kaldıysa ısı derecesi en iyi ihtimalle 🟡 Fair'dir. Testi durdurursanız veya bitmeden uygulamadan çıkarsanız derece verilmez.</li>
+            <li>Dokunma örnekleri: 🌟 saniyede 240 veya daha fazla · 🟢 120 veya daha fazla · 🟡 60 veya daha fazla · 🔴 60'ın altı</li>
+            <li>Saniyedeki kare: 🌟 110 veya daha fazla · 🟢 85 veya daha fazla · 🟡 55 veya daha fazla · 🔴 55'in altı</li>
+            <li>Zamanında gelen kareler: 🌟 %99 veya daha fazla · 🟢 %97 veya daha fazla · 🟡 %90 veya daha fazla · 🔴 %90'ın altı. Ekran derecesi ikisinden düşük olandır.</li>
+            <li>Isı (sondaki hız): 🌟 %90 veya daha fazla · 🟢 %75 veya daha fazla · 🟡 %60 veya daha fazla · 🔴 %60'ın altı. Test, telefonu ısıdan korumak için durmak zorunda kaldıysa ısı derecesi en iyi ihtimalle 🟡 Orta olur. Testi durdurursanız veya bitmeden uygulamadan çıkarsanız derece verilmez.</li>
         </ul>
 
-        <h3>PDF kağıdı: A4 veya Letter</h3>
-        <p>Kılavuz PDF'i ve Pro PDF raporu A4 veya Letter kağıdında yapılır.</p>
-        <p>📄 Paper: A4 veya Letter, Manual sekmesinde bu bölümün altındaki düğmedir. Bölgenize göre ayarlanır; değiştirmek için dokunun. Her iki PDF de gösterdiği kağıdı kullanır.</p>
+        <h3>PDF kâğıdı: A4 veya Letter</h3>
+        <p>Kılavuz PDF'i ve Pro PDF raporu A4 veya Letter kâğıdında oluşturulur.</p>
+        <p>📄 Kâğıt: A4 veya Letter, Kılavuz sekmesinde bu bölümün altındaki düğmedir. Bölgenize göre ayarlanır; değiştirmek için dokunun. Her iki PDF de burada gösterilen kâğıdı kullanır.</p>
 
         <h3>Pro</h3>
-        <p>Pro ömür boyu tek ödemedir, abonelik yok. Şunları ekler:</p>
+        <p>Pro, abonelik olmadan ömür boyu tek bir ödemedir. Şunları ekler:</p>
         <ul>
-            <li>⭐ Wi-Fi ve mobil veri, aynı anda test edilir</li>
-            <li>⭐ 2 dakikalık bağlantı testi (daha uzun bir test daha fazla gecikme sıçraması yakalar)</li>
-            <li>⭐ 15 dakikalık ısı testi (uzun bir oyun oturumu gibi)</li>
-            <li>⭐ History: son 200 testiniz, tam sonucuyla; birini silin veya hepsini temizleyin</li>
-            <li>⭐ Her testin en yeni sonucunun PDF raporu, kaydetmek, e-postayla göndermek veya yazdırmak için</li>
+            <li>⭐ Wi-Fi ve mobil veri karşılaştırması, aynı anda test edilir</li>
+            <li>⭐ 2 dakikalık bağlantı testi (daha uzun test daha çok gecikme sıçraması yakalar)</li>
+            <li>⭐ 15 dakikalık ısı testi (uzun bir oyun oturumu gibi)</li>
+            <li>⭐ Geçmiş: son 200 testiniz, tam sonucuyla; birini silin veya tümünü temizleyin</li>
+            <li>⭐ Her testin en yeni sonucunu içeren PDF raporu; kaydetmek, e-postayla göndermek veya yazdırmak için</li>
         </ul>
-        <p>Geri kalan her şey ücretsizdir. Satın almak veya yeni bir telefonda satın alımı geri yüklemek için en üstteki GO PRO'ya dokunun.</p>
+        <p>Diğer her şey ücretsiz. Satın almak veya yeni bir telefonda satın alımı geri yüklemek için üstteki PRO'YA GEÇ düğmesine dokunun.</p>
 
         <h3>Gizlilik</h3>
         <ul>
             <li>Hesap yok, oturum açma yok.</li>
             <li>Test sonuçları yalnızca bu telefonda tutulur. Buluta yedeklenmez ve yeni bir telefona kopyalanmaz.</li>
-            <li>Bağlantı testi seçtiğiniz sunucuya (Cloudflare'ın stun.cloudflare.com veya Google'ın stun.l.google.com) küçük STUN istekleri gönderir. Herhangi bir bağlantıda olduğu gibi internet adresinizi görür ve onunla yanıt verir. Paketlerde sizinle veya telefonunuzla ilgili hiçbir şey yoktur.</li>
-            <li>Konum, kişiler, dosyalar, bindirme, VPN veya kullanım erişimi gerekmez.</li>
-            <li>Bir PDF telefondan yalnızca paylaşırsanız çıkar.</li>
+            <li>Bağlantı testi, seçtiğiniz sunucuya küçük STUN istekleri gönderir (Cloudflare'in stun.cloudflare.com veya Google'ın stun.l.google.com sunucusu). Bu sunucular her bağlantıda olduğu gibi internet adresinizi görür ve yanıtta bu adresi bildirir. Paketlerde sizin veya telefonunuz hakkında hiçbir şey yoktur.</li>
+            <li>Konum, kişiler, dosyalar, ekran üstü katman, VPN veya kullanım erişimi gerekmez.</li>
+            <li>PDF yalnızca siz paylaşırsanız telefondan çıkar.</li>
         </ul>
 
         <h3>Hakkında</h3>
-        <p>Game Ready Buddy v1.10 (Build 12)</p>
+        <p>Game Ready Buddy v1.11 (Derleme 13)</p>
         <p>Yayıncı: AppStack Studio</p>
 
         <h3>⚡ NEDEN GAME READY BUDDY</h3>
@@ -245,7 +246,7 @@
             </tr>
             <tr>
                 <td>Telefonum ısındığında yavaşlıyor mu?</td>
-                <td>"Cooling" veya "boost" düğmeleri</td>
+                <td>"Soğutma" veya "hızlandırma" düğmeleri</td>
                 <td><strong>5 dakika boyunca ölçülen hız, pil sıcaklığı ve Android'in ısı düzeyi</strong></td>
             </tr>
             <tr>
@@ -274,33 +275,22 @@
         </ul>
     </div>
 
+    <h2>Tanıtım videosu</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/tr-game-ready-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/tr-game-ready-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Uygulama Ekran Görüntüleri Galerisi</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/tr-game-ready-buddy-ping.jpg" alt="Ping sekmesi">
-            <p><strong>1. Ping</strong><br>Ping, jitter, paket kaybı ve gecikme sıçramaları, her yanıt grafikte.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/game-ready-buddy-touch.jpg" alt="Touch testi">
-            <p><strong>2. Touch</strong><br>Tüm ekran bir ızgara olarak: yanıt veren her kare yeşil yanar.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/tr-game-ready-buddy-screen.jpg" alt="Screen sekmesi">
-            <p><strong>3. Screen</strong><br>Ekranınızın sunduğu yenileme hızları; test sonra her kareyi zamanlar.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/tr-game-ready-buddy-heat.jpg" alt="Heat sekmesi">
-            <p><strong>4. Heat</strong><br>Telefonun ısındıkça ne kadar yavaşladığı.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/tr-game-ready-buddy-report.jpg" alt="Report sekmesi">
-            <p><strong>5. Report</strong><br>Her testin en yeni sonucu, bir dereceyle.</p>
-        </div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/tr-game-ready-buddy-ping.jpg" alt="Ping"><p><strong>1. Ping</strong><br>Ping, jitter, paket kaybı ve gecikme sıçramaları, her yanıt grafikte.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/tr-game-ready-buddy-touch.jpg" alt="Dokunma"><p><strong>2. Dokunma</strong><br>Bütün ekran bir ızgara: yanıt veren her kare yeşil yanar.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/tr-game-ready-buddy-screen.jpg" alt="Ekran"><p><strong>3. Ekran</strong><br>Ekranınızın sunduğu yenileme hızları; test sonra her kareyi ölçer.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/tr-game-ready-buddy-heat.jpg" alt="Isı"><p><strong>4. Isı</strong><br>Telefonun ısındıkça ne kadar yavaşladığı.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/game-ready-buddy/tr-game-ready-buddy-report.jpg" alt="Rapor"><p><strong>5. Rapor</strong><br>Her testin en yeni sonucu, bir dereceyle.</p></div>
     </div>
-    <p style="font-size: 13px; color: #94A3B8;">Ekran görüntüleri: Samsung Galaxy S24'te gerçek ölçümler.</p>
+    <p style="font-size: 13px; color: #94A3B8;">Ekran görüntüleri: Türkçe Game Ready Buddy. Ping, ekran ve ısı: gerçek ölçümler. Dokunma testi: örnek.</p>
 
     <div class="section-box" style="margin-top: 20px;">
         <h3>📚 Makaleler &amp; Rehberler</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/2-4-ghz-or-5-ghz-wifi-for-mobile-gaming.html" style="color: inherit; font-weight: bold; text-decoration: none;">Mobil Oyun İçin 2,4 GHz mi 5 GHz Wi-Fi mi: Hangi Bant?</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/why-does-my-game-lag-ping-jitter-packet-loss.html" style="color: inherit; font-weight: bold; text-decoration: none;">Oyunum Neden Gecikiyor? Ping, Jitter ve Paket Kaybı Açıklandı</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" style="color: inherit; font-weight: bold; text-decoration: none;">Telefonunuz Çevrimiçi Oyunlara Hazır mı? Ping, Dokunma, Ekran ve Isı Açıklandı</a></p>
     </div>
