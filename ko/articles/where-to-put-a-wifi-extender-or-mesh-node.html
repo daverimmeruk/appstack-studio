@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wi-Fi 확장기나 메시 노드는 어디에 둘까? (힌트: 음영 지역은 아닙니다) — AppStack Studio</title>
+    <meta name="description" content="확장기를 둘 때 가장 흔한 실수, dBm으로 신호를 측정해 알맞은 자리를 찾는 방법, 숫자의 의미.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Where to Put a Wi-Fi Extender or Mesh Node (Hint: Not in the Dead Zone)">
+    <meta property="og:description" content="The most common extender mistake, how to find the right spot by measuring signal in dBm, and what the numbers mean.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Where to Put a Wi-Fi Extender or Mesh Node (Hint: Not in the Dead Zone)",
+  "description": "The most common extender mistake, how to find the right spot by measuring signal in dBm, and what the numbers mean.",
+  "datePublished": "2026-12-21",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/where-to-put-a-wifi-extender-or-mesh-node.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Wi-Fi Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/where-to-put-a-wifi-extender-or-mesh-node.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/where-to-put-a-wifi-extender-or-mesh-node.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/where-to-put-a-wifi-extender-or-mesh-node.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/where-to-put-a-wifi-extender-or-mesh-node.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/where-to-put-a-wifi-extender-or-mesh-node.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/where-to-put-a-wifi-extender-or-mesh-node.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/where-to-put-a-wifi-extender-or-mesh-node.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/where-to-put-a-wifi-extender-or-mesh-node.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/where-to-put-a-wifi-extender-or-mesh-node.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/where-to-put-a-wifi-extender-or-mesh-node.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/where-to-put-a-wifi-extender-or-mesh-node.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/where-to-put-a-wifi-extender-or-mesh-node.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/where-to-put-a-wifi-extender-or-mesh-node.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/where-to-put-a-wifi-extender-or-mesh-node.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/where-to-put-a-wifi-extender-or-mesh-node.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/where-to-put-a-wifi-extender-or-mesh-node.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/where-to-put-a-wifi-extender-or-mesh-node.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/where-to-put-a-wifi-extender-or-mesh-node.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/where-to-put-a-wifi-extender-or-mesh-node.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/where-to-put-a-wifi-extender-or-mesh-node.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/where-to-put-a-wifi-extender-or-mesh-node.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/where-to-put-a-wifi-extender-or-mesh-node.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/where-to-put-a-wifi-extender-or-mesh-node.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/where-to-put-a-wifi-extender-or-mesh-node.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/where-to-put-a-wifi-extender-or-mesh-node.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/where-to-put-a-wifi-extender-or-mesh-node.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/where-to-put-a-wifi-extender-or-mesh-node.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+
+    <header>
+        <h1>Wi-Fi 확장기나 메시 노드는 어디에 둘까? (힌트: 음영 지역은 아닙니다)</h1>
+        <p>확장기를 둘 때 가장 흔한 실수, dBm으로 신호를 측정해 알맞은 자리를 찾는 방법, 숫자의 의미.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">🏠 스튜디오 홈</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/index.html">Wi-Fi Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>가장 흔한 실수</h2>
+<p>Wi-Fi가 안 되는 방이 있으면 바로 그 방에 확장기를 꽂고 싶어집니다. 하지만 확장기는 받은 신호만 전달할 수 있습니다. 음영 지역에서는 받는 신호가 거의 없으니 전달하는 신호도 거의 없습니다.</p>
+<h2>신호가 아직 좋은 중간 지점에 두세요</h2>
+<p>확장기나 메시 노드는 <strong>공유기와 신호가 약한 곳의 중간쯤,</strong> 신호가 아직 <strong>양호 이상</strong>인 곳에 두세요. 그러면 전달할 강한 신호가 있고, 확장기의 신호가 필요한 방까지 닿습니다.</p>
+<h2>짐작하지 말고 측정하세요</h2>
+<p>Wi-Fi 신호는 <strong>dBm</strong>으로 측정합니다. 0에 가까울수록 강합니다. 대략적인 기준:</p>
+<table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>dBm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>우수: 공유기 바로 옆</td>
+<td>-46 이상</td>
+</tr>
+<tr>
+<td>강함</td>
+<td>-55 ~ -47</td>
+</tr>
+<tr>
+<td>양호</td>
+<td>-70 ~ -56</td>
+</tr>
+<tr>
+<td>약함</td>
+<td>-70보다 약함</td>
+</tr>
+<tr>
+<td>음영 지역</td>
+<td>-80보다 약함</td>
+</tr>
+</tbody>
+</table>
+<p>휴대폰을 들고 공유기에서 신호가 약한 방 쪽으로 걸으면서 신호가 양호에서 약함으로 떨어지는 곳을 확인하세요. 그 지점 바로 앞이 확장기를 시험해 보기 좋은 자리입니다.</p>
+<p>실제 속도는 공유기, 간섭, 네트워크를 함께 쓰는 기기 수에도 좌우되므로, 무언가를 옮긴 뒤에는 다시 확인하세요.</p>
+<h2>휴대폰으로 하기</h2>
+<p><a href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/index.html">Wi-Fi Buddy</a>는 연결된 네트워크의 실시간 신호를 dBm과 커버리지 점수로 보여 줍니다. Cell Tower Finder, CellCoverage와 같은 커버리지 계산을 사용합니다. 신호가 약하면 알려 주고, 음영 지역에서는 확장기나 메시 노드를 권합니다. 주변 네트워크가 어떤 채널을 쓰는지도 보여 줍니다. 모든 숫자는 Android 자체의 Wi-Fi 측정값입니다. Wi-Fi 스캔에는 Android 위치 권한이 필요하지만, Wi-Fi Buddy는 위치를 저장하거나 전송하지 않습니다.</p>
+        <div class="cta">
+            <p><strong>Wi-Fi Buddy</strong>는 Google Play에 있습니다.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play에서 받기</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/index.html">Wi-Fi Buddy 전체 사용 가이드 읽기</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">스튜디오 홈</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ko/wifi-buddy/index.html">Wi-Fi Buddy</a>
+    </footer>
+
+</body>
+</html>

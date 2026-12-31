@@ -19,6 +19,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #48CAE4; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #00B4D8; border: 1px solid #00B4D8; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #00B4D8; color: #0A192F; }
@@ -104,8 +105,8 @@
     </script>
     <h1>📶 Wi-Fi Buddy — Manuale utente</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versione internazionale</p>
-    <p class="app-lang-note">L'app è in inglese. I nomi dei pulsanti e delle schede sono mostrati qui in inglese, come li vedrai nell'app.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/wifi-buddy-feature-banner.png" alt="Banner delle funzioni di Wi-Fi Buddy" class="banner-img">
+    <p class="app-lang-note">Questa app è in italiano: imposta il telefono, o solo questa app, in italiano (Impostazioni › App › Wi-Fi Buddy › Lingua). I nomi dei pulsanti e delle schermate sono indicati qui come li vedi nell'app.</p>
+    <img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/it-wifi-buddy-feature-banner.png" alt="Banner delle funzioni di Wi-Fi Buddy" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/it/index.html">&larr; Torna a AppStack Studio</a></p>
     <div class="btn-group">
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy&amp;hl=it" class="btn">▶️ Scaricalo su Google Play</a>
@@ -119,126 +120,126 @@
         <p>Come funziona Wi-Fi Buddy, passo dopo passo</p>
 
         <h3>Cosa fa Wi-Fi Buddy</h3>
-        <p>Wi-Fi Buddy mostra ciò che misura il tuo telefono: le reti Wi-Fi che sente, i canali che usano, e il segnale dal vivo della rete a cui sei connesso. Ogni numero viene dalle letture Wi-Fi di Android stesso.</p>
-        <p>Non può rendere il tuo Wi-Fi più veloce da solo. Ti aiuta a vedere dove il segnale è debole e quali canali sono affollati, così puoi spostare il router, cambiarne il canale nelle impostazioni del router, o scegliere un punto migliore.</p>
-        <p>Per conservare questo manuale, tocca 📤 Share the manual in alto nella scheda Manual: crea un PDF da salvare, inviare per email o stampare.</p>
+        <p>Wi-Fi Buddy mostra ciò che misura il telefono: le reti Wi-Fi che riesce a sentire, i canali che usano e il segnale dal vivo della rete a cui sei connesso. Ogni numero viene dalle letture Wi-Fi di Android.</p>
+        <p>Non può rendere da solo più veloce il tuo Wi-Fi. Ti aiuta a vedere dove il segnale è debole e quali canali sono affollati, così puoi spostare il router, cambiarne il canale nelle sue impostazioni o scegliere un punto migliore.</p>
+        <p>Per conservare questo manuale, tocca 📤 Condividi il manuale in cima alla scheda Manuale: crea un PDF da salvare, inviare per email o stampare.</p>
 
         <h3>Perché chiede la posizione</h3>
-        <p>Android dà l'elenco delle reti Wi-Fi vicine solo alle app con il permesso di posizione precisa, e solo mentre la Posizione è attiva. È una regola di Android per ogni app Wi-Fi.</p>
+        <p>Android fornisce l'elenco delle reti Wi-Fi vicine solo alle app con l'autorizzazione alla posizione precisa, e solo quando la Posizione è attiva. È la regola di Android per tutte le app Wi-Fi.</p>
         <ul>
-            <li>La mappa in fondo a Networks mostra dove ti trovi, solo su questo telefono. Wi-Fi Buddy non salva né invia mai la tua posizione.</li>
-            <li>Se consenti solo la posizione approssimativa, Android non dà risultati di scansione: la scheda in alto spiega come attivare la posizione precisa.</li>
-            <li>Senza il permesso, la scheda Signal può comunque mostrare il segnale della tua connessione, ma Android nasconde il nome della rete.</li>
+            <li>La mappa in fondo a Reti mostra dove ti trovi, solo su questo telefono. Wi-Fi Buddy non salva e non invia mai la tua posizione.</li>
+            <li>Se consenti solo la posizione approssimativa, Android non fornisce i risultati delle scansioni: il riquadro in alto spiega come attivare la posizione precisa.</li>
+            <li>Senza l'autorizzazione, la scheda Segnale può comunque mostrare il segnale della tua connessione, ma Android nasconde il nome della rete.</li>
         </ul>
 
-        <h3>Scheda Networks</h3>
+        <h3>Scheda Reti</h3>
         <ul>
-            <li>Ogni rete che il tuo telefono ha sentito, dalla più forte, con il suo segnale in dBm, banda (2.4, 5 o 6 GHz), canale, larghezza del canale, sicurezza e standard Wi-Fi (da Wi-Fi 4 a 7, su Android 11 e successivi).</li>
+            <li>Tutte le reti che il telefono ha sentito, dalla più forte, con segnale in dBm, banda (2.4, 5 o 6 GHz), canale, larghezza del canale, sicurezza e standard Wi-Fi (da Wi-Fi 4 a 7, su Android 11 e versioni successive).</li>
             <li>★ indica la rete a cui sei connesso.</li>
-            <li>Tocca un pulsante di banda per mostrare solo quella banda.</li>
-            <li>🔄 Scan chiede ad Android una nuova scansione. Android permette a un'app 4 scansioni ogni 2 minuti, quindi Wi-Fi Buddy scansiona anche da solo ogni 40 secondi mentre Networks o Channels è aperto, e ti dice quando è consentita la prossima scansione.</li>
-            <li>La riga sopra l'elenco dice di quando sono i risultati. «Heard 1 min ago» significa che Android non ha sentito quella rete nell'ultima scansione.</li>
-            <li>Mentre la scheda in alto mostra un problema (Wi-Fi spento, modalità aereo, Posizione spenta o nessun permesso), l'elenco è vuoto: nessun vecchio risultato viene mostrato come se fosse attuale.</li>
-            <li>⭐ Share (Pro): il rapporto PDF da salvare, inviare per email o stampare, oppure un CSV per un foglio di calcolo.</li>
-            <li>Una rete nascosta compare come «(hidden network)».</li>
-            <li>La mappa in fondo (scorri oltre l'elenco) mostra dove ti trovi (GPS) con la tua rete Wi-Fi e il suo segnale sul segnaposto. Si centra su di te una volta; trascina e ingrandisci liberamente, e tocca ◎ per centrarti di nuovo. «Waiting for GPS…» significa che non c'è ancora una posizione. Mappa © OpenStreetMap contributors.</li>
-            <li>Se le immagini della mappa non si possono scaricare, un messaggio lo dice sopra la mappa (vedi No map? più sotto).</li>
+            <li>Tocca il pulsante di una banda per mostrare solo quella.</li>
+            <li>🔄 Scansiona chiede ad Android una nuova scansione. Android consente a un'app 4 scansioni ogni 2 minuti, quindi Wi-Fi Buddy fa anche una scansione da solo ogni 40 secondi mentre Reti o Canali è aperta, e ti dice quando è consentita la prossima.</li>
+            <li>La riga sopra l'elenco dice a quando risalgono i risultati. "Sentita 1 min fa" significa che Android non ha sentito quella rete nell'ultima scansione.</li>
+            <li>Finché il riquadro in alto segnala un problema (Wi-Fi disattivato, modalità aereo, Posizione disattivata o nessuna autorizzazione), l'elenco è vuoto: i vecchi risultati non vengono mostrati come se fossero attuali.</li>
+            <li>⭐ Condividi (Pro): il report PDF da salvare, inviare per email o stampare, oppure un CSV per un foglio di calcolo.</li>
+            <li>Una rete nascosta appare come "(rete nascosta)".</li>
+            <li>La mappa in fondo (scorri oltre l'elenco) mostra dove ti trovi (GPS), con la tua rete Wi-Fi e il suo segnale sul segnaposto. Si centra su di te una volta; trascinala e ingrandiscila liberamente, e tocca ◎ per centrarla di nuovo su di te. "In attesa del GPS…" significa che la posizione non è ancora disponibile. Mappa © collaboratori di OpenStreetMap.</li>
+            <li>Se le immagini della mappa non si possono scaricare, un messaggio sopra la mappa lo segnala (vedi Niente mappa? più sotto).</li>
         </ul>
 
-        <h3>Livelli di segnale (Coverage score)</h3>
-        <p>dBm indica quanto forte il segnale raggiunge il tuo telefono: più vicino a 0 è più forte. Wi-Fi Buddy lo valuta con lo stesso calcolo Coverage di Cell Tower Finder e CellCoverage: Coverage score = (dBm + 100), contato da 0 a 60 come da 0 a 100%, mantenuto tra 10% e 98%.</p>
+        <h3>Livelli di segnale (punteggio di copertura)</h3>
+        <p>I dBm indicano quanto è forte il segnale che arriva al telefono: più è vicino a 0, più è forte. Wi-Fi Buddy lo valuta con lo stesso calcolo della copertura di Cell Tower Finder e CellCoverage: punteggio di copertura = (dBm + 100), con i valori da 0 a 60 contati come 0-100%, mantenuto tra il 10% e il 98%.</p>
         <ul>
-            <li>🌟 Excellent: 90% o più (-46 dBm o meglio). Nella scheda Signal lampeggia in verde: sei proprio accanto al router.</li>
-            <li>🟢 Strong: da 75 a 89% (da -55 a -47 dBm), verde fisso.</li>
-            <li>🟡 Good: da 50 a 74% (da -70 a -56 dBm).</li>
-            <li>🔴 Weak: sotto il 50% (più debole di -70 dBm).</li>
+            <li>🌟 Eccellente: 90% o più (-46 dBm o meglio). Nella scheda Segnale lampeggia in verde: sei proprio accanto al router.</li>
+            <li>🟢 Forte: dal 75 all'89% (da -55 a -47 dBm), verde fisso.</li>
+            <li>🟡 Buono: dal 50 al 74% (da -70 a -56 dBm).</li>
+            <li>🔴 Debole: sotto il 50% (più debole di -70 dBm).</li>
         </ul>
         <p>Quando il tuo segnale è rosso, Wi-Fi Buddy dà lo stesso consiglio di CellCoverage:</p>
         <ul>
-            <li>Da -71 a -80 dBm: «⚠️ WEAK SIGNAL. A WI-FI EXTENDER / MESH NODE MAY HELP HERE.»</li>
-            <li>Più debole di -80 dBm (una zona morta): «⚠️ WEAK SIGNAL DEAD-ZONE! FITMENT OF A WI-FI EXTENDER / MESH NODE RECOMMENDED HERE.»</li>
+            <li>Da -71 a -80 dBm: "⚠️ SEGNALE DEBOLE. QUI UN RIPETITORE / NODO MESH WI-FI PUÒ AIUTARE."</li>
+            <li>Più debole di -80 dBm (una zona morta): "⚠️ ZONA MORTA CON SEGNALE DEBOLE! QUI È CONSIGLIATO INSTALLARE UN RIPETITORE / NODO MESH WI-FI."</li>
         </ul>
-        <p>Metti il ripetitore / nodo mesh circa a metà strada tra il router e il punto debole, dove il segnale è ancora Good o migliore, così ha un segnale forte da trasmettere.</p>
+        <p>Metti il ripetitore / nodo mesh circa a metà strada tra il router e il punto debole, dove il segnale è ancora Buono o migliore, così ha un segnale forte da trasmettere.</p>
         <p>La velocità reale dipende anche dal router, dalle interferenze e da quanti dispositivi condividono la rete.</p>
 
-        <h3>Scheda Channels</h3>
+        <h3>Scheda Canali</h3>
         <ul>
-            <li>Il grafico disegna ogni rete come una collina sui canali che usa, alta quanto il suo segnale. La tua rete è disegnata in blu scuro con ★. Ogni nome sta accanto alla sua collina; una linea sottile unisce un nome che ha dovuto spostarsi per fare spazio.</li>
+            <li>Il grafico disegna ogni rete come una collina sopra i canali che usa, alta quanto il suo segnale. La tua rete è in blu scuro con ★. Ogni nome sta accanto alla propria collina; una linea sottile collega i nomi che si sono dovuti spostare per fare spazio.</li>
             <li>Sotto il grafico: quante altre reti usano gli stessi canali della tua, e il canale o i canali con meno reti sentite.</li>
-            <li>Sui 2.4 GHz confronta i canali 1, 6 e 11, che non si sovrappongono tra loro. Sui 5 e 6 GHz elenca i canali in uso.</li>
+            <li>Sui 2,4 GHz confronta i canali 1, 6 e 11, che non si sovrappongono tra loro. Sui 5 e 6 GHz elenca i canali in uso.</li>
         </ul>
-        <p>È solo ciò che il tuo telefono ha sentito dove si trova ora. Il tuo router può sentire reti diverse, quindi «fewest networks heard» è un suggerimento, non una garanzia. Per cambiare canale, usa le impostazioni o l'app del tuo router.</p>
+        <p>Questo è solo ciò che il telefono ha sentito dove si trova ora. Il router può sentire reti diverse, quindi "meno reti sentite" è un'indicazione, non una garanzia. Per cambiare canale, usa le impostazioni o l'app del router.</p>
 
-        <h3>Scheda Signal</h3>
+        <h3>Scheda Segnale</h3>
         <ul>
-            <li>Il segnale dal vivo della tua rete connessa in dBm, il suo Coverage score e livello (🌟 Excellent lampeggia in verde), e un grafico degli ultimi 90 secondi.</li>
-            <li>Quando il segnale è rosso, il consiglio sul ripetitore / nodo mesh compare sotto il livello (vedi Livelli di segnale).</li>
+            <li>Il segnale dal vivo in dBm della rete a cui sei connesso, il suo punteggio di copertura e il livello (🌟 Eccellente lampeggia in verde) e un grafico degli ultimi 90 secondi.</li>
+            <li>Quando il segnale è rosso, sotto il livello appare il consiglio sul ripetitore / nodo mesh (vedi Livelli di segnale).</li>
             <li>Quando il Wi-Fi si disconnette, il grafico ricomincia: le letture precedenti non vengono conservate.</li>
-            <li>Banda, canale, velocità del collegamento (invio e ricezione dove Android le dà), standard Wi-Fi, BSSID del router, indirizzo IP del telefono, IP del router (gateway) e DNS.</li>
+            <li>Banda, canale, velocità del collegamento (in invio e in ricezione, se Android le fornisce), standard Wi-Fi, BSSID del router, indirizzo IP del telefono, IP del router (gateway) e DNS.</li>
         </ul>
-        <p>Android aggiorna il segnale ogni pochi secondi. La velocità del collegamento è il collegamento radio tra telefono e router, non la velocità del tuo internet.</p>
+        <p>Android aggiorna il segnale ogni pochi secondi. La velocità del collegamento è quella radio tra telefono e router, non la velocità di Internet.</p>
 
-        <h3>⭐ Scheda Rooms (Pro)</h3>
+        <h3>⭐ Scheda Stanze (Pro)</h3>
         <p>Trova la stanza con il Wi-Fi più forte:</p>
-        <p>1. Mettiti dove useresti il Wi-Fi e tocca 📏 Measure this room.</p>
-        <p>2. Scegli o digita il nome di una stanza e tocca Start. Stai fermo per 10 secondi: Wi-Fi Buddy legge il segnale della tua rete connessa una volta al secondo.</p>
+        <p>1. Mettiti dove useresti il Wi-Fi e tocca 📏 Misura questa stanza.</p>
+        <p>2. Scegli o scrivi il nome di una stanza e tocca Avvia. Resta fermo per 10 secondi: Wi-Fi Buddy legge il segnale della rete a cui sei connesso una volta al secondo.</p>
         <p>3. Ripeti nelle altre stanze.</p>
-        <p>Le stanze sono ordinate in base alla mediana delle loro 10 letture (il valore centrale, come il Blueprint di CellCoverage), con il Coverage score e il livello. 🏆 indica la più forte tra le stanze che hai misurato. Se le stanze sono entro 2 dB l'una dall'altra, Wi-Fi Buddy dice che sono troppo vicine per decidere. Misurare di nuovo una stanza con lo stesso nome sostituisce la sua lettura. Se le stanze sono state misurate su reti o bande diverse, lo dice.</p>
-        <p>Una stanza rossa mostra in rosso il consiglio sul ripetitore / nodo mesh, e così fa il rapporto PDF.</p>
+        <p>Le stanze sono ordinate in base alla mediana delle loro 10 letture (il valore centrale, come nella Planimetria di CellCoverage), con il punteggio di copertura e il livello. 🏆 indica la più forte tra le stanze che hai misurato. Se tra le stanze ci sono al massimo 2 dB di differenza, Wi-Fi Buddy dice che sono troppo vicine per decidere. Se misuri di nuovo una stanza con lo stesso nome, la nuova lettura sostituisce la precedente. Se le stanze sono state misurate su reti o bande diverse, l'app lo segnala.</p>
+        <p>Una stanza rossa mostra in rosso il consiglio sul ripetitore / nodo mesh, e lo stesso fa il report PDF.</p>
 
         <h3>🧪 Demo</h3>
-        <p>Tocca 🧪 Try the demo (scheda Manual, o la scheda in alto quando Wi-Fi Buddy non riesce a scansionare) per vedere ogni schermata con reti di esempio, una connessione di esempio e stanze di esempio. Una striscia gialla dice DEMO: sample data, not measured, e anche le esportazioni fatte nella demo dicono DEMO.</p>
-        <p>Nella demo puoi provare gratis l'elenco Rooms, 📤 Share, il CSV e il rapporto PDF. Misurare le stanze e salvare le scansioni usano il tuo vero Wi-Fi, quindi richiedono la demo disattivata. Tocca Exit demo per tornare al tuo vero Wi-Fi.</p>
-        <p>Dopo aver acquistato Pro, Wi-Fi Buddy non offre più la demo, e questa parte del Manual è nascosta.</p>
+        <p>Tocca 🧪 Prova la demo (scheda Manuale, o il riquadro in alto quando Wi-Fi Buddy non può fare scansioni) per vedere ogni schermata con reti di esempio, una connessione di esempio e stanze di esempio. Una striscia gialla dice DEMO: dati di esempio, non misurati, e anche le esportazioni fatte nella demo riportano DEMO.</p>
+        <p>Nella demo puoi provare gratis l'elenco Stanze, 📤 Condividi, il CSV e il report PDF. Per misurare le stanze e salvare le scansioni serve il tuo vero Wi-Fi, quindi la demo deve essere disattivata. Tocca Esci dalla demo per tornare al tuo vero Wi-Fi.</p>
+        <p>Dopo l'acquisto di Pro, Wi-Fi Buddy non offre più la demo e questa parte del Manuale viene nascosta.</p>
 
-        <h3>📄 Formato carta del PDF: A4 o Letter</h3>
-        <p>Il rapporto PDF e il PDF del manuale sono pensati per carta A4 o Letter.</p>
-        <p>📄 Paper: A4 o Letter è il pulsante sotto questa sezione nella scheda Manual. Viene impostato in base alla tua regione; toccalo per cambiarlo. Entrambi i PDF usano il formato carta mostrato.</p>
+        <h3>📄 Carta del PDF: A4 o Letter</h3>
+        <p>Il report PDF e il PDF del manuale sono creati per carta A4 o Letter.</p>
+        <p>📄 Carta: A4 o Letter è il pulsante sotto questa sezione nella scheda Manuale. È impostato in base alla tua regione; toccalo per cambiarlo. Entrambi i PDF usano la carta indicata qui.</p>
 
         <h3>⭐ Pro</h3>
-        <p>Pro è un unico pagamento per sempre. Nessun abbonamento.</p>
+        <p>Pro è un unico pagamento a vita. Nessun abbonamento.</p>
         <ul>
-            <li>Confronto delle stanze (scheda Rooms)</li>
-            <li>⭐ Salva una scansione e riguardala più tardi con 📂 Saved (una scansione salvata si può eliminare dal suo banner)</li>
+            <li>Confronto delle stanze (scheda Stanze)</li>
+            <li>⭐ Salva una scansione e riguardala in seguito con 📂 Salvate (una scansione salvata si può eliminare dal suo banner)</li>
             <li>Esportazione CSV di reti e stanze, per un foglio di calcolo</li>
-            <li>Rapporto PDF della tua connessione, stanze e reti, da salvare, inviare per email o stampare (📤 Share in Networks, o PDF in Rooms)</li>
+            <li>Report PDF di connessione, stanze e reti, da salvare, inviare per email o stampare (📤 Condividi in Reti, oppure PDF in Stanze)</li>
         </ul>
-        <p>Tocca GO PRO in alto. Lo hai già acquistato, o hai un telefono nuovo con lo stesso account Google? Tocca Restore purchase.</p>
+        <p>Tocca PASSA A PRO in alto. L'hai già acquistato, o hai un nuovo telefono con lo stesso account Google? Tocca Ripristina acquisto.</p>
 
         <h3>La tua privacy</h3>
         <ul>
-            <li>Scansioni, scansioni salvate e letture delle stanze sono conservate solo su questo telefono. Non vengono salvate nei backup e l'app non le invia mai da nessuna parte.</li>
-            <li>La tua posizione viene mostrata solo sulla mappa su questo telefono. Wi-Fi Buddy non la salva né la invia mai.</li>
-            <li>Le immagini della mappa vengono da OpenStreetMap tramite internet: come per ogni mappa, il loro server vede quale area della mappa viene scaricata, non i tuoi dati Wi-Fi.</li>
-            <li>Le tue scansioni, stanze e dati Wi-Fi lasciano il telefono solo se tocchi 📤 Share, CSV o PDF e condividi tu il file.</li>
-            <li>Non servono account, login o password.</li>
+            <li>Le scansioni, le scansioni salvate e le letture delle stanze sono conservate solo su questo telefono. Non vengono inserite nei backup e l'app non le invia mai da nessuna parte.</li>
+            <li>La tua posizione viene mostrata solo sulla mappa di questo telefono. Wi-Fi Buddy non la salva e non la invia mai.</li>
+            <li>Le immagini della mappa vengono da OpenStreetMap tramite Internet: come per qualsiasi mappa, il loro server vede quale zona della mappa viene scaricata, non i dati del tuo Wi-Fi.</li>
+            <li>Le scansioni, le stanze e i dati del Wi-Fi lasciano il telefono solo se tocchi 📤 Condividi, CSV o PDF e condividi tu il file.</li>
+            <li>Non servono account, accesso o password.</li>
         </ul>
 
         <h3>Non vedi le reti?</h3>
         <ul>
-            <li>La scheda in alto chiede qualcosa? Segui le indicazioni: permesso di posizione (precisa), Posizione attiva, Wi-Fi attivo.</li>
-            <li>La modalità aereo spegne il Wi-Fi. Puoi riaccendere il Wi-Fi mentre la modalità aereo resta attiva.</li>
-            <li>Hai appena consentito il permesso? Tocca 🔄 Scan.</li>
-            <li>«Next scan in …s»: il limite di Android di 4 scansioni ogni 2 minuti. L'elenco mostra comunque gli ultimi risultati di Android.</li>
-            <li>Alcune reti compaiono solo in alcune scansioni, soprattutto quelle deboli. Scansiona di nuovo un po' più tardi.</li>
-            <li>Un dispositivo senza Wi-Fi (alcuni tablet, computer e cuffie) non può sentire alcuna rete: la scheda in alto lo dice. La demo funziona comunque.</li>
+            <li>Il riquadro in alto chiede qualcosa? Segui le indicazioni: autorizzazione alla posizione (precisa), Posizione attiva, Wi-Fi attivo.</li>
+            <li>La modalità aereo spegne il Wi-Fi. Puoi riattivare il Wi-Fi lasciando attiva la modalità aereo.</li>
+            <li>Hai appena concesso l'autorizzazione? Tocca 🔄 Scansiona.</li>
+            <li>"Prossima scansione tra … s": è il limite di Android di 4 scansioni ogni 2 minuti. L'elenco mostra comunque i risultati più recenti di Android.</li>
+            <li>Alcune reti compaiono solo in alcune scansioni, soprattutto quelle deboli. Riprova la scansione un po' più tardi.</li>
+            <li>Un dispositivo senza Wi-Fi (alcuni tablet, computer e visori) non può sentire nessuna rete: il riquadro in alto lo segnala. La demo funziona comunque.</li>
         </ul>
 
         <h3>Niente mappa?</h3>
-        <p>Le immagini della mappa vengono da OpenStreetMap (tile.openstreetmap.org), quindi richiedono internet. Se non si possono scaricare, la mappa resta una griglia vuota e un messaggio lo dice sopra di essa.</p>
+        <p>Le immagini della mappa vengono da OpenStreetMap (tile.openstreetmap.org), quindi serve Internet. Se non si possono scaricare, la mappa resta una griglia vuota e un messaggio sopra la mappa lo segnala.</p>
         <ul>
-            <li>Controlla la tua connessione a internet.</li>
-            <li>Un blocco pubblicità, una VPN o un DNS privato possono bloccare la mappa. Consenti tile.openstreetmap.org al suo interno, oppure disattivalo per Wi-Fi Buddy.</li>
-            <li>Il messaggio sparisce da solo quando la mappa torna raggiungibile (Wi-Fi Buddy controlla ogni 30 secondi).</li>
+            <li>Controlla la connessione Internet.</li>
+            <li>Un ad blocker, una VPN o un DNS privato possono bloccare la mappa. Consenti tile.openstreetmap.org nelle loro impostazioni, oppure disattivali per Wi-Fi Buddy.</li>
+            <li>Il messaggio scompare da solo quando la mappa è di nuovo raggiungibile (Wi-Fi Buddy controlla ogni 30 secondi).</li>
         </ul>
-        <p>Tutto il resto in Wi-Fi Buddy funziona senza la mappa.</p>
+        <p>Tutto il resto in Wi-Fi Buddy funziona anche senza la mappa.</p>
 
         <h3>Informazioni</h3>
-        <p>Wi-Fi Buddy v1.15 (Build 16)</p>
+        <p>Wi-Fi Buddy v1.16 (Build 17)</p>
         <p>Editore: AppStack Studio</p>
 
         <h3>⚡ PERCHÉ WI-FI BUDDY</h3>
-        <p>Wi-Fi Buddy mostra ciò che misura il tuo telefono, valutato con lo stesso calcolo Coverage di Cell Tower Finder e CellCoverage, e ti dice chiaramente cosa Android permette e cosa no.</p>
+        <p>Wi-Fi Buddy mostra ciò che misura il tuo telefono, valutato con lo stesso calcolo di copertura di Cell Tower Finder e CellCoverage, e ti dice chiaramente cosa Android permette e cosa no.</p>
 
         <table class="rival-table">
             <tr>
@@ -249,17 +250,17 @@
             <tr>
                 <td>Segnale di ogni rete vicina</td>
                 <td>Solo barre del segnale</td>
-                <td><strong>dBm misurati, Coverage score e livello per ogni rete</strong></td>
+                <td><strong>dBm misurati, punteggio di copertura e livello per ogni rete</strong></td>
             </tr>
             <tr>
                 <td>Quali canali sono affollati</td>
                 <td>Non mostrate</td>
-                <td><strong>Grafico dei canali e «fewest networks heard here»</strong></td>
+                <td><strong>Grafico dei canali e «Canali con meno reti sentite qui»</strong></td>
             </tr>
             <tr>
                 <td>Segnale dal vivo mentre giri per casa</td>
                 <td>Non mostrate</td>
-                <td><strong>dBm dal vivo, grafico di 90 secondi, verde lampeggiante quando Excellent</strong></td>
+                <td><strong>dBm dal vivo, grafico di 90 secondi, verde lampeggiante quando Eccellente</strong></td>
             </tr>
             <tr>
                 <td>Confronto stanza per stanza</td>
@@ -281,35 +282,27 @@
         <h3>⚠️ AVVISO IMPORTANTE</h3>
         <ul>
             <li>Wi-Fi Buddy mostra ciò che questo telefono ha misurato, dove si trovava in quel momento. I livelli del segnale cambiano quando ti muovi, e altri dispositivi o il tuo router possono sentire reti diverse.</li>
-            <li>Wi-Fi Buddy non può rendere il tuo Wi-Fi più veloce da solo e non può cambiare le impostazioni del tuo router. «Fewest networks heard» è un suggerimento, non una garanzia.</li>
+            <li>Wi-Fi Buddy non può rendere il tuo Wi-Fi più veloce da solo e non può cambiare le impostazioni del tuo router. «Canali con meno reti sentite qui» è un suggerimento, non una garanzia.</li>
             <li>La velocità del collegamento è il collegamento radio tra telefono e router, non la velocità del tuo internet.</li>
             <li>I nomi delle reti mostrati nell'app sono trasmessi dalle reti intorno a te. Wi-Fi Buddy non è affiliato ad alcun produttore di router o fornitore di banda larga.</li>
         </ul>
     </div>
 
+    <h2>Video di presentazione</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/it-wifi-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/it-wifi-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galleria degli screenshot</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/it-wifi-buddy-networks.jpg" alt="Networks">
-            <p><strong>1. Networks</strong><br>Ogni rete sentita, con il suo segnale, banda, canale e livello Coverage, e la mappa.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/it-wifi-buddy-channels.jpg" alt="Channels">
-            <p><strong>2. Channels</strong><br>Ogni rete disegnata sui suoi canali, e le reti meno sentite.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/it-wifi-buddy-signal.jpg" alt="Signal">
-            <p><strong>3. Signal</strong><br>Il tuo segnale dal vivo, Coverage score e grafico: verde lampeggiante quando Excellent.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/it-wifi-buddy-rooms.jpg" alt="Rooms">
-            <p><strong>4. Rooms (Pro)</strong><br>Stanze ordinate per segnale mediano.</p>
-        </div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/it-wifi-buddy-networks.jpg" alt="Reti"><p><strong>1. Reti</strong><br>Ogni rete sentita, con segnale, banda, canale e copertura.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/it-wifi-buddy-channels.jpg" alt="Canali"><p><strong>2. Canali</strong><br>Ogni rete disegnata sui suoi canali, e i canali con meno reti.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/it-wifi-buddy-signal.jpg" alt="Segnale"><p><strong>3. Segnale</strong><br>Il tuo segnale dal vivo, la copertura e il grafico: verde lampeggiante quando è Eccellente.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/it-wifi-buddy-rooms.jpg" alt="Stanze (Pro)"><p><strong>4. Stanze (Pro)</strong><br>Le stanze ordinate per segnale mediano.</p></div>
     </div>
-    <p style="font-size: 13px; color: #94A3B8;">Gli screenshot mostrano la demo integrata nell'app (dati di esempio, non misurati), con un luogo di esempio sulla mappa.</p>
+    <p style="font-size: 13px; color: #94A3B8;">Gli screenshot mostrano la demo integrata nell'app (dati di esempio, non misurati).</p>
 
     <div class="section-box" style="margin-top: 20px;">
         <h3>📚 Articoli e guide</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/where-to-put-a-wifi-extender-or-mesh-node.html" style="color: inherit; font-weight: bold; text-decoration: none;">Dove mettere un ripetitore Wi-Fi o un nodo mesh (indizio: non nella zona morta)</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-strong-is-my-wifi-dbm-explained.html" style="color: inherit; font-weight: bold; text-decoration: none;">Quanto è forte il mio Wi-Fi? Cosa significa dBm e qual è una buona lettura</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/which-room-has-the-best-wifi-measure-each-room.html" style="color: inherit; font-weight: bold; text-decoration: none;">Quale stanza ha il Wi-Fi migliore? Misura ogni stanza in 10 secondi</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/wifi-slow-in-the-evening-crowded-channel.html" style="color: inherit; font-weight: bold; text-decoration: none;">Wi-Fi lento la sera? Come controllare se il tuo canale Wi-Fi è affollato</a></p>

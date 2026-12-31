@@ -104,8 +104,8 @@
     </script>
     <h1>📶 Wi-Fi Buddy — 用户手册</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国际版</p>
-    <p class="app-lang-note">应用是英文的。按钮和标签页的名称在这里保持英文，与你在应用中看到的一样。</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/wifi-buddy-feature-banner.png" alt="Wi-Fi Buddy 功能横幅" class="banner-img">
+    <p class="app-lang-note">本应用提供中文版：将手机或仅将本应用设为中文（设置 › 应用 › Wi-Fi Buddy › 语言）。这里的按钮和画面名称与您在应用中看到的一致（应用使用繁体字）。</p>
+    <img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/zh-wifi-buddy-feature-banner.png" alt="Wi-Fi Buddy 功能横幅" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/zh/index.html">&larr; 返回 AppStack Studio</a></p>
     <div class="btn-group">
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.wifibuddy&amp;hl=zh-CN" class="btn">▶️ 在 Google Play 上获取</a>
@@ -115,130 +115,130 @@
     </div>
 
     <div class="section-box" style="margin-top: 20px;">
-        <h2>📖 Wi-Fi Buddy Manual</h2>
+        <h2>📖 Wi-Fi Buddy 说明书</h2>
         <p>Wi-Fi Buddy 的工作原理，一步一步来</p>
 
-        <h3>Wi-Fi Buddy 能做什么</h3>
-        <p>Wi-Fi Buddy 显示你的手机测量到的内容：它能听到的 Wi-Fi 网络、它们使用的信道，以及你所连接的网络的实时信号。每个数字都来自 Android 自己的 Wi-Fi 读数。</p>
-        <p>它本身不能让你的 Wi-Fi 变快。它帮助你看出哪里信号弱、哪些信道拥挤，这样你就可以移动路由器、在路由器的设置里更改信道，或者换一个更好的位置。</p>
-        <p>想保存这份手册，请点 Manual 标签页顶部的 📤 Share the manual：它会生成一份 PDF，可保存、发邮件或打印。</p>
+        <h3>Wi-Fi Buddy 的功能</h3>
+        <p>Wi-Fi Buddy 会显示您手机测得的内容：它能侦测到的 Wi-Fi 网络、这些网络使用的频道，以及您所连网络的即时讯号。每个数字都来自 Android 本身的 Wi-Fi 读数。</p>
+        <p>它本身无法让您的 Wi-Fi 变快。它会帮您看出哪里讯号弱、哪些频道拥挤，让您可以移动路由器、在路由器设定中变更频道，或选择更好的位置。</p>
+        <p>若要保留这份说明书，请轻触「说明书」分页顶端的「📤 分享说明书」：会制作一份可储存、寄送电子邮件或列印的 PDF。</p>
 
-        <h3>为什么它要位置信息</h3>
-        <p>Android 只会把附近 Wi-Fi 网络的列表提供给拥有精确位置信息权限的应用，而且只在位置信息已打开时才提供。这是 Android 对每个 Wi-Fi 应用的规定。</p>
+        <h3>为什么需要位置</h3>
+        <p>Android 只会向拥有精确位置权限的应用提供附近的 Wi-Fi 网络清单，而且只有在「位置」开启时才提供。这是 Android 对所有 Wi-Fi 应用的规定。</p>
         <ul>
-            <li>Networks 底部的地图显示你所在的位置，只在这部手机上显示。Wi-Fi Buddy 从不保存或发送你的位置。</li>
-            <li>如果你只允许大致位置，Android 不会给出扫描结果：顶部的卡片会说明如何开启精确位置。</li>
-            <li>没有这项权限时，Signal 标签页仍然可以显示你连接的信号，但 Android 会隐藏网络的名称。</li>
+            <li>「网络」底部的地图只在这支手机上显示您的所在位置。Wi-Fi Buddy 绝不会储存或传送您的位置。</li>
+            <li>如果您只允许大概位置，Android 不会提供扫描结果：顶端的卡片会说明如何开启精确位置。</li>
+            <li>没有权限时，「讯号」分页仍可显示您连线的讯号，但 Android 会隐藏网络名称。</li>
         </ul>
 
-        <h3>Networks 标签页</h3>
+        <h3>「网络」分页</h3>
         <ul>
-            <li>你的手机听到的每个网络，信号最强的在前，附以 dBm 表示的信号、频段（2.4、5 或 6 GHz）、信道、信道宽度、安全类型和 Wi-Fi 标准（Wi-Fi 4 到 7，在 Android 11 及更新版本上）。</li>
-            <li>★ 标出你所连接的网络。</li>
-            <li>点按某个频段按钮，只显示该频段。</li>
-            <li>🔄 Scan 会请求 Android 进行一次新的扫描。Android 允许一个应用每 2 分钟扫描 4 次，所以在 Networks 或 Channels 打开时，Wi-Fi Buddy 也会每 40 秒自行扫描一次，并告诉你下一次扫描何时被允许。</li>
-            <li>列表上方的一行说明结果来自什么时候。“Heard 1 min ago”表示 Android 在最近一次扫描中没有听到那个网络。</li>
-            <li>当顶部的卡片显示出问题时（Wi-Fi 已关闭、飞行模式、位置信息已关闭或没有权限），列表是空的：不会把旧的结果当作当前结果显示。</li>
-            <li>⭐ Share（Pro）：可保存、发邮件或打印的 PDF 报告，或供电子表格使用的 CSV。</li>
-            <li>隐藏的网络显示为“(hidden network)”。</li>
-            <li>底部的地图（滚动到列表下方）显示你的位置（GPS），图钉上有你的 Wi-Fi 网络及其信号。它只会以你为中心定位一次；可以自由拖动和缩放，点按 ◎ 可再次以你为中心。“Waiting for GPS…”表示还没有定位。地图 © OpenStreetMap contributors。</li>
-            <li>如果地图图片无法下载，地图上方会显示一条消息说明（见下面的 No map?）。</li>
+            <li>手机侦测到的每个网络，由最强开始排列，并显示讯号（dBm）、频段（2.4、5 或 6 GHz）、频道、频道宽度、安全性和 Wi-Fi 标准（Wi-Fi 4 到 7，适用于 Android 11 以上版本）。</li>
+            <li>★ 标示您所连的网络。</li>
+            <li>轻触频段按钮即可只显示该频段。</li>
+            <li>「🔄 扫描」会要求 Android 进行新的扫描。Android 每 2 分钟允许应用扫描 4 次，因此在「网络」或「频道」开启时，Wi-Fi Buddy 也会每 40 秒自动扫描，并告诉您何时可以再次扫描。</li>
+            <li>清单上方的那一行会说明结果的时间。「1 分钟前侦测到」表示 Android 在最近一次扫描中没有侦测到该网络。</li>
+            <li>当顶端的卡片显示问题时（Wi-Fi 关闭、飞航模式、位置关闭或没有权限），清单会是空的：不会把旧结果当成目前结果显示。</li>
+            <li>⭐ 分享（Pro）：可储存、寄送电子邮件或列印的 PDF 报告，或供试算表使用的 CSV。</li>
+            <li>隐藏的网络会显示为「（隐藏的网络）」。</li>
+            <li>底部的地图（向下卷动到清单之后）会显示您的所在位置（GPS），图钉上有您的 Wi-Fi 网络及其讯号。地图只会将您置中一次；您可以自由拖曳和缩放，轻触 ◎ 即可再次置中。「正在等待 GPS…」表示尚未取得位置。地图 © OpenStreetMap 贡献者。</li>
+            <li>如果地图图片无法下载，地图上方会显示讯息（请见下方的「看不到地图？」）。</li>
         </ul>
 
-        <h3>信号级别（Coverage score）</h3>
-        <p>dBm 表示信号以多强的程度到达你的手机：越接近 0 越强。Wi-Fi Buddy 使用与 Cell Tower Finder 和 CellCoverage 相同的 Coverage 算法来评级：Coverage score = (dBm + 100)，把 0 到 60 折算为 0 到 100%，并限制在 10% 到 98% 之间。</p>
+        <h3>讯号等级（覆盖分数）</h3>
+        <p>dBm 表示到达手机的讯号有多强：越接近 0 越强。Wi-Fi Buddy 使用与 Cell Tower Finder 和 CellCoverage 相同的覆盖计算方式评等：覆盖分数 = (dBm + 100)，将 0 到 60 计为 0 到 100%，并保持在 10% 到 98% 之间。</p>
         <ul>
-            <li>🌟 Excellent：90% 或更高（-46 dBm 或更好）。在 Signal 标签页上它会闪烁绿色：你就在路由器旁边。</li>
-            <li>🟢 Strong：75 到 89%（-55 到 -47 dBm），稳定的绿色。</li>
-            <li>🟡 Good：50 到 74%（-70 到 -56 dBm）。</li>
-            <li>🔴 Weak：低于 50%（比 -70 dBm 更弱）。</li>
+            <li>🌟 优异：90% 以上（-46 dBm 或更强）。在「讯号」分页会闪烁绿色：您就在路由器旁边。</li>
+            <li>🟢 强：75 到 89%（-55 到 -47 dBm），持续绿色。</li>
+            <li>🟡 良好：50 到 74%（-70 到 -56 dBm）。</li>
+            <li>🔴 弱：低于 50%（弱于 -70 dBm）。</li>
         </ul>
-        <p>当你自己的信号是红色时，Wi-Fi Buddy 会给出与 CellCoverage 相同的建议：</p>
+        <p>当您自己的讯号为红色时，Wi-Fi Buddy 会提供与 CellCoverage 相同的建议：</p>
         <ul>
-            <li>-71 到 -80 dBm：“⚠️ WEAK SIGNAL. A WI-FI EXTENDER / MESH NODE MAY HELP HERE.”</li>
-            <li>比 -80 dBm 更弱（盲区）：“⚠️ WEAK SIGNAL DEAD-ZONE! FITMENT OF A WI-FI EXTENDER / MESH NODE RECOMMENDED HERE.”</li>
+            <li>-71 到 -80 dBm：「⚠️ 讯号弱。在这里使用 Wi-Fi 延伸器 / Mesh 节点可能有帮助。」</li>
+            <li>弱于 -80 dBm（讯号死角）：「⚠️ 讯号死角！建议在这里安装 Wi-Fi 延伸器 / Mesh 节点。」</li>
         </ul>
-        <p>把信号放大器/Mesh 节点放在路由器和信号弱的位置大约中间，在信号仍然为 Good 或更好的地方，这样它才有强信号可以转发。</p>
-        <p>实际速度还取决于路由器、干扰以及有多少设备共用这个网络。</p>
+        <p>请将延伸器 / Mesh 节点放在路由器与讯号弱的位置之间大约中间处，且讯号仍为「良好」以上的地方，让它有强讯号可以传递。</p>
+        <p>实际速度也取决于路由器、干扰，以及有多少装置共用网络。</p>
 
-        <h3>Channels 标签页</h3>
+        <h3>「频道」分页</h3>
         <ul>
-            <li>图表把每个网络画成一座横跨它所用信道的山丘，高度与它的信号一样。你的网络用深蓝色并带 ★ 绘制。每个名称紧挨着它自己的山丘；如果某个名称为了腾出位置而被移开，会有一条细线把它连起来。</li>
-            <li>图表下方：有多少其他网络使用与你相同的信道，以及听到的网络最少的一个或几个信道。</li>
-            <li>在 2.4 GHz 上，它比较互不重叠的信道 1、6 和 11。在 5 和 6 GHz 上，它列出正在使用的信道。</li>
+            <li>图表会将每个网络画成一座横跨所用频道的小山，高度代表讯号强度。您的网络以深蓝色绘制并标有 ★。每个名称都在各自的小山旁；为了腾出空间而移动的名称会以细线连接。</li>
+            <li>图表下方：有多少其他网络使用与您相同的频道，以及侦测到网络最少的频道。</li>
+            <li>在 2.4 GHz 上，会比较彼此不重叠的频道 1、6 和 11。在 5 和 6 GHz 上，会列出使用中的频道。</li>
         </ul>
-        <p>这只是你的手机在它现在所在位置听到的内容。你的路由器可能听到不同的网络，所以“fewest networks heard”只是一个提示，不是保证。要更改信道，请使用你路由器的设置或应用。</p>
+        <p>这只是您的手机在目前位置侦测到的结果。您的路由器可能会侦测到不同的网络，因此「侦测到网络最少」只是提示，不是保证。若要变更频道，请使用路由器的设定或应用。</p>
 
-        <h3>Signal 标签页</h3>
+        <h3>「讯号」分页</h3>
         <ul>
-            <li>你所连接网络的实时信号（dBm）、它的 Coverage score 和级别（🌟 Excellent 会闪烁绿色），以及最近 90 秒的图表。</li>
-            <li>当信号是红色时，信号放大器/Mesh 节点的建议会显示在级别下方（见 Signal levels）。</li>
-            <li>当 Wi-Fi 断开连接时，图表会重新开始：之前的读数不会保留。</li>
-            <li>频段、信道、链路速率（Android 提供时包含发送和接收）、Wi-Fi 标准、路由器 BSSID、手机的 IP 地址、路由器的 IP（网关）和 DNS。</li>
+            <li>您所连网络的即时讯号（dBm）、覆盖分数和等级（🌟 优异会闪烁绿色），以及最近 90 秒的图表。</li>
+            <li>讯号为红色时，等级下方会显示延伸器 / Mesh 节点建议（请见「讯号等级」）。</li>
+            <li>Wi-Fi 中断时，图表会重新开始：不会保留先前的读数。</li>
+            <li>频段、频道、连线速度（Android 有提供时会显示传送和接收）、Wi-Fi 标准、路由器 BSSID、手机的 IP 位址、路由器 IP（闸道）和 DNS。</li>
         </ul>
-        <p>Android 每隔几秒更新一次信号。链路速率是手机与路由器之间的无线链路速率，不是你的上网速度。</p>
+        <p>Android 每隔几秒更新一次讯号。连线速度是手机与路由器之间的无线连线，不是您的上网速度。</p>
 
-        <h3>⭐ Rooms 标签页（Pro）</h3>
+        <h3>⭐ 「房间」分页（Pro）</h3>
         <p>找出 Wi-Fi 最强的房间：</p>
-        <p>1. 站在你会使用 Wi-Fi 的地方，点按 📏 Measure this room。</p>
-        <p>2. 选择或输入房间名称，然后点按 Start。保持不动 10 秒：Wi-Fi Buddy 每秒读取一次你所连接网络的信号。</p>
-        <p>3. 在其他房间重复。</p>
-        <p>房间按它们 10 次读数的中位数排名（中间值，与 CellCoverage 的 Blueprint 一样），并附带 Coverage score 和级别。🏆 标出你所测量的房间中最强的一个。如果房间之间相差在 2 dB 以内，Wi-Fi Buddy 会说它们太接近，无法分出高下。用同一个名称再次测量某个房间，会替换它的读数。如果房间是在不同的网络或频段上测量的，它会说明这一点。</p>
-        <p>红色的房间会用红色显示信号放大器/Mesh 节点的建议，PDF 报告也是如此。</p>
+        <p>1. 站在您会使用 Wi-Fi 的位置，轻触「📏 测量这个房间」。</p>
+        <p>2. 选择或输入房间名称，然后轻触「开始」。保持不动 10 秒：Wi-Fi Buddy 每秒读取一次您所连网络的讯号。</p>
+        <p>3. 在其他房间重复上述步骤。</p>
+        <p>房间依 10 次读数的中位数（中间值，与 CellCoverage 的平面图相同）排名，并显示覆盖分数和等级。🏆 标示您测量过的房间中最强的一间。如果房间之间相差在 2 dB 以内，Wi-Fi Buddy 会说明差距太小，无法判定。以相同名称再次测量房间，会取代原本的读数。如果房间是在不同的网络或频段上测量，也会加以说明。</p>
+        <p>红色的房间会以红色显示延伸器 / Mesh 节点建议，PDF 报告中也一样。</p>
 
-        <h3>🧪 Demo</h3>
-        <p>点按 🧪 Try the demo（在 Manual 标签页上，或在 Wi-Fi Buddy 无法扫描时位于顶部的卡片上），可以用示例网络、示例连接和示例房间查看每一个界面。黄色横条写着 DEMO: sample data, not measured，在演示中生成的导出文件也会标明 DEMO。</p>
-        <p>在演示中，你可以免费试用 Rooms 列表、📤 Share、CSV 和 PDF 报告。测量房间和保存扫描要使用你真实的 Wi-Fi，所以需要关闭演示。点按 Exit demo 可回到你真实的 Wi-Fi。</p>
-        <p>一旦你购买了 Pro，Wi-Fi Buddy 就不再提供演示，手册中的这一部分也会被隐藏。</p>
+        <h3>🧪 示范</h3>
+        <p>轻触「🧪 试用示范」（「说明书」分页，或 Wi-Fi Buddy 无法扫描时顶端的卡片），即可用范例网络、范例连线和范例房间查看每个画面。黄色横条会显示「示范：范例资料，非实测」，在示范中汇出的档案也会标示为示范。</p>
+        <p>在示范中，您可以免费试用房间清单、「📤 分享」、CSV 和 PDF 报告。测量房间和储存扫描会使用您实际的 Wi-Fi，因此需要关闭示范。轻触「结束示范」即可返回您实际的 Wi-Fi。</p>
+        <p>购买 Pro 后，Wi-Fi Buddy 不再提供示范，说明书的这个部分也会隐藏。</p>
 
         <h3>📄 PDF 纸张：A4 或 Letter</h3>
-        <p>PDF 报告和手册 PDF 是为 A4 或 Letter 纸制作的。</p>
-        <p>📄 Paper：A4 或 Letter 是 Manual 标签页上本节下方的按钮。它根据你所在的地区设定；点一下即可更改。两种 PDF 都使用它所显示的纸张。</p>
+        <p>PDF 报告和说明书 PDF 适用于 A4 或 Letter 纸张。</p>
+        <p>「📄 纸张：A4 或 Letter」是「说明书」分页中本节下方的按钮。它会依您的地区设定；轻触即可变更。两份 PDF 都使用此处显示的纸张。</p>
 
         <h3>⭐ Pro</h3>
-        <p>Pro 一次付费，终身使用。没有订阅。</p>
+        <p>Pro 是终身单次付款，无需订阅。</p>
         <ul>
-            <li>房间比较（Rooms 标签页）</li>
-            <li>⭐ 保存一次扫描，之后用 📂 Saved 再次查看（已保存的扫描可以从它的横幅中删除）</li>
-            <li>网络和房间的 CSV 导出，供电子表格使用</li>
-            <li>你的连接、房间和网络的 PDF 报告，可保存、发邮件或打印（Networks 上的 📤 Share，或 Rooms 上的 PDF）</li>
+            <li>房间比较（「房间」分页）</li>
+            <li>⭐ 储存扫描，之后可透过「📂 已储存」再次查看（已储存的扫描可从其横幅删除）</li>
+            <li>将网络和房间汇出为 CSV，供试算表使用</li>
+            <li>您的连线、房间和网络的 PDF 报告，可储存、寄送电子邮件或列印（「网络」中的「📤 分享」，或「房间」中的 PDF）</li>
         </ul>
-        <p>点顶部的 GO PRO。已经买过，或者在使用同一个 Google 账号的新手机上？请点 Restore purchase。</p>
+        <p>轻触顶端的「升级 Pro」。已经购买过，或在使用相同 Google 帐户的新手机上？轻触「恢复购买」。</p>
 
-        <h3>你的隐私</h3>
+        <h3>您的隐私</h3>
         <ul>
-            <li>扫描、已保存的扫描和房间读数只保存在这部手机上。它们不会被备份，应用也从不把它们发送到任何地方。</li>
-            <li>你的位置只显示在这部手机上的地图中。Wi-Fi Buddy 从不保存或发送它。</li>
-            <li>地图图片通过互联网来自 OpenStreetMap：与任何地图一样，它们的服务器能看到下载的是哪个地图区域，而看不到你的 Wi-Fi 详情。</li>
-            <li>只有当你点按 📤 Share、CSV 或 PDF 并自己分享文件时，你的扫描、房间和 Wi-Fi 详情才会离开你的手机。</li>
-            <li>不需要账号、登录或密码。</li>
+            <li>扫描、已储存的扫描和房间读数只储存在这支手机上。不会备份，应用也绝不会将它们传送到任何地方。</li>
+            <li>您的位置只会显示在这支手机的地图上。Wi-Fi Buddy 绝不会储存或传送。</li>
+            <li>地图图片透过网际网络来自 OpenStreetMap：与任何地图一样，其伺服器会看到下载的是哪个地图区域，但看不到您的 Wi-Fi 详细资料。</li>
+            <li>只有在您轻触「📤 分享」、CSV 或 PDF 并自行分享档案时，您的扫描、房间和 Wi-Fi 详细资料才会离开手机。</li>
+            <li>无需帐户、登入或密码。</li>
         </ul>
 
         <h3>看不到网络？</h3>
         <ul>
-            <li>顶部的卡片是在请求什么吗？请照着做：位置信息权限（精确）、位置信息已打开、Wi-Fi 已打开。</li>
-            <li>飞行模式会关闭 Wi-Fi。在飞行模式保持开启的情况下，你可以重新打开 Wi-Fi。</li>
-            <li>刚刚允许了权限？请点按 🔄 Scan。</li>
-            <li>“Next scan in …s”：这是 Android 每 2 分钟 4 次扫描的限制。列表仍会显示 Android 最新的结果。</li>
-            <li>有些网络只会出现在某些扫描中，尤其是较弱的网络。请稍后再扫描一次。</li>
-            <li>没有 Wi-Fi 的设备（一些平板、电脑和耳机）听不到任何网络：顶部的卡片会说明这一点。演示仍然可以使用。</li>
+            <li>顶端的卡片有要求什么吗？请依照指示操作：位置权限（精确）、开启位置、开启 Wi-Fi。</li>
+            <li>飞航模式会关闭 Wi-Fi。您可以在飞航模式开启时重新开启 Wi-Fi。</li>
+            <li>刚刚允许了权限？请轻触「🔄 扫描」。</li>
+            <li>「… 秒后可再次扫描」：这是 Android 每 2 分钟 4 次扫描的限制。清单仍会显示 Android 最近的结果。</li>
+            <li>有些网络只会出现在部分扫描中，尤其是讯号弱的网络。请稍后再扫描一次。</li>
+            <li>没有 Wi-Fi 的装置（部分平板电脑、电脑和头戴装置）无法侦测任何网络：顶端的卡片会加以说明。示范仍可使用。</li>
         </ul>
 
-        <h3>没有地图？</h3>
-        <p>地图图片来自 OpenStreetMap（tile.openstreetmap.org），所以需要联网。如果它们无法下载，地图会保持为空白网格，并在上方显示一条消息说明。</p>
+        <h3>看不到地图？</h3>
+        <p>地图图片来自 OpenStreetMap（tile.openstreetmap.org），因此需要网际网络。如果无法下载，地图会保持为空白方格，并在上方显示讯息。</p>
         <ul>
-            <li>请检查你的网络连接。</li>
-            <li>广告拦截器、VPN 或私有 DNS 可能会阻止地图。请在其中允许 tile.openstreetmap.org，或对 Wi-Fi Buddy 关闭它。</li>
-            <li>一旦地图可以再次访问，这条消息就会自行消失（Wi-Fi Buddy 每 30 秒检查一次）。</li>
+            <li>请检查您的网络连线。</li>
+            <li>广告拦截器、VPN 或私人 DNS 可能会封锁地图。请在其中允许 tile.openstreetmap.org，或为 Wi-Fi Buddy 将它关闭。</li>
+            <li>地图恢复连线后，讯息会自动消失（Wi-Fi Buddy 每 30 秒检查一次）。</li>
         </ul>
-        <p>Wi-Fi Buddy 中的其他所有功能在没有地图时也能使用。</p>
+        <p>没有地图时，Wi-Fi Buddy 的其他功能都能正常使用。</p>
 
         <h3>关于</h3>
-        <p>Wi-Fi Buddy v1.15 (Build 16)</p>
-        <p>发布者：AppStack Studio</p>
+        <p>Wi-Fi Buddy v1.16（组建 17）</p>
+        <p>发行者：AppStack Studio</p>
 
         <h3>⚡ 为什么选择 WI-FI BUDDY</h3>
-        <p>Wi-Fi Buddy 显示你自己的手机测量到的内容，并使用与 Cell Tower Finder 和 CellCoverage 相同的 Coverage 算法来评级，而且它会直白地告诉你 Android 允许什么、不允许什么。</p>
+        <p>Wi-Fi Buddy 显示您自己的手机测量到的内容，并使用与 Cell Tower Finder 和 CellCoverage 相同的覆盖算法来评级，而且它会直白地告诉您 Android 允许什么、不允许什么。</p>
 
         <table class="rival-table">
             <tr>
@@ -249,17 +249,17 @@
             <tr>
                 <td>每个附近网络的信号</td>
                 <td>只有信号格数</td>
-                <td><strong>每个网络的实测 dBm、Coverage score 和级别</strong></td>
+                <td><strong>每个网络的实测 dBm、覆盖分数 和级别</strong></td>
             </tr>
             <tr>
-                <td>哪些信道拥挤</td>
+                <td>哪些频道拥挤</td>
                 <td>不显示</td>
-                <td><strong>信道图表和“fewest networks heard here”</strong></td>
+                <td><strong>频道图表和“这里检测到网络最少的”</strong></td>
             </tr>
             <tr>
-                <td>你四处走动时的实时信号</td>
+                <td>您四处走动时的实时信号</td>
                 <td>不显示</td>
-                <td><strong>实时 dBm、90 秒图表，Excellent 时闪烁绿色</strong></td>
+                <td><strong>实时 dBm、90 秒图表，“优异”时闪烁绿色</strong></td>
             </tr>
             <tr>
                 <td>逐个房间比较</td>
@@ -269,7 +269,7 @@
             <tr>
                 <td>遇到信号弱的地方怎么办</td>
                 <td>不显示</td>
-                <td><strong>当你的信号为红色时，给出信号放大器/Mesh 节点的建议，以及放在哪里</strong></td>
+                <td><strong>当您的信号为红色时，给出信号放大器/Mesh 节点的建议，以及放在哪里</strong></td>
             </tr>
             <tr>
                 <td>价格</td>
@@ -280,39 +280,31 @@
 
         <h3>⚠️ 重要声明</h3>
         <ul>
-            <li>Wi-Fi Buddy 显示这部手机在当时所处的位置测量到的内容。信号级别会随着你移动而变化，其他设备或你的路由器可能听到不同的网络。</li>
-            <li>Wi-Fi Buddy 本身不能让你的 Wi-Fi 变快，也不能更改你路由器的设置。“Fewest networks heard”只是一个提示，不是保证。</li>
-            <li>链路速率是手机与路由器之间的无线链路速率，不是你的上网速度。</li>
-            <li>应用中显示的网络名称是你周围的网络广播出来的。Wi-Fi Buddy 与任何路由器厂商或宽带提供商都没有关联。</li>
+            <li>Wi-Fi Buddy 显示这部手机在当时所处的位置测量到的内容。信号级别会随着您移动而变化，其他设备或您的路由器可能听到不同的网络。</li>
+            <li>Wi-Fi Buddy 本身不能让您的 Wi-Fi 变快，也不能更改您路由器的设置。“这里检测到网络最少的”只是一个提示，不是保证。</li>
+            <li>链路速率是手机与路由器之间的无线链路速率，不是您的上网速度。</li>
+            <li>应用中显示的网络名称是您周围的网络广播出来的。Wi-Fi Buddy 与任何路由器厂商或宽带提供商都没有关联。</li>
         </ul>
     </div>
 
+    <h2>介绍视频</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/zh-wifi-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/zh-wifi-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>应用截图展示</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/zh-wifi-buddy-networks.jpg" alt="Networks">
-            <p><strong>1. Networks</strong><br>听到的每个网络，附信号、频段、信道和 Coverage 级别，以及地图。</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/zh-wifi-buddy-channels.jpg" alt="Channels">
-            <p><strong>2. Channels</strong><br>每个网络画在它的信道上，以及听到的网络最少的信道。</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/zh-wifi-buddy-signal.jpg" alt="Signal">
-            <p><strong>3. Signal</strong><br>你的实时信号、Coverage score 和图表：Excellent 时闪烁绿色。</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/zh-wifi-buddy-rooms.jpg" alt="Rooms">
-            <p><strong>4. Rooms (Pro)</strong><br>按信号中位数排名的房间。</p>
-        </div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/zh-wifi-buddy-networks.jpg" alt="网络"><p><strong>1. 网络</strong><br>检测到的每个网络，附信号、频段、频道和覆盖。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/zh-wifi-buddy-channels.jpg" alt="频道"><p><strong>2. 频道</strong><br>每个网络画在它的频道上，并显示网络最少的频道。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/zh-wifi-buddy-signal.jpg" alt="信号"><p><strong>3. 信号</strong><br>您的实时信号、覆盖和图表：“优异”时闪烁绿色。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/wifi-buddy/zh-wifi-buddy-rooms.jpg" alt="房间 (Pro)"><p><strong>4. 房间 (Pro)</strong><br>按信号中位数排名的房间。</p></div>
     </div>
-    <p style="font-size: 13px; color: #94A3B8;">截图显示应用内置的演示（示例数据，不是实测），地图上是一个示例地点。</p>
+    <p style="font-size: 13px; color: #94A3B8;">截图显示应用内置的演示（示例数据，不是实测）。</p>
 
     <div class="section-box" style="margin-top: 20px;">
         <h3>📚 文章 &amp; 指南</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/where-to-put-a-wifi-extender-or-mesh-node.html" style="color: inherit; font-weight: bold; text-decoration: none;">Wi-Fi 扩展器或 Mesh 节点该放在哪里？（提示：不是信号死角）</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-strong-is-my-wifi-dbm-explained.html" style="color: inherit; font-weight: bold; text-decoration: none;">我的 Wi-Fi 有多强？dBm 是什么意思，什么样的读数算好</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/which-room-has-the-best-wifi-measure-each-room.html" style="color: inherit; font-weight: bold; text-decoration: none;">哪个房间的 Wi-Fi 最好？每个房间只需 10 秒来测量</a></p>
-        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/wifi-slow-in-the-evening-crowded-channel.html" style="color: inherit; font-weight: bold; text-decoration: none;">Wi-Fi 在晚上变慢？如何检查你的 Wi-Fi 信道是否拥挤</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/wifi-slow-in-the-evening-crowded-channel.html" style="color: inherit; font-weight: bold; text-decoration: none;">Wi-Fi 在晚上变慢？如何检查您的 Wi-Fi 频道是否拥挤</a></p>
     </div>
 
     <div class="footer">
