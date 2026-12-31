@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #FCD34D; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #FBBF24; border: 1px solid #FBBF24; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #FBBF24; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>💡 Light Meter Buddy — Manual de usuario</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versión internacional</p>
-    <p class="app-lang-note">La app está en inglés. Los nombres de botones y pestañas se muestran aquí en inglés, tal como los verás en la app.</p>
+    <p class="app-lang-note">Esta app está en español: pon tu teléfono, o solo esta app, en español (Ajustes › Aplicaciones › Light Meter Buddy › Idioma). Los nombres de los botones y de las pantallas aparecen aquí tal como los ves en la app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/light-meter-buddy-feature-banner.png" alt="Light Meter Buddy: ¿tiene este lugar luz suficiente? Plantas, escritorio, fotos" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/es/index.html">&larr; Volver a AppStack Studio</a></p>
     <div>
@@ -121,81 +122,81 @@
 
 
         <h3>👋 Qué hace Light Meter Buddy</h3>
-        <p>Light Meter Buddy mide cuánta luz cae sobre un lugar, en lux, con el sensor de luz del propio teléfono, y te dice con palabras sencillas lo que significa: tenue, una habitación de nivel bajo, medio o alto, muy brillante o luz de día. Comprueba si una planta estará a gusto en un lugar, si un escritorio tiene luz suficiente para trabajar y da una exposición sencilla para la cámara.</p>
+        <p>Light Meter Buddy mide cuánta luz llega a un lugar, en lux, con el sensor de luz del propio teléfono, y te dice en palabras sencillas lo que significa: tenue, habitación con luz baja, media o alta, muy luminoso o luz de día. Comprueba si una planta estará a gusto en un lugar y si un escritorio tiene luz suficiente para trabajar, y da una exposición sencilla para la cámara.</p>
         <p>Nunca pide permisos y funciona sin internet.</p>
 
         <h3>📱 Cómo medir</h3>
         <p>El sensor de luz está en la parte superior de la pantalla, junto a la cámara frontal.</p>
         <ul>
-            <li>Pon el teléfono donde quieras saber la luz, con la pantalla hacia arriba o mirando hacia la ventana o la lámpara.</li>
-            <li>Mantén tu mano, tu cabeza y tu sombra fuera del camino.</li>
-            <li>El número es el valor medio de los últimos 2 segundos, así que no salta. 🟢 Steady significa que la luz no cambia; 🟡 Changing significa que sí cambia (una lámpara que parpadea, nubes o el teléfono en movimiento).</li>
-            <li>⏸ Hold congela la lectura para que puedas apartar el teléfono y leerla.</li>
+            <li>Pon el teléfono donde quieras conocer la luz, con la pantalla hacia arriba, o hacia la ventana o la lámpara.</li>
+            <li>No tapes la luz con la mano, la cabeza ni tu sombra.</li>
+            <li>El número es el valor central de los últimos 2 segundos, para que no salte. 🟢 Estable significa que la luz no cambia; 🟡 Cambiando significa que sí (una lámpara que parpadea, nubes o el teléfono en movimiento).</li>
+            <li>⏸ Congelar deja fija la lectura para que puedas retirar el teléfono y leerla.</li>
         </ul>
         <p>El brillo de la propia pantalla no cambia la lectura.</p>
 
         <h3>🎯 ¿Qué precisión tiene?</h3>
-        <p>Los sensores de luz de los teléfonos están hechos para ajustar la pantalla, no para medir, así que las lecturas son aproximadas. Cuando probamos dos teléfonos uno al lado del otro bajo la misma lámpara, uno marcó entre un 15 y un 30 % más que el otro.</p>
+        <p>Los sensores de luz de los teléfonos están hechos para ajustar la pantalla, no para medir, así que las lecturas son aproximadas. Cuando probamos dos teléfonos uno al lado del otro bajo la misma lámpara, uno marcó un 15-30 % más que el otro.</p>
         <ul>
             <li>Las respuestas en palabras sencillas usan rangos amplios, así que una diferencia así rara vez cambia la respuesta.</li>
-            <li>Para comparar lugares (¿qué alféizar es el más luminoso?), mídelos todos con el mismo teléfono: así la comparación es justa.</li>
-            <li>Por debajo de 5&nbsp;lux el sensor no puede medir bien: cuenta en lux enteros y redondea hacia abajo la luz tenue. Entonces la app muestra "under 5&nbsp;lux" y 🌑 Very dim en lugar de un número en el que no se puede confiar.</li>
+            <li>Para comparar lugares (¿qué alféizar tiene más luz?), mídelos todos con el mismo teléfono: así la comparación es justa.</li>
+            <li>Por debajo de 5 lux el sensor no puede medir bien: cuenta en lux enteros y redondea a la baja la luz tenue. La app muestra entonces "menos de 5 lux" y 🌑 Muy tenue en vez de un número poco fiable.</li>
         </ul>
         <p>Para trabajos que necesitan lecturas certificadas (por ejemplo, un estudio de iluminación), usa un luxómetro calibrado.</p>
 
         <h3>💡 Qué significan los números</h3>
         <ul>
-            <li>Menos de 5&nbsp;lux: muy tenue (demasiado tenue para medir)</li>
-            <li>5-50&nbsp;lux: tenue, como un pasillo o una habitación al anochecer</li>
-            <li>50-200&nbsp;lux: habitación de nivel bajo, como la iluminación normal de un salón</li>
-            <li>200-500&nbsp;lux: habitación de nivel medio, como una cocina o luz para leer</li>
-            <li>500-1.000&nbsp;lux: habitación de nivel alto, como la iluminación de una oficina o una habitación muy luminosa</li>
-            <li>1.000-10.000&nbsp;lux: cerca de una ventana, o luz de día nublada en el exterior</li>
-            <li>Más de 10.000&nbsp;lux: luz de día en el exterior o sol directo</li>
+            <li>Menos de 5 lux: muy tenue (muy poca luz para medir)</li>
+            <li>5-50 lux: tenue, como un pasillo o una habitación por la noche</li>
+            <li>50-200 lux: habitación con luz baja, como la luz normal de una sala de estar</li>
+            <li>200-500 lux: habitación con luz media, como una cocina o luz para leer</li>
+            <li>500-1,000 lux: habitación con luz alta, como la luz de una oficina o una habitación muy luminosa</li>
+            <li>1,000-10,000 lux: junto a una ventana, o al aire libre con nubes</li>
+            <li>Más de 10,000 lux: luz del día al aire libre o sol directo</li>
         </ul>
-        <p>La app empieza en foot-candles en EE. UU., porque las guías estadounidenses de plantas e iluminación los usan, y en lux en el resto del mundo. ⚙️ Settings › Units cambia entre ellos (1 foot-candle son unos 11&nbsp;lux).</p>
+        <p>La app empieza en pies-candela en EE. UU., porque así lo hacen las guías de plantas e iluminación estadounidenses, y en lux en el resto del mundo. En ⚙️ Ajustes › Unidades puedes cambiar entre ambas (1 pie-candela son unos 11 lux).</p>
 
         <h3>🪴 Plantas</h3>
-        <p>Elige cuánta luz necesita tu planta y sostén el teléfono a la altura de las hojas, mirando hacia la ventana:</p>
+        <p>Elige cuánta luz necesita tu planta y sostén el teléfono a la altura de las hojas, hacia la ventana:</p>
         <ul>
-            <li>🌿 Low light (zamioculca, sansevieria, aspidistra): unos 500-2.500&nbsp;lux</li>
-            <li>🪴 Medium light (potos, monstera, espatifilo, filodendro): unos 2.500-10.000&nbsp;lux</li>
-            <li>🌞 High light (ficus lira, ficus elástica, planta de jade, hierbas aromáticas): unos 10.000-25.000&nbsp;lux</li>
-            <li>🌵 Direct sun (cactus, suculentas, plantas con fruto): unos 25.000-100.000&nbsp;lux</li>
+            <li>🌿 Poca luz (zamioculca, sansevieria, aspidistra): unos 500-2,500 lux</li>
+            <li>🪴 Luz media (potos, monstera, espatifilo, filodendro): unos 2,500-10,000 lux</li>
+            <li>🌞 Mucha luz (ficus lyrata, ficus elástica, jade, hierbas aromáticas): unos 10,000-25,000 lux</li>
+            <li>🌵 Sol directo (cactus, suculentas, plantas con fruto): unos 25,000-100,000 lux</li>
         </ul>
-        <p>Estos son los rangos habituales para plantas de interior. Mide durante el día, hacia el mediodía si puedes: la luz junto a una ventana cambia mucho a lo largo del día y con las estaciones. ⭐ El 📈 Light log de Pro registra un lugar durante todo el día.</p>
+        <p>Estos son los rangos habituales para plantas de interior. Mide durante el día, hacia el mediodía si puedes: la luz junto a una ventana cambia mucho a lo largo del día y con las estaciones. El 📈 Registro de luz de ⭐ Pro registra un lugar todo el día.</p>
 
         <h3>💼 Comprobación del escritorio</h3>
-        <p>Para leer, escribir y trabajar con pantallas, la recomendación habitual es de unos 500&nbsp;lux sobre el escritorio (por ejemplo, la norma europea EN 12464-1 para oficinas). Menos de 300&nbsp;lux es poco para trabajo con papel; menos de 100&nbsp;lux cansará tu vista. La luz muy brillante sobre un escritorio (sol o una lámpara potente) puede causar reflejos en una pantalla.</p>
+        <p>Para leer, escribir y trabajar con pantalla, lo habitual es recomendar unos 500 lux sobre el escritorio (por ejemplo, la norma europea EN 12464-1 para oficinas). Menos de 300 lux es poca luz para trabajar con papel; menos de 100 lux te cansará la vista. Una luz muy fuerte sobre el escritorio (sol o una lámpara potente) puede causar reflejos en la pantalla.</p>
         <p>Pon el teléfono en plano sobre el escritorio donde lees o escribes, con la pantalla hacia arriba.</p>
 
         <h3>📷 Ayuda para fotos (Pro)</h3>
-        <p>Da una velocidad de obturación para la apertura y el ISO que elijas, como el fotómetro de mano de una cámara. Sostén el teléfono donde esté tu sujeto, con la pantalla hacia la cámara, para que mida la luz que cae sobre el sujeto.</p>
+        <p>Da una velocidad de obturación para la apertura y el ISO que elijas, como un fotómetro de mano para cámaras. Sostén el teléfono donde esté tu sujeto, con la pantalla hacia la cámara, para que mida la luz que cae sobre él.</p>
         <p>Es un punto de partida: revisa la primera foto y ajusta.</p>
 
-        <h3>📍 Spots (Pro)</h3>
-        <p>💾 Save spot guarda la luz de un lugar con un nombre (por ejemplo "Alféizar de la cocina"), la fecha y la hora. La pestaña 📍 Spots los lista del más luminoso al menos, con una barra para cada uno, para que veas de un vistazo tus lugares más luminosos y más oscuros. Toca un lugar para borrarlo. 📄 Share PDF y 📊 Share CSV los envían todos.</p>
-        <p>📄 Papel: A4 o Letter, en 📍 Spots y en la pestaña Manual. Se fija según tu región; tócalo para cambiarlo. Todos los PDF usan el papel que muestra.</p>
+        <h3>📍 Lugares (Pro)</h3>
+        <p>💾 Guardar lugar guarda la luz de un sitio con un nombre (por ejemplo, "Alféizar de la cocina"), la fecha y la hora. La pestaña 📍 Lugares los muestra del más luminoso al menos, con una barra para cada uno, para que veas de un vistazo tus lugares más luminosos y más oscuros. Toca un lugar para eliminarlo. 📄 Compartir PDF y 📊 Compartir CSV los envían todos.</p>
+        <p>📄 Papel: A4 o Letter, en 📍 Lugares y en la pestaña Manual. Se elige según tu región; tócalo para cambiarlo. Todos los PDF usan el papel que se muestra ahí.</p>
 
-        <h3>📈 Light log (Pro)</h3>
-        <p>Registra la luz en un lugar durante horas, por ejemplo un alféizar durante todo un día.</p>
-        <p>1. En 📍 Spots, toca 📈 Start a light log y ponle un nombre. La frecuencia de registro se fija en ⚙️ Settings (cada minuto, 5 o 15 minutos; 5 si no lo cambias).</p>
-        <p>2. Deja el teléfono en el lugar, con la pantalla hacia la luz y con la app abierta. Enchúfalo si el registro es largo.</p>
+        <h3>📈 Registro de luz (Pro)</h3>
+        <p>Registra la luz de un lugar durante horas, por ejemplo un alféizar durante todo un día.</p>
+        <p>1. En 📍 Lugares, toca 📈 Iniciar un registro de luz y ponle un nombre. Cada cuánto registra se elige en ⚙️ Ajustes (cada minuto, cada 5 o cada 15 minutos; 5 si no lo cambias).</p>
+        <p>2. Deja el teléfono en el lugar, con la pantalla hacia la luz y la app abierta. Enchúfalo si el registro va a ser largo.</p>
         <p>3. La pantalla se oscurece para ahorrar batería (la lectura no se ve afectada), pero la app sigue midiendo. Toca la pantalla para verla.</p>
-        <p>4. Toca ⏹ Stop the log cuando termines.</p>
-        <p>Cada entrada tiene la luz más baja, la media y la más alta de ese periodo. El resumen muestra la hora más luminosa y cuántas horas hubo luz suficiente para tu planta. Si sales de la app o bloqueas el teléfono, el registro se pausa y ese tiempo no se cuenta.</p>
+        <p>4. Toca ⏹ Detener el registro cuando termines.</p>
+        <p>Cada entrada tiene la luz más baja, la media y la más alta de ese periodo. El resumen muestra la hora con más luz y cuántas horas hubo luz suficiente para tu planta. Si sales de la app o bloqueas el teléfono, el registro se pausa y ese tiempo no se cuenta. Si la app se cierra del todo, el registro termina; lo que ha medido se conserva, salvo un periodo de menos de un minuto.</p>
 
-        <h3>⭐ Free y Pro</h3>
-        <p>Free: el medidor de luz en vivo en lux o foot-candles, la respuesta en palabras sencillas, Hold, la comprobación de plantas y la del escritorio. Sin anuncios.</p>
-        <p>Pro (un solo pago, sin suscripción): lugares guardados comparados del más luminoso al menos, 📈 registros de luz, 📷 ayuda para fotos e informes en PDF y CSV.</p>
-        <p>Toca GO PRO en la parte superior. Restore purchase recupera Pro en un teléfono nuevo con la misma cuenta de Google.</p>
+        <h3>⭐ Gratis y Pro</h3>
+        <p>Gratis: el medidor de luz en vivo en lux o pies-candela, la respuesta en palabras sencillas, Congelar, la comprobación de plantas y la del escritorio. Sin anuncios.</p>
+        <p>Pro (un solo pago, sin suscripción): lugares guardados, comparados del más luminoso al menos, 📈 registros de luz, 📷 ayuda para fotos e informes en PDF y CSV.</p>
+        <p>Toca HAZTE PRO arriba. Restaurar compra recupera Pro en un teléfono nuevo con la misma cuenta de Google.</p>
 
         <h3>🔒 Privacidad</h3>
         <p>Sin cuenta, sin inicio de sesión, y nunca pide permisos. Tus ajustes, lugares y registros de luz se guardan solo en el almacenamiento propio de la app en este teléfono. Light Meter Buddy no tiene servidores. Un PDF o CSV solo sale del teléfono cuando tú lo compartes.</p>
         <p>Google Play gestiona la compra de Pro.</p>
 
         <h3>Acerca de</h3>
-        <p>Light Meter Buddy v1.7 (Build 9)</p>
+        <p>Light Meter Buddy v1.8 (compilación 10)</p>
         <p>Editor: AppStack Studio</p>
 
 
@@ -219,12 +220,15 @@
             <li>Para lecturas certificadas (por ejemplo, un estudio de iluminación), usa un luxómetro calibrado.</li>
         </ul>
     </div>
+    <h2>Vídeo de presentación</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/es-light-meter-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/es-light-meter-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galería de capturas de la app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/es-light-meter-buddy-light.jpg" alt="Lectura de luz en vivo en lux con una respuesta en palabras sencillas"><p><strong>1. Light</strong><br>La luz en lux, en palabras sencillas, y la comprobación del escritorio.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/es-light-meter-buddy-plants.jpg" alt="Comprobación de plantas: ¿tiene este lugar luz suficiente para la planta?"><p><strong>2. Plants</strong><br>Elige cuánta luz necesita tu planta y mira si el lugar le conviene.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/es-light-meter-buddy-spots.jpg" alt="Lugares guardados, del más luminoso al menos"><p><strong>3. Spots (Pro)</strong><br>Tus lugares lado a lado, del más luminoso al menos, con un PDF o CSV.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/light-meter-buddy-log.jpg" alt="Resumen del registro de luz"><p><strong>4. Light log (Pro)</strong><br>La luz de un lugar durante horas: la hora más luminosa y las horas con luz suficiente para tu planta.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/es-light-meter-buddy-light.jpg" alt="Lectura de luz en vivo en lux con una respuesta en palabras sencillas"><p><strong>1. Luz</strong><br>La luz en lux, en palabras sencillas, y la comprobación del escritorio.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/es-light-meter-buddy-plants.jpg" alt="Comprobación de plantas: ¿tiene este lugar luz suficiente para la planta?"><p><strong>2. Plantas</strong><br>Elige cuánta luz necesita tu planta y mira si el lugar le conviene.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/es-light-meter-buddy-spots.jpg" alt="Lugares guardados, del más luminoso al menos"><p><strong>3. Lugares (Pro)</strong><br>Tus lugares lado a lado, del más luminoso al menos, con un PDF o CSV.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/light-meter-buddy-log.jpg" alt="Resumen del registro de luz"><p><strong>4. Registro de luz (Pro)</strong><br>La luz de un lugar durante horas: la hora más luminosa y las horas con luz suficiente para tu planta.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Capturas de pantalla: Light Meter Buddy 1.1 (Light, Plants, Light log) y 1.5 (Spots) en teléfonos Samsung Galaxy.</p>
     <div class="section-box" style="margin-top: 20px;">

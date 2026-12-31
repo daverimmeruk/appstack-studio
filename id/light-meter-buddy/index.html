@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #FCD34D; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #FBBF24; border: 1px solid #FBBF24; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #FBBF24; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>💡 Light Meter Buddy — Panduan Pengguna</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versi internasional</p>
-    <p class="app-lang-note">Aplikasinya berbahasa Inggris. Nama tombol dan tab ditampilkan di sini dalam bahasa Inggris, sama seperti yang akan Anda lihat di aplikasi.</p>
+    <p class="app-lang-note">Aplikasi ini tersedia dalam bahasa Indonesia: atur ponsel Anda, atau hanya aplikasi ini, ke bahasa Indonesia (Pengaturan › Aplikasi › Light Meter Buddy › Bahasa). Nama tombol dan layar di sini sama seperti yang Anda lihat di aplikasi.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/light-meter-buddy-feature-banner.png" alt="Light Meter Buddy: apakah tempat ini cukup terang? Tanaman, meja, foto" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/id/index.html">&larr; Kembali ke AppStack Studio</a></p>
     <div>
@@ -117,85 +118,85 @@
 
     <div class="section-box">
         <h2>📖 Manual Light Meter Buddy</h2>
-        <p>Semua yang ada di bawah ini adalah teks yang sama dengan Manual di aplikasi (tab 📖 Manual), diterjemahkan.</p>
+        <p>Semua yang ada di bawah ini adalah teks yang sama dengan Manual di aplikasi (tab 📖 Panduan), diterjemahkan.</p>
 
 
         <h3>👋 Apa yang dilakukan Light Meter Buddy</h3>
-        <p>Light Meter Buddy mengukur seberapa banyak cahaya yang jatuh pada suatu titik, dalam lux, dengan sensor cahaya bawaan ponsel, dan memberi tahu dengan kata-kata sederhana artinya: redup, ruangan bertingkat cahaya rendah, sedang, atau tinggi, sangat terang, atau cahaya siang. Aplikasi ini memeriksa apakah tanaman akan betah di suatu tempat, apakah meja cukup terang untuk bekerja, dan memberi eksposur kamera yang sederhana.</p>
+        <p>Light Meter Buddy mengukur seberapa banyak cahaya yang jatuh di suatu titik, dalam lux, dengan sensor cahaya bawaan ponsel, dan menjelaskan artinya dengan kata-kata sederhana: redup, ruangan kurang terang, cukup terang, atau sangat terang, cahaya sangat terang, atau cahaya siang. Aplikasi ini memeriksa apakah tanaman akan betah di suatu titik, apakah meja cukup terang untuk bekerja, dan memberi pencahayaan kamera yang sederhana.</p>
         <p>Aplikasi tidak pernah meminta izin dan bekerja tanpa internet.</p>
 
         <h3>📱 Cara mengukur</h3>
         <p>Sensor cahaya ada di bagian atas layar, di sebelah kamera depan.</p>
         <ul>
-            <li>Letakkan ponsel di tempat yang ingin Anda ketahui cahayanya, dengan layar menghadap atas, atau menghadap jendela atau lampu.</li>
-            <li>Jauhkan tangan, kepala, dan bayangan Anda dari sensor.</li>
-            <li>Angkanya adalah nilai tengah dari 2 detik terakhir, jadi tidak melompat-lompat. 🟢 Steady berarti cahaya tidak berubah; 🟡 Changing berarti berubah (lampu berkedip, awan, atau ponsel bergerak).</li>
-            <li>⏸ Hold membekukan pembacaan agar Anda bisa menjauhkan ponsel dan membacanya.</li>
+            <li>Taruh ponsel di tempat yang ingin Anda ketahui cahayanya, layar menghadap ke atas, atau menghadap jendela atau lampu.</li>
+            <li>Jauhkan tangan, kepala, dan bayangan Anda.</li>
+            <li>Angkanya adalah nilai tengah dari 2 detik terakhir, jadi tidak melompat-lompat. 🟢 Stabil berarti cahaya tidak berubah; 🟡 Berubah berarti cahaya berubah (lampu berkedip, awan, atau ponsel bergerak).</li>
+            <li>⏸ Tahan membekukan hasil ukur sehingga Anda bisa mengambil ponsel dan membacanya.</li>
         </ul>
-        <p>Kecerahan layar itu sendiri tidak mengubah pembacaan.</p>
+        <p>Kecerahan layar itu sendiri tidak mengubah hasil ukur.</p>
 
         <h3>🎯 Seberapa akurat?</h3>
-        <p>Sensor cahaya ponsel dibuat untuk menyesuaikan layar, bukan untuk mengukur, jadi pembacaannya hanya perkiraan. Saat kami menguji dua ponsel berdampingan di bawah lampu yang sama, satu membaca 15-30% lebih tinggi daripada yang lain.</p>
+        <p>Sensor cahaya ponsel dibuat untuk menyesuaikan layar, bukan untuk mengukur, jadi hasil ukurnya hanya perkiraan. Saat kami menguji dua ponsel berdampingan di bawah lampu yang sama, satu menunjukkan 15-30% lebih tinggi daripada yang lain.</p>
         <ul>
             <li>Jawaban dengan kata-kata sederhana memakai rentang yang lebar, jadi perbedaan seperti itu jarang mengubah jawabannya.</li>
             <li>Untuk membandingkan titik (ambang jendela mana yang paling terang?), ukur semuanya dengan ponsel yang sama: dengan begitu perbandingannya adil.</li>
-            <li>Di bawah 5&nbsp;lux sensor tidak dapat mengukur dengan baik: ia menghitung dalam lux bulat dan membulatkan cahaya redup ke bawah. Aplikasi lalu menampilkan "under 5&nbsp;lux" dan 🌑 Very dim, bukan angka yang tidak bisa dipercaya.</li>
+            <li>Di bawah 5 lux sensor tidak bisa mengukur dengan baik: sensor menghitung dalam lux bulat dan membulatkan cahaya redup ke bawah. Aplikasi lalu menampilkan "di bawah 5 lux" dan 🌑 Sangat redup, bukan angka yang tidak bisa dipercaya.</li>
         </ul>
-        <p>Untuk pekerjaan yang membutuhkan pembacaan bersertifikat (misalnya survei pencahayaan), gunakan light meter yang sudah dikalibrasi.</p>
+        <p>Untuk pekerjaan yang membutuhkan hasil ukur bersertifikat (misalnya survei pencahayaan), gunakan pengukur cahaya yang sudah dikalibrasi.</p>
 
         <h3>💡 Arti angka-angkanya</h3>
         <ul>
-            <li>Di bawah 5&nbsp;lux: sangat redup (terlalu redup untuk diukur)</li>
-            <li>5-50&nbsp;lux: redup, seperti lorong atau ruangan di malam hari</li>
-            <li>50-200&nbsp;lux: ruangan bercahaya rendah, seperti pencahayaan ruang tamu biasa</li>
-            <li>200-500&nbsp;lux: ruangan bercahaya sedang, seperti dapur atau cahaya untuk membaca</li>
-            <li>500-1.000&nbsp;lux: ruangan bercahaya tinggi, seperti pencahayaan kantor atau ruangan yang sangat terang</li>
-            <li>1.000-10.000&nbsp;lux: dekat jendela, atau cahaya siang berawan di luar</li>
-            <li>Di atas 10.000&nbsp;lux: cahaya siang di luar ruangan atau sinar matahari langsung</li>
+            <li>Di bawah 5 lux: sangat redup (terlalu redup untuk diukur)</li>
+            <li>5-50 lux: redup, seperti lorong atau ruangan pada malam hari</li>
+            <li>50-200 lux: ruangan kurang terang, seperti penerangan ruang tamu biasa</li>
+            <li>200-500 lux: ruangan cukup terang, seperti dapur atau cahaya untuk membaca</li>
+            <li>500-1,000 lux: ruangan sangat terang, seperti penerangan kantor atau ruangan yang terang sekali</li>
+            <li>1,000-10,000 lux: di dekat jendela, atau di luar saat siang berawan</li>
+            <li>Di atas 10,000 lux: cahaya siang di luar atau matahari langsung</li>
         </ul>
-        <p>Di AS, aplikasi dimulai dengan foot-candle, karena panduan tanaman dan pencahayaan Amerika memakainya, dan di tempat lain dengan lux. ⚙️ Settings › Units berpindah di antara keduanya (1 foot-candle sekitar 11&nbsp;lux).</p>
+        <p>Di AS aplikasi dimulai dengan foot-candle, karena dipakai dalam panduan tanaman dan pencahayaan Amerika, dan dengan lux di tempat lain. Ganti di ⚙️ Setelan › Satuan (1 foot-candle sekitar 11 lux).</p>
 
-        <h3>🪴 Plants</h3>
+        <h3>🪴 Tanaman</h3>
         <p>Pilih seberapa banyak cahaya yang dibutuhkan tanaman Anda dan pegang ponsel setinggi daun, menghadap jendela:</p>
         <ul>
-            <li>🌿 Cahaya rendah (tanaman ZZ, lidah mertua, cast iron plant): sekitar 500-2.500&nbsp;lux</li>
-            <li>🪴 Cahaya sedang (sirih gading, monstera, peace lily, philodendron): sekitar 2.500-10.000&nbsp;lux</li>
-            <li>🌞 Cahaya tinggi (fiddle-leaf fig, karet kebo, jade, tanaman herbal): sekitar 10.000-25.000&nbsp;lux</li>
-            <li>🌵 Sinar matahari langsung (kaktus, sukulen, tanaman berbuah): sekitar 25.000-100.000&nbsp;lux</li>
+            <li>🌿 Cahaya rendah (tanaman ZZ, lidah mertua, aspidistra): sekitar 500-2,500 lux</li>
+            <li>🪴 Cahaya sedang (sirih gading, monstera, peace lily, philodendron): sekitar 2,500-10,000 lux</li>
+            <li>🌞 Cahaya tinggi (biola cantik, karet kebo, tanaman giok, herba): sekitar 10,000-25,000 lux</li>
+            <li>🌵 Matahari langsung (kaktus, sukulen, tanaman berbuah): sekitar 25,000-100,000 lux</li>
         </ul>
-        <p>Ini adalah rentang umum untuk tanaman dalam ruangan. Ukur pada siang hari, sekitar tengah hari jika bisa: cahaya di dekat jendela berubah banyak sepanjang hari dan sepanjang musim. ⭐ 📈 Light log di Pro mencatat satu titik sepanjang hari.</p>
+        <p>Ini adalah rentang umum untuk tanaman dalam ruangan. Ukur pada siang hari, sekitar tengah hari jika bisa: cahaya di dekat jendela banyak berubah sepanjang hari dan menurut musim. 📈 Catatan cahaya di ⭐ Pro mencatat satu titik sepanjang hari.</p>
 
-        <h3>💼 Desk check</h3>
-        <p>Untuk membaca, menulis, dan bekerja di depan layar, panduan umumnya sekitar 500&nbsp;lux di meja (misalnya standar Eropa EN 12464-1 untuk kantor). Di bawah 300&nbsp;lux terlalu redup untuk pekerjaan kertas; di bawah 100&nbsp;lux akan membuat mata Anda lelah. Cahaya yang sangat terang di meja (matahari atau lampu kuat) dapat menimbulkan silau di layar.</p>
-        <p>Letakkan ponsel datar di meja tempat Anda membaca atau mengetik, layar menghadap atas.</p>
+        <h3>💼 Cek meja</h3>
+        <p>Untuk membaca, menulis, dan bekerja di depan layar, biasanya disarankan sekitar 500 lux di meja (misalnya standar Eropa EN 12464-1 untuk kantor). Di bawah 300 lux terasa redup untuk kerja di kertas; di bawah 100 lux membuat mata lelah. Cahaya yang sangat terang di meja (matahari atau lampu kuat) bisa membuat layar silau.</p>
+        <p>Letakkan ponsel datar di meja tempat Anda membaca atau mengetik, layar menghadap ke atas.</p>
 
-        <h3>📷 Photo help (Pro)</h3>
-        <p>Memberi kecepatan rana untuk bukaan dan ISO yang Anda pilih, seperti light meter genggam pada kamera. Pegang ponsel di tempat objek Anda berada, layar menghadap kamera, agar mengukur cahaya yang jatuh pada objek.</p>
+        <h3>📷 Bantuan foto (Pro)</h3>
+        <p>Memberi kecepatan rana untuk bukaan dan ISO yang Anda pilih, seperti pengukur cahaya genggam untuk kamera. Pegang ponsel di tempat objek Anda, layar menghadap kamera, agar yang diukur adalah cahaya yang jatuh pada objek.</p>
         <p>Ini hanya titik awal: periksa foto pertama lalu sesuaikan.</p>
 
-        <h3>📍 Spots (Pro)</h3>
-        <p>💾 Save spot menyimpan cahaya di suatu tempat dengan nama (misalnya "Ambang jendela dapur"), tanggal, dan jam. Tab 📍 Spots mencantumkannya dari yang paling terang dengan bar untuk masing-masing, jadi Anda bisa melihat titik paling terang dan paling gelap sekilas. Ketuk sebuah titik untuk menghapusnya. 📄 Share PDF dan 📊 Share CSV mengirim semuanya.</p>
-        <p>📄 Kertas: A4 atau Letter, di 📍 Spots dan di tab Manual. Pengaturannya mengikuti wilayah Anda; ketuk untuk mengubahnya. Setiap PDF memakai kertas yang tertera.</p>
+        <h3>📍 Titik (Pro)</h3>
+        <p>💾 Simpan titik menyimpan cahaya di suatu tempat dengan nama (misalnya "Ambang jendela dapur"), tanggal, dan jam. Tab 📍 Titik menampilkannya dari yang paling terang dengan bilah untuk masing-masing, jadi titik paling terang dan paling gelap terlihat sekilas. Ketuk sebuah titik untuk menghapusnya. 📄 Bagikan PDF dan 📊 Bagikan CSV mengirim semuanya.</p>
+        <p>📄 Kertas: A4 atau Letter, di 📍 Titik dan di tab Panduan. Diatur menurut wilayah Anda; ketuk untuk mengubahnya. Setiap PDF memakai kertas yang ditampilkan di sini.</p>
 
-        <h3>📈 Light log (Pro)</h3>
+        <h3>📈 Catatan cahaya (Pro)</h3>
         <p>Mencatat cahaya di satu titik selama berjam-jam, misalnya ambang jendela sepanjang hari.</p>
-        <p>1. Di 📍 Spots, ketuk 📈 Start a light log dan beri nama. Seberapa sering mencatat diatur di ⚙️ Settings (setiap menit, 5 atau 15 menit; 5 menit jika tidak Anda ubah).</p>
-        <p>2. Biarkan ponsel di titik itu, layar menghadap cahaya, dengan aplikasi terbuka. Colokkan pengisi daya untuk catatan yang panjang.</p>
-        <p>3. Layar menjadi gelap untuk menghemat baterai (pembacaan tidak terpengaruh), tetapi aplikasi terus mengukur. Ketuk layar untuk melihatnya.</p>
-        <p>4. Ketuk ⏹ Stop catatan jika sudah selesai.</p>
-        <p>Setiap entri memuat cahaya terendah, tengah, dan tertinggi pada periode itu. Ringkasan menunjukkan waktu paling terang dan berapa jam yang cukup terang untuk tanaman Anda. Jika Anda keluar dari aplikasi atau mengunci ponsel, catatan berhenti sementara, dan waktu itu tidak dihitung.</p>
+        <p>1. Di 📍 Titik, ketuk 📈 Mulai catatan cahaya dan beri nama. Seberapa sering mencatat diatur di ⚙️ Setelan (setiap menit, 5 atau 15 menit; 5 jika tidak Anda ubah).</p>
+        <p>2. Biarkan ponsel di titik itu, layar menghadap cahaya, dengan aplikasi terbuka. Sambungkan ke pengisi daya untuk catatan yang panjang.</p>
+        <p>3. Layar menjadi gelap untuk menghemat baterai (hasil ukur tidak terpengaruh), tetapi aplikasi terus mengukur. Ketuk layar untuk melihatnya.</p>
+        <p>4. Ketuk ⏹ Hentikan catatan jika sudah selesai.</p>
+        <p>Setiap entri memuat cahaya terendah, rata-rata, dan tertinggi pada periode itu. Ringkasan menunjukkan waktu paling terang dan berapa jam yang cukup terang untuk tanaman Anda. Jika Anda keluar dari aplikasi atau mengunci ponsel, catatan dijeda, dan waktu itu tidak dihitung. Jika aplikasi ditutup sepenuhnya, catatan berakhir; hasil yang sudah diukur tetap tersimpan, kecuali periode kurang dari satu menit.</p>
 
-        <h3>⭐ Free dan Pro</h3>
-        <p>Gratis: light meter langsung dalam lux atau foot-candle, jawaban dengan kata-kata sederhana, Hold, plant check, dan desk check. Tanpa iklan.</p>
-        <p>Pro (sekali bayar, tanpa langganan): titik tersimpan dibandingkan dari yang paling terang, 📈 light log, 📷 photo help, serta laporan PDF dan CSV.</p>
-        <p>Ketuk GO PRO di bagian atas. Restore purchase mengembalikan Pro di ponsel baru dengan akun Google yang sama.</p>
+        <h3>⭐ Versi gratis dan Pro</h3>
+        <p>Gratis: pengukur cahaya langsung dalam lux atau foot-candle, jawaban dengan kata-kata sederhana, Tahan, cek tanaman, dan cek meja. Tanpa iklan.</p>
+        <p>Pro (sekali bayar, tanpa langganan): titik tersimpan dibandingkan dari yang paling terang, 📈 catatan cahaya, 📷 bantuan foto, serta laporan PDF dan CSV.</p>
+        <p>Ketuk BELI PRO di bagian atas. Pulihkan pembelian mengembalikan Pro di ponsel baru dengan akun Google yang sama.</p>
 
         <h3>🔒 Privasi</h3>
-        <p>Tanpa akun, tanpa masuk, dan tidak pernah meminta izin. Pengaturan, titik, dan light log Anda disimpan hanya di penyimpanan aplikasi sendiri di ponsel ini. Light Meter Buddy tidak punya server. PDF atau CSV hanya keluar dari ponsel saat Anda membagikannya sendiri.</p>
+        <p>Tanpa akun, tanpa login, dan tidak pernah meminta izin. Setelan, titik, dan catatan cahaya Anda hanya disimpan di penyimpanan aplikasi sendiri di ponsel ini. Light Meter Buddy tidak punya server. PDF atau CSV hanya keluar dari ponsel saat Anda sendiri membagikannya.</p>
         <p>Google Play menangani pembelian Pro.</p>
 
         <h3>Tentang</h3>
-        <p>Light Meter Buddy v1.7 (Build 9)</p>
+        <p>Light Meter Buddy v1.8 (Build 10)</p>
         <p>Penerbit: AppStack Studio</p>
 
 
@@ -219,12 +220,15 @@
             <li>Untuk pembacaan bersertifikat (misalnya survei pencahayaan), gunakan light meter yang sudah dikalibrasi.</li>
         </ul>
     </div>
+    <h2>Video presentasi</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/id-light-meter-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/id-light-meter-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galeri Tangkapan Layar Aplikasi</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/id-light-meter-buddy-light.jpg" alt="Pembacaan cahaya langsung dalam lux dengan jawaban kata-kata sederhana"><p><strong>1. Light</strong><br>Cahaya dalam lux, dengan kata-kata sederhana, dan desk check.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/id-light-meter-buddy-plants.jpg" alt="Plant check: apakah tempat ini cukup terang untuk tanaman"><p><strong>2. Plants</strong><br>Pilih seberapa banyak cahaya yang dibutuhkan tanaman Anda dan lihat apakah tempat itu cocok.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/id-light-meter-buddy-spots.jpg" alt="Titik tersimpan, dari yang paling terang"><p><strong>3. Spots (Pro)</strong><br>Titik-titik Anda berdampingan, dari yang paling terang, dengan PDF atau CSV.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/light-meter-buddy-log.jpg" alt="Ringkasan light log"><p><strong>4. Light log (Pro)</strong><br>Cahaya suatu titik selama berjam-jam: waktu paling terang dan jam yang cukup terang untuk tanaman Anda.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/id-light-meter-buddy-light.jpg" alt="Pembacaan cahaya langsung dalam lux dengan jawaban kata-kata sederhana"><p><strong>1. Cahaya</strong><br>Cahaya dalam lux, dengan kata-kata sederhana, dan desk check.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/id-light-meter-buddy-plants.jpg" alt="Plant check: apakah tempat ini cukup terang untuk tanaman"><p><strong>2. Tanaman</strong><br>Pilih seberapa banyak cahaya yang dibutuhkan tanaman Anda dan lihat apakah tempat itu cocok.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/id-light-meter-buddy-spots.jpg" alt="Titik tersimpan, dari yang paling terang"><p><strong>3. Titik (Pro)</strong><br>Titik-titik Anda berdampingan, dari yang paling terang, dengan PDF atau CSV.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/light-meter-buddy-log.jpg" alt="Ringkasan light log"><p><strong>4. Catatan cahaya (Pro)</strong><br>Cahaya suatu titik selama berjam-jam: waktu paling terang dan jam yang cukup terang untuk tanaman Anda.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Tangkapan layar: Light Meter Buddy 1.1 (Light, Plants, Light log) dan 1.5 (Spots) di ponsel Samsung Galaxy.</p>
     <div class="section-box" style="margin-top: 20px;">

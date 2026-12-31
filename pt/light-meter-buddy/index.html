@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #FCD34D; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #FBBF24; border: 1px solid #FBBF24; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #FBBF24; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>💡 Light Meter Buddy — Manual do usuário</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versão internacional</p>
-    <p class="app-lang-note">O app está em inglês. Os nomes de botões e abas aparecem aqui em inglês, como você vai vê-los no app.</p>
+    <p class="app-lang-note">Este app está em português: coloque o celular, ou só este app, em português (Configurações › Apps › Light Meter Buddy › Idioma). Os nomes dos botões e das telas aparecem aqui como você os vê no app.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/light-meter-buddy-feature-banner.png" alt="Light Meter Buddy: este local é claro o bastante? Plantas, mesa, fotos" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/pt/index.html">&larr; Voltar para o AppStack Studio</a></p>
     <div>
@@ -121,16 +122,16 @@
 
 
         <h3>👋 O que o Light Meter Buddy faz</h3>
-        <p>O Light Meter Buddy mede quanta luz chega a um local, em lux, com o sensor de luz do próprio celular, e diz em palavras simples o que isso significa: escuro, um ambiente de nível baixo, médio ou alto, muito claro ou luz do dia. Ele verifica se uma planta ficará feliz em um local, se uma mesa é clara o bastante para trabalhar e dá uma exposição simples para a câmera.</p>
+        <p>O Light Meter Buddy mede quanta luz chega a um local, em lux, com o sensor de luz do próprio celular, e diz em palavras simples o que isso significa: escuro, ambiente com luz baixa, média ou alta, muito claro ou luz do dia. Ele verifica se uma planta vai ficar bem em um local e se uma mesa tem luz suficiente para trabalhar, e dá uma exposição simples para a câmera.</p>
         <p>Ele nunca pede permissões e funciona sem internet.</p>
 
         <h3>📱 Como medir</h3>
         <p>O sensor de luz fica na parte de cima da tela, ao lado da câmera frontal.</p>
         <ul>
-            <li>Coloque o celular onde você quer saber a luz, com a tela voltada para cima ou voltada para a janela ou a lâmpada.</li>
-            <li>Mantenha a mão, a cabeça e a sombra fora do caminho.</li>
-            <li>O número é o valor médio dos últimos 2 segundos, para não ficar pulando. 🟢 Steady significa que a luz não está mudando; 🟡 Changing significa que está (uma lâmpada piscando, nuvens ou o celular se mexendo).</li>
-            <li>⏸ Hold congela a leitura para você poder afastar o celular e lê-la.</li>
+            <li>Coloque o celular onde quer saber a luz, com a tela para cima, ou voltada para a janela ou a lâmpada.</li>
+            <li>Não deixe a mão, a cabeça nem a sua sombra na frente da luz.</li>
+            <li>O número é o valor do meio dos últimos 2 segundos, para não ficar pulando. 🟢 Estável significa que a luz não está mudando; 🟡 Mudando significa que está (uma lâmpada piscando, nuvens ou o celular em movimento).</li>
+            <li>⏸ Congelar mantém a leitura parada para você poder tirar o celular do lugar e ler.</li>
         </ul>
         <p>O brilho da própria tela não altera a leitura.</p>
 
@@ -138,64 +139,64 @@
         <p>Os sensores de luz dos celulares são feitos para ajustar a tela, não para medir, então as leituras são aproximadas. Quando testamos dois celulares lado a lado sob a mesma lâmpada, um mostrou 15-30% a mais que o outro.</p>
         <ul>
             <li>As respostas em palavras simples usam faixas largas, então uma diferença assim raramente muda a resposta.</li>
-            <li>Para comparar locais (qual parapeito de janela é o mais claro?), meça todos com o mesmo celular: assim a comparação é justa.</li>
-            <li>Abaixo de 5&nbsp;lux o sensor não consegue medir direito: ele conta em lux inteiros e arredonda a luz fraca para baixo. O app então mostra "abaixo de 5&nbsp;lux" e 🌑 Very dim em vez de um número em que não dá para confiar.</li>
+            <li>Para comparar locais (qual janela é a mais clara?), meça todos com o mesmo celular: assim a comparação é justa.</li>
+            <li>Abaixo de 5 lux o sensor não consegue medir direito: ele conta em lux inteiros e arredonda a luz fraca para baixo. O app mostra então "abaixo de 5 lux" e 🌑 Muito escuro em vez de um número em que não pode confiar.</li>
         </ul>
         <p>Para trabalhos que exigem leituras certificadas (por exemplo, uma avaliação de iluminação), use um luxímetro calibrado.</p>
 
         <h3>💡 O que os números significam</h3>
         <ul>
-            <li>Abaixo de 5&nbsp;lux: muito escuro (escuro demais para medir)</li>
-            <li>5-50&nbsp;lux: escuro, como um corredor ou um cômodo à noite</li>
-            <li>50-200&nbsp;lux: ambiente de nível baixo, como a iluminação comum de uma sala de estar</li>
-            <li>200-500&nbsp;lux: ambiente de nível médio, como uma cozinha ou luz para leitura</li>
-            <li>500-1.000&nbsp;lux: ambiente de nível alto, como a iluminação de um escritório ou um cômodo muito claro</li>
-            <li>1.000-10.000&nbsp;lux: perto de uma janela, ou luz do dia nublada do lado de fora</li>
-            <li>Acima de 10.000&nbsp;lux: luz do dia ao ar livre ou sol direto</li>
+            <li>Abaixo de 5 lux: muito escuro (escuro demais para medir)</li>
+            <li>5-50 lux: escuro, como um corredor ou um quarto à noite</li>
+            <li>50-200 lux: ambiente com luz baixa, como a luz comum de uma sala de estar</li>
+            <li>200-500 lux: ambiente com luz média, como uma cozinha ou luz para leitura</li>
+            <li>500-1,000 lux: ambiente com luz alta, como a luz de um escritório ou um ambiente muito claro</li>
+            <li>1,000-10,000 lux: perto de uma janela, ou ao ar livre com nuvens</li>
+            <li>Acima de 10,000 lux: luz do dia ao ar livre ou sol direto</li>
         </ul>
-        <p>O app começa em foot-candles nos EUA, como usam os guias americanos de plantas e iluminação, e em lux no resto do mundo. ⚙️ Settings › Units alterna entre eles (1 foot-candle equivale a cerca de 11&nbsp;lux).</p>
+        <p>O app começa em foot-candles nos EUA, porque os guias americanos de plantas e iluminação usam essa unidade, e em lux no resto do mundo. Em ⚙️ Ajustes › Unidades você alterna entre elas (1 foot-candle é cerca de 11 lux).</p>
 
         <h3>🪴 Plantas</h3>
-        <p>Escolha quanta luz sua planta precisa e segure o celular na altura das folhas, voltado para a janela:</p>
+        <p>Escolha de quanta luz sua planta precisa e segure o celular na altura das folhas, voltado para a janela:</p>
         <ul>
-            <li>🌿 Pouca luz (zamioculca, espada-de-são-jorge, aspidistra): cerca de 500-2.500&nbsp;lux</li>
-            <li>🪴 Luz média (jiboia, costela-de-adão, lírio-da-paz, filodendro): cerca de 2.500-10.000&nbsp;lux</li>
-            <li>🌞 Muita luz (figueira-lira, seringueira, planta-jade, ervas): cerca de 10.000-25.000&nbsp;lux</li>
-            <li>🌵 Sol direto (cactos, suculentas, plantas frutíferas): cerca de 25.000-100.000&nbsp;lux</li>
+            <li>🌿 Pouca luz (zamioculca, espada-de-são-jorge, aspidistra): cerca de 500-2,500 lux</li>
+            <li>🪴 Luz média (jiboia, monstera, lírio-da-paz, filodendro): cerca de 2,500-10,000 lux</li>
+            <li>🌞 Muita luz (ficus lyrata, falsa-seringueira, planta-jade, ervas): cerca de 10,000-25,000 lux</li>
+            <li>🌵 Sol direto (cactos, suculentas, plantas frutíferas): cerca de 25,000-100,000 lux</li>
         </ul>
-        <p>Essas são as faixas usuais para plantas de interior. Meça durante o dia, por volta do meio-dia se puder: a luz perto de uma janela muda muito ao longo do dia e das estações. ⭐ O 📈 Light log do Pro registra um local o dia todo.</p>
+        <p>Essas são as faixas usuais para plantas de interior. Meça durante o dia, por volta do meio-dia, se puder: a luz perto de uma janela muda muito ao longo do dia e com as estações. O 📈 Registro de luz do ⭐ Pro registra um local o dia todo.</p>
 
         <h3>💼 Verificação da mesa</h3>
-        <p>Para leitura, escrita e trabalho na tela, a orientação usual é cerca de 500&nbsp;lux sobre a mesa (por exemplo, a norma europeia EN 12464-1 para escritórios). Abaixo de 300&nbsp;lux é pouco para trabalho com papel; abaixo de 100&nbsp;lux cansa a vista. Luz muito forte sobre a mesa (sol ou uma lâmpada potente) pode causar reflexo na tela.</p>
+        <p>Para ler, escrever e usar a tela, a recomendação usual é de cerca de 500 lux sobre a mesa (por exemplo, a norma europeia EN 12464-1 para escritórios). Abaixo de 300 lux é pouca luz para trabalhar com papel; abaixo de 100 lux cansa a vista. Uma luz muito forte sobre a mesa (sol ou uma lâmpada forte) pode causar reflexo na tela.</p>
         <p>Deite o celular sobre a mesa, onde você lê ou digita, com a tela para cima.</p>
 
         <h3>📷 Ajuda para fotos (Pro)</h3>
-        <p>Dá uma velocidade do obturador para a abertura e o ISO que você escolher, como o fotômetro de mão de uma câmera. Segure o celular onde está o seu assunto, com a tela voltada para a câmera, para medir a luz que cai sobre o assunto.</p>
+        <p>Dá uma velocidade do obturador para a abertura e o ISO que você escolher, como um fotômetro de mão para câmeras. Segure o celular onde está o assunto da foto, com a tela voltada para a câmera, para medir a luz que cai sobre ele.</p>
         <p>É um ponto de partida: confira a primeira foto e ajuste.</p>
 
-        <h3>📍 Spots (Pro)</h3>
-        <p>💾 Save spot salva a luz de um lugar com um nome (por exemplo, "Parapeito da cozinha"), a data e a hora. A aba 📍 Spots lista os locais do mais claro ao mais escuro, com uma barra para cada um, para você ver de relance os locais mais claros e mais escuros. Toque em um local para excluí-lo. 📄 Share PDF e 📊 Share CSV enviam todos.</p>
-        <p>📄 Papel: A4 ou Letter, em 📍 Spots e na aba Manual. É definido pela sua região; toque para mudar. Todo PDF usa o papel que aparece ali.</p>
+        <h3>📍 Locais (Pro)</h3>
+        <p>💾 Salvar local guarda a luz de um lugar com um nome (por exemplo, "Janela da cozinha"), a data e a hora. A aba 📍 Locais mostra os mais claros primeiro, com uma barra para cada um, para você ver de relance seus locais mais claros e mais escuros. Toque em um local para excluí-lo. 📄 Compartilhar PDF e 📊 Compartilhar CSV enviam todos.</p>
+        <p>📄 Papel: A4 ou Letter, em 📍 Locais e na aba Manual. É definido pela sua região; toque para mudar. Todo PDF usa o papel mostrado ali.</p>
 
-        <h3>📈 Light log (Pro)</h3>
-        <p>Registra a luz em um local por horas, por exemplo um parapeito de janela durante um dia inteiro.</p>
-        <p>1. Em 📍 Spots, toque em 📈 Start a light log e dê um nome. A frequência do registro é definida em ⚙️ Settings (a cada minuto, 5 ou 15 minutos; 5 se você não mudar).</p>
+        <h3>📈 Registro de luz (Pro)</h3>
+        <p>Registra a luz de um local por horas, por exemplo o parapeito de uma janela durante um dia inteiro.</p>
+        <p>1. Em 📍 Locais, toque em 📈 Iniciar registro de luz e dê um nome. O intervalo do registro é escolhido em ⚙️ Ajustes (a cada minuto, 5 ou 15 minutos; 5 se você não mudar).</p>
         <p>2. Deixe o celular no local, com a tela voltada para a luz e o app aberto. Conecte-o à tomada para um registro longo.</p>
-        <p>3. A tela escurece para poupar bateria (a leitura não é afetada), mas o app continua medindo. Toque na tela para vê-la.</p>
-        <p>4. Toque em ⏹ Stop the log quando terminar.</p>
-        <p>Cada entrada tem a luz mais baixa, a média e a mais alta daquele período. O resumo mostra o horário mais claro e quantas horas foram claras o bastante para a sua planta. Se você sair do app ou bloquear o celular, o registro pausa e esse tempo não é contado.</p>
+        <p>3. A tela escurece para poupar bateria (a leitura não é afetada), mas o app continua medindo. Toque na tela para ver.</p>
+        <p>4. Toque em ⏹ Parar o registro quando terminar.</p>
+        <p>Cada entrada tem a luz mais baixa, a média e a mais alta daquele período. O resumo mostra o horário mais claro e quantas horas tiveram luz suficiente para a sua planta. Se você sair do app ou bloquear o celular, o registro pausa e esse tempo não é contado. Se o app for fechado por completo, o registro termina; o que ele mediu fica salvo, exceto um período de menos de um minuto.</p>
 
-        <h3>⭐ Free e Pro</h3>
-        <p>Grátis: o medidor de luz ao vivo em lux ou foot-candles, a resposta em palavras simples, Hold, a verificação de plantas e a verificação da mesa. Sem anúncios.</p>
+        <h3>⭐ Grátis e Pro</h3>
+        <p>Grátis: o medidor de luz ao vivo em lux ou foot-candles, a resposta em palavras simples, Congelar, a verificação de plantas e a verificação da mesa. Sem anúncios.</p>
         <p>Pro (um único pagamento, sem assinatura): locais salvos comparados do mais claro ao mais escuro, 📈 registros de luz, 📷 ajuda para fotos e relatórios em PDF e CSV.</p>
-        <p>Toque em GO PRO no alto da tela. Restore purchase recupera o Pro em um celular novo com a mesma conta Google.</p>
+        <p>Toque em SEJA PRO no topo. Restaurar compra traz o Pro de volta num celular novo com a mesma conta Google.</p>
 
         <h3>🔒 Privacidade</h3>
-        <p>Sem conta, sem login, e ele nunca pede permissões. Suas configurações, locais e registros de luz ficam só no armazenamento do próprio app neste celular. O Light Meter Buddy não tem servidores. Um PDF ou CSV só sai do celular quando você mesmo o compartilha.</p>
+        <p>Sem conta, sem login, e ele nunca pede permissões. Suas configurações, seus locais e registros de luz ficam só no armazenamento do próprio app neste celular. O Light Meter Buddy não tem servidores. Um PDF ou CSV só sai do celular quando você mesmo o compartilha.</p>
         <p>O Google Play cuida da compra do Pro.</p>
 
         <h3>Sobre</h3>
-        <p>Light Meter Buddy v1.7 (Build 9)</p>
+        <p>Light Meter Buddy v1.8 (compilação 10)</p>
         <p>Editor: AppStack Studio</p>
 
 
@@ -219,12 +220,15 @@
             <li>Para leituras certificadas (por exemplo, uma avaliação de iluminação), use um luxímetro calibrado.</li>
         </ul>
     </div>
+    <h2>Vídeo de apresentação</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/pt-light-meter-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/pt-light-meter-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galeria de capturas de tela do app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/pt-light-meter-buddy-light.jpg" alt="Leitura de luz ao vivo em lux com resposta em palavras simples"><p><strong>1. Light</strong><br>A luz em lux, em palavras simples, e a verificação da mesa.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/pt-light-meter-buddy-plants.jpg" alt="Verificação de plantas: este local é claro o bastante para a planta"><p><strong>2. Plants</strong><br>Escolha quanta luz sua planta precisa e veja se o local serve.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/pt-light-meter-buddy-spots.jpg" alt="Locais salvos, do mais claro ao mais escuro"><p><strong>3. Spots (Pro)</strong><br>Seus locais lado a lado, do mais claro ao mais escuro, com PDF ou CSV.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/light-meter-buddy-log.jpg" alt="Resumo do registro de luz"><p><strong>4. Light log (Pro)</strong><br>A luz de um local por horas: horário mais claro e horas claras o bastante para a sua planta.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/pt-light-meter-buddy-light.jpg" alt="Leitura de luz ao vivo em lux com resposta em palavras simples"><p><strong>1. Luz</strong><br>A luz em lux, em palavras simples, e a verificação da mesa.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/pt-light-meter-buddy-plants.jpg" alt="Verificação de plantas: este local é claro o bastante para a planta"><p><strong>2. Plantas</strong><br>Escolha quanta luz sua planta precisa e veja se o local serve.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/pt-light-meter-buddy-spots.jpg" alt="Locais salvos, do mais claro ao mais escuro"><p><strong>3. Locais (Pro)</strong><br>Seus locais lado a lado, do mais claro ao mais escuro, com PDF ou CSV.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/light-meter-buddy-log.jpg" alt="Resumo do registro de luz"><p><strong>4. Registro de luz (Pro)</strong><br>A luz de um local por horas: horário mais claro e horas claras o bastante para a sua planta.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Capturas de tela: Light Meter Buddy 1.1 (Light, Plants, Light log) e 1.5 (Spots) em celulares Samsung Galaxy.</p>
     <div class="section-box" style="margin-top: 20px;">

@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #FCD34D; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #FBBF24; border: 1px solid #FBBF24; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #FBBF24; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>💡 Light Meter Buddy — 用户手册</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 国际版</p>
-    <p class="app-lang-note">应用是英文的。按钮和标签页的名称在这里保持英文，与你在应用中看到的一样。</p>
+    <p class="app-lang-note">本应用提供中文版：将手机或仅将本应用设为中文（设置 › 应用 › Light Meter Buddy › 语言）。这里的按钮和画面名称与您在应用中看到的一致（应用使用繁体字）。</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/light-meter-buddy-feature-banner.png" alt="Light Meter Buddy：这个位置够亮吗？植物、书桌、拍照" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/zh/index.html">&larr; 返回 AppStack Studio</a></p>
     <div>
@@ -117,86 +118,86 @@
 
     <div class="section-box">
         <h2>📖 Light Meter Buddy Manual</h2>
-        <p>以下内容是应用内手册（📖 Manual 标签页）的翻译，文字内容相同。</p>
+        <p>以下内容是应用内手册（📖 说明书 标签页）的翻译，文字内容相同。</p>
 
 
-        <h3>👋 Light Meter Buddy 能做什么</h3>
-        <p>Light Meter Buddy 用手机自带的光线传感器，以勒克斯为单位测量落在某个位置上的光线量，并用通俗的话告诉你它意味着什么：昏暗、低、中或高亮度的房间、非常明亮或日光。它能检查某个位置是否适合植物生长、书桌是否亮得足以工作，并给出一个简单的相机曝光值。</p>
-        <p>它从不要求任何权限，没有网络也能使用。</p>
+        <h3>👋 Light Meter Buddy 的功能</h3>
+        <p>Light Meter Buddy 使用手机本身的光线感应器，以 lux 测量落在某个位置的光线量，并用浅显的文字告诉您代表什么：昏暗、低、中或高亮度房间、非常明亮或日光。它能检查某个位置是否适合植物、书桌是否够亮可以工作，并提供简单的相机曝光值。</p>
+        <p>绝不会要求权限，没有网络也能使用。</p>
 
         <h3>📱 如何测量</h3>
-        <p>光线传感器在屏幕顶部，紧挨着前置摄像头。</p>
+        <p>光线感应器位于屏幕顶端，在前镜头旁边。</p>
         <ul>
-            <li>把手机放在你想了解光线的位置，屏幕朝上，或朝向窗户或灯。</li>
-            <li>不要让你的手、头和影子挡住传感器。</li>
-            <li>显示的数字是最近 2 秒的中间值，所以不会乱跳。🟢 Steady 表示光线没有变化；🟡 Changing 表示光线在变化（灯在闪烁、云在移动，或手机在动）。</li>
-            <li>⏸ Hold 会冻结读数，这样你就可以把手机拿开再读数。</li>
+            <li>将手机放在您想知道光线的地方，屏幕朝上，或朝向窗户或灯。</li>
+            <li>手、头和影子请勿挡住光线。</li>
+            <li>数字是最近 2 秒的中间值，因此不会跳动。「🟢 稳定」表示光线没有变化；「🟡 变化中」表示光线正在变化（闪烁的灯、云，或手机在移动）。</li>
+            <li>「⏸ 锁定」会冻结读数，让您可以把手机拿开再查看。</li>
         </ul>
-        <p>屏幕自身的亮度不会影响读数。</p>
+        <p>屏幕本身的亮度不会影响读数。</p>
 
-        <h3>🎯 它有多准？</h3>
-        <p>手机的光线传感器是为调节屏幕亮度而做的，不是用来测量的，所以读数只是近似值。我们把两部手机放在同一盏灯下对比测试时，其中一部的读数比另一部高 15-30%。</p>
+        <h3>🎯 准确度如何？</h3>
+        <p>手机的光线感应器是用来调整屏幕，而不是用来测量，因此读数为近似值。我们将两支手机并排放在同一盏灯下测试时，其中一支的读数比另一支高 15-30%。</p>
         <ul>
-            <li>通俗说法的答案使用较宽的区间，所以这样的差异很少会改变答案。</li>
-            <li>要比较不同位置（哪个窗台最亮？），请用同一部手机测量所有位置：这样比较才公平。</li>
-            <li>低于 5&nbsp;lux 时，传感器无法正常测量：它以整数勒克斯计数，会把昏暗的光线向下取整。此时应用会显示“under 5&nbsp;lux”和 🌑 Very dim，而不是一个不可信的数字。</li>
+            <li>浅显的说明采用较宽的范围，因此这样的差异很少会改变结果。</li>
+            <li>若要比较位置（哪个窗台最亮？），请全部用同一支手机测量：这样的比较才公平。</li>
+            <li>低于 5 lux 时，感应器无法正确测量：它以整数 lux 计算，并将微弱的光线向下舍入。这时应用会显示「低于 5 lux」和「🌑 非常暗」，而不是不可靠的数字。</li>
         </ul>
-        <p>如果工作需要有认证的读数（例如照明勘测），请使用经过校准的照度计。</p>
+        <p>如需经认证的读数（例如照明调查），请使用经过校准的照度计。</p>
 
-        <h3>💡 数字的含义</h3>
+        <h3>💡 数字代表什么</h3>
         <ul>
-            <li>低于 5&nbsp;lux：非常昏暗（暗到无法测量）</li>
-            <li>5-50&nbsp;lux：昏暗，像走廊或傍晚的房间</li>
-            <li>50-200&nbsp;lux：低亮度房间，像普通的客厅照明</li>
-            <li>200-500&nbsp;lux：中等亮度房间，像厨房或阅读用光</li>
-            <li>500-1,000&nbsp;lux：高亮度房间，像办公室照明或非常明亮的房间</li>
-            <li>1,000-10,000&nbsp;lux：靠近窗户，或室外多云的日光</li>
-            <li>超过 10,000&nbsp;lux：室外日光或阳光直射</li>
+            <li>低于 5 lux：非常暗（太暗，无法测量）</li>
+            <li>5-50 lux：昏暗，如同走廊或晚上的房间</li>
+            <li>50-200 lux：低亮度房间，如同一般客厅照明</li>
+            <li>200-500 lux：中亮度房间，如同厨房或阅读用的光线</li>
+            <li>500-1,000 lux：高亮度房间，如同办公室照明或非常明亮的房间</li>
+            <li>1,000-10,000 lux：窗边或阴天的户外</li>
+            <li>超过 10,000 lux：白天的户外或直射阳光</li>
         </ul>
-        <p>在美国，应用默认使用英尺烛光（foot-candle），因为美国的植物和照明指南都用它；其他地方默认使用勒克斯。在 ⚙️ Settings › Units 中可以切换（1 英尺烛光约等于 11&nbsp;lux）。</p>
+        <p>由于美国的植物和照明指南使用 foot-candles，因此应用在美国预设使用 foot-candles，在其他地方则使用 lux。可在「⚙️ 设定」›「单位」中切换（1 foot-candle 约为 11 lux）。</p>
 
-        <h3>🪴 Plants</h3>
-        <p>选择你的植物需要多少光线，然后把手机举到叶片的高度，朝向窗户：</p>
+        <h3>🪴 植物</h3>
+        <p>选择您的植物需要多少光线，然后将手机拿到叶片的高度，朝向窗户：</p>
         <ul>
-            <li>🌿 Low light（金钱树、虎尾兰、蜘蛛抱蛋）：约 500-2,500&nbsp;lux</li>
-            <li>🪴 Medium light（绿萝、龟背竹、白鹤芋、喜林芋）：约 2,500-10,000&nbsp;lux</li>
-            <li>🌞 High light（琴叶榕、橡皮树、玉树、香草）：约 10,000-25,000&nbsp;lux</li>
-            <li>🌵 Direct sun（仙人掌、多肉植物、结果植物）：约 25,000-100,000&nbsp;lux</li>
+            <li>🌿 低光照（金钱树、虎尾兰、蜘蛛抱蛋）：约 500-2,500 lux</li>
+            <li>🪴 中等光照（黄金葛、龟背芋、白鹤芋、蔓绿绒）：约 2,500-10,000 lux</li>
+            <li>🌞 高光照（琴叶榕、橡胶树、翡翠木、香草）：约 10,000-25,000 lux</li>
+            <li>🌵 直射阳光（仙人掌、多肉植物、结果植物）：约 25,000-100,000 lux</li>
         </ul>
-        <p>这些是常见的室内植物范围。请在白天测量，最好在中午前后：窗边的光线会随一天的时间和季节变化很大。⭐ Pro 的 📈 Light log 可以全天记录某个位置的光线。</p>
+        <p>这些是室内植物的一般范围。请在白天测量，可以的话在中午前后：窗边的光线在一天之中和不同季节变化很大。⭐ Pro 的「📈 光线记录」可以全天记录一个位置。</p>
 
-        <h3>💼 Desk check</h3>
-        <p>阅读、书写和屏幕工作的常用建议是书桌上约 500&nbsp;lux（例如办公室的欧洲标准 EN 12464-1）。低于 300&nbsp;lux 对纸面工作来说偏暗；低于 100&nbsp;lux 会让眼睛疲劳。书桌上过强的光线（阳光或强灯）会在屏幕上造成眩光。</p>
-        <p>把手机平放在你阅读或打字的书桌上，屏幕朝上。</p>
+        <h3>💼 书桌检查</h3>
+        <p>阅读、书写和屏幕工作时，一般建议桌面亮度约 500 lux（例如欧洲办公室照明标准 EN 12464-1）。低于 300 lux 对纸本工作偏暗；低于 100 lux 会使眼睛疲劳。桌面光线非常亮（阳光或强光灯）时，屏幕可能会产生眩光。</p>
+        <p>将手机平放在您阅读或打字的桌面上，屏幕朝上。</p>
 
-        <h3>📷 Photo help (Pro)</h3>
-        <p>像相机的手持测光表一样，根据你选择的光圈和 ISO 给出快门速度。把手机放在拍摄对象所在的位置，屏幕朝向相机，这样它测量的就是落在拍摄对象上的光线。</p>
-        <p>这只是一个起点：请检查第一张照片，再做调整。</p>
+        <h3>📷 拍照辅助（Pro）</h3>
+        <p>就像相机用的手持测光表，会依您选择的光圈和 ISO 提供快门速度。将手机拿到拍摄对象的位置，屏幕朝向相机，就能测量落在拍摄对象上的光线。</p>
+        <p>这只是起点：请查看第一张照片，再进行调整。</p>
 
-        <h3>📍 Spots (Pro)</h3>
-        <p>💾 Save spot 会把某个地点的光线连同名称（例如“Kitchen windowsill”）、日期和时间一起保存。📍 Spots 标签页按最亮优先列出它们，每个都有一根条形，让你一眼看出最亮和最暗的位置。点按某个位置可删除它。📄 Share PDF 和 📊 Share CSV 会把它们全部发送出去。</p>
-        <p>📄 Paper：A4 或 Letter，在 📍 Spots 和 Manual 标签页上都有。它根据你所在的地区设定；点按即可更改。每份 PDF 都使用它所显示的纸张。</p>
+        <h3>📍 位置（Pro）</h3>
+        <p>「💾 储存位置」会将某个地方的光线连同名称（例如「厨房窗台」）、日期和时间一起储存。「📍 位置」分页会由最亮排起列出，每个位置都附有长条，让您一眼就能看出最亮和最暗的位置。轻触位置即可删除。「📄 分享 PDF」和「📊 分享 CSV」会传送全部位置。</p>
+        <p>「📄 纸张：A4 或 Letter」位于「📍 位置」和「说明书」分页。它会依您的地区设定；轻触即可变更。每份 PDF 都会使用这里显示的纸张。</p>
 
-        <h3>📈 Light log (Pro)</h3>
-        <p>在同一个位置连续记录几个小时的光线，例如整整一天的窗台光线。</p>
-        <p>1. 在 📍 Spots 上，点按 📈 Start a light log 并给它起个名字。记录的频率在 ⚙️ Settings 中设置（每分钟、5 分钟或 15 分钟；不更改的话是 5 分钟）。</p>
-        <p>2. 把手机留在该位置，屏幕朝向光源，并保持应用打开。长时间记录时请接上电源。</p>
-        <p>3. 屏幕会变暗以节省电池（这不影响读数），但应用会继续测量。点按屏幕即可查看。</p>
-        <p>4. 完成后点按 ⏹ Stop the log。</p>
-        <p>每条记录都包含该时段内最低、中间和最高的光线。摘要显示最亮的时间，以及有多少小时的光线足够你的植物使用。如果你离开应用或锁定手机，记录会暂停，这段时间不计算在内。</p>
+        <h3>📈 光线记录（Pro）</h3>
+        <p>连续数小时记录一个位置的光线，例如一整天的窗台。</p>
+        <p>1. 在「📍 位置」中，轻触「📈 开始光线记录」并为它命名。记录频率在「⚙️ 设定」中调整（每 1、5 或 15 分钟；未变更时为 5 分钟）。</p>
+        <p>2. 将手机留在该位置，屏幕朝向光线，并让应用保持开启。长时间记录时请接上充电器。</p>
+        <p>3. 屏幕会变暗以节省电量（不影响读数），但应用会继续测量。轻触屏幕即可查看。</p>
+        <p>4. 完成后轻触「⏹ 停止记录」。</p>
+        <p>每笔记录都包含该时段的最低、平均和最高亮度。摘要会显示最亮的时间，以及有多少小时的亮度足够您的植物使用。如果您离开应用或锁定手机，记录会暂停，该段时间不列入计算。如果应用完全关闭，记录就会结束，已测量的内容会保留，但不到一分钟的时段除外。</p>
 
-        <h3>⭐ Free 与 Pro</h3>
-        <p>Free：以勒克斯或英尺烛光显示的实时光线计、通俗说法的答案、Hold、植物检查和书桌检查。没有广告。</p>
-        <p>Pro（一次付费，无需订阅）：已保存的位置按最亮优先比较、📈 光线记录、📷 拍照帮助，以及 PDF 和 CSV 报告。</p>
-        <p>点按顶部的 GO PRO。Restore purchase 可以在新手机上用同一个 Google 账号找回 Pro。</p>
+        <h3>⭐ 免费版和 Pro</h3>
+        <p>免费版：以 lux 或 foot-candles 显示的即时照度计、浅显的说明、锁定、植物检查和书桌检查。没有广告。</p>
+        <p>Pro（单次付款，无需订阅）：由最亮排起比较已储存的位置、📈 光线记录、📷 拍照辅助，以及 PDF 和 CSV 报告。</p>
+        <p>轻触顶端的「升级 Pro」。「恢复购买」可在使用相同 Google 帐户的新手机上找回 Pro。</p>
 
-        <h3>🔒 隐私</h3>
-        <p>无需账号，无需登录，也从不请求权限。你的设置、位置和光线记录只保存在这部手机上应用自己的存储空间中。Light Meter Buddy 没有服务器。只有当你自己分享时，PDF 或 CSV 才会离开手机。</p>
+        <h3>🔒 隐私权</h3>
+        <p>不需要帐户，也不需要登入，而且绝不会要求权限。您的设定、位置和光线记录只会保存在这支手机上应用本身的储存空间中。Light Meter Buddy 没有伺服器。只有在您自己分享时，PDF 或 CSV 才会离开手机。</p>
         <p>Pro 的购买由 Google Play 处理。</p>
 
         <h3>关于</h3>
-        <p>Light Meter Buddy v1.7 (Build 9)</p>
-        <p>发布者：AppStack Studio</p>
+        <p>Light Meter Buddy v1.8（建置 10）</p>
+        <p>发行者：AppStack Studio</p>
 
 
         <h3>⚡ 为什么选择 LIGHT METER BUDDY</h3>
@@ -219,12 +220,15 @@
             <li>如需有认证的读数（例如照明勘测），请使用经过校准的照度计。</li>
         </ul>
     </div>
+    <h2>介绍视频</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/zh-light-meter-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/zh-light-meter-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>应用截图展示</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/zh-light-meter-buddy-light.jpg" alt="以勒克斯显示的实时光线读数，附通俗说法的答案"><p><strong>1. Light</strong><br>以勒克斯为单位的光线、通俗说法，以及书桌检查。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/zh-light-meter-buddy-plants.jpg" alt="植物检查：这个位置对植物够亮吗"><p><strong>2. Plants</strong><br>选择你的植物需要多少光线，看看这个位置是否合适。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/zh-light-meter-buddy-spots.jpg" alt="已保存的位置，最亮的在前"><p><strong>3. Spots (Pro)</strong><br>并排显示你的位置，最亮的在前，并提供 PDF 或 CSV。</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/light-meter-buddy-log.jpg" alt="光线记录摘要"><p><strong>4. Light log (Pro)</strong><br>某个位置数小时的光线：最亮的时间，以及光线足够你的植物使用的小时数。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/zh-light-meter-buddy-light.jpg" alt="以勒克斯显示的实时光线读数，附通俗说法的答案"><p><strong>1. 光线</strong><br>以勒克斯为单位的光线、通俗说法，以及书桌检查。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/zh-light-meter-buddy-plants.jpg" alt="植物检查：这个位置对植物够亮吗"><p><strong>2. 植物</strong><br>选择你的植物需要多少光线，看看这个位置是否合适。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/zh-light-meter-buddy-spots.jpg" alt="已保存的位置，最亮的在前"><p><strong>3. 位置 (Pro)</strong><br>并排显示你的位置，最亮的在前，并提供 PDF 或 CSV。</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/light-meter-buddy/light-meter-buddy-log.jpg" alt="光线记录摘要"><p><strong>4. 光线记录 (Pro)</strong><br>某个位置数小时的光线：最亮的时间，以及光线足够你的植物使用的小时数。</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">截图：Samsung Galaxy 手机上的 Light Meter Buddy 1.1（Light、Plants、Light log）和 1.5（Spots）。</p>
     <div class="section-box" style="margin-top: 20px;">
