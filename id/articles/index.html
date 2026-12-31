@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artikel dan panduan — AppStack Studio</title>
+    <meta name="description" content="Panduan AppStack Studio dalam Bahasa Indonesia, dikelompokkan per aplikasi.">
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/index.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/index.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/index.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/index.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/index.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/index.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/index.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/index.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/index.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/index.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/index.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/index.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/id/articles/index.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Bahasa Indonesia ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/index.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/index.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/index.html" hreflang="id" lang="id" data-lang="id" aria-current="true">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/index.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/index.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "id";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/index.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/index.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/index.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/index.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/index.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/index.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/index.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/index.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/index.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/index.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/index.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/index.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/index.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+    <header>
+        <h1>📚 Artikel dan panduan</h1>
+        <p>Dikelompokkan per aplikasi</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/id/index.html">🏠 Beranda Studio</a>
+    </nav>
+    <div class="container">
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/cell-tower-finder/index.html" style="color: inherit; text-decoration: none;">Cell Tower Finder</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/which-way-to-point-a-4g-5g-outdoor-antenna.html" style="color: inherit; font-weight: bold; text-decoration: none;">Ke Arah Mana Saya Harus Mengarahkan Antena Luar Ruangan 4G atau 5G Saya?</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/rsrp-rsrq-sinr-explained.html" style="color: inherit; font-weight: bold; text-decoration: none;">RSRP, RSRQ, dan SINR Dijelaskan: Arti Angka Sinyal 4G/5G Anda</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/which-phone-mast-am-i-connected-to.html" style="color: inherit; font-weight: bold; text-decoration: none;">Menara Seluler Mana yang Tersambung ke Ponsel Saya? Cara Mengetahuinya di Android</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/best-spot-for-4g-5g-router.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Menemukan Titik Terbaik untuk Router 4G atau 5G Anda di Rumah</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/car-finder/index.html" style="color: inherit; text-decoration: none;">Car Finder</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/find-your-car-at-airport-parking-after-a-trip.html" style="color: inherit; font-weight: bold; text-decoration: none;">Baru Pulang dari Perjalanan? Cara Menemukan Mobil Anda di Parkiran Bandara</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/find-your-car-after-a-concert-match-or-festival.html" style="color: inherit; font-weight: bold; text-decoration: none;">Temukan Mobil Anda Setelah Konser, Pertandingan, atau Festival</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/find-your-car-in-a-big-car-park.html" style="color: inherit; font-weight: bold; text-decoration: none;">Lupa Di Mana Anda Parkir? Cara Menemukan Mobil Anda di Tempat Parkir Luar Ruangan yang Besar</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/find-your-car-underground-car-park.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Menemukan Mobil Anda di Tempat Parkir Bawah Tanah Saat GPS Tidak Berfungsi</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/cellcoverage/index.html" style="color: inherit; text-decoration: none;">CellCoverage 5g</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/check-mobile-signal-before-moving-house.html" style="color: inherit; font-weight: bold; text-decoration: none;">Pindah Rumah? Cara Memeriksa Sinyal Seluler Sebelum Memutuskan</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/poor-mobile-signal-indoors-test-each-room.html" style="color: inherit; font-weight: bold; text-decoration: none;">Sinyal Seluler Buruk di Dalam Ruangan? Cara Menguji Cakupan di Setiap Ruangan</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/two-phones-same-place-different-signal.html" style="color: inherit; font-weight: bold; text-decoration: none;">Dua Ponsel di Tempat yang Sama Menampilkan Sinyal Berbeda: Mengapa?</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/is-my-phone-really-on-5g.html" style="color: inherit; font-weight: bold; text-decoration: none;">Apakah Ponsel Saya Benar-Benar di 5G? Arti Ikon 5G (NSA, SA, dan 5G+)</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/weak-wifi-in-one-room-best-room-for-router.html" style="color: inherit; font-weight: bold; text-decoration: none;">Wi-Fi Lemah di Satu Ruangan? Cara Menemukan Ruangan Terbaik untuk Router Anda</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/banking-buddy/index.html" style="color: inherit; text-decoration: none;">Banking Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/30-day-spending-challenge-track-every-payment-for-a-month.html" style="color: inherit; font-weight: bold; text-decoration: none;">Tantangan Pengeluaran 30 Hari: Catat Setiap Pembayaran Selama Sebulan</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/track-spending-without-giving-your-bank-login.html" style="color: inherit; font-weight: bold; text-decoration: none;">Lacak Pengeluaran Anda Tanpa Memberikan Login Bank Anda kepada Aplikasi Mana pun</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/did-my-salary-arrive-check-regular-payments.html" style="color: inherit; font-weight: bold; text-decoration: none;">Apakah Gaji Saya Sudah Masuk? Cara Memeriksa Pembayaran Rutin Tanpa Membuka Setiap Aplikasi Perbankan</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/bank-alerts-in-several-currencies-one-list.html" style="color: inherit; font-weight: bold; text-decoration: none;">Rekening dalam Pound, Euro, dan Dolar? Simpan Setiap Notifikasi Bank dalam Satu Daftar</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/all-your-bank-alerts-in-one-place.html" style="color: inherit; font-weight: bold; text-decoration: none;">Punya Rekening di Beberapa Bank? Cara Melihat Setiap Notifikasi Uang Masuk dan Uang Keluar di Satu Tempat</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/wifi-buddy/index.html" style="color: inherit; text-decoration: none;">Wi-Fi Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/where-to-put-a-wifi-extender-or-mesh-node.html" style="color: inherit; font-weight: bold; text-decoration: none;">Di Mana Menaruh Extender Wi-Fi atau Node Mesh (Petunjuk: Bukan di Zona Mati)</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/which-room-has-the-best-wifi-measure-each-room.html" style="color: inherit; font-weight: bold; text-decoration: none;">Ruangan Mana yang Memiliki Wi-Fi Terbaik? Ukur Setiap Ruangan dalam 10 Detik</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-strong-is-my-wifi-dbm-explained.html" style="color: inherit; font-weight: bold; text-decoration: none;">Seberapa Kuat Wi-Fi Saya? Arti dBm dan Pembacaan yang Baik</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/wifi-slow-in-the-evening-crowded-channel.html" style="color: inherit; font-weight: bold; text-decoration: none;">Wi-Fi Lambat di Malam Hari? Cara Memeriksa Apakah Saluran Wi-Fi Anda Padat</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/app-cleaner-buddy/index.html" style="color: inherit; text-decoration: none;">App-Cleaner Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/why-is-an-app-bigger-than-its-download-size.html" style="color: inherit; font-weight: bold; text-decoration: none;">Mengapa Aplikasi Jauh Lebih Besar dari Ukuran Unduhannya?</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/archive-or-uninstall-apps-you-never-use.html" style="color: inherit; font-weight: bold; text-decoration: none;">Arsipkan atau Uninstal? Apa yang Dilakukan dengan Aplikasi yang Tidak Pernah Anda Pakai</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/phone-storage-full-which-apps-to-remove.html" style="color: inherit; font-weight: bold; text-decoration: none;">Penyimpanan Ponsel Penuh? Cara Menemukan Aplikasi Mana yang Memakai Ruang</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/phone-check-buddy/index.html" style="color: inherit; text-decoration: none;">Phone Check Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-check-which-android-version-a-phone-is-running.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara mengetahui versi Android di sebuah ponsel</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/used-phone-battery-screen-buttons-what-to-test.html" style="color: inherit; font-weight: bold; text-decoration: none;">Ponsel Bekas: Cara Memeriksa Baterai, Layar, dan Tombol</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/is-a-used-phone-running-its-original-software.html" style="color: inherit; font-weight: bold; text-decoration: none;">Apakah Ponsel Bekas Menjalankan Perangkat Lunak Aslinya? Cara Memeriksa Bootloader dan Keamanan</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/check-a-used-phone-before-you-pay.html" style="color: inherit; font-weight: bold; text-decoration: none;">Memeriksa Ponsel Bekas Sebelum Membayar: Apa yang Perlu Diuji dan Bagaimana Mengetahui Laporannya Asli</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/game-ready-buddy/index.html" style="color: inherit; text-decoration: none;">Game Ready Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/2-4-ghz-or-5-ghz-wifi-for-mobile-gaming.html" style="color: inherit; font-weight: bold; text-decoration: none;">Wi-Fi 2,4 GHz atau 5 GHz untuk Game di Ponsel: Pakai Pita yang Mana?</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/why-does-my-game-lag-ping-jitter-packet-loss.html" style="color: inherit; font-weight: bold; text-decoration: none;">Mengapa Game Saya Lag? Ping, Jitter, dan Packet Loss Dijelaskan</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/is-my-phone-ready-for-online-games-ping-touch-heat.html" style="color: inherit; font-weight: bold; text-decoration: none;">Apakah Ponsel Anda Siap untuk Game Online? Ping, Sentuhan, Layar, dan Panas Dijelaskan</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/charger-check-buddy/index.html" style="color: inherit; text-decoration: none;">Charger Check Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/what-is-adaptive-or-protect-battery-charging-android.html" style="color: inherit; font-weight: bold; text-decoration: none;">Apa itu pengisian daya adaptif atau perlindungan baterai di Android?</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/why-is-my-phone-charging-slowly-test-charger-and-cable.html" style="color: inherit; font-weight: bold; text-decoration: none;">Mengapa Ponsel Saya Mengisi Daya dengan Lambat? Cara Menguji Pengisi Daya dan Kabel</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-check-battery-health-on-android.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Memeriksa Kesehatan Baterai Ponsel Anda di Android (dan Arti Angkanya)</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/scam-check-buddy/index.html" style="color: inherit; text-decoration: none;">Scam Check Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-check-a-link-without-clicking-it.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Memeriksa Apakah Tautan Aman Tanpa Mengkliknya</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/parcel-fee-text-scam-how-to-check.html" style="color: inherit; font-weight: bold; text-decoration: none;">Menerima Pesan yang Meminta Biaya Paket Kecil? Cara Memeriksa Apakah Itu Penipuan</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/level-tilt-buddy/index.html" style="color: inherit; text-decoration: none;">Level &amp; Tilt Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/why-check-your-car-oil-on-level-ground.html" style="color: inherit; font-weight: bold; text-decoration: none;">Mengapa oli mobil sebaiknya diperiksa di tanah yang rata</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/measure-a-slope-or-angle-with-your-phone.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Mengukur Kemiringan atau Sudut dengan Ponsel Anda</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-check-a-shelf-is-level-with-your-phone.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Memeriksa Apakah Rak Rata Memakai Ponsel Anda (dan Membuatnya Akurat)</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/meter-reading-buddy/index.html" style="color: inherit; text-decoration: none;">Meter Reading Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-read-your-meter-and-track-usage.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Membaca Meteran Gas, Listrik, atau Air Anda dan Melacak Pemakaian</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/estimated-energy-bill-how-to-give-meter-reading.html" style="color: inherit; font-weight: bold; text-decoration: none;">Tagihan Energi atau Air Perkiraan? Cara Membuktikan Pembacaan Meteran Anda kepada Pemasok</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/plant-care-buddy/index.html" style="color: inherit; text-decoration: none;">Plant Care Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/which-window-is-best-for-houseplants-light-levels.html" style="color: inherit; font-weight: bold; text-decoration: none;">Jendela Mana yang Cocok untuk Tanaman Hias Anda? Cahaya Rendah, Sedang, dan Tinggi Dijelaskan</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-often-should-i-water-my-houseplants.html" style="color: inherit; font-weight: bold; text-decoration: none;">Seberapa Sering Menyiram Tanaman Hias? Panduan Sederhana dan Rutinitas Pengingat</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/returns-buddy/index.html" style="color: inherit; text-decoration: none;">Returns Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/what-proof-to-keep-when-returning-a-parcel.html" style="color: inherit; font-weight: bold; text-decoration: none;">Bukti Apa yang Harus Disimpan Saat Anda Mengembalikan Paket?</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-track-online-returns-and-refund-deadlines.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Melacak Pengembalian Online dan Batas Waktu Pengembalian Dana</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/speed-gps-buddy/index.html" style="color: inherit; text-decoration: none;">Speed &amp; GPS Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-accurate-is-phone-gps-speed.html" style="color: inherit; font-weight: bold; text-decoration: none;">Seberapa Akurat Kecepatan GPS Ponsel Anda? Apa yang Memengaruhinya dan Cara Memeriksanya</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/measure-speed-and-distance-walk-run-bike-ride.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Mengukur Jarak, Waktu, dan Kecepatan Tertinggi Anda saat Berjalan, Berlari, atau Bersepeda</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/fridge-temp-log-buddy/index.html" style="color: inherit; text-decoration: none;">Fridge Temp Log Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/fridge-too-warm-what-to-do-and-record.html" style="color: inherit; font-weight: bold; text-decoration: none;">Suhu Kulkas Terbaca Terlalu Hangat? Apa yang Perlu Diperiksa dan Dicatat</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-keep-a-fridge-temperature-log.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Membuat Catatan Suhu Kulkas untuk Dapur Kecil</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/home-inventory-buddy/index.html" style="color: inherit; text-decoration: none;">Home Inventory Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/after-a-burglary-list-what-was-stolen.html" style="color: inherit; font-weight: bold; text-decoration: none;">Setelah Pencurian: Cara Mendaftar Barang yang Hilang untuk Perusahaan Asuransi Anda</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/home-inventory-for-insurance-claims.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Membuat Inventaris Rumah untuk Klaim Asuransi (Sebelum Anda Membutuhkannya)</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/light-meter-buddy/index.html" style="color: inherit; text-decoration: none;">Light Meter Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/lux-or-foot-candles-light-levels-explained.html" style="color: inherit; font-weight: bold; text-decoration: none;">Lux atau Foot-Candle? Tingkat Cahaya Dijelaskan dengan Contoh Sehari-hari</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/is-my-desk-bright-enough-measure-lux.html" style="color: inherit; font-weight: bold; text-decoration: none;">Apakah Meja Anda Cukup Terang? Cara Mengukur Cahaya Meja dengan Ponsel Anda</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/stud-metal-finder-buddy/index.html" style="color: inherit; text-decoration: none;">Stud &amp; Metal Finder Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/phone-stud-finder-reading-high-everywhere.html" style="color: inherit; font-weight: bold; text-decoration: none;">Pendeteksi Balok Kayu di Ponsel Terbaca Tinggi di Mana-mana? 5 Solusi</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/find-a-stud-with-your-phone.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Menemukan Rangka Dinding dengan Ponsel Anda (dan Apa yang Tidak Bisa Ditemukannya)</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/moving-box-buddy/index.html" style="color: inherit; text-decoration: none;">Moving Box Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/open-first-box-checklist-moving-day.html" style="color: inherit; font-weight: bold; text-decoration: none;">Kardus Buka-Pertama: Apa yang Dikemas untuk Malam Pertama di Rumah Baru</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-label-moving-boxes.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Memberi Label Kardus Pindahan agar Anda Bisa Menemukan Apa Pun di Hari Pertama</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/noise-diary-buddy/index.html" style="color: inherit; text-decoration: none;">Noise Diary Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/can-a-phone-measure-noise-db.html" style="color: inherit; font-weight: bold; text-decoration: none;">Bisakah Ponsel Anda Mengukur Kebisingan? Desibel, Akurasi, dan Tingkat Pemicu</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-keep-a-noise-diary-noisy-neighbours.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Membuat Buku Harian Kebisingan untuk Tetangga yang Berisik</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/renter-evidence-buddy/index.html" style="color: inherit; text-decoration: none;">Renter Evidence Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/rented-home-too-hot-record-temperatures.html" style="color: inherit; font-weight: bold; text-decoration: none;">Rumah Sewa Terlalu Panas? Cara Mencatat Panas Siang dan Malam</a></li>
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/record-damp-mould-and-repairs-as-a-tenant.html" style="color: inherit; font-weight: bold; text-decoration: none;">Lembap, Jamur, atau Kebocoran di Rumah Sewa Anda? Cara Menyimpan Catatan</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/appliance-cost-buddy/index.html" style="color: inherit; text-decoration: none;">Appliance Cost Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/is-it-cheaper-to-run-appliances-at-night.html" style="color: inherit; font-weight: bold; text-decoration: none;">Apakah Lebih Murah Menjalankan Peralatan di Malam Hari? Tarif Siang dan Malam Dijelaskan</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/area-measure-buddy/index.html" style="color: inherit; text-decoration: none;">Area Measure Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-accurate-is-gps-for-measuring-land-area.html" style="color: inherit; font-weight: bold; text-decoration: none;">Seberapa Akurat GPS untuk Mengukur Luas Tanah?</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/barometer-altitude-buddy/index.html" style="color: inherit; text-decoration: none;">Barometer &amp; Altitude Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/what-does-falling-barometric-pressure-mean.html" style="color: inherit; font-weight: bold; text-decoration: none;">Apa Arti Tekanan Barometrik yang Turun bagi Cuaca?</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/bluetooth-finder-buddy/index.html" style="color: inherit; text-decoration: none;">Bluetooth Finder Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-find-lost-bluetooth-earbuds.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Menemukan Earbud Bluetooth yang Hilang (Bahkan Saat Tidak Bisa Berbunyi)</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/car-care-buddy/index.html" style="color: inherit; text-decoration: none;">Car Care Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-calculate-fuel-economy-mpg-l-100km.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Menghitung Efisiensi Bahan Bakar Mobil Anda (mpg atau L/100 km)</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/doc-scan-buddy/index.html" style="color: inherit; text-decoration: none;">Doc Scan Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-get-a-clear-scan-without-shadows.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Mendapatkan Pindaian Ponsel yang Jelas Tanpa Bayangan atau Buram</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/pantry-expiry-buddy/index.html" style="color: inherit; text-decoration: none;">Pantry Expiry Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-keep-track-of-whats-in-your-freezer.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cara Melacak Isi Freezer Anda</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/pet-care-buddy/index.html" style="color: inherit; text-decoration: none;">Pet Care Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-often-to-flea-and-worm-a-dog-or-cat.html" style="color: inherit; font-weight: bold; text-decoration: none;">Seberapa Sering Saya Harus Memberi Obat Kutu dan Cacing pada Anjing atau Kucing Saya?</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/qr-buddy/index.html" style="color: inherit; text-decoration: none;">QR Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/is-it-safe-to-scan-a-qr-code-warning-signs.html" style="color: inherit; font-weight: bold; text-decoration: none;">Amankah Memindai Kode QR? Tanda Peringatan yang Perlu Diperhatikan</a></li>
+        </ul>
+        <h2><a href="https://daverimmeruk.github.io/appstack-studio/id/sun-position-buddy/index.html" style="color: inherit; text-decoration: none;">Sun Position Buddy</a></h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-much-sun-does-my-garden-get.html" style="color: inherit; font-weight: bold; text-decoration: none;">Berapa Banyak Sinar Matahari yang Diterima Kebun Saya? Cara Memeriksanya</a></li>
+        </ul>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/id/index.html">Beranda Studio</a>
+    </footer>
+</body>
+</html>
