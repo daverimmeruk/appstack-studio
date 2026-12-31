@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bluetoothのアドバタイズとは？機器が自分の存在を知らせる仕組み — AppStack Studio</title>
+    <meta name="description" content="Bluetoothのアドバタイズとは、ほかの機器に見つけてもらうために短いパケットを送ることです。パケットの中身、送信が止まる場面、なぜそれが重要かを紹介します。">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Bluetoothのアドバタイズとは？機器が自分の存在を知らせる仕組み">
+    <meta property="og:description" content="Bluetoothのアドバタイズとは、ほかの機器に見つけてもらうために短いパケットを送ることです。パケットの中身、送信が止まる場面、なぜそれが重要かを紹介します。">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/ja/articles/what-is-bluetooth-advertising.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Bluetoothのアドバタイズとは？機器が自分の存在を知らせる仕組み",
+  "description": "Bluetoothのアドバタイズとは、ほかの機器に見つけてもらうために短いパケットを送ることです。パケットの中身、送信が止まる場面、なぜそれが重要かを紹介します。",
+  "datePublished": "2026-12-31",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/ja/articles/what-is-bluetooth-advertising.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Bluetooth Finder Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.bluetoothfinderbuddy"
+  },
+  "inLanguage": "ja"
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/what-is-bluetooth-advertising.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/what-is-bluetooth-advertising.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/what-is-bluetooth-advertising.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/what-is-bluetooth-advertising.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/what-is-bluetooth-advertising.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/what-is-bluetooth-advertising.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/what-is-bluetooth-advertising.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/what-is-bluetooth-advertising.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/what-is-bluetooth-advertising.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/what-is-bluetooth-advertising.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/what-is-bluetooth-advertising.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/what-is-bluetooth-advertising.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/what-is-bluetooth-advertising.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/what-is-bluetooth-advertising.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/what-is-bluetooth-advertising.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 日本語 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/what-is-bluetooth-advertising.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/what-is-bluetooth-advertising.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/what-is-bluetooth-advertising.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/what-is-bluetooth-advertising.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/what-is-bluetooth-advertising.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/what-is-bluetooth-advertising.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/what-is-bluetooth-advertising.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/what-is-bluetooth-advertising.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/what-is-bluetooth-advertising.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/what-is-bluetooth-advertising.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/what-is-bluetooth-advertising.html" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/what-is-bluetooth-advertising.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/what-is-bluetooth-advertising.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ja";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/what-is-bluetooth-advertising.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/what-is-bluetooth-advertising.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/what-is-bluetooth-advertising.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/what-is-bluetooth-advertising.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/what-is-bluetooth-advertising.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/what-is-bluetooth-advertising.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/what-is-bluetooth-advertising.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/what-is-bluetooth-advertising.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/what-is-bluetooth-advertising.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/what-is-bluetooth-advertising.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/what-is-bluetooth-advertising.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/what-is-bluetooth-advertising.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/what-is-bluetooth-advertising.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>Bluetoothのアドバタイズとは？機器が自分の存在を知らせる仕組み</h1>
+        <p>Bluetoothのアドバタイズとは、ほかの機器に見つけてもらうために短いパケットを送ることです。パケットの中身、送信が止まる場面、なぜそれが重要かを紹介します。</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ja/index.html">🏠 スタジオホーム</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ja/bluetooth-finder-buddy/index.html">Bluetooth Finder Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.bluetoothfinderbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>広告の話ではありません</h2>
+<p>Bluetoothの<strong>アドバタイズ</strong>は、広告とは関係ありません。Bluetooth Low Energy機器が自分の存在を知らせる仕組みの名前です。機器はアドバタイズパケットという短い無線信号を何度も繰り返し送り、近くのスマートフォンなどが気づけるようにします。</p>
+<p>スマートフォンがBluetooth機器を「スキャン」するときは、このパケットを受信しようとしています。</p>
+<h2>アドバタイズパケットの中身</h2>
+<p>アドバタイズパケットはとても短いものです。機器によって、次のような情報が含まれます。</p>
+<ul>
+<li><strong>アドレス:</strong> その時点で機器を識別する番号です。多くの機器はプライバシーのためにときどき変更します。</li>
+<li><strong>名前:</strong> 多くの機器は、イヤホンの型名など、読める名前を送ります。容量の節約やプライバシーのために送らない機器も多くあります。</li>
+<li><strong>メーカーのコード:</strong> 機器を作った会社を識別する番号です。</li>
+<li><strong>提供する機能:</strong> たとえば、心拍計や聴覚機器であることなどです。</li>
+<li><strong>その他の短いデータ:</strong> 専用アプリ向けの追加情報を含める機器もあります。</li>
+</ul>
+<p>スマートフォンはパケットを受信すると、信号の強さも測ります。多くのスキャンアプリがdBmで表示するのは、この数値です。</p>
+<h2>どのくらいの頻度で送るのか</h2>
+<p>機器によって大きく違います。</p>
+<ul>
+<li>1秒間に何回もパケットを送る機器があります。</li>
+<li>バッテリー節約のため、1～2秒に1回、またはもっと少ない頻度で送る機器もあります。</li>
+<li>電源を入れた直後はしばらく短い間隔で送り、その後間隔をあける機器もあります。</li>
+</ul>
+<p>送信の少ない機器は、スキャンに表示されるまで数秒かかることがあり、値の更新も少なくなります。</p>
+<h2>アドバタイズが止まる場面</h2>
+<p>多くの機器は、特定の状況では信号を出さなくなります。</p>
+<ul>
+<li><strong>接続中:</strong> スマートフォンに接続している機器は、すでに見つけてもらっているため、アドバタイズを止めるか大幅に減らすことがよくあります。</li>
+<li><strong>ケースに入っているとき:</strong> 多くのイヤホンは、ケースを閉じると信号を送らなくなります。</li>
+<li><strong>スリープ中:</strong> リモコン、キーボード、コントローラーは、使っていないとスリープすることがよくあります。</li>
+<li><strong>電源オフや電池切れ:</strong> 電力がなければ信号は出ません。</li>
+</ul>
+<p>すぐ隣にある機器がスマートフォンに表示されないことがあるのは、主にこれが理由です。</p>
+<h2>名前のない機器が「名前のないデバイス」と表示される理由</h2>
+<p>名前は必須ではないため、送らない機器も多くあります。スキャンアプリはそうした機器も表示できますが、名前のないデバイスとしてだけです。機器がメーカーのコードを含んでいれば、どんな機器かはわからなくても、どの会社の製品かをアプリが示せることがあります。</p>
+<h2>自分のスマートフォンがスキャンに表示されないことがある理由</h2>
+<p>スマートフォンは通常、常にアドバタイズしているわけではありません。Androidスマートフォンは、Bluetoothの設定画面を開いている間やペア設定中だけ、ほかの機器から見えるようになることがよくあります。そのため、別のスマートフォンやタブレットは、すぐ隣の机の上にあってもスキャンに表示されないことがあります。</p>
+<h2>Bluetooth Finder Buddyでのアドバタイズの使い方</h2>
+<ul>
+<li>📡 周辺で▶️ 開始をタップすると、スマートフォンが受信したアドバタイズ中の機器が信号の強い順に並び、それぞれの名前、信号の強さ（dBm）、レベル、最後に受信した時刻がわかります。</li>
+<li>名前を送らない機器は、名前のないデバイスと表示されます。メーカーのBluetoothコードを送る場合は、名前のないAppleデバイス（Samsung、Googleなども同様）と表示されます。<strong>名前のないデバイスを隠す</strong>で非表示にできます。</li>
+<li><strong>このスマホとペア設定済み</strong>には、AndroidのBluetooth設定でペア設定した機器が一覧表示されます。接続中の機器はアドバタイズを止めることが多いため、接続を切るまでスキャンに表示されないことがあります。</li>
+<li>10秒間受信がない機器はグレー表示になり、最後に受信してからの時間が示されます。</li>
+</ul>
+<h2>知っておきたいこと</h2>
+<ul>
+<li>アプリが受信できるのはBluetooth Low Energyのアドバタイズだけです。信号を出していない機器は受信できません。</li>
+<li>ほかの人の機器には接続せず、受信するだけです。</li>
+<li>アプリにはアカウントも広告もありません。すべてスマートフォンの中にとどまります。</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.bluetoothfinderbuddy&amp;hl=ja">Google PlayでBluetooth Finder Buddyを入手</a></p>
+        <div class="cta">
+            <p><strong>Bluetooth Finder Buddy</strong>はGoogle Playにあります。</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.bluetoothfinderbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play で入手</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ja/bluetooth-finder-buddy/index.html">Bluetooth Finder Buddyのフィールドガイド全文を読む</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ja/index.html">スタジオホーム</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ja/bluetooth-finder-buddy/index.html">Bluetooth Finder Buddy</a>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AC 충전과 DC 충전: 전기차에서는 무엇이 다를까? — AppStack Studio</title>
+    <meta name="description" content="어떤 충전기는 느리고 어떤 충전기는 빠른 이유를 알아보세요. AC 충전과 DC 충전의 뜻, 각각에 대해 차량이 정하는 한도, 각 방식이 알맞은 상황을 설명합니다.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="AC 충전과 DC 충전: 전기차에서는 무엇이 다를까?">
+    <meta property="og:description" content="어떤 충전기는 느리고 어떤 충전기는 빠른 이유를 알아보세요. AC 충전과 DC 충전의 뜻, 각각에 대해 차량이 정하는 한도, 각 방식이 알맞은 상황을 설명합니다.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/ko/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "AC 충전과 DC 충전: 전기차에서는 무엇이 다를까?",
+  "description": "어떤 충전기는 느리고 어떤 충전기는 빠른 이유를 알아보세요. AC 충전과 DC 충전의 뜻, 각각에 대해 차량이 정하는 한도, 각 방식이 알맞은 상황을 설명합니다.",
+  "datePublished": "2026-12-24",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/ko/articles/ac-or-dc-charging-difference-for-electric-cars.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "EV Charge Log Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.evchargelogbuddy"
+  },
+  "inLanguage": "ko"
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/ac-or-dc-charging-difference-for-electric-cars.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/ac-or-dc-charging-difference-for-electric-cars.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/ac-or-dc-charging-difference-for-electric-cars.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/ac-or-dc-charging-difference-for-electric-cars.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/ac-or-dc-charging-difference-for-electric-cars.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/ac-or-dc-charging-difference-for-electric-cars.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/ac-or-dc-charging-difference-for-electric-cars.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/ac-or-dc-charging-difference-for-electric-cars.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/ac-or-dc-charging-difference-for-electric-cars.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/ac-or-dc-charging-difference-for-electric-cars.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/ac-or-dc-charging-difference-for-electric-cars.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/ac-or-dc-charging-difference-for-electric-cars.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/ac-or-dc-charging-difference-for-electric-cars.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/ac-or-dc-charging-difference-for-electric-cars.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/ac-or-dc-charging-difference-for-electric-cars.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/ac-or-dc-charging-difference-for-electric-cars.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/ac-or-dc-charging-difference-for-electric-cars.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/ac-or-dc-charging-difference-for-electric-cars.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/ac-or-dc-charging-difference-for-electric-cars.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/ac-or-dc-charging-difference-for-electric-cars.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/ac-or-dc-charging-difference-for-electric-cars.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/ac-or-dc-charging-difference-for-electric-cars.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/ac-or-dc-charging-difference-for-electric-cars.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/ac-or-dc-charging-difference-for-electric-cars.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/ac-or-dc-charging-difference-for-electric-cars.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/ac-or-dc-charging-difference-for-electric-cars.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/ac-or-dc-charging-difference-for-electric-cars.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>AC 충전과 DC 충전: 전기차에서는 무엇이 다를까?</h1>
+        <p>어떤 충전기는 느리고 어떤 충전기는 빠른 이유를 알아보세요. AC 충전과 DC 충전의 뜻, 각각에 대해 차량이 정하는 한도, 각 방식이 알맞은 상황을 설명합니다.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">🏠 스튜디오 홈</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/ev-charge-log-buddy/index.html">EV Charge Log Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.evchargelogbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>배터리는 DC를 저장합니다</h2>
+<p>전기차 배터리는 직류(DC)만 저장할 수 있습니다. 전력망은 교류(AC)를 공급합니다. 그래서 전력망과 배터리 사이 어딘가에서 AC를 DC로 바꿔야 합니다. 어디에서 바꾸느냐가 AC 충전과 DC 충전의 진짜 차이입니다.</p>
+<h2>AC 충전: 차가 변환합니다</h2>
+<p>AC 충전에서는 충전기가 AC를 차에 보내고, 차 안의 <strong>온보드 충전기</strong>라는 부품이 DC로 바꿉니다. 가정용 벽면 충전기, 일반 가정용 콘센트에 꽂는 케이블, 대부분의 완속 공용 충전기가 이런 방식입니다.</p>
+<p>변환이 차 안에서 이루어지므로 <strong>온보드 충전기가 한도를 정합니다</strong>. 차의 온보드 충전기가 7 kW까지 받을 수 있다면, 22 kW 충전기에 연결해도 약 7 kW로만 충전됩니다. 이 AC 한도는 차량 설명서나 제원표에 나와 있습니다.</p>
+<p>AC 충전은 어차피 차를 몇 시간씩 세워 두는 때에 알맞습니다. 집에서 밤새, 근무하는 낮 동안, 또는 호텔이나 주차장에 있을 때입니다.</p>
+<h2>DC 충전: 충전기가 변환합니다</h2>
+<p>DC 충전에서는 큰 변환 장치가 충전소 안에 있고, DC가 바로 배터리로 들어갑니다. 급속 및 초급속 충전기가 이런 방식입니다. 작은 온보드 충전기의 제약을 받지 않아 훨씬 큰 전력을 공급할 수 있습니다.</p>
+<p>이때 한도는 <strong>차의 DC 충전 한도</strong>, 배터리 온도, 배터리 잔량에 따라 정해집니다. DC 충전은 보통 배터리 잔량이 꽤 낮고 배터리가 따뜻할 때 가장 빠르며, 채워질수록 느려집니다.</p>
+<p>DC 충전은 잠깐 멈춰서 주행 가능 거리를 많이 늘려야 하는 장거리 운전에 알맞습니다.</p>
+<h2>배터리에는 어느 쪽이 더 좋을까?</h2>
+<p>자동차 제조사는 두 방식을 모두 견디도록 배터리를 설계합니다. 많은 제조사가 평소에는 느린 AC 충전을, 이동 중 필요할 때는 DC 급속 충전을 권합니다. 제조사의 권장 사항은 차량 설명서에서 확인하세요.</p>
+<h2>요금에는 어떤 영향이 있을까</h2>
+<p>충전 방식은 속도만큼이나 가격에도 영향을 주는 경우가 많습니다.</p>
+<ul>
+<li><strong>집에서 AC 충전</strong>: 집 전기 요금제의 요금이 적용되며, 시간대에 따라 더 싼 요금제가 많습니다.</li>
+<li><strong>공용 AC 충전</strong>: 보통 kWh당 요금을 매기며, 시간당 요금이거나 주차비가 붙기도 합니다.</li>
+<li><strong>DC 급속 충전</strong>: 설비를 짓고 운영하는 비용이 더 들어 kWh당 가장 비싼 경우가 많습니다.</li>
+</ul>
+<p>충전할 때마다 에너지 일부가 열로 손실됩니다. 충전기에 표시된 kWh와 낸 금액을 비교하면 실제로 얼마에 충전했는지 알 수 있습니다.</p>
+<h2>간단하게 생각하는 방법</h2>
+<ul>
+<li>몇 시간 세워 두나요? 보통 AC로 충분하고 더 저렴한 경우가 많습니다.</li>
+<li>계속 이동해야 하나요? DC를 쓰면 더 짧게 멈추고 다시 출발할 수 있습니다.</li>
+</ul>
+<h2>EV Charge Log Buddy가 도와주는 방법</h2>
+<p>EV Charge Log Buddy를 쓰면 AC 충전과 DC 충전에 실제로 얼마를 썼는지 시간에 따라 확인할 수 있습니다.</p>
+<ul>
+<li>＋ 충전 추가를 누르고 kWh, 충전을 시작한 때, 알고 있다면 끝난 때를 입력하세요.</li>
+<li>장소를 고르세요. 🏠 집, 🏢 직장, 🔌 공용 충전기, 🆓 무료 충전기 중에서 선택합니다. "급속"이나 충전기 이름 같은 메모를 남기면 나중에 충전 기록을 구별하기 쉽습니다.</li>
+<li>집에서 충전했다면 집 요금제를 고르세요. 앱이 더 싼 시간대를 포함해 요금제에 따라 비용을 계산합니다.</li>
+<li>공용 충전기라면 kWh당 가격 또는 낸 금액 합계를 입력하세요.</li>
+<li>📊 비용에는 해당 월의 kWh당 평균 가격과 장소별 충전 내역이 표시됩니다.</li>
+</ul>
+<h2>알아 두면 좋은 점</h2>
+<ul>
+<li>이 앱은 차나 충전기에 연결하지 않으며 충전 속도를 읽지 않습니다. 충전기나 차에 표시된 kWh를 직접 입력합니다.</li>
+<li>무료 버전은 충전 기록 30개를 저장합니다. Pro에서는 원하는 만큼 저장할 수 있습니다. Pro는 한 번만 결제하며 구독이 아닙니다.</li>
+<li>계정도 광고도 없습니다. 기록은 휴대전화에 남습니다.</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.evchargelogbuddy&amp;hl=ko">Google Play에서 EV Charge Log Buddy 받기</a></p>
+        <div class="cta">
+            <p><strong>EV Charge Log Buddy</strong>는 Google Play에서 받을 수 있습니다.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.evchargelogbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play에서 받기</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/ev-charge-log-buddy/index.html">EV Charge Log Buddy 전체 사용 안내 읽기</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">스튜디오 홈</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ko/ev-charge-log-buddy/index.html">EV Charge Log Buddy</a>
+    </footer>
+
+</body>
+</html>

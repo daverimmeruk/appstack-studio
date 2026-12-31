@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>如何减少 3D 打印机的振动、晃动和振纹 — AppStack Studio</title>
+    <meta name="description" content="锐角旁的波纹、摇晃的桌子和吵闹的打印机，都源于振动。了解常见原因、实用的解决办法以及如何进行对比。">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="如何减少 3D 打印机的振动、晃动和振纹">
+    <meta property="og:description" content="锐角旁的波纹、摇晃的桌子和吵闹的打印机，都源于振动。了解常见原因、实用的解决办法以及如何进行对比。">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "如何减少 3D 打印机的振动、晃动和振纹",
+  "description": "锐角旁的波纹、摇晃的桌子和吵闹的打印机，都源于振动。了解常见原因、实用的解决办法以及如何进行对比。",
+  "datePublished": "2026-12-22",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-reduce-3d-printer-vibration-and-ringing.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Vibration Meter Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.vibrationmeterbuddy"
+  },
+  "inLanguage": "zh-CN"
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-reduce-3d-printer-vibration-and-ringing.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 中文（简体） ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-reduce-3d-printer-vibration-and-ringing.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-reduce-3d-printer-vibration-and-ringing.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-reduce-3d-printer-vibration-and-ringing.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-reduce-3d-printer-vibration-and-ringing.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-reduce-3d-printer-vibration-and-ringing.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-reduce-3d-printer-vibration-and-ringing.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-reduce-3d-printer-vibration-and-ringing.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-reduce-3d-printer-vibration-and-ringing.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-reduce-3d-printer-vibration-and-ringing.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-reduce-3d-printer-vibration-and-ringing.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-reduce-3d-printer-vibration-and-ringing.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-reduce-3d-printer-vibration-and-ringing.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-reduce-3d-printer-vibration-and-ringing.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh" aria-current="true">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "zh";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/how-to-reduce-3d-printer-vibration-and-ringing.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-reduce-3d-printer-vibration-and-ringing.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-reduce-3d-printer-vibration-and-ringing.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-reduce-3d-printer-vibration-and-ringing.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-reduce-3d-printer-vibration-and-ringing.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-reduce-3d-printer-vibration-and-ringing.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-reduce-3d-printer-vibration-and-ringing.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-reduce-3d-printer-vibration-and-ringing.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-reduce-3d-printer-vibration-and-ringing.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-reduce-3d-printer-vibration-and-ringing.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-reduce-3d-printer-vibration-and-ringing.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-reduce-3d-printer-vibration-and-ringing.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-reduce-3d-printer-vibration-and-ringing.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>如何减少 3D 打印机的振动、晃动和振纹</h1>
+        <p>锐角旁的波纹、摇晃的桌子和吵闹的打印机，都源于振动。了解常见原因、实用的解决办法以及如何进行对比。</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/zh/index.html">🏠 工作室首页</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/zh/vibration-meter-buddy/index.html">Vibration Meter Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.vibrationmeterbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>3D 打印机为什么会振动</h2>
+<p>3D 打印机每秒多次地来回移动打印头，常常还移动整个热床，在每个拐角处停下并改变方向。每一次突然变向都是一次冲击。机架、皮带和打印机下面的桌子都会轻微形变，并在冲击后继续晃动一会儿。这种残余运动在打印件上表现为锐角和边缘旁的波纹，通常称为振纹或鬼影。</p>
+<h2>振动造成问题的迹象</h2>
+<ul>
+<li>拐角或孔洞之后出现淡淡的重复线条。</li>
+<li>打印时桌子或架子晃动或嗡嗡作响。</li>
+<li>打印机很吵，或在某些速度下噪音发生变化。</li>
+<li>较高的打印件上层纹看起来错位。</li>
+</ul>
+<h2>常见原因</h2>
+<ul>
+<li><strong>桌子太轻或不稳。</strong>单薄的书桌或折叠桌会随打印机一起晃动，使振纹更严重。</li>
+<li><strong>机架螺丝或偏心螺母松动。</strong>滚轮和导轨有间隙，会让打印头或热床晃荡。</li>
+<li><strong>皮带张力。</strong>皮带太松会让打印头过冲；皮带过紧则可能让电机和轴承吃力。</li>
+<li><strong>速度和加速度过高。</strong>移动越快，冲击越猛。</li>
+<li><strong>又高又重的热床前后移动。</strong>在很多打印机上，热床本身就是最重的运动部件。</li>
+</ul>
+<h2>实用的解决办法</h2>
+<ol>
+<li><strong>检查机架。</strong>按厂商指南拧紧松动的螺丝，调整滚轮，使其顺畅滚动且没有间隙。</li>
+<li>把<strong>皮带调到</strong>厂商推荐的张力。</li>
+<li><strong>把打印机放在又重又结实的东西上。</strong>常见的技巧是用厚铺路石板，或在泡棉上放一块重板：质量抵抗运动，泡棉阻止振动传到桌子上。</li>
+<li><strong>试试减震脚垫。</strong>橡胶或打印的脚垫可以减少噪音和嗡鸣。在某些打印机上，它们会让机架晃得更厉害，所以要在装之前和之后都测试。</li>
+<li>对于看重表面质量的零件，把<strong>加速度和速度</strong>稍微调低。</li>
+<li>如果打印机固件提供<strong>输入整形或共振调节</strong>功能，就用上它。它会测量打印机自身的共振，并调整运动以避开。请按固件自带的指南操作。</li>
+</ol>
+<h2>要对比，不要想当然</h2>
+<p>脚垫、石板和桌子，在有些配置上有用，在另一些上没用。最可靠的选择方法，是用同一个打印件或同一个测试动作，测量每种方案的晃动。</p>
+<h2>Vibration Meter Buddy 能帮上什么忙</h2>
+<p>Vibration Meter Buddy 用手机的运动传感器（加速度计）测量手机晃动的强度和频率。</p>
+<ol>
+<li>把手机平放并静置在打印机旁的桌上（不要放在移动的热床上），然后点 ▶️ 开始。第一秒会被忽略，所以点按不会计入。</li>
+<li>每次都运行相同的测试打印或动作。大号数字是最近一秒的 RMS：晃动的平均强度。峰值是单次最大的冲击。图表显示最近 30 秒。</li>
+<li>点 ⏹ 停止，可查看测量时长、平均值、最高的一秒 RMS、峰值和最强频率。💾 储存时起个名字，比如“书桌，无石板”。</li>
+<li>试试石板、脚垫或换张桌子，然后用同样的方式再测一次。在 💾 已储存 中对比。</li>
+</ol>
+<p>在 🎵 频率 上，柱形显示每个频率的强度，红线标出最强的频率。如果某个频率特别突出，桌子或机架就在那里共振。</p>
+<p>手机最高只能看到每秒测量次数一半的频率。每秒测量 200 次的手机最高能看到 100 Hz。应用会显示你手机的数值。</p>
+<h2>须知</h2>
+<ul>
+<li>手机不是经过校准的测振仪。它的读数适合用来对比：同一部手机，放在同一位置。</li>
+<li>有些手机会为了省电降低测量频率：打印时间长时请接上电源。</li>
+<li>有了 Pro，可以把一次测量以试算表（CSV）形式分享，包含每四分之一秒的 RMS。</li>
+<li>无需账号，没有广告。你的读数保存在手机上。</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.vibrationmeterbuddy&amp;hl=zh-CN">在 Google Play 上获取 Vibration Meter Buddy</a></p>
+        <div class="cta">
+            <p><strong>Vibration Meter Buddy</strong> 已在 Google Play 上架。</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.vibrationmeterbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">在 Google Play 获取</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/zh/vibration-meter-buddy/index.html">阅读完整的 Vibration Meter Buddy 使用指南</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/zh/index.html">工作室首页</a> · <a href="https://daverimmeruk.github.io/appstack-studio/zh/vibration-meter-buddy/index.html">Vibration Meter Buddy</a>
+    </footer>
+
+</body>
+</html>

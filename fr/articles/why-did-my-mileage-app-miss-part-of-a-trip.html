@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pourquoi mon application kilométrique a-t-elle manqué une partie du trajet ? — AppStack Studio</title>
+    <meta name="description" content="Les raisons courantes pour lesquelles un enregistrement GPS donne une distance trop courte, des tunnels au téléphone passé sur une autre application, et comment la vérifier et la corriger.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Pourquoi mon application kilométrique a-t-elle manqué une partie du trajet ?">
+    <meta property="og:description" content="Les raisons courantes pour lesquelles un enregistrement GPS donne une distance trop courte, des tunnels au téléphone passé sur une autre application, et comment la vérifier et la corriger.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/fr/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Pourquoi mon application kilométrique a-t-elle manqué une partie du trajet ?",
+  "description": "Les raisons courantes pour lesquelles un enregistrement GPS donne une distance trop courte, des tunnels au téléphone passé sur une autre application, et comment la vérifier et la corriger.",
+  "datePublished": "2026-12-25",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/fr/articles/why-did-my-mileage-app-miss-part-of-a-trip.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Mileage Log Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.mileagelogbuddy"
+  },
+  "inLanguage": "fr"
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/why-did-my-mileage-app-miss-part-of-a-trip.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Français ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/why-did-my-mileage-app-miss-part-of-a-trip.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/why-did-my-mileage-app-miss-part-of-a-trip.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/why-did-my-mileage-app-miss-part-of-a-trip.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/why-did-my-mileage-app-miss-part-of-a-trip.html" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/why-did-my-mileage-app-miss-part-of-a-trip.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/why-did-my-mileage-app-miss-part-of-a-trip.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/why-did-my-mileage-app-miss-part-of-a-trip.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/why-did-my-mileage-app-miss-part-of-a-trip.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/why-did-my-mileage-app-miss-part-of-a-trip.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/why-did-my-mileage-app-miss-part-of-a-trip.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/why-did-my-mileage-app-miss-part-of-a-trip.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/why-did-my-mileage-app-miss-part-of-a-trip.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/why-did-my-mileage-app-miss-part-of-a-trip.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "fr";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/why-did-my-mileage-app-miss-part-of-a-trip.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/why-did-my-mileage-app-miss-part-of-a-trip.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/why-did-my-mileage-app-miss-part-of-a-trip.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/why-did-my-mileage-app-miss-part-of-a-trip.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/why-did-my-mileage-app-miss-part-of-a-trip.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/why-did-my-mileage-app-miss-part-of-a-trip.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/why-did-my-mileage-app-miss-part-of-a-trip.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/why-did-my-mileage-app-miss-part-of-a-trip.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/why-did-my-mileage-app-miss-part-of-a-trip.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/why-did-my-mileage-app-miss-part-of-a-trip.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/why-did-my-mileage-app-miss-part-of-a-trip.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/why-did-my-mileage-app-miss-part-of-a-trip.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/why-did-my-mileage-app-miss-part-of-a-trip.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>Pourquoi mon application kilométrique a-t-elle manqué une partie du trajet ?</h1>
+        <p>Les raisons courantes pour lesquelles un enregistrement GPS donne une distance trop courte, des tunnels au téléphone passé sur une autre application, et comment la vérifier et la corriger.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">🏠 Accueil du studio</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/fr/mileage-log-buddy/index.html">Mileage Log Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.mileagelogbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>Quand le chiffre semble trop bas</h2>
+<p>Vous êtes allé chez un client à environ 30 km, vous le savez, mais l'enregistrement indique 24 km. Que s'est-il passé ? L'enregistrement GPS est utile, mais c'est une mesure, pas une valeur exacte, et certaines choses la rendent trop courte. Voici les causes habituelles et quoi faire pour chacune.</p>
+<h2>1. Les tunnels et les parkings souterrains</h2>
+<p>Le GPS a besoin de voir le ciel. Dans un tunnel, un parking couvert ou une route souterraine, le téléphone perd les satellites. La distance parcourue sans signal peut ne pas être comptée, et dans un long tunnel cela peut faire beaucoup.</p>
+<p><strong>Que faire :</strong> vérifiez la distance avant d'enregistrer et corrigez-la si vous connaissez le vrai chiffre.</p>
+<h2>2. Les immeubles hauts et les rues étroites</h2>
+<p>En centre-ville, les signaux rebondissent sur les bâtiments et la position fait des sauts. Une application soigneuse ignore les positions peu fiables plutôt que d'ajouter des sauts aberrants, mais une partie de la distance réelle peut alors ne pas être comptée.</p>
+<h2>3. Le téléphone était au fond d'un sac ou dans la boîte à gants</h2>
+<p>Le métal, d'autres appareils et les épaisseurs de matière affaiblissent le signal. Un téléphone sur le tableau de bord ou dans un support avec vue sur le pare-brise fait généralement mieux qu'un téléphone dans un sac sur la banquette arrière.</p>
+<h2>4. L'application n'était pas à l'écran</h2>
+<p>Beaucoup de téléphones limitent ce que les applications peuvent faire quand elles ne sont pas ouvertes, pour économiser la batterie. Si l'application n'enregistre que lorsqu'elle est à l'écran et que vous passez à une autre application ou à un appel, l'enregistrement peut se mettre en pause.</p>
+<p><strong>Que faire :</strong> gardez l'application ouverte pendant la conduite, idéalement avec le téléphone dans un support. Vérifiez si le trajet indique qu'il a été mis en pause.</p>
+<h2>5. L'enregistrement a commencé tard ou fini tôt</h2>
+<p>Il est facile de lancer l'enregistrement quelques minutes après le départ, ou de l'arrêter à l'approche de la destination. Intégrez le début et la fin à votre routine : démarrez avant de partir, terminez une fois garé.</p>
+<h2>6. L'économie de batterie</h2>
+<p>Certains modes d'économie de batterie réduisent la précision de la localisation ou empêchent les applications de fonctionner complètement. Si vous enregistrez de longs trajets, un chargeur de voiture aide.</p>
+<h2>Comment vérifier une distance</h2>
+<ul>
+<li>Comparez-la avec la distance donnée par un itinéraire sur une carte pour le même trajet.</li>
+<li>Comparez-la avec le compteur journalier ou le compteur kilométrique de la voiture, si vous l'avez remis à zéro au départ.</li>
+<li>Pour les trajets fréquents, comparez avec votre chiffre habituel.</li>
+</ul>
+<p>Corriger une distance à la main ne pose pas de problème. Beaucoup utilisent les relevés du compteur pour leurs justificatifs fiscaux, car ce sont les plus exacts.</p>
+<h2>Comment Mileage Log Buddy vous aide</h2>
+<ul>
+<li><strong>La précision à l'écran :</strong> pendant l'enregistrement, la distance augmente avec la précision du GPS affichée en dessous, par exemple ±4 m.</li>
+<li><strong>Seules les bonnes positions comptent :</strong> les positions à ±25 m (environ 80 ft) ou mieux sont utilisées, et les petits sauts à l'arrêt sont ignorés : attendre aux feux n'ajoute donc pas de distance.</li>
+<li><strong>Les pauses sont signalées :</strong> si vous quittez l'application, l'enregistrement se met en pause ; la distance parcourue pendant la pause n'est pas comptée, et le trajet indique combien de fois il a été mis en pause.</li>
+<li><strong>Vérifiez avant d'enregistrer :</strong> ⏹ Terminer ouvre la fiche du trajet avec la distance déjà remplie. Vous pouvez la modifier ; le trajet indique alors qu'il a été modifié à la main.</li>
+<li><strong>Le compteur à la place :</strong> ✏️ Ajouter un trajet prend le relevé au départ et à l'arrivée et calcule la distance.</li>
+<li><strong>Comment elle a été obtenue :</strong> chaque trajet du 📋 Journal indique 📍 GPS, 🔢 Compteur ou ✏️ Saisi.</li>
+</ul>
+<h2>Bon à savoir</h2>
+<ul>
+<li>L'écran reste allumé pendant l'enregistrement : un chargeur de voiture aide sur les longs trajets.</li>
+<li>L'application ne vous suit jamais en arrière-plan et ne garde que la distance, pas l'itinéraire.</li>
+<li>Votre journal reste sur votre téléphone.</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.mileagelogbuddy&amp;hl=fr">Télécharger Mileage Log Buddy sur Google Play</a></p>
+        <div class="cta">
+            <p><strong>Mileage Log Buddy</strong> est disponible sur Google Play.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.mileagelogbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Disponible sur Google Play</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/fr/mileage-log-buddy/index.html">Lire le guide complet de Mileage Log Buddy</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">Accueil du studio</a> · <a href="https://daverimmeruk.github.io/appstack-studio/fr/mileage-log-buddy/index.html">Mileage Log Buddy</a>
+    </footer>
+
+</body>
+</html>
