@@ -19,6 +19,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0F172A; color: #38BDF8; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #334155; }
         .btn { display: inline-block; background-color: #1E293B; color: #0EA5E9; border: 1px solid #0EA5E9; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #0EA5E9; color: #0F172A; }
@@ -105,7 +106,7 @@
     <h1>🏦 Banking Buddy — Kullanım Kılavuzu</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Uluslararası sürüm</p>
     <p class="app-lang-note">Bu uygulama Türkçedir: telefonunuzu veya yalnızca bu uygulamayı Türkçeye ayarlayın (Ayarlar › Uygulamalar › Banking Buddy › Dil). Düğme ve ekran adları burada uygulamada gördüğünüz gibi gösterilir.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/banking-buddy-feature-banner.png" alt="Banking Buddy özellik afişi" class="banner-img">
+    <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/tr-banking-buddy-feature-banner.png" alt="Banking Buddy özellik afişi" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">&larr; AppStack Studio'ya geri dön</a></p>
     <div class="btn-group">
         <a href="https://play.google.com/store/apps/details?id=com.bankingbuddy.app&amp;hl=tr" class="btn">▶️ Google Play'den indirin</a>
@@ -139,7 +140,7 @@
         <h3>🧪 Demo Bank</h3>
         <p>Banking Buddy "Demo Bank" ile gelir: kendi bankanız bir şey göndermeden önce her özelliği deneyebilmeniz için örnek bildirimler. Bunlar gerçek para değildir ve demo gösterilirken Kayıtlar bunu belirtir.</p>
         <ul>
-            <li>Örnek bildirimler bu aya ve önceki iki aya tarihlidir (yeni ay başladığında yenilenir): maaş, kart ödemeleri, bir taşıt kredisi, bir elektrik faturası, euro cinsinden bir iade, dolar cinsinden bir ödeme, reddedilen bir ödeme ve bir hesap özeti duyurusu; bir not, bir ⭐ kaydedilen bildirim ve iki düzenli ödeme (Maaş ve Taşıt kredisi) ile birlikte. Tutarları telefonunuzun para birimindedir.</li>
+            <li>Örnek bildirimler bu aya ve önceki iki aya tarihlidir (yeni ay başladığında yenilenir): maaş, kart ödemeleri, bir taşıt kredisi, bir elektrik faturası, euro cinsinden bir iade, dolar cinsinden bir ödeme, reddedilen bir ödeme ve bir hesap özeti duyurusu; bir not, bir ⭐ kaydedilen bildirim ve iki düzenli ödeme (Salary ve Car loan) ile birlikte. Tutarları telefonunuzun para birimindedir.</li>
             <li>📨 Demo bildirimi gönder (Bankalar sekmesi): bir banka bildirimi nasıl kaydediliyorsa aynı şekilde, açılır bildirimle birlikte yeni bir demo bildirimi ekler. Demo Bank anahtarı ve Filtreleriniz buna da uygulanır.</li>
             <li>Demo, ücretsiz yerlerin hiçbirini kullanmaz (2 bankacılık uygulaması, 2 düzenli ödeme) ve bildirimleri her zaman gösterilir.</li>
             <li>Örnek para asla gerçek paranıza eklenmez: Tüm Bankalar toplamları (Bugün satırı, 📊 Özet ve 📄 CSV) yalnızca kendi bankalarınızı sayar.</li>
@@ -206,10 +207,10 @@
         <h3>Açılır bildirimler</h3>
         <p>Yeni bir bildirim kaydedildiğinde Banking Buddy ekranın altında kısa bir açılır bildirim gösterir, örneğin "💚 Para girişi · Bankanız" ve bankanın başlığı.</p>
         <p>Android 13 ve sonrasında bu açılır bildirimler, Banking Buddy kapalıyken yalnızca bildirimlere izin verirseniz görünür. Banking Buddy, bildirim erişimi açıldıktan sonra bir kez sorar. Daha sonra değiştirmek için: Ayarlar &gt; Uygulamalar &gt; Banking Buddy &gt; Bildirimler. Bildirimler her durumda kaydedilir.</p>
-        <p>Bir banka aynı bildirimi 2 dakika içinde tekrar gönderirse, yalnızca bir kez kaydedilir ve gösterilir.</p>
+        <p>Bir banka aynı bildirimi 2 dakika içinde tekrar gönderirse, yalnızca bir kez kaydedilir ve gösterilir.</p>
 
-        <h3>🌍 Her para birimi, her ülke</h3>
-        <p>Banking Buddy, bankanızın bildirimlerindeki tutarı her para biriminde bulur: £, €, $, ¥, ₹, zł, kr, R$, CHF ve diğerleri ya da EUR veya JPY gibi bir para birimi kodu; sayı ülkenizdeki yazılış biçimiyle olabilir (1,234.56 · 1.234,56 · 1 234,56). Toplamlar her para birimi için ayrı tutulur ve telefonunuzun para yazma biçimiyle gösterilir.</p>
+        <h3>🌍 Çoğu para birimi, her ülke</h3>
+        <p>Banking Buddy, bankanızın bildirimlerindeki tutarı çoğu para biriminde bulur: £, €, $, ¥, ₹, zł, kr, R$, CHF ve diğerleri ya da EUR veya JPY gibi bir para birimi kodu; sayı ülkenizdeki yazılış biçimiyle olabilir (1,234.56 · 1.234,56 · 1 234,56). Toplamlar her para birimi için ayrı tutulur ve telefonunuzun para yazma biçimiyle gösterilir.</p>
         <ul>
             <li>Tek başına bir $, ¥, kr veya Rs işareti, telefonunuzun para birimi bunlardan biriyse o para birimi olarak okunur (ör. Avustralya'daki bir telefonda Avustralya doları); aksi halde $ ABD doları anlamına gelir.</li>
             <li>Banking Buddy, bankaların para girişi ve para çıkışı için kullandığı kelimeleri İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Felemenkçe, Portekizce ve Lehçe olarak tanır. Başka dillerdeki bildirimler de kaydedilir; paranın girdiği mi çıktığı mı anlaşılamazsa bildirim 🔔 Duyuru olarak tutulur ve toplamlara eklenmez.</li>
@@ -221,9 +222,9 @@
             <li>Sınırsız bankacılık uygulaması</li>
             <li>Tüm bildirim geçmişi</li>
             <li>Sınırsız düzenli ödeme</li>
-            <li>📊 Özet: Hafta, Ay veya Yıl seçin. Her banka için: para girişi, para çıkışı ve fark (giriş eksi çıkış), türe göre ayrılmış: ad verdiğiniz düzenli ödemeler (Maaş, Taşıt kredisi…), ardından Diğer para girişi ve Diğer para çıkışı. Kayıtlar'da Tüm Bankalar seçiliyse tüm bankaları birlikte de gösterir (kendi bankalarınız; Demo Bank'ın örnek bildirimleri dahil edilmez). Farklı para birimleri ayrı tutulur. Haftalar telefonunuzun haftanın ilk günü ayarıyla başlar; CSV her zaman pazartesiden pazara kullanır.</li>
+            <li>📊 Özet: Hafta, Ay veya Yıl seçin. Her banka için: para girişi, para çıkışı ve fark (giriş eksi çıkış), türe göre ayrılmış: ad verdiğiniz düzenli ödemeler (Maaş, Taşıt kredisi…), ardından Diğer para girişi ve Diğer para çıkışı. Kayıtlar'da Tüm Bankalar seçiliyse tüm bankaları birlikte de gösterir (kendi bankalarınız; Demo Bank'ın örnek bildirimleri dahil edilmez). Farklı para birimleri ayrı tutulur. Haftalar telefonunuzun haftanın ilk günü ayarıyla başlar; CSV'de haftalar her zaman pazartesiden pazara sayılır.</li>
             <li>📄 CSV: önce Tüm bankalar birlikte'yi veya tek bir bankayı seçin. Dosyada önce Özet (her hafta, ay ve yıl; banka ve türe göre, seçildiyse tüm bankalar birlikte), ardından her bildirim yer alır: tarih, saat, banka, tür, düzenli ödeme adı, tutar (para çıkışı eksi olarak), mesaj ve notunuz; Excel, Google Sheets veya muhasebeciniz için.</li>
-            <li>Toplamlar, bildirimlerde yazan tutarlardan hesaplanır. Duyurular ve tutarsız bildirimler sayılmaz; bu yüzden toplamlar banka ekstrenizden farklı olabilir.</li>
+            <li>Toplamlar, bildirimlerde yazan tutarlardan hesaplanır. Duyurular ve tutar içermeyen bildirimler sayılmaz; bu yüzden toplamlar banka ekstrenizden farklı olabilir.</li>
         </ul>
         <p>Üstteki PRO'YA GEÇ düğmesine dokunun. Zaten satın aldınız mı veya aynı Google hesabıyla yeni bir telefonda mısınız? Satın alımı geri yükle düğmesine dokunun.</p>
 
@@ -249,7 +250,7 @@
         </ul>
 
         <h3>Hakkında</h3>
-        <p>Banking Buddy v1.17 (Derleme 19)</p>
+        <p>Banking Buddy v1.18 (Derleme 20)</p>
         <p>Yayıncı: AppStack Studio</p>
 
         <h3>⚡ NEDEN BANKING BUDDY</h3>
@@ -273,19 +274,19 @@
                 <td><strong>✏️ Her uyarıya not</strong></td>
             </tr>
             <tr>
-                <td>Adlandırılmış düzenli ödemeler (örn. Salary, Car loan)</td>
+                <td>Adlandırılmış düzenli ödemeler (örn. Maaş, Taşıt kredisi)</td>
                 <td>Bankaya bağlı</td>
-                <td><strong>🔁 Regular sekmesi: son tutar ve "seen this month"</strong></td>
+                <td><strong>🔁 Düzenli sekmesi: son tutar ve bu ay görülüp görülmediği</strong></td>
             </tr>
             <tr>
                 <td>Her banka ve tüm bankalar birlikte için haftalık, aylık ve yıllık toplamlar</td>
                 <td>Aynı anda tek banka</td>
-                <td><strong>📊 Summary (Pro): gelen para, giden para ve fark, türe göre</strong></td>
+                <td><strong>📊 Özet (Pro): gelen para, giden para ve fark, türe göre</strong></td>
             </tr>
             <tr>
                 <td>Kaydırıp kapattığınız yeni uyarılar</td>
                 <td>Bildirim çubuğundan kaybolur</td>
-                <td><strong>⚠️ Logs'ta görene kadar bankanın kartında New</strong></td>
+                <td><strong>⚠️ Kayıtlar'da görene kadar bankanın kartında YENİ</strong></td>
             </tr>
             <tr>
                 <td>Banka girişi gerekli mi</td>
@@ -302,33 +303,22 @@
         </ul>
     </div>
 
+    <h2>Tanıtım videosu</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/banking-buddy/tr-banking-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/tr-banking-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Uygulama Ekran Görüntüleri Galerisi</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/tr-banking-buddy-banks.jpg" alt="Banks">
-            <p><strong>1. Banks</strong><br>Seçtiğiniz bankacılık uygulamaları, simgeleri, açma/kapama anahtarları ve ⚠️ yeni uyarılarla.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/tr-banking-buddy-logs.jpg" alt="Logs">
-            <p><strong>2. Logs</strong><br>Gelen / giden para uyarıları, bugünkü toplamlar, ⚠️ NEW işaretleri, arama, notlar ve paylaşım.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/tr-banking-buddy-currencies.jpg" alt="Her para biriminde uyarılar">
-            <p><strong>3. Any currency</strong><br>Pound, euro, won, zloti ve daha fazlası cinsinden uyarılar: bugünkü gelen ve giden para her para birimi için ayrı tutulur.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/tr-banking-buddy-regular.jpg" alt="Düzenli ödemeler">
-            <p><strong>4. Regular</strong><br>Adlandırılmış düzenli ödemeler: son tutar ve "seen this month".</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/tr-banking-buddy-manual.jpg" alt="Kullanım Kılavuzu">
-            <p><strong>5. Manual</strong><br>🌍 Any currency, any country dahil uygulama içi tam rehber.</p>
-        </div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/tr-banking-buddy-banks.jpg" alt="Bankalar"><p><strong>1. Bankalar</strong><br>Seçtiğiniz bankacılık uygulamaları; simgeleri, anahtarları ve ⚠️ yeni bildirimleriyle.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/tr-banking-buddy-logs.jpg" alt="Kayıtlar"><p><strong>2. Kayıtlar</strong><br>Para girişi ve çıkışı bildirimleri, bugünkü toplamlar, arama, notlar ve paylaşım.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/tr-banking-buddy-currencies.jpg" alt="Filtreler"><p><strong>3. Filtreler</strong><br>Neyin kaydedileceğini seçin: para girişi, para çıkışı, duyurular veya anahtar kelimeler.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/tr-banking-buddy-regular.jpg" alt="Düzenli"><p><strong>4. Düzenli</strong><br>Adlandırılmış düzenli ödemeler: son tutar ve bu ay görülüp görülmediği.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/tr-banking-buddy-manual.jpg" alt="Kılavuz"><p><strong>5. Kılavuz</strong><br>Uygulama içindeki tam rehber.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Ekran görüntüleri, ücretsiz sürümde örnek bir bankacılık uygulamasından birkaç para biriminde test uyarılarını ve yerleşik Demo Bank'ı (örnek uyarılar, gerçek para değil) gösterir.</p>
 
     <div class="section-box" style="margin-top: 20px;">
         <h3>📚 Makaleler &amp; Rehberler</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/30-day-spending-challenge-track-every-payment-for-a-month.html" style="color: inherit; font-weight: bold; text-decoration: none;">30 günlük harcama denemesi: bir ay boyunca her ödemeyi not edin</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/track-spending-without-giving-your-bank-login.html" style="color: inherit; font-weight: bold; text-decoration: none;">Harcamalarınızı Hiçbir Uygulamaya Banka Girişi Vermeden Takip Edin</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/did-my-salary-arrive-check-regular-payments.html" style="color: inherit; font-weight: bold; text-decoration: none;">Maaşım Yattı mı? Her Bankacılık Uygulamasını Açmadan Düzenli Ödemeleri Nasıl Kontrol Edersiniz</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/bank-alerts-in-several-currencies-one-list.html" style="color: inherit; font-weight: bold; text-decoration: none;">Pound, Euro ve Dolar Hesaplarınız mı Var? Her Banka Uyarısını Tek Listede Tutun</a></p>

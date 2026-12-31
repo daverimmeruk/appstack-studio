@@ -19,6 +19,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0F172A; color: #38BDF8; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #334155; }
         .btn { display: inline-block; background-color: #1E293B; color: #0EA5E9; border: 1px solid #0EA5E9; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #0EA5E9; color: #0F172A; }
@@ -105,7 +106,7 @@
     <h1>🏦 Banking Buddy — Manual de usuario</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versión internacional</p>
     <p class="app-lang-note">Esta app está en español: pon tu teléfono, o solo esta app, en español (Ajustes › Aplicaciones › Banking Buddy › Idioma). Los nombres de los botones y de las pantallas aparecen aquí tal como los ves en la app.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/banking-buddy-feature-banner.png" alt="Banner de Banking Buddy" class="banner-img">
+    <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/es-banking-buddy-feature-banner.png" alt="Banner de Banking Buddy" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/es/index.html">&larr; Volver a AppStack Studio</a></p>
     <div class="btn-group">
         <a href="https://play.google.com/store/apps/details?id=com.bankingbuddy.app&amp;hl=es" class="btn">▶️ Disponible en Google Play</a>
@@ -187,7 +188,7 @@
             <li>Borrar: elimina las alertas de todos los bancos, no solo del banco mostrado, excepto las marcadas como ⭐ Guardada.</li>
             <li>⭐ CSV y ⭐ Resumen: consulta ⭐ Pro más abajo.</li>
         </ul>
-        <p>La versión gratuita muestra los últimos 30 días (más las alertas ⭐ Guardada). Las alertas más antiguas se quedan en tu teléfono y vuelven a verse con Pro. Banking Buddy guarda hasta 1000 alertas; cuando se llena, se eliminan primero las más antiguas que no están guardadas.</p>
+        <p>La versión gratuita muestra los últimos 30 días (más las alertas ⭐ Guardada). Las alertas más antiguas se quedan en tu teléfono y vuelven a verse con Pro. Banking Buddy guarda hasta 1000 alertas; cuando se llena, se eliminan primero las más antiguas que no están guardadas.</p>
 
         <h3>🔁 Pestaña Recurrentes</h3>
         <p>Pon nombre a los pagos recurrentes, como Salario (entrada) o Préstamo del coche (salida).</p>
@@ -206,10 +207,10 @@
         <h3>Avisos emergentes</h3>
         <p>Cuando se guarda una alerta nueva, Banking Buddy muestra un breve aviso emergente en la parte inferior de la pantalla, por ejemplo "💚 Entrada · Tu banco" y el titular del banco.</p>
         <p>En Android 13 y versiones posteriores, estos avisos emergentes solo aparecen mientras Banking Buddy está cerrado si permites las notificaciones. Banking Buddy lo pregunta una vez, después de activar el acceso a notificaciones. Para cambiarlo más tarde: Ajustes &gt; Aplicaciones &gt; Banking Buddy &gt; Notificaciones. Las alertas se guardan de todos modos.</p>
-        <p>Si un banco envía la misma alerta otra vez en menos de 2 minutos, se guarda y se muestra solo una vez.</p>
+        <p>Si un banco envía la misma alerta otra vez en menos de 2 minutos, se guarda y se muestra solo una vez.</p>
 
-        <h3>🌍 Cualquier moneda, cualquier país</h3>
-        <p>Banking Buddy encuentra el importe en las alertas de tu banco en cualquier moneda: £, €, $, ¥, ₹, zł, kr, R$, CHF y las demás, o un código de moneda como EUR o JPY, con el número escrito a la manera de tu país (1,234.56 · 1.234,56 · 1 234,56). Los totales se llevan por separado para cada moneda y se escriben como tu teléfono escribe el dinero.</p>
+        <h3>🌍 La mayoría de las monedas, cualquier país</h3>
+        <p>Banking Buddy encuentra el importe en las alertas de tu banco en la mayoría de las monedas: £, €, $, ¥, ₹, zł, kr, R$, CHF y las demás, o un código de moneda como EUR o JPY, con el número escrito a la manera de tu país (1,234.56 · 1.234,56 · 1 234,56). Los totales se llevan por separado para cada moneda y se escriben como tu teléfono escribe el dinero.</p>
         <ul>
             <li>Un signo $, ¥, kr o Rs solo se lee como la moneda de tu teléfono cuando es una de ellas (p. ej., dólares australianos en un teléfono australiano); si no, $ significa dólares estadounidenses.</li>
             <li>Banking Buddy conoce las palabras que usan los bancos para las entradas y salidas de dinero en inglés, alemán, francés, español, italiano, neerlandés, portugués y polaco. Las alertas en otros idiomas se guardan igualmente; cuando no puede saber si el dinero entró o salió, la alerta se guarda como 🔔 Aviso y no se suma a los totales.</li>
@@ -222,7 +223,7 @@
             <li>Historial completo de alertas</li>
             <li>Pagos recurrentes ilimitados</li>
             <li>📊 Resumen: elige Semana, Mes o Año. Para cada banco: entradas, salidas y la diferencia (entradas menos salidas), por tipo: tus pagos recurrentes con nombre (Salario, Préstamo del coche…), luego Otras entradas y Otras salidas. Con Todos los bancos elegido en Registros, también muestra todos los bancos juntos (tus propios bancos; las alertas de muestra de Demo Bank quedan fuera). Las distintas monedas se mantienen separadas. Las semanas empiezan el primer día de la semana de tu teléfono; el CSV siempre usa de lunes a domingo.</li>
-            <li>📄 CSV: primero elige Todos los bancos juntos o un banco. El archivo tiene el Resumen (cada semana, mes y año, por banco y tipo, más todos los bancos juntos si se eligió), y luego cada alerta con fecha, hora, banco, tipo, nombre recurrente, importe (las salidas en negativo), mensaje y tu nota, para Excel, Google Sheets o tu contable.</li>
+            <li>📄 CSV: primero elige Todos los bancos juntos o un banco. El archivo tiene el Resumen (cada semana, mes y año, por banco y tipo, más todos los bancos juntos si se eligió), y luego cada alerta con fecha, hora, banco, tipo, nombre del pago recurrente, importe (las salidas en negativo), mensaje y tu nota, para Excel, Google Sheets o tu contable.</li>
             <li>Los totales se suman a partir de los importes escritos en las alertas. Los avisos y las alertas sin importe no se cuentan, así que los totales pueden diferir de tu extracto bancario.</li>
         </ul>
         <p>Toca HAZTE PRO arriba. ¿Ya lo compraste, o tienes un teléfono nuevo con la misma cuenta de Google? Toca Restaurar compra.</p>
@@ -249,7 +250,7 @@
         </ul>
 
         <h3>Acerca de</h3>
-        <p>Banking Buddy v1.17 (compilación 19)</p>
+        <p>Banking Buddy v1.18 (compilación 20)</p>
         <p>Editor: AppStack Studio</p>
 
         <h3>⚡ POR QUÉ BANKING BUDDY</h3>
@@ -270,22 +271,22 @@
             <tr>
                 <td>Tus propias notas en los pagos</td>
                 <td>Depende del banco</td>
-                <td><strong>✏️ Note en cualquier alerta</strong></td>
+                <td><strong>✏️ Nota en cualquier alerta</strong></td>
             </tr>
             <tr>
-                <td>Pagos regulares con nombre (p. ej. Salary, Car loan)</td>
+                <td>Pagos recurrentes con nombre (p. ej. Salario, Préstamo del coche)</td>
                 <td>Depende del banco</td>
-                <td><strong>🔁 Pestaña Regular: último importe y "seen this month"</strong></td>
+                <td><strong>🔁 Pestaña Recurrentes: último importe y si se han visto este mes</strong></td>
             </tr>
             <tr>
                 <td>Totales por semana, mes y año de cada banco y de todos los bancos juntos</td>
                 <td>Un banco a la vez</td>
-                <td><strong>📊 Summary (Pro): dinero que entra, dinero que sale y la diferencia, por tipo</strong></td>
+                <td><strong>📊 Resumen (Pro): dinero que entra, dinero que sale y la diferencia, por tipo</strong></td>
             </tr>
             <tr>
                 <td>Alertas nuevas que descartaste</td>
                 <td>Desaparecen de la barra de notificaciones</td>
-                <td><strong>⚠️ New en la tarjeta del banco hasta que las hayas visto en Logs</strong></td>
+                <td><strong>⚠️ NUEVA en la tarjeta del banco hasta que las hayas visto en Registros</strong></td>
             </tr>
             <tr>
                 <td>Datos de acceso bancarios necesarios</td>
@@ -302,35 +303,24 @@
         </ul>
     </div>
 
+    <h2>Vídeo de presentación</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/banking-buddy/es-banking-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/es-banking-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galería de capturas de la app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/es-banking-buddy-banks.jpg" alt="Banks">
-            <p><strong>1. Banks</strong><br>Tus apps bancarias elegidas, con sus iconos, interruptores de activar/desactivar y alertas ⚠️ nuevas.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/es-banking-buddy-logs.jpg" alt="Logs">
-            <p><strong>2. Logs</strong><br>Alertas de dinero que entra y sale, totales de hoy, marcas ⚠️ NEW, búsqueda, notas y compartir.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/es-banking-buddy-currencies.jpg" alt="Alertas en cualquier moneda">
-            <p><strong>3. Cualquier moneda</strong><br>Alertas en libras, euros, wones, eslotis y más: el dinero que entra y sale hoy, por separado para cada moneda.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/es-banking-buddy-regular.jpg" alt="Pagos regulares">
-            <p><strong>4. Regular</strong><br>Pagos regulares con nombre: último importe y "seen this month".</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/es-banking-buddy-manual.jpg" alt="Manual de usuario">
-            <p><strong>5. Manual</strong><br>La guía completa dentro de la app, con 🌍 Cualquier moneda, cualquier país.</p>
-        </div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/es-banking-buddy-banks.jpg" alt="Bancos"><p><strong>1. Bancos</strong><br>Las apps bancarias que elegiste, con sus iconos, interruptores y alertas ⚠️ nuevas.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/es-banking-buddy-logs.jpg" alt="Registros"><p><strong>2. Registros</strong><br>Alertas de entradas y salidas, totales de hoy, búsqueda, notas y compartir.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/es-banking-buddy-currencies.jpg" alt="Filtros"><p><strong>3. Filtros</strong><br>Elige qué se guarda: entradas, salidas, avisos o palabras clave.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/es-banking-buddy-regular.jpg" alt="Recurrentes"><p><strong>4. Recurrentes</strong><br>Pagos recurrentes con nombre: último importe y si se han visto este mes.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/banking-buddy/es-banking-buddy-manual.jpg" alt="Manual"><p><strong>5. Manual</strong><br>La guía completa dentro de la app.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Las capturas muestran alertas de prueba en varias monedas de una app bancaria de ejemplo y el Demo Bank integrado (alertas de ejemplo, no dinero real), en la versión gratis.</p>
 
     <div class="section-box" style="margin-top: 20px;">
         <h3>📚 Artículos y guías</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/30-day-spending-challenge-track-every-payment-for-a-month.html" style="color: inherit; font-weight: bold; text-decoration: none;">Reto de gastos de 30 días: anota cada pago durante un mes</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/track-spending-without-giving-your-bank-login.html" style="color: inherit; font-weight: bold; text-decoration: none;">Controla tus gastos sin darle a ninguna app tus datos de acceso bancarios</a></p>
-        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/did-my-salary-arrive-check-regular-payments.html" style="color: inherit; font-weight: bold; text-decoration: none;">¿Llegó mi nómina? Cómo revisar los pagos regulares sin abrir cada app bancaria</a></p>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/did-my-salary-arrive-check-regular-payments.html" style="color: inherit; font-weight: bold; text-decoration: none;">¿Llegó mi nómina? Cómo revisar los pagos recurrentes sin abrir cada app bancaria</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/bank-alerts-in-several-currencies-one-list.html" style="color: inherit; font-weight: bold; text-decoration: none;">¿Cuentas en libras, euros y dólares? Mantén todas las alertas bancarias en una sola lista</a></p>
         <p class="older-articles" style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/archive.html#banking-buddy" style="color: inherit; text-decoration: underline;">📚 Artículos anteriores (1)</a></p>
     </div>

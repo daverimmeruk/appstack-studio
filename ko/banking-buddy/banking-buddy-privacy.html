@@ -136,7 +136,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/banking-buddy/banking-buddy-privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/banking-buddy/banking-buddy-privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/banking-buddy/banking-buddy-privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -228,7 +228,7 @@
             <h3>2. 휴대폰에만 저장되는 정보</h3>
             <ul>
                 <li><strong>은행 알림:</strong> 켜 둔 은행 앱의 각 알림에 대해 은행 앱 이름, 알림의 제목과 내용(금액과 수취인 이름이 포함될 수 있음), 시각, 입금, 출금 또는 알림으로 보이는지 여부.</li>
-                <li><strong>직접 추가한 것:</strong> 입력한 메모, ⭐ Saved로 표시한 알림, 설정한 정기 결제의 이름과 단어(예: "Salary").</li>
+                <li><strong>직접 추가한 것:</strong> 입력한 메모, ⭐ 저장됨로 표시한 알림, 설정한 정기 결제의 이름과 단어(예: "급여").</li>
                 <li><strong>설정:</strong> 선택한 은행 앱, 필터 설정, Pro가 활성화되었는지 여부.</li>
             </ul>
             <p>추가하고 켜지 않은 앱의 알림은 즉시 무시되며 절대 저장되지 않습니다.</p>
@@ -237,7 +237,7 @@
             <ul>
                 <li><strong>알림 접근(<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>):</strong> Banking Buddy가 은행 앱이 표시하는 알림을 볼 수 있게 합니다. Banking Buddy는 켜기 전에 이를 설명하며, Android의 알림 접근 설정에서 직접 켭니다. 언제든 그곳에서 끌 수 있습니다.</li>
                 <li><strong>알림(<code>POST_NOTIFICATIONS</code>, Android 13 이상):</strong> 앱이 닫혀 있는 동안 Android가 새 알림에 대한 Banking Buddy의 짧은 팝업을 표시하도록 하기 위한 것입니다. Banking Buddy는 한 번 요청합니다. 거부하면 팝업은 앱이 열려 있는 동안에만 표시되며 나머지는 모두 똑같이 작동합니다. 자체 알림은 보내지 않습니다.</li>
-                <li><strong>휴대폰의 앱 목록:</strong> + Bank를 탭할 때 앱(이름과 아이콘)을 보여 주어 은행 앱을 고를 수 있게 하는 데에만 사용합니다. 선택한 앱만 저장됩니다.</li>
+                <li><strong>휴대폰의 앱 목록:</strong> + 은행을 탭할 때 앱(이름과 아이콘)을 보여 주어 은행 앱을 고를 수 있게 하는 데에만 사용합니다. 선택한 앱만 저장됩니다.</li>
                 <li><strong>Google Play Billing, 인터넷, 네트워크 상태:</strong> Google Play 결제 라이브러리가 Pro 구매를 처리하는 데 사용합니다. Banking Buddy는 알림, 메모, 설정을 인터넷으로 절대 보내지 않습니다.</li>
             </ul>
             <p>앱은 위치, 연락처, 카메라, 마이크, SMS, 전화 권한을 사용하지 않습니다.</p>
@@ -248,11 +248,11 @@
             </ul>
 
             <h3>5. 공유 및 CSV 내보내기</h3>
-            <p>알림은 Share를 탭하거나 CSV 파일(Pro)을 내보낼 때만 휴대폰을 떠납니다. 이때 Android 공유 화면에서 선택한 앱이나 사람에게만 전송됩니다.</p>
+            <p>알림은 공유를 탭하거나 CSV 파일(Pro)을 내보낼 때만 휴대폰을 떠납니다. 이때 Android 공유 화면에서 선택한 앱이나 사람에게만 전송됩니다.</p>
 
             <h3>6. 데이터 보관 및 삭제</h3>
             <ul>
-                <li>Logs에서 🗑️로 알림 하나를 삭제하세요. Clear는 ⭐ Saved가 아닌 모든 알림을 삭제합니다. 정기 결제는 Regular 탭에서 삭제할 수 있습니다.</li>
+                <li>기록에서 🗑️로 알림 하나를 삭제하세요. 지우기는 ⭐ 저장됨이 아닌 모든 알림을 삭제합니다. 정기 결제는 정기 탭에서 삭제할 수 있습니다.</li>
                 <li>Banking Buddy는 최대 1,000개의 알림을 보관하며, 가득 차면 저장되지 않은 가장 오래된 것부터 삭제됩니다.</li>
                 <li>앱을 삭제하거나 Android 설정 › 앱 › Banking Buddy › 저장공간 › 저장공간 지우기를 하면 앱이 저장한 모든 것이 삭제됩니다.</li>
                 <li>Banking Buddy의 데이터는 Android 백업에 포함되지 않고 새 휴대폰으로 복사되지 않으므로 이 휴대폰에만 남습니다.</li>

@@ -136,7 +136,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/banking-buddy/banking-buddy-privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/banking-buddy/banking-buddy-privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ja/banking-buddy/banking-buddy-privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -228,7 +228,7 @@
             <h3>2. スマホ内にのみ保存される情報</h3>
             <ul>
                 <li><strong>銀行の通知:</strong> お客様がオンにした銀行アプリからの各通知について、銀行アプリの名前、通知のタイトルと本文（金額や支払先の名前を含むことがあります）、時刻、そして入金、出金、通知のいずれに見えるかを保存します。</li>
-                <li><strong>お客様が追加するもの:</strong> 入力したメモ、⭐ Saved を付けた通知、設定した定期的な支払いの名前と言葉（たとえば「Salary」）。</li>
+                <li><strong>お客様が追加するもの:</strong> 入力したメモ、⭐ 保存済み を付けた通知、設定した定期的な支払いの名前と言葉（たとえば「給与」）。</li>
                 <li><strong>設定:</strong> 選んだ銀行アプリ、フィルター設定、Pro が有効かどうか。</li>
             </ul>
             <p>追加してオンにしていないアプリからの通知は、すぐに無視され、保存されることはありません。</p>
@@ -237,7 +237,7 @@
             <ul>
                 <li><strong>通知へのアクセス（<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>）:</strong> Banking Buddy が、銀行アプリが表示する通知を見られるようにします。Banking Buddy は、オンにする前にこれを説明し、お客様ご自身が Android の通知へのアクセス設定でオンにします。そこでいつでもオフにできます。</li>
                 <li><strong>通知（<code>POST_NOTIFICATIONS</code>、Android 13 以降）:</strong> アプリが閉じている間に、新しい通知について Banking Buddy の短いポップアップを Android が表示するためだけに使います。Banking Buddy が許可を求めるのは一度だけです。許可しない場合、ポップアップはアプリを開いている間だけ表示され、それ以外は同じように動作します。アプリ独自の通知を送ることはありません。</li>
-                <li><strong>スマホ上のアプリのリスト:</strong> + Bank をタップしたときに、銀行アプリを選べるよう、アプリ（名前とアイコン）を表示するためだけに使います。選んだアプリだけが保存されます。</li>
+                <li><strong>スマホ上のアプリのリスト:</strong> + 銀行 をタップしたときに、銀行アプリを選べるよう、アプリ（名前とアイコン）を表示するためだけに使います。選んだアプリだけが保存されます。</li>
                 <li><strong>Google Play Billing、インターネット、ネットワーク状態:</strong> Pro の購入を処理するために、Google Play の課金ライブラリが使います。Banking Buddy が、通知、メモ、設定をインターネット経由で送信することは決してありません。</li>
             </ul>
             <p>アプリは、位置情報、連絡先、カメラ、マイク、SMS、電話の権限を使いません。</p>
@@ -248,11 +248,11 @@
             </ul>
 
             <h3>5. 共有と CSV エクスポート</h3>
-            <p>通知がスマホの外に出るのは、Share をタップするか、CSV ファイルをエクスポートしたとき（Pro）だけです。その場合も、Android の共有画面でお客様が選んだアプリや相手にのみ送られます。</p>
+            <p>通知がスマホの外に出るのは、「共有」をタップするか、CSV ファイルをエクスポートしたとき（Pro）だけです。その場合も、Android の共有画面でお客様が選んだアプリや相手にのみ送られます。</p>
 
             <h3>6. データの保持と削除</h3>
             <ul>
-                <li>通知 1 件は、Logs の 🗑️ で削除できます。Clear は、⭐ Saved 以外のすべての通知を削除します。定期的な支払いは、Regular タブで削除できます。</li>
+                <li>通知 1 件は、「ログ」の 🗑️ で削除できます。「消去」は、⭐ 保存済み 以外のすべての通知を削除します。定期的な支払いは、「定期」タブで削除できます。</li>
                 <li>Banking Buddy は最大 1,000 件の通知を保持します。いっぱいになると、保存されていない最も古いものから削除されます。</li>
                 <li>アプリをアンインストールするか、Android の設定 › アプリ › Banking Buddy › ストレージ › ストレージを消去 を行うと、アプリが保存したすべてが削除されます。</li>
                 <li>Banking Buddy のデータは Android のバックアップに含まれず、新しいスマホにもコピーされないため、このスマホの中だけにとどまります。</li>
