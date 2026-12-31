@@ -46,7 +46,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/noise-diary-buddy/privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/pt/noise-diary-buddy/privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -130,23 +130,23 @@
                 <strong>Desenvolvedor:</strong> AppStack Studio</p>
 
             <h3>1. Visão geral</h3>
-            <p>O <strong>Noise Diary Buddy</strong> ajuda você a manter um diário de ruído: um medidor de nível sonoro, um registro noturno que salva eventos de ruído e anotações que você mesmo escreve. <strong>Seu diário, seus clipes de som e suas fotos ficam no seu celular.</strong> Não temos servidores e não coletamos, vendemos nem compartilhamos seus dados. O app não exige conta e não tem anúncios nem análises. (A biblioteca de cobrança do Google Play envia ao Google seus próprios registros de diagnóstico; veja a seção 5.)</p>
+            <p>O <strong>Noise Diary Buddy</strong> ajuda você a manter um diário de ruído: um decibelímetro, um registro noturno que salva eventos de ruído e entradas que você mesmo escreve. <strong>Seu diário, seus clipes de som e suas fotos ficam no seu celular.</strong> Não temos servidores e não coletamos, vendemos nem compartilhamos seus dados. O app não exige conta e não tem anúncios nem análises. (A biblioteca de cobrança do Google Play envia ao Google seus próprios registros de diagnóstico; veja a seção 5.)</p>
 
             <h3>2. Informações guardadas somente no seu celular</h3>
             <ul>
                 <li><strong>Eventos de ruído do registro noturno:</strong> a hora de início e de fim, a duração e o nível máximo e médio (dB aproximados) de cada ruído igual ou acima do seu nível de disparo.</li>
-                <li><strong>Clipes de som:</strong> se os clipes de som estiverem ativados (⚙️ Settings › 🎧 Sound clips), uma gravação curta (5 a 30 segundos, como você escolher) de cada evento de ruído, começando 2 segundos antes do ruído. Nada é gravado em outros momentos.</li>
-                <li><strong>Suas anotações:</strong> o que você digita ou escolhe (data e horas, tipo de ruído, cômodo, como isso afetou você, testemunhas, observações) e cópias das fotos que você adiciona pelo seletor de fotos do Android.</li>
+                <li><strong>Clipes de som:</strong> se os clipes de som estiverem ativados (⚙️ Configurações › 🎧 Clipes de som), uma gravação curta (5 a 30 segundos, como você escolher) de cada evento de ruído, começando 2 segundos antes do ruído. Nada é gravado em outros momentos.</li>
+                <li><strong>Suas entradas:</strong> o que você digita ou escolhe (data e horas, tipo de ruído, cômodo, como isso afetou você, testemunhas, notas) e cópias das fotos que você adiciona pelo seletor de fotos do Android.</li>
                 <li><strong>Horários do registro noturno:</strong> quando cada registro noturno começou e parou e quantos eventos de ruído ele salvou.</li>
-                <li><strong>Configurações:</strong> nível de disparo, duração mínima, duração do clipe, calibração, os dados que você adiciona ao relatório (nome, endereço, de onde vem o ruído), o layout do relatório, o período e o tamanho do papel, se o guia de boas-vindas foi mostrado, quantos registros noturnos gratuitos foram usados e se o Pro está desbloqueado.</li>
+                <li><strong>Configurações:</strong> nível de disparo, duração mínima, duração do clipe, calibração, os dados que você adiciona ao relatório (nome, endereço, de onde vem o ruído), o modelo do relatório, o período e o tamanho do papel, se o guia de boas-vindas foi mostrado, quantos registros noturnos gratuitos foram usados e se o Pro está desbloqueado.</li>
             </ul>
             <p>Essas informações ficam no armazenamento do próprio app, que outros apps não conseguem ler.</p>
 
             <h3>3. Microfone</h3>
             <p>O app usa o microfone somente:</p>
             <ul>
-                <li>enquanto a aba 🎚️ Meter está aberta na tela, para mostrar o volume agora (esse som é medido e não é armazenado), e</li>
-                <li>enquanto um 🌙 registro noturno está em execução, que você mesmo inicia. O Android então mostra uma notificação com um botão ■ Stop o tempo todo, e o indicador de microfone é exibido. O registro noturno guarda apenas os eventos de ruído e os clipes descritos na seção 2; todo o resto que ele ouve é medido e não é armazenado.</li>
+                <li>enquanto a aba 🎚️ Medidor está aberta na tela, para mostrar o volume agora (esse som é medido e não é armazenado), e</li>
+                <li>enquanto um 🌙 registro noturno está em execução, que você mesmo inicia. O Android então mostra uma notificação com um botão ■ Parar o tempo todo, e o indicador de microfone é exibido. O registro noturno guarda apenas os eventos de ruído e os clipes descritos na seção 2; todo o resto que ele ouve é medido e não é armazenado.</li>
             </ul>
             <p>Use o registro noturno para ruído que chega à sua casa. Gravar conversas de outras pessoas pode não ser permitido onde você mora; você pode desativar os clipes de som e manter apenas os horários e os níveis.</p>
 
@@ -154,7 +154,7 @@
             <ul>
                 <li><strong>Microfone (<code>RECORD_AUDIO</code>):</strong> para medir o nível de ruído e gravar os clipes de som.</li>
                 <li><strong>Serviço em primeiro plano para o microfone (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>):</strong> para que o registro noturno continue ouvindo com a tela apagada, com a notificação visível.</li>
-                <li><strong>Notificações (<code>POST_NOTIFICATIONS</code>):</strong> para mostrar a notificação do registro noturno com o botão Stop.</li>
+                <li><strong>Notificações (<code>POST_NOTIFICATIONS</code>):</strong> para mostrar a notificação do registro noturno com o botão Parar.</li>
                 <li><strong>Manter ativo (<code>WAKE_LOCK</code>):</strong> para que o celular não pause o registro noturno enquanto estiver em repouso.</li>
                 <li><strong>Google Play Billing:</strong> para processar a compra do Pro.</li>
             </ul>
@@ -166,13 +166,13 @@
                 <li><strong>Pedido de avaliação no Google Play:</strong> depois de alguns resultados úteis (por exemplo, um registro noturno que encontrou ruído ou um relatório compartilhado), o app pode pedir ao Google Play que mostre sua caixa de avaliação. O Google decide se ela aparece; o app nunca vê a sua avaliação.</li>
             </ul>
 
-            <h3>6. Relatórios, clipes e Manual</h3>
-            <p>Seu diário só sai do seu celular quando você toca em 📄 Share PDF, 📊 Share CSV, 🎧 Share the sound clips and photos (ZIP, Pro) ou 📤 Share the manual e compartilha o arquivo. Ele é enviado somente ao app ou à pessoa que você escolher na tela de compartilhamento do Android.</p>
+            <h3>6. Relatórios, clipes e manual</h3>
+            <p>Seu diário só sai do seu celular quando você toca em 📄 Compartilhar PDF, 📊 Compartilhar CSV, 🎧 Compartilhar os clipes de som e as fotos (ZIP, Pro) ou 📤 Compartilhar e compartilha o arquivo. Ele é enviado somente ao app ou à pessoa que você escolher na tela de compartilhamento do Android.</p>
 
             <h3>7. Como guardar e apagar os seus dados</h3>
             <ul>
-                <li>Exclua uma anotação com ✏️ Change e depois Delete: o clipe de som e as fotos dela também são excluídos.</li>
-                <li>⚙️ Settings › 🗑️ Delete everything exclui todas as anotações, clipes de som, fotos e horários de registros noturnos.</li>
+                <li>Exclua uma entrada com ✏️ Alterar e depois Excluir: o clipe de som e as fotos dela também são excluídos.</li>
+                <li>⚙️ Configurações › 🗑️ Excluir tudo exclui todas as entradas, clipes de som, fotos e horários de registros noturnos.</li>
                 <li>Desinstalar o app, ou ir em Configurações do Android › Apps › Noise Diary Buddy › Armazenamento › Limpar armazenamento, apaga tudo o que o app guardou.</li>
                 <li>Os dados do Noise Diary Buddy não são incluídos nos backups do Android nem copiados para um celular novo. Compartilhe um relatório antes, se precisar guardá-lo.</li>
                 <li>Nunca recebemos os seus dados, então não guardamos nada sobre você para apagar.</li>

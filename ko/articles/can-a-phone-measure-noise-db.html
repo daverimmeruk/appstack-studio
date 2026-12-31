@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>휴대폰으로 소음을 측정할 수 있을까요? 데시벨, 정확도, 기록 기준 — AppStack Studio</title>
+    <meta name="description" content="휴대폰의 dB 수치로 알 수 있는 것과 없는 것, 저음과 쿵 소리가 빠지는 이유, 야간 기록의 기록 기준을 정하는 방법을 알려 드립니다.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Can Your Phone Measure Noise? Decibels, Accuracy and Trigger Levels">
+    <meta property="og:description" content="What a phone&#x27;s dB reading can and can&#x27;t tell you, why bass and thuds get missed, and how to set a trigger level for a night log.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/can-a-phone-measure-noise-db.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Can Your Phone Measure Noise? Decibels, Accuracy and Trigger Levels",
+  "description": "What a phone's dB reading can and can't tell you, why bass and thuds get missed, and how to set a trigger level for a night log.",
+  "datePublished": "2026-12-21",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/can-a-phone-measure-noise-db.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Noise Diary Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.noisediarybuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/can-a-phone-measure-noise-db.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/can-a-phone-measure-noise-db.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/can-a-phone-measure-noise-db.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/can-a-phone-measure-noise-db.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/can-a-phone-measure-noise-db.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/can-a-phone-measure-noise-db.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/can-a-phone-measure-noise-db.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/can-a-phone-measure-noise-db.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/can-a-phone-measure-noise-db.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/can-a-phone-measure-noise-db.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/can-a-phone-measure-noise-db.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/can-a-phone-measure-noise-db.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/can-a-phone-measure-noise-db.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/can-a-phone-measure-noise-db.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/can-a-phone-measure-noise-db.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/can-a-phone-measure-noise-db.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/can-a-phone-measure-noise-db.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/can-a-phone-measure-noise-db.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/can-a-phone-measure-noise-db.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/can-a-phone-measure-noise-db.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/can-a-phone-measure-noise-db.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/can-a-phone-measure-noise-db.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/can-a-phone-measure-noise-db.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/can-a-phone-measure-noise-db.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/can-a-phone-measure-noise-db.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/can-a-phone-measure-noise-db.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/can-a-phone-measure-noise-db.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/can-a-phone-measure-noise-db.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/can-a-phone-measure-noise-db.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/can-a-phone-measure-noise-db.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/can-a-phone-measure-noise-db.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/can-a-phone-measure-noise-db.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/can-a-phone-measure-noise-db.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/can-a-phone-measure-noise-db.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/can-a-phone-measure-noise-db.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/can-a-phone-measure-noise-db.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/can-a-phone-measure-noise-db.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/can-a-phone-measure-noise-db.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/can-a-phone-measure-noise-db.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/can-a-phone-measure-noise-db.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/can-a-phone-measure-noise-db.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>휴대폰으로 소음을 측정할 수 있을까요? 데시벨, 정확도, 기록 기준</h1>
+        <p>휴대폰의 dB 수치로 알 수 있는 것과 없는 것, 저음과 쿵 소리가 빠지는 이유, 야간 기록의 기록 기준을 정하는 방법을 알려 드립니다.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">🏠 스튜디오 홈</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/noise-diary-buddy/index.html">Noise Diary Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.noisediarybuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>휴대폰으로 소음을 측정할 수 있을까요?</h2>
+<p>모든 휴대폰에는 마이크가 있어서 소리가 얼마나 큰지 <strong>데시벨(dB)</strong>로 보여 줄 수 있습니다. 하지만 휴대폰 마이크는 보정된 소음 측정기가 아니며, 휴대폰마다 소리를 조금씩 다르게 듣습니다. 숫자는 정확한 측정값이 아니라 참고용으로 보세요.</p>
+<h2>그래도 휴대폰 수치가 쓸모 있는 이유</h2>
+<p>소음 민원에서는 정확한 숫자보다 <strong>같은 조건에서 비교하는 것</strong>이 더 중요합니다.</p>
+<ul>
+<li><strong>매일 밤 같은 휴대폰을</strong> 같은 자리에 두고 사용하세요. 그러면 어느 날 밤과 다음 날 밤을 비교할 수 있습니다.</li>
+<li><strong>시각, 소음이 이어진 시간, 얼마나 자주 생기는지 적으세요.</strong> 한 번의 큰 소리보다 반복되는 소음이 더 강한 증거가 되는 경우가 많습니다.</li>
+<li><strong>조용할 때의 수준을 알아 두세요.</strong> 조용한 저녁에 수치를 보고, 소음이 날 때 다시 보세요. 그 차이가 바로 기록하는 내용입니다.</li>
+</ul>
+<h2>일부 휴대폰이 저음의 쿵 소리를 놓치는 이유</h2>
+<p>많은 휴대폰은 통화를 위해 마이크 소리를 필터링하며, 이때 저음이나 쿵 소리 같은 낮은 소리가 잘려 나갑니다. 벽을 타고 들어오는 소음이 바로 그런 소리입니다. 휴대폰이 지원한다면 <strong>필터 없음</strong> 마이크 설정으로 이런 낮은 소리를 그대로 담을 수 있습니다.</p>
+<h2>기록 기준 정하기</h2>
+<p>휴대폰이 밤새 듣게 하면 어떤 소리를 기록할지는 <strong>기록 기준</strong>이 정합니다. 냉장고, 차 소리, 본인의 코골이 때문에 기록이 너무 많나요? 기준을 올리세요. 들리는 소음이 빠지나요? 기준을 내리세요. 조용한 저녁의 수치와 소음이 날 때의 수치 사이가 알맞은 기준입니다.</p>
+<h2>휴대폰으로 하기</h2>
+<p><a href="https://daverimmeruk.github.io/appstack-studio/ko/noise-diary-buddy/index.html">Noise Diary Buddy</a>는 대략적인 dB를 실시간으로 보여 주며, 최근 60초 그래프와 기록 기준을 나타내는 선도 함께 표시합니다. 휴대폰이 어떤 마이크 설정을 쓰는지 알려 주고, 사용할 수 있는 설정 중 가장 좋은 것을 고릅니다. 밤에는 기록 기준(처음에는 55 dB이며 바꿀 수 있음) 이상인 소음을 시각, 길이, 최고 및 평균 수준과 함께 기록합니다. 그런 다음 그 기록을 소음 일지 PDF로 만들어 줍니다.</p>
+        <div class="cta">
+            <p><strong>Noise Diary Buddy</strong>는 Google Play에 있습니다.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.noisediarybuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play에서 받기</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/noise-diary-buddy/index.html">Noise Diary Buddy 전체 사용 가이드 읽기</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">스튜디오 홈</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ko/noise-diary-buddy/index.html">Noise Diary Buddy</a>
+    </footer>
+
+</body>
+</html>

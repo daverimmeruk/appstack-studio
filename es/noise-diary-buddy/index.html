@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0F0A1F; color: #DDD6FE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 5px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #3B2A63; }
         .btn { display: inline-block; background-color: #1E1338; color: #C4B5FD; border: 1px solid #C4B5FD; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #C4B5FD; color: #0F0A1F; }
@@ -105,8 +106,8 @@
     </script>
     <h1>📒 Noise Diary Buddy — Manual de usuario</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versión internacional</p>
-    <p class="app-lang-note">La app está en inglés. Los nombres de botones y pestañas se muestran aquí en inglés, tal como los verás en la app.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/noise-diary-buddy-feature-banner.png" alt="Noise Diary Buddy: sonómetro, registro nocturno y diario de ruido" class="banner-img">
+    <p class="app-lang-note">Esta app está en español: pon tu teléfono, o solo esta app, en español (Ajustes › Aplicaciones › Noise Diary Buddy › Idioma). Los nombres de los botones y de las pantallas aparecen aquí tal como los ves en la app.</p>
+    <img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/es-noise-diary-buddy-feature-banner.png" alt="Noise Diary Buddy: sonómetro, registro nocturno y diario de ruido" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/es/index.html">&larr; Volver a AppStack Studio</a></p>
     <div>
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.noisediarybuddy&amp;hl=es" class="btn">▶️ Disponible en Google Play</a>
@@ -121,105 +122,105 @@
 
 
         <h3>👋 Qué hace Noise Diary Buddy</h3>
-        <p>Noise Diary Buddy te ayuda a llevar un diario de ruido: un registro con fechas del ruido que te molesta en casa. Los caseros, las entidades de vivienda, los ayuntamientos y los tribunales suelen pedir uno antes de poder actuar.</p>
-        <p>El teléfono mide el ruido por ti por la noche (hora, duración y nivel, con breves clips de sonido), y tú añades lo que solo tú sabes: qué era el ruido, en qué habitación lo oíste, cómo te afectó y quién más lo oyó. Después compartes el diario como PDF.</p>
+        <p>Noise Diary Buddy te ayuda a llevar un diario de ruido: un registro con fechas del ruido que te molesta en casa. Los propietarios, las entidades de vivienda, las autoridades locales y los tribunales suelen pedir uno antes de poder actuar.</p>
+        <p>El teléfono mide el ruido por ti durante la noche (hora, duración y nivel, con breves clips de sonido), y tú añades lo que solo tú sabes: qué era el ruido, en qué habitación lo oíste, cómo te afectó y quién más lo oyó. Después compartes el diario en PDF.</p>
         <p>Sin inicio de sesión y sin anuncios. Todo se queda en este teléfono hasta que lo compartes tú.</p>
 
         <h3>🎚️ El medidor</h3>
-        <p>La pestaña Meter muestra cuánto ruido hay ahora en números grandes, una barra de color y un gráfico de los últimos 60 segundos. La línea amarilla es tu nivel de activación.</p>
-        <p>El número está en dB aproximados. Los micrófonos de los teléfonos no son sonómetros calibrados, y cada teléfono oye un poco distinto, así que toma el número como una guía. Lo que más importa en un diario es que el mismo teléfono mida todas las noches, para poder comparar las noches.</p>
-        <p>Bajo el medidor dice qué ajuste de micrófono usa el teléfono: "unfiltered" (el mejor: no se eliminan los golpes sordos ni los graves), "low filtering" o "standard". La app elige el mejor que ofrece tu teléfono.</p>
-        <p>El medidor solo escucha mientras la pestaña Meter está abierta en pantalla, o mientras funciona el registro nocturno.</p>
+        <p>La pestaña Medidor muestra cuánto ruido hay ahora en números grandes, una barra de color y un gráfico de los últimos 60 segundos. La línea amarilla es tu nivel de activación.</p>
+        <p>El número está en dB aproximados. Los micrófonos de los teléfonos no son sonómetros calibrados, y cada teléfono oye un poco distinto, así que toma el número como una guía. Lo que más importa en un diario es que el mismo teléfono mida todas las noches, para poder compararlas.</p>
+        <p>Bajo el medidor se indica qué ajuste de micrófono usa el teléfono: "sin filtrar" (el mejor: no se eliminan los golpes sordos ni los graves), "poco filtrado" o "estándar". La app elige el mejor que ofrece tu teléfono.</p>
+        <p>El medidor solo escucha mientras la pestaña Medidor está abierta en pantalla o mientras funciona el registro nocturno.</p>
 
         <h3>🌙 El registro nocturno</h3>
-        <p>Toca 🌙 Start night log a la hora de acostarte. El teléfono sigue escuchando con la pantalla apagada y muestra una notificación con un botón ■ Stop.</p>
-        <p>Todo ruido igual o superior a tu nivel de activación que dure al menos el tiempo fijado (1 segundo al principio) se guarda como una entrada: hora de inicio y de fin, duración, el nivel máximo (más fuerte) y el nivel medio. Un ruido termina tras 5 segundos por debajo del nivel de activación. Un ruido muy largo se guarda en partes de 30 minutos.</p>
-        <p>Si los clips de sonido están activados, cada entrada también recibe un breve clip de sonido que empieza 2 segundos antes del ruido, para que puedas oír de qué era.</p>
+        <p>Toca 🌙 Iniciar registro nocturno a la hora de acostarte. El teléfono sigue escuchando con la pantalla apagada y muestra una notificación con un botón ■ Detener.</p>
+        <p>Todo ruido igual o superior a tu nivel de activación que dure al menos el tiempo fijado (1 segundo al principio) se guarda como una entrada: hora de inicio y de fin, duración, nivel máximo (el más fuerte) y nivel medio. Un ruido termina tras 5 segundos por debajo del nivel de activación. Un ruido muy largo se guarda en partes de 30 minutos.</p>
+        <p>Si los clips de sonido están activados, cada entrada también tiene un breve clip de sonido que empieza 2 segundos antes del ruido, para que puedas oír qué era.</p>
         <p>Consejos:</p>
         <ul>
-            <li>Pon el teléfono donde oyes el ruido, por ejemplo en la mesita de noche o cerca de la pared de al lado, sin nada que tape el micrófono.</li>
+            <li>Pon el teléfono donde oyes el ruido, por ejemplo en la mesilla o cerca de la pared del vecino, sin nada que tape el micrófono.</li>
             <li>Mantenlo enchufado: escuchar toda la noche gasta batería.</li>
-            <li>No reproduzcas música ni vídeos en el teléfono mientras escucha.</li>
-            <li>Toca ■ Stop por la mañana, en la app o en la notificación.</li>
+            <li>No pongas música ni vídeos en el teléfono mientras escucha.</li>
+            <li>Por la mañana, toca ■ Detener registro nocturno en la app o ■ Detener en la notificación.</li>
         </ul>
         <p>El diario también muestra cuándo estuvo escuchando el teléfono, así que una noche tranquila también forma parte del registro.</p>
 
         <h3>🔔 Nivel de activación</h3>
-        <p>El nivel de activación decide cuán fuerte debe ser un ruido para guardarse (⚙️ Settings › 🔔 Trigger level). Empieza en 55 dB.</p>
+        <p>El nivel de activación decide cuán fuerte debe ser un ruido para guardarse (⚙️ Ajustes › 🔔 Nivel de activación). Empieza en 55 dB.</p>
         <ul>
             <li>¿Demasiadas entradas (nevera, tráfico, tus propios ronquidos)? Súbelo.</li>
-            <li>¿No se guarda un ruido que oyes? Bájalo.</li>
+            <li>¿Oyes ruido que no se guarda? Bájalo.</li>
         </ul>
-        <p>Para elegir un nivel, mira el Meter en una tarde tranquila y cuando ocurra el ruido, y fija el nivel de activación entre los dos.</p>
-        <p>⏱️ "Count noise lasting at least" ignora clics y golpes breves (0,5, 1, 2 o 5 segundos).</p>
+        <p>Para elegir un nivel, mira el Medidor en una noche tranquila y cuando haya ruido, y fija el nivel de activación entre los dos.</p>
+        <p>⏱️ "Contar ruidos de al menos" ignora clics y golpes breves (0,5, 1, 2 o 5 segundos).</p>
 
         <h3>🎧 Clips de sonido</h3>
-        <p>Los clips de sonido son breves grabaciones WAV de cada evento de ruido (⚙️ Settings › 🎧 Sound clips: off, 5, 10, 15 o 30 segundos; 15 al principio). Cada clip empieza 2 segundos antes del ruido. Toca ▶ Play clip en una entrada del Diary para escucharlo.</p>
+        <p>Los clips de sonido son breves grabaciones WAV de cada evento de ruido (⚙️ Ajustes › 🎧 Clips de sonido: desactivado, 5, 10, 15 o 30 segundos; 15 al principio). Cada clip empieza 2 segundos antes del ruido. Toca ▶ Reproducir clip en una entrada del Diario para escucharlo.</p>
         <p>Solo se graba el ruido igual o superior al nivel de activación. No se graba nada en otros momentos. Los clips se quedan en este teléfono y solo se envían si los compartes tú.</p>
-        <p>Usa el registro nocturno para el ruido que llega a tu casa. Puede que grabar las conversaciones de otras personas no esté permitido donde vives; si te preocupa, desactiva los clips y guarda solo las horas y los niveles.</p>
+        <p>Usa el registro nocturno para el ruido que llega a tu casa. Puede que grabar conversaciones de otras personas no esté permitido donde vives; si te preocupa, desactiva los clips y guarda solo las horas y los niveles.</p>
 
-        <h3>✏️ Escribir una entrada tú mismo</h3>
-        <p>Toca ✏️ Add an entry para cualquier ruido, también ruido de antes de tener la app. Elige el día y las horas en que empezó y terminó, y luego:</p>
+        <h3>✏️ Escribir tú una entrada</h3>
+        <p>Toca ✏️ Añadir entrada para cualquier ruido, también de antes de tener la app. Elige el día y las horas en que empezó y terminó, y luego:</p>
         <ul>
-            <li>🔊 el tipo de ruido (música / graves, golpes / porrazos, pasos, perro ladrando y más)</li>
+            <li>🔊 el tipo de ruido (música / graves, golpes, pasos, ladridos y más)</li>
             <li>la habitación donde lo oíste</li>
-            <li>😟 cómo te afectó (no pude dormirme, me despertó, despertó a mi hijo y más)</li>
-            <li>testigos: cualquier otra persona que lo oyó</li>
-            <li>notas: lo que oíste y lo que hiciste</li>
-            <li>📷 fotos, por ejemplo daños o una nota del vecino (desde el selector de fotos de Android)</li>
+            <li>😟 cómo te afectó (no pude dormirme, me despertó, despertó a mi hijo/a y más)</li>
+            <li>testigos: cualquier otra persona que lo oyera</li>
+            <li>notas: qué oíste y qué hiciste</li>
+            <li>📷 fotos, por ejemplo de daños o de una nota del vecino (con el selector de fotos de Android)</li>
         </ul>
-        <p>Toca ✏️ Change en cualquier entrada para añadir estos detalles. En las entradas encontradas por el teléfono, las horas y los niveles fueron medidos y no se pueden cambiar.</p>
+        <p>Toca ✏️ Cambiar en cualquier entrada para añadir estos detalles. En las entradas detectadas por el teléfono, las horas y los niveles se midieron y no se pueden cambiar.</p>
         <p>Escribe las entradas en cuanto puedas, mientras aún recuerdas los detalles.</p>
 
         <h3>📒 El diario</h3>
-        <p>La pestaña Diary lista todas las entradas, las más recientes primero, por día. Arriba muestra cuántos días abarca tu diario. Los ayuntamientos y los caseros suelen pedir unas 2 semanas de entradas.</p>
-        <p>🎚️ Found by the phone = lo midió el registro nocturno. ✏️ Written by you = lo introdujiste tú.</p>
-        <p>Para borrar una entrada, toca ✏️ Change y luego Delete (su clip de sonido y sus fotos también se borran).</p>
-        <p>📊 Patterns (Pro) muestra en qué horas y en qué días de la semana ocurre más el ruido.</p>
+        <p>La pestaña Diario muestra todas las entradas por día, las más recientes primero. Arriba indica cuántos días abarca tu diario. Las autoridades locales y los propietarios suelen pedir unas 2 semanas de entradas.</p>
+        <p>🎚️ Detectado por el teléfono = lo midió el registro nocturno. ✏️ Escrito por ti = lo anotaste tú.</p>
+        <p>Para eliminar una entrada, toca ✏️ Cambiar y luego Eliminar (también se eliminan su clip de sonido y sus fotos).</p>
+        <p>📊 Patrones (Pro) muestra en qué horas y en qué días de la semana ocurre más el ruido.</p>
 
         <h3>📄 El informe</h3>
-        <p>La pestaña Report convierte tu diario en una tabla en PDF para enviar por correo, imprimir o guardar, y en un CSV para hojas de cálculo.</p>
+        <p>La pestaña Informe convierte tu diario en una tabla en PDF para enviar por correo, imprimir o guardar, y en un CSV para hojas de cálculo.</p>
         <ul>
-            <li>📋 Layout: Noise diary (cualquier país); UK council noise diary o German Lärmprotokoll (Pro). Los formatos del Reino Unido y de Alemania usan las columnas que piden allí los ayuntamientos y los caseros, y terminan con una línea para firmar y fechar.</li>
-            <li>📅 Period: los últimos 14, 30 o 90 días, o todo.</li>
+            <li>📋 Formato: Diario de ruido (cualquier país); Diario de ruido británico (council) o Lärmprotokoll alemán (Pro). Los formatos británico y alemán usan las columnas que piden allí las autoridades locales y los propietarios, y terminan con una línea para la firma y la fecha.</li>
+            <li>📅 Periodo: los últimos 14, 30 o 90 días, o todo.</li>
             <li>👤 Tus datos (opcional): tu nombre, la dirección donde oyes el ruido y de dónde viene.</li>
-            <li>📄 Paper: A4 o Letter, para el PDF del diario y el PDF del manual. Se fija según tu región; tócalo para cambiarlo.</li>
+            <li>📄 Papel: A4 o Letter, para el PDF del diario y el PDF del manual. Se elige según tu región; tócalo para cambiarlo.</li>
         </ul>
-        <p>Cada fila indica si la midió el teléfono o la escribiste tú, y el PDF lista cuándo estuvo escuchando el registro nocturno. El PDF indica que los niveles son aproximados (micrófono del teléfono).</p>
-        <p>🎧 Share the sound clips and photos (Pro) los reúne en un solo archivo ZIP para enviarlo con el PDF.</p>
+        <p>Cada fila indica si la midió el teléfono o la escribiste tú, y el PDF muestra cuándo estuvo escuchando el registro nocturno. El PDF indica que los niveles son aproximados (micrófono del teléfono).</p>
+        <p>🎧 Compartir los clips de sonido y las fotos (Pro) los reúne en un solo archivo ZIP para enviarlo con el PDF.</p>
 
-        <h3>🎯 Calibrate</h3>
-        <p>Si puedes tomar prestado un sonómetro de verdad, ponlo junto al teléfono con un ruido constante (por ejemplo música o un ventilador), luego abre ⚙️ Settings › 🎯 Calibrate y toca − 1 dB o + 1 dB hasta que el Meter muestre el mismo número. Toca Save.</p>
-        <p>La corrección se suma a cada nueva lectura (el medidor y el registro nocturno). Las lecturas ya guardadas no cambian.</p>
+        <h3>🎯 Calibrar</h3>
+        <p>Si puedes pedir prestado un sonómetro de verdad, ponlo junto al teléfono con un ruido constante (por ejemplo, música o un ventilador), abre ⚙️ Ajustes › 🎯 Calibrar y toca − 1 dB o + 1 dB hasta que el nivel que aparece ahí sea el mismo número. Toca Guardar.</p>
+        <p>La corrección se suma a cada lectura nueva (el medidor y el registro nocturno). Las lecturas ya guardadas no cambian.</p>
 
-        <h3>⭐ Free y Pro</h3>
-        <p>Free: el medidor, el diario que escribes tú, 3 registros nocturnos con clips de sonido, y el PDF y el CSV del diario de ruido.</p>
+        <h3>⭐ Gratis y Pro</h3>
+        <p>Gratis: el medidor, el diario que escribes tú, 3 registros nocturnos con clips de sonido, y el PDF y el CSV del diario de ruido.</p>
         <p>Pro (un solo pago, de por vida, sin suscripción):</p>
         <ul>
             <li>🌙 Registros nocturnos ilimitados</li>
-            <li>📋 Formatos UK council noise diary y German Lärmprotokoll</li>
+            <li>📋 Formatos Diario de ruido británico (council) y Lärmprotokoll alemán</li>
             <li>🎧 Compartir los clips de sonido y las fotos (ZIP)</li>
-            <li>📊 Patterns</li>
+            <li>📊 Patrones</li>
         </ul>
-        <p>Toca GO PRO en la parte superior. ¿Compraste Pro antes, o estás en un teléfono nuevo? Abre GO PRO y toca Restore purchase (la misma cuenta de Google).</p>
+        <p>Toca HAZTE PRO arriba. ¿Ya compraste Pro o tienes un teléfono nuevo? Abre HAZTE PRO y toca Restaurar compra (la misma cuenta de Google).</p>
 
         <h3>🔒 Privacidad y almacenamiento</h3>
         <p>Todo (entradas, clips de sonido, fotos y ajustes) se guarda en el almacenamiento propio de la app en este teléfono. No hay cuenta y no se sube nada. Las copias de seguridad están desactivadas, así que el diario no se copia a Google.</p>
         <p>Permisos que pide:</p>
         <ul>
             <li>🎙️ Micrófono: para medir el ruido y grabar los clips.</li>
-            <li>🔔 Notificaciones: para mostrar la notificación del registro nocturno con su botón Stop.</li>
+            <li>🔔 Notificaciones: para mostrar la notificación del registro nocturno con su botón Detener.</li>
         </ul>
-        <p>⚙️ Settings muestra cuánto espacio usan los clips y las fotos. 🗑️ Delete everything borra todas las entradas, clips, fotos y horas del registro nocturno. Desinstalar la app también los borra, así que comparte un informe antes si lo necesitas.</p>
+        <p>⚙️ Ajustes muestra cuánto espacio usan los clips y las fotos. 🗑️ Eliminar todo borra todas las entradas, clips, fotos y horas del registro nocturno. Desinstalar la app también los borra, así que comparte antes un informe si lo necesitas.</p>
 
         <h3>❓ Preguntas</h3>
-        <p>¿Es exacto el número de dB? No. Se mide con el micrófono del teléfono, que no está calibrado. Usa 🎯 Calibrate si tienes un sonómetro.</p>
-        <p>¿Lo aceptará un tribunal? Eso depende de ellos. Un diario con fechas, horas, duraciones, efectos y testigos es lo que suelen pedir; los niveles y los clips de sonido lo respaldan. Muchos ayuntamientos también prestan su propio equipo de grabación.</p>
-        <p>¿El registro nocturno se detuvo solo? Algunos teléfonos cierran apps para ahorrar batería. Mantén el teléfono enchufado y, en Settings › Apps › Noise Diary Buddy › Battery del teléfono, elige Unrestricted.</p>
-        <p>¿Sin nivel en vivo? Permite el micrófono en Settings › Apps › Noise Diary Buddy › Permissions del teléfono. Otra app que use el micrófono (una llamada o una grabadora de voz) puede bloquearlo.</p>
+        <p>¿Es exacto el número de dB? No. Se mide con el micrófono del teléfono, que no está calibrado. Usa 🎯 Calibrar si tienes un sonómetro.</p>
+        <p>¿Lo aceptará un tribunal? Eso depende de ellos. Un diario con fechas, horas, duraciones, efectos y testigos es lo que suelen pedir; los niveles y los clips de sonido lo respaldan. Muchas autoridades locales también prestan su propio equipo de grabación.</p>
+        <p>¿El registro nocturno se detuvo solo? Algunos teléfonos cierran apps para ahorrar batería. Mantén el teléfono enchufado y, en los Ajustes del teléfono › Aplicaciones › Noise Diary Buddy › Batería, elige Sin restricciones. Si el micrófono deja de funcionar durante unos 5 minutos, el registro nocturno termina, conserva todo lo guardado hasta ese momento y te avisa con una notificación. Mientras una llamada u otra app usa el micrófono, ese tiempo no cuenta como tiempo de escucha (Android 10 o posterior).</p>
+        <p>¿No aparece el nivel en vivo? Permite el micrófono en los Ajustes del teléfono › Aplicaciones › Noise Diary Buddy › Permisos. Otra app que use el micrófono (una llamada o una grabadora de voz) puede bloquearlo.</p>
 
         <h3>Acerca de</h3>
-        <p>Noise Diary Buddy v1.8 (Build 10)</p>
+        <p>Noise Diary Buddy v1.9 (compilación 11)</p>
         <p>Editor: AppStack Studio</p>
 
 
@@ -234,27 +235,31 @@
             <li>🌙 El registro nocturno escucha con la pantalla apagada y guarda solo el ruido por encima de tu nivel de activación, con su hora, duración, nivel máximo y medio y un breve clip de sonido.</li>
             <li>✏️ Tus propias entradas para lo que solo tú sabes: el tipo de ruido, la habitación, cómo te afectó, testigos y fotos.</li>
             <li>📄 Un diario en PDF con las columnas que piden los ayuntamientos y los caseros, que muestra qué filas midió el teléfono y cuáles escribiste tú.</li>
-            <li>⭐ Pro: formatos UK council noise diary y German Lärmprotokoll, clips de sonido y fotos en un solo ZIP, y patrones por hora y día.</li>
+            <li>⭐ Pro: formatos Diario de ruido británico (council) y Lärmprotokoll alemán, clips de sonido y fotos en un solo ZIP, y patrones por hora y día.</li>
         </ul>
         <h3>⚠️ CONVIENE SABER</h3>
         <ul>
-            <li>Los niveles son aproximados: un micrófono de teléfono no es un sonómetro calibrado. Usa 🎯 Calibrate si puedes tomar prestado uno.</li>
+            <li>Los niveles son aproximados: un micrófono de teléfono no es un sonómetro calibrado. Usa 🎯 Calibrar si puedes tomar prestado uno.</li>
             <li>Mantén el teléfono enchufado y no reproduzcas música en él mientras escucha el registro nocturno.</li>
             <li>Usa el registro nocturno para el ruido que llega a tu casa. Puede que grabar las conversaciones de otras personas no esté permitido donde vives; puedes desactivar los clips de sonido.</li>
         </ul>
     </div>
+    <h2>Vídeo de presentación</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/es-noise-diary-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/es-noise-diary-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galería de capturas de la app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/noise-diary-buddy-meter.jpg" alt="Meter"><p><strong>1. Meter</strong><br>Cuánto ruido hay ahora (dB aproximados), con tu nivel de activación y los últimos 60 segundos.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/noise-diary-buddy-night-log.jpg" alt="Night log"><p><strong>2. Night log</strong><br>Escucha con la pantalla apagada y guarda cada ruido por encima del nivel de activación.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/es-noise-diary-buddy-diary.jpg" alt="Diary"><p><strong>3. Diary</strong><br>Cada entrada con su hora y duración, más lo que añades tú: habitación, efecto, testigos y notas.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/noise-diary-buddy-entry.jpg" alt="Your details"><p><strong>4. Your details</strong><br>Tipo de ruido, habitación, cómo te afectó, testigos, notas y fotos.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/es-noise-diary-buddy-report.jpg" alt="Report"><p><strong>5. Report</strong><br>Elige el formato y el periodo, añade tus datos, comparte el PDF o el CSV.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/noise-diary-buddy-pdf.jpg" alt="PDF noise diary"><p><strong>6. PDF noise diary</strong><br>Cada fila indica si la midió el teléfono o la escribiste tú.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/es-noise-diary-buddy-meter.jpg" alt="Medidor"><p><strong>1. Medidor</strong><br>Cuánto ruido hay ahora (dB aproximados), con tu nivel de activación y los últimos 60 segundos.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/es-noise-diary-buddy-night-log.jpg" alt="Registro nocturno"><p><strong>2. Registro nocturno</strong><br>Escucha con la pantalla apagada y guarda cada ruido por encima del nivel de activación.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/es-noise-diary-buddy-diary.jpg" alt="Diario"><p><strong>3. Diario</strong><br>Cada entrada con su hora y duración, más lo que añades tú: habitación, efecto, testigos y notas.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/es-noise-diary-buddy-entry.jpg" alt="Tu entrada"><p><strong>4. Tu entrada</strong><br>Tipo de ruido, habitación, cómo te afectó, testigos, notas y fotos.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/es-noise-diary-buddy-report.jpg" alt="Informe"><p><strong>5. Informe</strong><br>Elige el formato y el periodo, añade tus datos y comparte el PDF o el CSV.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/noise-diary-buddy/es-noise-diary-buddy-pdf.jpg" alt="Diario de ruido (PDF)"><p><strong>6. Diario de ruido (PDF)</strong><br>Cada fila indica si la midió el teléfono o la escribiste tú.</p></div>
     </div>
-    <p style="font-size: 13px; color: #94A3B8;">Capturas de pantalla: Noise Diary Buddy 1.0 y 1.6 en teléfonos Samsung Galaxy S24 y S20, con datos de ejemplo escritos.</p>
+    <p style="font-size: 13px; color: #94A3B8;">Capturas de pantalla: Noise Diary Buddy en teléfonos Samsung Galaxy, con datos de ejemplo.</p>
     <div class="section-box" style="margin-top: 20px;">
         <h3>📚 Artículos y guías</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/can-a-phone-measure-noise-db.html" style="color: inherit; font-weight: bold; text-decoration: none;">¿Puede tu teléfono medir el ruido? Decibelios, precisión y nivel de activación</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-keep-a-noise-diary-noisy-neighbours.html" style="color: inherit; font-weight: bold; text-decoration: none;">Cómo llevar un diario de ruido por vecinos ruidosos</a></p>
     </div>
 
