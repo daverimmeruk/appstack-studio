@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #6EE7B7; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #34D399; border: 1px solid #34D399; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #34D399; color: #0A192F; }
@@ -105,8 +106,8 @@
     </script>
     <h1>🔋 Charger Check Buddy — Manuel d'utilisation</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Version internationale</p>
-    <p class="app-lang-note">L'app est en anglais. Les noms des boutons et des onglets sont montrés ici en anglais, tels que vous les verrez dans l'app.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/charger-check-buddy-feature-banner.png" alt="Charger Check Buddy : test de chargeur, santé de la batterie et applications toujours en marche" class="banner-img">
+    <p class="app-lang-note">Cette application est en français : réglez votre téléphone, ou seulement cette application, en français (Paramètres › Applications › Charger Check Buddy › Langue). Les noms des boutons et des écrans sont indiqués ici tels que vous les voyez dans l'application.</p>
+    <img src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/fr-charger-check-buddy-feature-banner.png" alt="Charger Check Buddy : test de chargeur, santé de la batterie et applications toujours en marche" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">&larr; Retour à AppStack Studio</a></p>
     <div>
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&amp;hl=fr" class="btn">▶️ Disponible sur Google Play</a>
@@ -117,94 +118,94 @@
 
     <div class="section-box">
         <h2>📖 Manuel de Charger Check Buddy</h2>
-        <p>Tout ce qui suit est le même texte que l'onglet Manual de l'application.</p>
+        <p>Tout ce qui suit est le même texte que l'onglet Manuel de l'application.</p>
 
         <h3>Ce que fait Charger Check Buddy</h3>
-        <p>Charger Check Buddy mesure le courant qui entre réellement dans votre batterie avec chaque chargeur et chaque câble, estime l'état de santé de la batterie et montre quelles applications continuent de tourner en arrière-plan. Chaque chiffre est mesuré ou lu par ce téléphone.</p>
-        <p>Il ne change aucun réglage et ne tourne pas en arrière-plan.</p>
-        <p>Pour conserver ce manuel, touchez 📤 Share the manual en haut de l'onglet Manual : il crée un PDF à enregistrer, envoyer par e-mail ou imprimer.</p>
+        <p>Charger Check Buddy mesure le courant qui entre réellement dans votre batterie avec chaque chargeur et chaque câble, estime la santé de la batterie et montre quelles applications continuent de tourner en arrière-plan. Chaque chiffre est mesuré ou lu par ce téléphone.</p>
+        <p>L'application ne change aucun réglage et ne tourne pas en arrière-plan.</p>
+        <p>Pour garder ce manuel, touchez 📤 Partager en haut de l'onglet Manuel : un PDF est créé pour l'enregistrer, l'envoyer par e-mail ou l'imprimer.</p>
 
-        <h3>Onglet Charger : test de chargeur</h3>
+        <h3>Onglet Chargeur : test de chargeur</h3>
         <ul>
-            <li>La carte du haut montre ce que le téléphone lit maintenant : à quoi il est branché (chargeur mural, port USB ou chargeur sans fil), le courant qui entre dans la batterie en mA, la puissance en W, le % de batterie, sa température et sa tension. Quand le téléphone les donne, elle montre aussi si la charge rapide est activée et l'estimation d'Android du temps restant jusqu'à la charge complète.</li>
-            <li>Branchez le chargeur et le câble que vous voulez tester et touchez ▶ Test this charger (1 minute). Donnez-lui un nom que vous reconnaîtrez, par exemple « Kitchen plug + white cable ».</li>
-            <li>Le test lit le courant une fois par seconde pendant 1 minute. Les 10 premières secondes ne sont pas comptées : le téléphone met quelques secondes à se stabiliser sur une vitesse de charge.</li>
-            <li>Pendant le test, l'application garde l'écran allumé à la même luminosité, pour que chaque chargeur soit testé de la même façon. Gardez le téléphone immobile et l'application ouverte : quitter l'application ou débrancher arrête le test.</li>
-            <li>Le résultat montre le courant et la puissance moyens qui entrent dans la batterie, le courant le plus bas et le plus haut, et le % de batterie et la température.</li>
+            <li>La carte en haut montre ce que le téléphone lit en ce moment : sur quoi il est branché (chargeur secteur, port USB ou chargeur sans fil), le courant qui entre dans la batterie en mA, la puissance en W, le % de batterie, sa température et sa tension. Si le téléphone les donne, elle montre aussi si la charge rapide est active et l'estimation d'Android du temps jusqu'à la charge complète.</li>
+            <li>Branchez le chargeur et le câble que vous voulez tester et touchez ▶ Tester ce chargeur (1 minute). Donnez-lui un nom que vous reconnaîtrez, par exemple « Prise de la cuisine + câble blanc ».</li>
+            <li>Le test lit le courant une fois par seconde pendant 1 minute. Les 10 premières secondes ne comptent pas : le téléphone met quelques secondes à fixer sa vitesse de charge.</li>
+            <li>Pendant le test, l'application garde l'écran allumé avec la même luminosité, pour que chaque chargeur soit testé de la même façon. Ne bougez pas le téléphone et gardez l'application ouverte : quitter l'application ou débrancher arrête le test.</li>
+            <li>Le résultat montre le courant et la puissance moyens entrant dans la batterie, le courant minimum et maximum, ainsi que le % et la température de la batterie.</li>
         </ul>
-        <p>Bon à savoir : c'est la puissance qui entre dans la batterie. Le chargeur en fournit un peu plus, car le téléphone lui-même en utilise un peu. Le téléphone décide de la vitesse de charge, donc un chargeur ne peut pas aller plus vite que ce que le téléphone permet.</p>
+        <p>Bon à savoir : c'est la puissance qui entre dans la batterie. Le chargeur en fournit un peu plus, car le téléphone lui-même en utilise une partie. Le téléphone décide de la vitesse de charge, un chargeur ne peut donc pas aller plus vite que ce que le téléphone permet.</p>
 
         <h3>Une comparaison équitable</h3>
         <ul>
-            <li>Testez chaque chargeur et chaque câble en dessous de 80 % de batterie. Les téléphones chargent plus lentement au-dessus d'environ 80 % pour protéger la batterie ; un test au-dessus de 80 % le dit dans le résultat.</li>
-            <li>Quand la batterie est pleine ou presque, ou que le téléphone est branché mais ne charge pas (par exemple la protection de la batterie arrête la charge à 80 % ou 85 %), le test ne peut pas noter le chargeur et le dit.</li>
-            <li>Pour repérer un mauvais câble, testez deux câbles avec la même prise. Pour comparer des prises, utilisez le même câble.</li>
-            <li>Les téléphones chargent plus lentement quand ils sont chauds : le résultat indique si la batterie était à 40&nbsp;°C (104&nbsp;°F) ou plus.</li>
+            <li>Testez chaque chargeur et chaque câble avec la batterie en dessous de 80 %. Les téléphones chargent plus lentement au-dessus de 80 % environ pour protéger la batterie ; un test au-dessus de 80 % l'indique dans le résultat.</li>
+            <li>Quand la batterie est pleine ou presque, ou que le téléphone est branché mais ne charge pas (par exemple, la protection de la batterie arrête la charge à 80 % ou 85 %), le test ne peut pas noter le chargeur et le dit.</li>
+            <li>Pour trouver un mauvais câble, testez deux câbles avec la même prise. Pour comparer des prises, utilisez le même câble.</li>
+            <li>Les téléphones chargent plus lentement quand ils sont chauds : le résultat le dit si la batterie était à 40 °C (104 °F) ou plus.</li>
         </ul>
 
-        <h3>Onglet Battery</h3>
+        <h3>Onglet Batterie</h3>
         <ul>
-            <li>Health (estimate) : la charge que la batterie contient quand elle est pleine, comparée à sa capacité nominale. L'application divise le compteur de charge du téléphone par le % de batterie. Il faut 50 % ou plus, et c'est le plus précis à 95 % ou plus : chargez donc à 100 % et regardez à nouveau pour le meilleur chiffre.</li>
-            <li>La capacité nominale vient du profil de consommation du téléphone lui-même (le chiffre que le fabricant donne à Android). C'est généralement le minimum du fabricant, donc une batterie neuve peut afficher un peu plus de 100 %.</li>
-            <li>Battery details : la charge dans la batterie maintenant, le niveau, l'état de santé d'Android, la tension, la température, la technologie, les cycles de charge (seulement quand le téléphone les donne) et la source d'alimentation.</li>
-            <li>Phone details : modèle, version d'Android et mise à jour de sécurité, puce, cœurs du processeur, la mémoire (RAM) qu'Android peut utiliser, le stockage pour les applications et fichiers, et l'écran. Un téléphone vendu comme 8&nbsp;Go ou 128&nbsp;Go affiche un peu moins ici, car Android en garde une partie pour lui.</li>
-            <li>Temperature : les températures sont affichées en °C ou °F. L'application démarre avec l'unité utilisée là où est réglé votre téléphone ; touchez 🌡️ Temperature dans l'onglet Battery pour la changer. Les résultats montrent aussi l'autre unité entre parenthèses, par exemple 31.2&nbsp;°C (88.2&nbsp;°F), pour qu'un résultat partagé soit clair où qu'il soit lu. Les résultats enregistrés auparavant gardent l'unité avec laquelle ils ont été enregistrés.</li>
-            <li>📋 Copy all battery and phone details met tout dans le presse-papiers, prêt à coller dans un message, un e-mail ou une note.</li>
-            <li>⚙️ Open Android's battery settings ouvre la page batterie du téléphone.</li>
+            <li>Santé (estimation) : la charge que contient la batterie pleine, comparée à sa capacité nominale. L'application divise le compteur de charge du téléphone par le % de batterie. Il faut 50 % ou plus, et c'est plus exact à 95 % ou plus : chargez jusqu'à 100 % et regardez à nouveau pour obtenir le meilleur chiffre.</li>
+            <li>La capacité nominale vient du profil d'énergie du téléphone (le chiffre que le fabricant donne à Android). C'est en général le minimum du fabricant, une batterie neuve peut donc afficher un peu plus de 100 %.</li>
+            <li>Infos de la batterie : charge actuelle dans la batterie, niveau, état de santé selon Android, tension, température, technologie, cycles de charge (seulement si le téléphone les indique) et source d'alimentation.</li>
+            <li>Infos du téléphone : modèle, version d'Android et mise à jour de sécurité, puce, cœurs du processeur, mémoire (RAM) utilisable par Android, stockage pour applications et fichiers, et écran. Un téléphone vendu avec 8 GB ou 128 GB affiche un peu moins ici, car Android lui-même en garde une partie.</li>
+            <li>Température : les températures sont affichées en °C ou en °F. L'application commence avec l'unité utilisée dans la région de votre téléphone ; touchez 🌡️ Température dans l'onglet Batterie pour la changer. Les résultats montrent aussi l'autre unité entre parenthèses, par exemple 31,2 °C (88,2 °F), pour qu'un résultat partagé soit clair partout. Les résultats enregistrés avant gardent l'unité avec laquelle ils ont été enregistrés.</li>
+            <li>📋 Copier toutes les infos de la batterie et du téléphone met tout dans le presse-papiers, prêt à coller dans un message, un e-mail ou une note.</li>
+            <li>⚙️ Ouvrir les paramètres de batterie d'Android ouvre la page de batterie du téléphone.</li>
         </ul>
-        <p>Non disponible pour les applications : Android garde le numéro de série de la batterie (ID), sa date de fabrication, la date de première utilisation et le pourcentage de santé d'Android uniquement pour ses applications système, donc aucune application de Google Play ne peut les afficher.</p>
+        <p>Non disponible pour les applications : Android réserve le numéro de série (ID) de la batterie, sa date de fabrication, la date de première utilisation et le pourcentage de santé d'Android à ses applications système, aucune application de Google Play ne peut donc les afficher.</p>
 
-        <h3>Onglet Drain : applications toujours en marche</h3>
+        <h3>Onglet Décharge : applications toujours en marche</h3>
         <ul>
-            <li>Les applications qui gardent un service en arrière-plan consomment de la batterie même quand vous ne les utilisez pas. La liste vient du relevé d'utilisation d'Android pour les dernières 24 heures.</li>
-            <li>Pour chaque application, elle montre combien de temps elle a gardé un service en arrière-plan, quelle part était écran éteint, combien de fois elle en a lancé un (ou qu'il tournait déjà 24 heures plus tôt) et combien de nouvelles notifications elle a affichées.</li>
-            <li>Touchez une application pour ouvrir ses réglages : l'option Battery y permet de limiter son usage en arrière-plan.</li>
-            <li>Il faut l'accès à l'utilisation (Usage access) : touchez Allow usage access, trouvez Charger Check Buddy et activez-le. Rien ne quitte votre téléphone.</li>
+            <li>Les applications qui gardent un service en arrière-plan utilisent la batterie même quand vous ne vous en servez pas. La liste vient du relevé d'utilisation d'Android des dernières 24 heures.</li>
+            <li>Pour chaque application, la liste montre combien de temps elle a gardé un service en arrière-plan, quelle part de ce temps écran éteint, combien de fois elle en a démarré un (ou s'il était déjà en marche il y a 24 heures) et combien de nouvelles notifications elle a affichées.</li>
+            <li>Touchez une application pour ouvrir ses paramètres : l'option Batterie vous permet d'y limiter son utilisation en arrière-plan.</li>
+            <li>L'accès aux données d'utilisation est nécessaire : touchez Autoriser l'accès, trouvez Charger Check Buddy et activez-le. Rien ne quitte votre téléphone.</li>
         </ul>
-        <p>Bon à savoir : Android ne laisse pas les applications lire la batterie utilisée par chaque application, donc la liste montre ce qu'Android enregistre : le temps en arrière-plan. Settings › Battery montre l'usage par application selon Android.</p>
+        <p>Bon à savoir : Android ne laisse pas les applications lire la batterie utilisée par chaque application, la liste montre donc ce qu'Android enregistre : le temps en arrière-plan. Paramètres › Batterie montre l'utilisation par application selon Android.</p>
 
-        <h3>Drain test (Pro)</h3>
+        <h3>Test de décharge (Pro)</h3>
         <ul>
-            <li>Mesure la vitesse à laquelle la batterie se vide réellement, par exemple pendant la nuit, et quelles applications ont tourné pendant ce temps.</li>
-            <li>Débranchez le téléphone et touchez ▶ Start a drain test. Utilisez le téléphone normalement ou laissez-le. Terminez après au moins 1 heure.</li>
-            <li>Rien ne tourne en arrière-plan : l'application note la charge de la batterie au début et quand vous touchez ✅ Finish, donc elle n'ajoute pas de consommation de son côté.</li>
-            <li>Le résultat montre la durée du test, le % de batterie au début et à la fin, les mAh utilisés et le courant moyen, la décharge en % par heure avec une note, la durée écran éteint et écran allumé, et les applications qui ont gardé un service en arrière-plan.</li>
-            <li>Si le téléphone a été chargé pendant le test, le résultat ne peut pas être mesuré : lancez-en un nouveau.</li>
+            <li>Mesure à quelle vitesse la batterie se vide vraiment, par exemple pendant la nuit, et quelles applications ont tourné pendant ce temps.</li>
+            <li>Débranchez le téléphone et touchez ▶ Démarrer un test de décharge. Utilisez le téléphone normalement ou laissez-le. Terminez après au moins 1 heure.</li>
+            <li>Rien ne tourne en arrière-plan : l'application note la charge de la batterie quand vous commencez et quand vous touchez ✅ Terminer, elle n'ajoute donc pas de décharge.</li>
+            <li>Le résultat montre la durée du test, le % de batterie au début et à la fin, les mAh utilisés et le courant moyen, la décharge en % par heure avec une note, le temps écran éteint et écran allumé, et les applications qui ont gardé un service en arrière-plan.</li>
+            <li>Si le téléphone a été chargé pendant le test, le résultat ne peut pas être mesuré : démarrez-en un nouveau.</li>
         </ul>
 
         <h3>Notes</h3>
-        <p>Les notes sont le guide de Charger Check Buddy :</p>
+        <p>Les notes sont un guide de Charger Check Buddy :</p>
         <ul>
-            <li>Charge (puissance qui entre dans la batterie) : 🌟 Fast 15&nbsp;W ou plus · 🟢 Good 7.5&nbsp;W ou plus · 🟡 Slow 2.5&nbsp;W ou plus · 🔴 Very slow moins de 2.5&nbsp;W (à peu près ce que donne le port USB d'un ordinateur).</li>
-            <li>Santé de la batterie (estimation) : 🌟 Like new 90 % ou plus · 🟢 Good 80 % ou plus · 🟡 Worn 70 % ou plus · 🔴 Very worn moins de 70 %.</li>
-            <li>Décharge (batterie utilisée par heure) : 🌟 Low drain jusqu'à 0.5 % · 🟢 Normal jusqu'à 1 % · 🟡 High jusqu'à 2 % · 🔴 Very high plus de 2 %.</li>
+            <li>Charge (puissance entrant dans la batterie) : 🌟 Rapide 15 W ou plus · 🟢 Bonne 7,5 W ou plus · 🟡 Lente 2,5 W ou plus · 🔴 Très lente moins de 2,5 W (à peu près ce que fournit le port USB d'un ordinateur).</li>
+            <li>Santé de la batterie (estimation) : 🌟 Comme neuve 90 % ou plus · 🟢 Bonne 80 % ou plus · 🟡 Usée 70 % ou plus · 🔴 Très usée moins de 70 %.</li>
+            <li>Décharge (batterie utilisée par heure) : 🌟 Décharge faible jusqu'à 0,5 % · 🟢 Normale jusqu'à 1 % · 🟡 Élevée jusqu'à 2 % · 🔴 Très élevée plus de 2 %.</li>
         </ul>
 
         <h3>Papier pour les PDF</h3>
-        <p>📄 Paper : A4 ou Letter est le bouton sous cette section dans l'onglet Manual. Il est réglé d'après votre région ; touchez-le pour le changer. Le PDF du manuel et le rapport PDF utilisent le papier affiché.</p>
+        <p>📄 Papier : A4 ou Letter est le bouton sous cette section dans l'onglet Manuel. Il est réglé selon votre région ; touchez-le pour le changer. Le PDF du manuel et le rapport PDF utilisent le papier affiché.</p>
 
         <h3>Pro</h3>
-        <p>Pro est un paiement unique, à vie, sans abonnement. Il ajoute :</p>
+        <p>Pro est un paiement unique, à vie, sans abonnement. Il ajoute :</p>
         <ul>
-            <li>⭐ Results : chaque chargeur et chaque câble que vous testez, classés du plus rapide au plus lent</li>
-            <li>⭐ Drain test : à quelle vitesse la batterie se vide et quelles applications ont tourné</li>
-            <li>⭐ Voyez tous vos résultats enregistrés (les 200 plus récents sont conservés), supprimez-en un ou effacez tout</li>
-            <li>⭐ Rapport PDF avec les détails de votre batterie et de votre téléphone, vos chargeurs classés et votre dernier test de décharge</li>
+            <li>⭐ Résultats : les chargeurs et câbles que vous avez testés, classés du plus rapide au plus lent</li>
+            <li>⭐ Test de décharge : à quelle vitesse la batterie se vide et quelles applications ont tourné</li>
+            <li>⭐ Consultez tous vos résultats enregistrés (les 200 plus récents sont conservés) ; supprimez-en un ou effacez tout</li>
+            <li>⭐ Rapport PDF avec les infos de votre batterie et de votre téléphone, vos chargeurs classés et votre dernier test de décharge</li>
         </ul>
-        <p>Tout le reste est gratuit. Touchez GO PRO en haut pour acheter ou pour restaurer un achat sur un nouveau téléphone.</p>
+        <p>Tout le reste est gratuit. Touchez PASSER À PRO en haut pour acheter ou pour restaurer un achat sur un nouveau téléphone.</p>
 
         <h3>Confidentialité</h3>
         <ul>
-            <li>Pas de compte et pas de connexion.</li>
-            <li>Les résultats sont conservés uniquement sur ce téléphone. Ils ne sont pas sauvegardés dans le cloud et ne sont pas copiés sur un nouveau téléphone.</li>
-            <li>L'application n'utilise pas Internet de son côté (seulement Google Play pour l'achat de Pro).</li>
-            <li>L'accès à l'utilisation est lu uniquement sur ce téléphone, pour lister les applications qui ont tourné en arrière-plan.</li>
+            <li>Pas de compte ni de connexion.</li>
+            <li>Les résultats sont conservés uniquement sur ce téléphone. Ils ne sont ni sauvegardés dans le cloud ni copiés sur un nouveau téléphone.</li>
+            <li>L'application n'utilise pas Internet elle-même (seulement Google Play pour l'achat de Pro).</li>
+            <li>Les données d'utilisation sont lues uniquement sur ce téléphone, pour lister les applications qui ont tourné en arrière-plan.</li>
             <li>Un PDF ne quitte le téléphone que si vous le partagez.</li>
         </ul>
 
         <h3>À propos</h3>
-        <p>Charger Check Buddy v1.10 (Build 14)</p>
-        <p>Éditeur : AppStack Studio</p>
+        <p>Charger Check Buddy v1.11 (build 15)</p>
+        <p>Éditeur : AppStack Studio</p>
 
         <h3>⚡ POURQUOI CHARGER CHECK BUDDY</h3>
         <p>Charger Check Buddy ne montre que ce que votre téléphone a mesuré ou signalé, et dit clairement ce qu'Android laisse voir à une application et ce qu'il ne laisse pas voir.</p>
@@ -218,7 +219,7 @@
             <tr>
                 <td>Quel chargeur et quel câble sont les plus rapides ?</td>
                 <td>Un nombre en direct qui saute dans tous les sens</td>
-                <td><strong>Un test d'1 minute à la même luminosité d'écran pour chaque chargeur, moyenné et noté</strong></td>
+                <td><strong>Un test d'une minute à la même luminosité d'écran pour chaque chargeur, moyenné et noté</strong></td>
             </tr>
             <tr>
                 <td>Le résultat est-il équitable ?</td>
@@ -232,7 +233,7 @@
             </tr>
             <tr>
                 <td>Qu'est-ce qui vide ma batterie ?</td>
-                <td>Boutons « Battery saver » ou « cleaner »</td>
+                <td>Boutons « économiseur de batterie » ou « nettoyeur »</td>
                 <td><strong>Les applications qu'Android a enregistrées en arrière-plan, avec la durée de chacune écran éteint</strong></td>
             </tr>
             <tr>
@@ -256,33 +257,22 @@
         </ul>
     </div>
 
+    <h2>Vidéo de présentation</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/fr-charger-check-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/fr-charger-check-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galerie de captures d'écran de l'app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/fr-charger-check-buddy-charger.jpg" alt="Onglet Charger">
-            <p><strong>1. Charger</strong><br>Le courant qui entre dans la batterie, en direct, et le graphique et le résultat du dernier test d'1 minute.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/fr-charger-check-buddy-battery.jpg" alt="Onglet Battery">
-            <p><strong>2. Battery</strong><br>L'estimation de santé et chaque détail de la batterie qu'Android donne aux applications.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/charger-check-buddy-phone.jpg" alt="Phone details">
-            <p><strong>3. Phone details</strong><br>Modèle, Android, puce, mémoire, stockage et écran, prêts à copier.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/charger-check-buddy-drain.jpg" alt="Onglet Drain">
-            <p><strong>4. Drain</strong><br>Les applications qui ont gardé un service en arrière-plan ces dernières 24 heures.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/fr-charger-check-buddy-results.jpg" alt="Onglet Results">
-            <p><strong>5. Results (Pro)</strong><br>Chaque chargeur testé, du plus rapide au plus lent.</p>
-        </div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/fr-charger-check-buddy-charger.jpg" alt="Chargeur"><p><strong>1. Chargeur</strong><br>Un test d'une minute : le courant qui entre dans la batterie, en direct et en courbe.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/fr-charger-check-buddy-battery.jpg" alt="Batterie"><p><strong>2. Batterie</strong><br>L'estimation de la santé et toutes les infos de la batterie qu'Android donne aux applications.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/fr-charger-check-buddy-phone.jpg" alt="Infos du téléphone"><p><strong>3. Infos du téléphone</strong><br>Modèle, Android, puce, mémoire, stockage et écran, prêts à copier.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/fr-charger-check-buddy-drain.jpg" alt="Décharge"><p><strong>4. Décharge</strong><br>Les applications qui ont gardé un service en arrière-plan ces dernières 24 heures, et le test de décharge.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/charger-check-buddy/fr-charger-check-buddy-results.jpg" alt="Résultats (Pro)"><p><strong>5. Résultats (Pro)</strong><br>Chaque chargeur testé, du plus rapide au plus lent.</p></div>
     </div>
-    <p style="font-size: 13px; color: #94A3B8;">Captures d'écran : de vraies mesures sur un Samsung Galaxy S24.</p>
+    <p style="font-size: 13px; color: #94A3B8;">Captures d'écran : Charger Check Buddy en français. Batterie, infos du téléphone et décharge : vraies mesures sur un Samsung Galaxy S24. Tests de chargeur : exemples.</p>
 
     <div class="section-box" style="margin-top: 20px;">
         <h3>📚 Articles et guides</h3>
+        <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/what-is-adaptive-or-protect-battery-charging-android.html" style="color: inherit; font-weight: bold; text-decoration: none;">Qu'est-ce que la charge adaptative ou la protection de la batterie sur Android ?</a></p>
         <p style="margin: 10px 0;"><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-check-battery-health-on-android.html" style="color: inherit; font-weight: bold; text-decoration: none;">Comment vérifier l'état de la batterie de votre téléphone sous Android (et ce que signifie le chiffre)</a></p>
     </div>
 

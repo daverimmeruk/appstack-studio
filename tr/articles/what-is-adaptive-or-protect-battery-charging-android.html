@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Android'de uyarlanabilir şarj veya pil koruması nedir? — AppStack Studio</title>
+    <meta name="description" content="Uyarlanabilir şarj ve pil koruması ayarları ne yapar, telefon neden %80 veya %85&#x27;te durur ya da gece yavaş şarj olur ve bu ayarları açmalı mısınız?">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="What Is Adaptive Charging or Battery Protection on Android?">
+    <meta property="og:description" content="What adaptive charging and battery protection settings do, why a phone may stop at 80% or 85% or charge slowly overnight, and whether to switch them on.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Is Adaptive Charging or Battery Protection on Android?",
+  "description": "What adaptive charging and battery protection settings do, why a phone may stop at 80% or 85% or charge slowly overnight, and whether to switch them on.",
+  "datePublished": "2026-12-22",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/what-is-adaptive-or-protect-battery-charging-android.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Charger Check Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/what-is-adaptive-or-protect-battery-charging-android.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Türkçe ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/what-is-adaptive-or-protect-battery-charging-android.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/what-is-adaptive-or-protect-battery-charging-android.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/what-is-adaptive-or-protect-battery-charging-android.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/what-is-adaptive-or-protect-battery-charging-android.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/what-is-adaptive-or-protect-battery-charging-android.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/what-is-adaptive-or-protect-battery-charging-android.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/what-is-adaptive-or-protect-battery-charging-android.html" hreflang="tr" lang="tr" data-lang="tr" aria-current="true">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/what-is-adaptive-or-protect-battery-charging-android.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/what-is-adaptive-or-protect-battery-charging-android.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/what-is-adaptive-or-protect-battery-charging-android.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/what-is-adaptive-or-protect-battery-charging-android.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/what-is-adaptive-or-protect-battery-charging-android.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/what-is-adaptive-or-protect-battery-charging-android.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "tr";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/what-is-adaptive-or-protect-battery-charging-android.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/what-is-adaptive-or-protect-battery-charging-android.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/what-is-adaptive-or-protect-battery-charging-android.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/what-is-adaptive-or-protect-battery-charging-android.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/what-is-adaptive-or-protect-battery-charging-android.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/what-is-adaptive-or-protect-battery-charging-android.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/what-is-adaptive-or-protect-battery-charging-android.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/what-is-adaptive-or-protect-battery-charging-android.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/what-is-adaptive-or-protect-battery-charging-android.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/what-is-adaptive-or-protect-battery-charging-android.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/what-is-adaptive-or-protect-battery-charging-android.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/what-is-adaptive-or-protect-battery-charging-android.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/what-is-adaptive-or-protect-battery-charging-android.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+    <header>
+        <h1>Android'de uyarlanabilir şarj veya pil koruması nedir?</h1>
+        <p>Uyarlanabilir şarj ve pil koruması ayarları ne yapar, telefon neden %80 veya %85'te durur ya da gece yavaş şarj olur ve bu ayarları açmalı mısınız?</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">🏠 Studio Ana Sayfa</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/tr/charger-check-buddy/index.html">Charger Check Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>Telefonların şarj olurken pili korumasının iki yolu</h2>
+<p>Lityum iyon piller, özellikle sıcakken saatlerce %100'de kaldıklarında daha hızlı yıpranır. Telefon üreticileri bunu azaltmak için ayarlar eklemiştir. Adlar ve seçenekler üreticiye ve Android sürümüne göre değişir, ama çoğu iki gruptan birine girer.</p>
+<p><strong>Zamanında bitmek için yavaşlayan şarj.</strong> Çoğu zaman uyarlanabilir şarj veya optimize edilmiş şarj denir. Telefon, örneğin sabah alarmınızdan, genellikle ne zaman fişten çektiğinizi öğrenir, yaklaşık %80'e kadar hızlı şarj olur, sonra bekler ve siz fişten çekmeden kısa süre önce %100'e tamamlar. Yine dolu bir telefonla uyanırsınız, ama telefon %100'de çok daha az kalmış olur.</p>
+<p><strong>Şarj sınırı.</strong> Çoğu zaman pil koruması veya benzer bir ad taşır. Telefon belirli bir düzeyde, genellikle %80 veya %85'te şarjı durdurur ve takılı kaldığı sürece orada kalır. Bazı telefonlar birden fazla düzey ya da pilin biraz düşüp yeniden dolmasına izin veren bir mod sunar. Günlük pil süresinden biraz verir, karşılığında yıllar içinde daha yavaş yıpranma alırsınız.</p>
+<h2>Nerede bulunur</h2>
+<p><strong>Ayarlar › Pil</strong> bölümüne ve içindeki "Pil koruması", "Şarj optimizasyonu", "Uyarlanabilir şarj" veya "Diğer pil ayarları" gibi kısımlara bakın. Ayarlarda "şarj" veya "koruma" diye aramak çoğu zaman daha hızlıdır. Hiçbirini bulamazsanız telefonunuz bunları sunmuyor olabilir.</p>
+<h2>Açmalı mısınız?</h2>
+<ul>
+<li><strong>Uyarlanabilir şarj</strong> size neredeyse hiçbir şeye mal olmaz: ihtiyacınız olduğunda pil yine dolu olur. Gece şarj ediyorsanız mantıklı bir seçimdir.</li>
+<li><strong>Şarj sınırı</strong>, telefonunu uzun saatler, örneğin masada, takılı tutanlara veya günü %80 ile rahatça çıkaranlara uygundur.</li>
+<li>Her yüzdeye ihtiyaç duyduğunuz bir gün, örneğin yolculukta, <strong>bu ayarları kapatın</strong>. Çoğu telefon bunları tek bir şarj için kapatmanıza izin verir.</li>
+</ul>
+<h2>Kafa karıştıran etkiler</h2>
+<ul>
+<li>Telefon takılıyken %80 veya %85'te takılmış gibi görünür. Arızalı değildir; koruma işini yapıyordur.</li>
+<li>Gece şarjı sabaha karşı çok yavaş görünür. Telefon bilerek bekliyordur.</li>
+<li>Şarj cihazı testi çok az akım gösterir ya da hiç göstermez. Telefon şarj olmuyordur, bu yüzden ölçülecek bir şey yoktur.</li>
+</ul>
+<h2>Charger Check Buddy nasıl yardımcı olur</h2>
+<ul>
+<li><strong>Şarj cihazı</strong> sekmesindeki kart, telefonun şu anda okuduklarını gösterir: neye takılı olduğu, mA olarak pile giren akım, W olarak güç, pil yüzdesi, sıcaklığı ve voltajı. Telefon bildiriyorsa hızlı şarjın açık olup olmadığını ve Android'in dolmaya kalan süre tahminini de gösterir. Koruma şarjı durdurduysa bunu hemen görürsünüz.</li>
+<li><strong>▶ Bu şarj cihazını test et (1 dakika)</strong>, pile giren ortalama akımı ve gücü ölçer. Pil doluysa veya neredeyse doluysa ya da telefon takılı olduğu halde şarj olmuyorsa (örneğin pil koruması şarjı %80 veya %85'te durdurduğunda) test, şarj cihazını derecelendiremez ve bunu söyler.</li>
+<li>Adil bir karşılaştırma için her şarj cihazını ve kabloyu %80'in altında test edin. %80'in üzerindeki bir test bunu sonuçta belirtir, çünkü telefonlar pili korumak için yaklaşık %80'in üzerinde daha yavaş şarj olur.</li>
+<li><strong>Pil</strong> sekmesi bir <strong>sağlık tahmini</strong> gösterir: pilin doluyken tuttuğu şarjın anma kapasitesiyle karşılaştırması. %95 veya daha fazlasında en kesindir. Şarj sınırı açıksa en kesin rakamı istediğinizde %100'e kadar tek bir şarj için kapatın.</li>
+</ul>
+<h2>Bilmeniz gerekenler</h2>
+<ul>
+<li>Charger Check Buddy hiçbir ayarı değiştirmez; okumaları gösterir ve ⚙️ Android'in pil ayarlarını aç ile Android'in pil sayfasını açar.</li>
+<li>Android kendi sağlık yüzdesini yalnızca sistem uygulamalarına verir, bu yüzden uygulama kendi tahminini gösterir.</li>
+<li>Hesap yok. Sonuçlar yalnızca bu telefonda saklanır.</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&amp;hl=tr">Charger Check Buddy'yi Google Play'den edinin</a></p>
+        <div class="cta">
+            <p><strong>Charger Check Buddy</strong> Google Play'de.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.chargercheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play'den edinin</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/tr/charger-check-buddy/index.html">Charger Check Buddy rehberinin tamamını okuyun</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">Studio Ana Sayfa</a> · <a href="https://daverimmeruk.github.io/appstack-studio/tr/charger-check-buddy/index.html">Charger Check Buddy</a>
+    </footer>
+
+</body>
+</html>
