@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #A5F3FC; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; font-size: 14px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #67E8F9; border: 1px solid #67E8F9; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #67E8F9; color: #0A192F; }
@@ -117,7 +118,7 @@
 
     <div class="section-box">
         <h2>📖 Manuel de Renter Evidence Buddy</h2>
-        <p>Tout ce qui suit est le même texte que le Manuel de l'app (onglet 📖 Manual), traduit.</p>
+        <p>Tout ce qui suit est le même texte que le Manuel de l'app (onglet 📖 Manuel), traduit.</p>
 
 
         <h3>👋 Ce que fait Renter Evidence Buddy</h3>
@@ -144,14 +145,14 @@
         <ul>
             <li>Température de l'air et humidité (%) : l'application calcule le point de rosée. De la condensation (de l'eau) se forme sur les surfaces plus froides que le point de rosée.</li>
             <li>Température de surface, facultative : par exemple d'un mur ou d'une fenêtre, mesurée avec un thermomètre infrarouge. L'application indique si elle est au point de rosée ou en dessous.</li>
-            <li>Les températures sont saisies et affichées en °C ou °F. L'application démarre avec l'unité utilisée là où votre téléphone est réglé ; changez-la dans 📄 Report › ⚙️ Settings › 🌡️ Temperature unit. Les mesures et les rapports montrent aussi l'autre unité entre parenthèses, par exemple 18.5&nbsp;°C (65.3&nbsp;°F), pour être clairs partout où ils sont lus. Les mesures sont conservées en °C, donc changer l'unité ne change rien à ce que vous avez saisi.</li>
+            <li>Les températures sont saisies et affichées en °C ou en °F. L'application démarre avec l'unité utilisée là où votre téléphone est réglé ; changez-la dans 📄 Rapport › ⚙️ Réglages › 🌡️ Unité de température. Les relevés et les rapports indiquent aussi l'autre unité entre parenthèses, par exemple 18,5 °C (65,3 °F), pour être clairs partout où ils sont lus. Les relevés sont enregistrés en °C : changer d'unité ne modifie donc rien de ce que vous avez saisi.</li>
         </ul>
-        <p>Le point de rosée utilise la formule de Magnus : γ = ln(RH/100) + 17.62·T/(243.12 + T), point de rosée = 243.12·γ/(17.62 − γ).</p>
+        <p>Le point de rosée utilise la formule de Magnus : γ = ln(RH/100) + 17,62·T/(243,12 + T), point de rosée = 243,12·γ/(17,62 − γ).</p>
         <p>Des relevés faits à la même heure chaque jour (par exemple chaque matin) sont plus faciles à comparer.</p>
 
         <h3>🔥 Trop chaud</h3>
-        <p>Pour un problème de type « Too hot (overheating) », ajoutez des mesures de température pendant la journée et la nuit. Le problème montre alors combien de mesures étaient égales ou supérieures à votre limite (au départ 25&nbsp;°C ou 77&nbsp;°F), sur combien de jours, combien étaient de nuit (22:00 à 07:00) et sur combien de nuits, et la mesure la plus élevée.</p>
-        <p>Changez la limite dans 📄 Report › ⚙️ Settings › 🌡️ Overheating limit (24 à 28&nbsp;°C, 75.2 à 82.4&nbsp;°F).</p>
+        <p>Pour un problème de type « Trop chaud (surchauffe) », ajoutez des relevés de température le jour et la nuit. Le problème indique alors combien de relevés étaient égaux ou supérieurs à votre seuil (au départ 25 °C ou 77 °F), sur combien de jours, combien étaient de nuit (22:00 à 07:00) et sur combien de nuits, ainsi que le relevé le plus élevé.</p>
+        <p>Changez le seuil dans 📄 Rapport › ⚙️ Réglages › 🌡️ Seuil de surchauffe (24 à 28 °C, 75,2 à 82,4 °F).</p>
 
         <h3>📝 Notes</h3>
         <p>Touchez 📝 Ajouter une note pour tout ce qui n'a pas de photo, par exemple « De l'eau goutte du plafonnier après la pluie » ou « Chauffage coupé toute la journée ». Choisissez la date et l'heure où cela s'est produit.</p>
@@ -169,12 +170,12 @@
         <p>Le premier échange concernant un problème compte comme date du premier signalement.</p>
 
         <h3>⏰ Rappels photo (Pro)</h3>
-        <p>Sur un problème, touchez ⏰ Rappel et choisissez tous les 7, 14 ou 28 jours. Quand la photo la plus récente est plus ancienne, le téléphone affiche un rappel (environ une fois par jour, pas à une heure précise). Le problème est aussi marqué « Une nouvelle photo est à prendre ». Les rappels s'arrêtent quand le problème est marqué comme réglé.</p>
+        <p>Sur un problème, touchez ⏰ Rappel et choisissez tous les 7, 14 ou 28 jours. Quand la photo la plus récente est plus ancienne, le téléphone affiche un rappel (environ une fois par jour, pas à une heure précise). Le problème est aussi marqué « Une nouvelle photo est à prendre ». Les rappels s'arrêtent quand le problème est marqué comme réglé.</p>
         <p>Android demande si l'application peut envoyer des notifications. Si les notifications sont désactivées, le téléphone ne peut pas afficher de rappels, mais le problème est quand même marqué « Une nouvelle photo est à prendre ».</p>
 
         <h3>📋 États des lieux d'entrée et de sortie (Pro)</h3>
         <p>Dans l'onglet 🏠 Problèmes, touchez 📋 État des lieux entrée / sortie, puis 🔑 État des lieux d'entrée ou 📦 État des lieux de sortie. Faites le tour pièce par pièce : choisissez l'état (bon, moyen ou mauvais), écrivez des notes et prenez des photos. Ajoutez ou retirez des pièces selon vos besoins. Ajoutez ensuite les relevés de compteurs (avec une photo de chaque compteur) et les clés reçues ou rendues.</p>
-        <p>À la fin, le locataire et le propriétaire ou l'agence peuvent chacun saisir leur nom et signer à l'écran avec le doigt. Touchez 📄 Partager le PDF pour envoyer l'état des lieux. Un état des lieux d'entrée avec photos aide au moment de la restitution du dépôt de garantie.</p>
+        <p>À la fin, le locataire et le propriétaire ou l'agence peuvent chacun saisir leur nom et signer à l'écran avec le doigt. Si vous modifiez un état des lieux signé, les signatures seront retirées et il faudra le signer de nouveau. Touchez 📄 Partager le PDF pour envoyer l'état des lieux. Un état des lieux d'entrée avec photos aide au moment de la restitution du dépôt de garantie.</p>
 
         <h3>📄 Le rapport</h3>
         <p>L'onglet 📄 Rapport crée un seul PDF avec :</p>
@@ -210,8 +211,8 @@
         <p>Où trouver des conseils ? Auprès d'un service d'aide aux locataires, du service logement de votre commune ou d'une association de locataires près de chez vous (au Royaume-Uni, par exemple, Shelter ou Citizens Advice).</p>
 
         <h3>À propos</h3>
-        <p>Renter Evidence Buddy v1.10 (Build 13)</p>
-        <p>Éditeur : AppStack Studio</p>
+        <p>Renter Evidence Buddy v1.11 (Build 14)</p>
+        <p>Éditeur : AppStack Studio</p>
 
 
         <h3>⚡ POURQUOI RENTER EVIDENCE BUDDY</h3>
@@ -234,15 +235,18 @@
             <li>Partagez un rapport avant de désinstaller l'application ou de changer de téléphone : le relevé n'est que sur ce téléphone.</li>
         </ul>
     </div>
+    <h2>Vidéo de présentation</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/fr-renter-evidence-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/fr-renter-evidence-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galerie de captures d'écran de l'app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/fr-renter-evidence-buddy-issues.jpg" alt="Issues"><p><strong>1. Issues</strong><br>Chaque problème avec sa pièce, la date où vous l'avez remarqué, la date du premier signalement, et ses photos et mesures.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/renter-evidence-buddy-record.jpg" alt="The record"><p><strong>2. The record</strong><br>Des photos datées avec des notes, et vos mesures avec le point de rosée calculé.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/renter-evidence-buddy-dew-point.jpg" alt="Readings"><p><strong>3. Readings</strong><br>Saisissez les chiffres de votre propre appareil ; l'application montre si un mur ou une fenêtre se couvre de condensation.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/renter-evidence-buddy-contacts.jpg" alt="Contacts"><p><strong>4. Contacts</strong><br>Chaque signalement et chaque réponse : quand, comment, qui, ce qui a été dit et le numéro de référence.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/fr-renter-evidence-buddy-report.jpg" alt="Report"><p><strong>5. Report</strong><br>Vos informations et un PDF avec tout, pour tous les problèmes ou seulement ceux qui sont ouverts.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/renter-evidence-buddy-move-in-check.jpg" alt="Move-in check (Pro)"><p><strong>6. Move-in check (Pro)</strong><br>Pièce par pièce avec photos, relevés de compteurs, clés et deux signatures.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/renter-evidence-buddy-pdf.jpg" alt="PDF evidence pack"><p><strong>7. PDF evidence pack</strong><br>Photos avec leurs dates, mesures et signalements pour chaque problème.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/fr-renter-evidence-buddy-issues.jpg" alt="Problèmes"><p><strong>1. Problèmes</strong><br>Chaque problème avec sa pièce, la date où vous l'avez remarqué, la date du premier signalement, et ses photos et mesures.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/fr-renter-evidence-buddy-record.jpg" alt="Le dossier"><p><strong>2. Le dossier</strong><br>Des photos datées avec des notes, et vos mesures avec le point de rosée calculé.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/fr-renter-evidence-buddy-dew-point.jpg" alt="Relevés"><p><strong>3. Relevés</strong><br>Saisissez les chiffres de votre propre appareil ; l'application montre si un mur ou une fenêtre se couvre de condensation.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/fr-renter-evidence-buddy-contacts.jpg" alt="Échanges"><p><strong>4. Échanges</strong><br>Chaque signalement et chaque réponse : quand, comment, qui, ce qui a été dit et le numéro de référence.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/fr-renter-evidence-buddy-report.jpg" alt="Rapport"><p><strong>5. Rapport</strong><br>Vos informations et un PDF avec tout, pour tous les problèmes ou seulement ceux qui sont ouverts.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/fr-renter-evidence-buddy-move-in-check.jpg" alt="État des lieux d'entrée (Pro)"><p><strong>6. État des lieux d'entrée (Pro)</strong><br>Pièce par pièce avec photos, relevés de compteurs, clés et deux signatures.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/fr-renter-evidence-buddy-pdf.jpg" alt="PDF de preuves"><p><strong>7. PDF de preuves</strong><br>Photos avec leurs dates, mesures et signalements pour chaque problème.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Captures d'écran : Renter Evidence Buddy 1.8 sur un Samsung Galaxy S20, avec des informations d'exemple et une image d'exemple dessinée.</p>
     <div class="section-box" style="margin-top: 20px;">

@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #A5F3FC; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #67E8F9; border: 1px solid #67E8F9; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #67E8F9; color: #0A192F; }
@@ -105,7 +106,7 @@
     </script>
     <h1>🏠 Renter Evidence Buddy — Kullanım Kılavuzu</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Uluslararası sürüm</p>
-    <p class="app-lang-note">Uygulama İngilizcedir. Düğme ve sekme adları burada uygulamada göreceğiniz gibi İngilizce gösterilir.</p>
+    <p class="app-lang-note">Bu uygulama Türkçedir: telefonunuzu veya yalnızca bu uygulamayı Türkçeye ayarlayın (Ayarlar › Uygulamalar › Renter Evidence Buddy › Dil). Düğme ve ekran adları burada uygulamada gördüğünüz gibi gösterilir.</p>
     <img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/renter-evidence-buddy-feature-banner.png" alt="Renter Evidence Buddy: kiracılar için nem, sıcaklık ve onarım kanıtı" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">&larr; AppStack Studio'ya geri dön</a></p>
     <div>
@@ -117,100 +118,100 @@
 
     <div class="section-box">
         <h2>📖 Renter Evidence Buddy Manual</h2>
-        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Manual sekmesi) çevrilmiş metnidir.</p>
+        <p>Aşağıdakilerin hepsi uygulamadaki Kılavuz'un (📖 Kılavuz sekmesi) çevrilmiş metnidir.</p>
 
 
         <h3>👋 Renter Evidence Buddy ne yapar</h3>
-        <p>Renter Evidence Buddy kiracıların evlerindeki sorunların ve onları her bildirişlerinin kaydını tutmasına yardımcı olur. Kiracı danışmanları bu tür bir kayıt tutmayı önerir: tarihli fotoğraflar, notlar ve her sorunun ne zaman, nasıl ve kime bildirildiği.</p>
-        <p>Uygulama hepsini ev sahibinize, emlakçınıza, yerel makama veya danışmanınıza gönderebileceğiniz tek bir PDF'ye koyar.</p>
-        <p>Giriş yok ve reklam yok. Siz kendiniz paylaşana kadar her şey bu telefonda kalır. Uygulama bir kayıt yapar; hukuki tavsiye vermez.</p>
+        <p>Renter Evidence Buddy, kiracıların evlerindeki problemlerin ve bunları her bildirdiklerinin kaydını tutmasına yardımcı olur. Kiracı danışmanları böyle bir kayıt tutmayı önerir: tarihli fotoğraflar, notlar ve her problemin ne zaman, nasıl ve kime bildirildiği.</p>
+        <p>Uygulama hepsini ev sahibinize, emlakçınıza, yerel makama veya danışmanınıza gönderebileceğiniz tek bir PDF'de toplar.</p>
+        <p>Giriş yok, reklam yok. Siz paylaşana kadar her şey bu telefonda kalır. Uygulama kayıt tutar; hukuki tavsiye vermez.</p>
 
-        <h3>🏠 Issues</h3>
-        <p>Her sorun için ＋ New issue düğmesine dokunun: kısa bir başlık verin, türü (örneğin nem veya küf, sızıntı, çok sıcak, çok soğuk, sıcak su yok) ve odayı, ve ilk fark ettiğiniz tarihi seçin.</p>
-        <p>Açmak için bir soruna dokunun. Orada fotoğraf, ölçüm ve not ekleyebilir, bir bildirim kaydedebilir, bir fotoğraf hatırlatması ayarlayabilir (Pro), düzeltildi olarak işaretleyebilir, değiştirebilir veya silebilirsiniz.</p>
-        <p>Liste her sorunun ilk ne zaman bildirildiğini ve kaç gün önce olduğunu ve son fotoğrafın ne kadar önce çekildiğini gösterir.</p>
+        <h3>🏠 Sorunlar</h3>
+        <p>Her problem için ＋ Yeni sorun düğmesine dokunun: kısa bir başlık verin; türü (örneğin nem veya küf, sızıntı, çok sıcak, çok soğuk, sıcak su yok), odayı ve ilk fark ettiğiniz tarihi seçin.</p>
+        <p>Açmak için bir soruna dokunun. Orada fotoğraf, ölçüm ve not ekleyebilir, görüşme kaydedebilir, fotoğraf hatırlatması kurabilir (Pro), sorunu düzeltildi olarak işaretleyebilir, değiştirebilir veya silebilirsiniz.</p>
+        <p>Liste, her sorunun ilk ne zaman ve kaç gün önce bildirildiğini ve son fotoğrafın ne kadar önce çekildiğini gösterir.</p>
 
         <h3>📷 Fotoğraflar ve saatler</h3>
-        <p>📷 Add photo düğmesine dokunun, sonra:</p>
+        <p>📷 Fotoğraf ekle düğmesine dokunun, sonra:</p>
         <ul>
-            <li>📷 Take a photo now: telefonun kamera uygulaması açılır ve fotoğraf doğrudan Renter Evidence Buddy'ye gider. Saati telefonun onu çektiği saattir.</li>
-            <li>🖼️ Choose from your photos: daha önce çektiğiniz en fazla 10 fotoğraf seçin. Uygulama her fotoğrafın içinde kayıtlı tarihi kullanır. Bir fotoğrafın tarihi yoksa eklediğiniz saati kullanır ve bunu söyler.</li>
+            <li>📷 Şimdi fotoğraf çek: telefonun kamera uygulaması açılır ve fotoğraf doğrudan Renter Evidence Buddy'ye gider. Saati, telefonun onu çektiği saattir.</li>
+            <li>🖼️ Fotoğraflarınızdan seçin: daha önce çektiğiniz en fazla 10 fotoğrafı seçin. Uygulama her fotoğrafın içinde kayıtlı tarihi kullanır. Fotoğrafın tarihi yoksa eklediğiniz saati kullanır ve bunu belirtir.</li>
         </ul>
-        <p>Her fotoğraf saatinin nereden geldiğini uygulamada ve PDF'de gösterir. Her fotoğrafa bir not ekleyebilirsiniz, örneğin neyin değiştiği.</p>
-        <p>Kayıt sorunun kötüleşip kötüleşmediğini göstersin diye her hafta veya iki haftada bir aynı yerin aynı noktadan yeni bir fotoğrafını çekin. Fotoğraflar uygulamanın kendi depolama alanına kopyalanır; bu yüzden galerinizden silseniz bile kalırlar.</p>
+        <p>Her fotoğraf, saatinin nereden geldiğini uygulamada ve PDF'de gösterir. Her fotoğrafa bir not ekleyebilirsiniz, örneğin neyin değiştiğini.</p>
+        <p>Bir iki haftada bir aynı yerin aynı noktadan yeni bir fotoğrafını çekin; böylece kayıt problemin kötüleşip kötüleşmediğini gösterir. Fotoğraflar uygulamanın kendi depolama alanına kopyalanır; bu yüzden galerinizden silseniz bile kalırlar.</p>
 
         <h3>🌡️ Ölçümler ve çiğlenme noktası</h3>
-        <p>Bir telefon oda sıcaklığını veya nemi ölçemez; bu yüzden kendi termometrenizden veya nem ölçerinizden sayıları yazın (ucuz bir dijital olan yeter). Uygulama bunları her zaman sizin ölçümleriniz olarak işaretler.</p>
+        <p>Bir telefon oda sıcaklığını veya nemi ölçemez; bu yüzden kendi termometrenizdeki veya nem ölçerinizdeki sayıları yazın (ucuz bir dijital olan yeter). Uygulama bunları her zaman sizin ölçümleriniz olarak işaretler.</p>
         <ul>
-            <li>Hava sıcaklığı ve nem (%): uygulama çiğlenme noktasını hesaplar. Çiğlenme noktasından soğuk yüzeylerde yoğuşma (su) olur.</li>
-            <li>Yüzey sıcaklığı, isteğe bağlı: örneğin bir duvar veya pencere, kızılötesi termometreyle ölçülür. Uygulama çiğlenme noktasında veya altında olup olmadığını söyler.</li>
-            <li>Sıcaklıklar °C veya °F olarak yazılır ve gösterilir. Uygulama telefonunuzun ayarlandığı yerde kullanılan birimle başlar; 📄 Report › ⚙️ Settings › 🌡️ Temperature unit içinde değiştirin. Ölçümler ve raporlar diğer birimi de parantez içinde gösterir, örneğin 18.5&nbsp;°C (65.3&nbsp;°F); böylece nerede okunursa okunsun açık olurlar. Ölçümler °C olarak saklanır, bu yüzden birimi değiştirmek girdiğiniz hiçbir şeyi değiştirmez.</li>
+            <li>Hava sıcaklığı ve nem (%): uygulama çiğlenme noktasını hesaplar. Çiğlenme noktasından soğuk yüzeylerde yoğuşma (su) oluşur.</li>
+            <li>Yüzey sıcaklığı, isteğe bağlı: örneğin kızılötesi termometreyle ölçülen bir duvar veya pencere. Uygulama bunun çiğlenme noktasında veya altında olup olmadığını söyler.</li>
+            <li>Sıcaklıklar °C veya °F olarak yazılır ve gösterilir. Uygulama, telefonunuzun ayarlı olduğu bölgede kullanılan birimle başlar; 📄 Rapor › ⚙️ Ayarlar › 🌡️ Sıcaklık birimi ile değiştirin. Ölçümler ve raporlar diğer birimi de parantez içinde gösterir, örneğin 18,5 °C (65,3 °F); böylece nerede okunursa okunsun anlaşılır. Ölçümler °C olarak saklanır; birimi değiştirmek girdiğiniz hiçbir şeyi değiştirmez.</li>
         </ul>
-        <p>Çiğlenme noktası Magnus formülünü kullanır: γ = ln(RH/100) + 17.62·T/(243.12 + T), çiğlenme noktası = 243.12·γ/(17.62 − γ).</p>
-        <p>Her gün aynı saatte alınan ölçümler (örneğin her sabah) karşılaştırması en kolay olanlardır.</p>
+        <p>Çiğlenme noktası Magnus formülüyle hesaplanır: γ = ln(RH/100) + 17,62·T/(243,12 + T), çiğlenme noktası = 243,12·γ/(17,62 − γ).</p>
+        <p>Her gün aynı saatte alınan ölçümleri (örneğin her sabah) karşılaştırmak en kolayıdır.</p>
 
         <h3>🔥 Çok sıcak</h3>
-        <p>"Too hot (overheating)" türündeki bir sorun için gün içinde ve gece sıcaklık ölçümleri ekleyin. Sorun o zaman kaç ölçümün sınırınızda veya üstünde olduğunu (başlangıçta 25&nbsp;°C veya 77&nbsp;°F), kaç günde olduğunu, kaçının geceye (22:00 ile 07:00) denk geldiğini ve kaç gecede olduğunu ve en yüksek ölçümü gösterir.</p>
-        <p>Sınırı 📄 Report › ⚙️ Settings › 🌡️ Overheating limit içinde değiştirin (24 ila 28&nbsp;°C, 75,2 ila 82,4&nbsp;°F).</p>
+        <p>"Çok sıcak (aşırı ısınma)" türündeki bir sorun için gündüz ve gece sıcaklık ölçümleri ekleyin. Sorun o zaman kaç ölçümün sınırınızda (başlangıçta 25 °C veya 77 °F) veya üzerinde olduğunu, bunun kaç günde olduğunu, kaçının gece (22:00 - 07:00) ve kaç gecede olduğunu ve en yüksek ölçümü gösterir.</p>
+        <p>Sınırı 📄 Rapor › ⚙️ Ayarlar › 🌡️ Aşırı ısınma sınırı ile değiştirin (24 - 28 °C, 75,2 - 82,4 °F).</p>
 
         <h3>📝 Notlar</h3>
-        <p>Fotoğrafı olmayan her şey için 📝 Add note düğmesine dokunun, örneğin "Yağmurdan sonra tavan lambasından su damlıyor" veya "Isıtma gün boyu kapalı". Olduğu tarihi ve saati seçin.</p>
+        <p>Fotoğrafı olmayan her şey için 📝 Not ekle düğmesine dokunun, örneğin "Yağmurdan sonra tavan lambasından su damlıyor" veya "Isıtma bütün gün kapalı". Olduğu tarihi ve saati seçin.</p>
 
         <h3>📞 Görüşmeler</h3>
-        <p>Bir sorunu her bildirdiğinizde veya yanıt aldığınızda kaydedin: bir sorunda 📞 Log a report düğmesine veya 📞 Contacts sekmesinde ＋ Log a report or reply düğmesine dokunun. Ekleyin:</p>
+        <p>Bir problemi her bildirdiğinizde veya yanıt aldığınızda kaydedin: bir sorunda 📞 Görüşme kaydet düğmesine ya da 📞 Görüşmeler sekmesinde ＋ Görüşme veya yanıt kaydet düğmesine dokunun. Şunları ekleyin:</p>
         <ul>
             <li>ne zaman ve nasıl (telefon görüşmesi, e-posta, mesaj, mektup, çevrimiçi portal, yüz yüze, eve ziyaret)</li>
             <li>kime veya kimden</li>
             <li>hangi sorunlarla ilgili olduğu</li>
-            <li>ne söylediğiniz veya yazdığınız ve onların yanıtı</li>
-            <li>varsa bir referans numarası</li>
+            <li>ne söylediğiniz veya yazdığınız ve yanıtları</li>
+            <li>varsa referans numarası</li>
             <li>fotoğraflar, örneğin bir mektubun veya e-postanın</li>
         </ul>
-        <p>Bir sorun hakkındaki ilk görüşme ilk bildirildiği tarih sayılır.</p>
+        <p>Bir sorunla ilgili ilk görüşme, ilk bildirildiği tarih sayılır.</p>
 
         <h3>⏰ Fotoğraf hatırlatmaları (Pro)</h3>
-        <p>Bir sorunda ⏰ Reminder düğmesine dokunun ve her 7, 14 veya 28 günü seçin. En yeni fotoğraf bundan eskiyse telefon bir hatırlatma gösterir (günde yaklaşık bir kez, tam bir saatte değil). Sorun ayrıca "A new photo is due" olarak işaretlenir. Sorun düzeltildi olarak işaretlendiğinde hatırlatmalar durur.</p>
-        <p>Android uygulamanın bildirim gönderip gönderemeyeceğini sorar. Bildirimler kapalıysa telefon hatırlatma gösteremez, ama sorun yine de "A new photo is due" olarak işaretlenir.</p>
+        <p>Bir sorunda ⏰ Hatırlatma düğmesine dokunun ve 7, 14 veya 28 günde bir seçeneğini seçin. En yeni fotoğraf bundan eskiyse telefon bir hatırlatma gösterir (günde yaklaşık bir kez, kesin bir saatte değil). Sorun ayrıca "Yeni fotoğraf zamanı" olarak işaretlenir. Sorun düzeltildi olarak işaretlenince hatırlatmalar durur.</p>
+        <p>Android, uygulamanın bildirim gönderip gönderemeyeceğini sorar. Bildirimler kapalıysa telefon hatırlatma gösteremez, ama sorun yine de "Yeni fotoğraf zamanı" olarak işaretlenir.</p>
 
-        <h3>📋 Taşınma girişi ve çıkışı kontrolleri (Pro)</h3>
-        <p>🏠 Issues sekmesinde 📋 Move-in / move-out check düğmesine, sonra 🔑 Move-in check veya 📦 Move-out check düğmesine dokunun. Oda oda gidin: durumu seçin (good, fair veya poor), not yazın ve fotoğraf çekin. Gerektiği gibi oda ekleyin veya kaldırın. Sonra sayaç ölçümlerini (her sayacın fotoğrafıyla) ve aldığınız veya geri verdiğiniz anahtarları ekleyin.</p>
-        <p>Sonunda kiracı ve ev sahibi veya emlakçı her biri adını yazıp ekranda bir parmakla imza atabilir. Kontrolü göndermek için 📄 Share PDF düğmesine dokunun. Fotoğraflı bir taşınma girişi kontrolü depozito iade edilirken yardımcı olur.</p>
+        <h3>📋 Giriş ve çıkış kontrolleri (Pro)</h3>
+        <p>🏠 Sorunlar sekmesinde 📋 Giriş / çıkış kontrolü düğmesine, sonra 🔑 Giriş kontrolü veya 📦 Çıkış kontrolü düğmesine dokunun. Oda oda ilerleyin: durumu seçin (iyi, orta veya kötü), not yazın ve fotoğraf çekin. Gerektiğinde oda ekleyin veya kaldırın. Sonra sayaç değerlerini (her sayacın fotoğrafıyla) ve aldığınız veya geri verdiğiniz anahtarları ekleyin.</p>
+        <p>Sonunda kiracı ve ev sahibi veya emlakçı adlarını yazıp ekranda parmakla imza atabilir. İmzalı bir kontrolü değiştirirseniz imzalar kaldırılır ve yeniden imzalanması gerekir. Kontrolü göndermek için 📄 PDF paylaş düğmesine dokunun. Fotoğraflı bir giriş kontrolü, depozito iade edilirken işe yarar.</p>
 
         <h3>📄 Rapor</h3>
-        <p>📄 Report sekmesi tek bir PDF yapar:</p>
+        <p>📄 Rapor sekmesi şunları içeren tek bir PDF hazırlar:</p>
         <ul>
-            <li>ayrıntılarınız (isteğe bağlı): adınız, adres, ev sahibiniz veya emlakçınız ve kiralamanın ne zaman başladığı</li>
-            <li>her sorunun özeti: oda, ne zaman fark edildiği, ilk ne zaman bildirildiği, o zamandan beri kaç gün olduğu ve durum</li>
+            <li>bilgileriniz (isteğe bağlı): adınız, adres, ev sahibiniz veya emlakçınız ve kiranın ne zaman başladığı</li>
+            <li>her sorunun özeti: oda, ne zaman fark edildiği, ilk ne zaman bildirildiği, o zamandan beri kaç gün geçtiği ve durum</li>
             <li>her sorunun kaydı: saatleriyle fotoğraflar, çiğlenme noktasıyla ölçümleriniz ve notlar</li>
-            <li>görüşme kaydı, mektup veya e-postaların fotoğraflarıyla</li>
+            <li>görüşme kaydı, varsa mektup veya e-posta fotoğraflarıyla</li>
         </ul>
-        <p>Tüm sorunları veya yalnızca açık olanları paylaşın. 🗂️ Share all photos full size (ZIP, Pro) özgün fotoğrafları da gönderir.</p>
-        <p>📄 Paper: rapor, taşınma girişi ve çıkışı kontrol PDF'leri ve kılavuz PDF'si için A4 veya Letter. Bölgenizden ayarlanır; değiştirmek için dokunun.</p>
-        <p>PDF her saatin nereden geldiğini ve sıcaklık ile nemin sizin tarafınızdan ölçüldüğünü açıklar.</p>
+        <p>Tüm sorunları veya yalnızca açık olanları paylaşın. 🗂️ Tüm fotoğrafları tam boyutta paylaş (ZIP, Pro) özgün fotoğrafları da gönderir.</p>
+        <p>📄 Kâğıt: rapor, giriş ve çıkış kontrolü PDF'leri ve kılavuz PDF'si için A4 veya Letter. Bölgenize göre ayarlanır; değiştirmek için dokunun.</p>
+        <p>PDF, her saatin nereden geldiğini ve sıcaklık ile nemi sizin ölçtüğünüzü açıklar.</p>
 
-        <h3>⭐ Free ve Pro</h3>
-        <p>Free: sınırsız fotoğraf, ölçüm ve notlu bir sorun, çiğlenme noktası, görüşme kaydı ve kanıt PDF'si.</p>
+        <h3>⭐ Ücretsiz sürüm ve Pro</h3>
+        <p>Ücretsiz: sınırsız fotoğraf, ölçüm ve notla bir sorun, çiğlenme noktası, görüşme kaydı ve kanıt PDF'si.</p>
         <p>Pro (tek ödeme, ömür boyu, abonelik yok):</p>
         <ul>
             <li>🏠 Sınırsız sorun</li>
-            <li>📋 Fotoğraflı ve imzalı taşınma girişi ve çıkışı kontrolleri</li>
-            <li>⏰ Yeni fotoğraf çekmek için hatırlatmalar</li>
-            <li>🗂️ Tek bir ZIP içinde tüm fotoğraflar tam boyutta</li>
+            <li>📋 Fotoğraflı ve imzalı giriş ve çıkış kontrolleri</li>
+            <li>⏰ Yeni fotoğraf çekme hatırlatmaları</li>
+            <li>🗂️ Tüm fotoğraflar tam boyutta tek ZIP'te</li>
         </ul>
-        <p>Üstteki GO PRO düğmesine dokunun. Pro'yu daha önce mi aldınız, yoksa yeni bir telefonda mısınız? GO PRO açın ve Restore purchase düğmesine dokunun (aynı Google hesabı).</p>
+        <p>Üstteki PRO'YA GEÇ düğmesine dokunun. Pro'yu daha önce satın aldınız mı veya yeni bir telefonda mısınız? PRO'YA GEÇ'i açıp Satın alımı geri yükle düğmesine dokunun (aynı Google hesabı).</p>
 
         <h3>🔒 Gizlilik ve depolama</h3>
-        <p>Her şey (sorunlar, fotoğraflar, ölçümler, notlar, görüşmeler, kontroller, imzalar ve ayarlar) bu telefondaki uygulamanın kendi depolama alanında tutulur. Hesap yoktur ve hiçbir şey yüklenmez. Yedekleme kapalıdır, bu yüzden kayıt Google'a kopyalanmaz.</p>
-        <p>Uygulama kamera veya depolama izni istemez: fotoğraflar telefonun kamera uygulamasından veya Android'in fotoğraf seçicisinden gelir. Yalnızca fotoğraf hatırlatmalarını açarsanız bildirim ister.</p>
-        <p>⚙️ Settings fotoğrafların ne kadar yer kapladığını gösterir. 🗑️ Delete everything hepsini siler. Uygulamayı kaldırmak da onu siler, bu yüzden gerekirse önce bir rapor paylaşın.</p>
+        <p>Her şey (sorunlar, fotoğraflar, ölçümler, notlar, görüşmeler, kontroller, imzalar ve ayarlar) bu telefonda, uygulamanın kendi depolama alanında tutulur. Hesap yoktur ve hiçbir şey yüklenmez. Yedekleme kapalıdır, bu yüzden kayıt Google'a kopyalanmaz.</p>
+        <p>Uygulama kamera veya depolama izni istemez: fotoğraflar telefonun kamera uygulamasından veya Android'in fotoğraf seçicisinden gelir. Yalnızca fotoğraf hatırlatmalarını açarsanız bildirim izni ister.</p>
+        <p>⚙️ Ayarlar, fotoğrafların ne kadar yer kapladığını gösterir. 🗑️ Her şeyi sil hepsini siler. Uygulamayı kaldırmak da hepsini siler; bu yüzden gerekiyorsa önce bir rapor paylaşın.</p>
 
         <h3>❓ Sorular</h3>
-        <p>Yerel makam veya bir mahkeme kabul eder mi? Bu onlara kalmış. Danışmanlar kiracılardan tarihli fotoğraflar, notlar ve her bildirimin kaydını tutmalarını ister; bu uygulama bunları bir arada ve tarihli tutar.</p>
-        <p>Uygulama neden nemi ölçemiyor? Telefonlarda nem sensörü yoktur ve telefonun kendi sıcaklığı odanınki değildir. Kendi ölçerinizin ölçümleri daha iyi bir kanıttır.</p>
-        <p>Nereden tavsiye alabilirim? Yaşadığınız yerdeki bir kiracı danışma hizmetinden, yerel makamınızın konut ekibinden veya bir kiracı sendikasından (örneğin Birleşik Krallık'ta Shelter veya Citizens Advice).</p>
+        <p>Yerel makam veya mahkeme bunu kabul eder mi? Bu onların kararıdır. Danışmanlar kiracılardan tarihli fotoğraflar, notlar ve her bildirimin kaydını tutmalarını ister; bu uygulama bunları bir arada ve tarihli tutar.</p>
+        <p>Uygulama neden nemi ölçemiyor? Telefonlarda nem sensörü yoktur ve telefonun kendi sıcaklığı odanınki değildir. Kendi ölçerinizin değerleri daha iyi bir kanıttır.</p>
+        <p>Nereden tavsiye alabilirim? Yaşadığınız yerdeki bir kiracı danışma hizmetinden, yerel makamınızın konut biriminden veya bir kiracı birliğinden (örneğin Birleşik Krallık'ta Shelter veya Citizens Advice).</p>
 
         <h3>Hakkında</h3>
-        <p>Renter Evidence Buddy v1.10 (Build 13)</p>
+        <p>Renter Evidence Buddy v1.11 (Derleme 14)</p>
         <p>Yayıncı: AppStack Studio</p>
 
 
@@ -234,15 +235,18 @@
             <li>Uygulamayı kaldırmadan veya telefon değiştirmeden önce bir rapor paylaşın: kayıt yalnızca bu telefondadır.</li>
         </ul>
     </div>
+    <h2>Tanıtım videosu</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/tr-renter-evidence-buddy-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/tr-renter-evidence-buddy-presentation.mp4" type="video/mp4"></video>
+
     <h2>Uygulama Ekran Görüntüleri Galerisi</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/tr-renter-evidence-buddy-issues.jpg" alt="Issues"><p><strong>1. Issues</strong><br>Her sorun odası, fark ettiğiniz zaman, ilk bildirdiğiniz zaman, fotoğrafları ve ölçümleriyle.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/renter-evidence-buddy-record.jpg" alt="The record"><p><strong>2. The record</strong><br>Notlu tarihli fotoğraflar ve çiğlenme noktası hesaplanmış ölçümleriniz.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/renter-evidence-buddy-dew-point.jpg" alt="Readings"><p><strong>3. Readings</strong><br>Kendi ölçerinizin sayılarını yazın; uygulama bir duvarda veya pencerede yoğuşma olup olmadığını gösterir.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/tr-renter-evidence-buddy-contacts.jpg" alt="Contacts"><p><strong>4. Contacts</strong><br>Her bildirim ve yanıt: ne zaman, nasıl, kim, ne söylendi ve referans numarası.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/tr-renter-evidence-buddy-report.jpg" alt="Report"><p><strong>5. Report</strong><br>Ayrıntılarınız ve her şeyin olduğu tek bir PDF, tüm sorunlar veya yalnızca açık olanlar için.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/renter-evidence-buddy-move-in-check.jpg" alt="Move-in check (Pro)"><p><strong>6. Move-in check (Pro)</strong><br>Oda oda, fotoğraflar, sayaç ölçümleri, anahtarlar ve iki imzayla.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/renter-evidence-buddy-pdf.jpg" alt="PDF evidence pack"><p><strong>7. PDF evidence pack</strong><br>Tarihleriyle fotoğraflar, ölçümler ve her sorun hakkındaki bildirimler.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/tr-renter-evidence-buddy-issues.jpg" alt="Sorunlar"><p><strong>1. Sorunlar</strong><br>Her sorun odası, fark ettiğiniz zaman, ilk bildirdiğiniz zaman, fotoğrafları ve ölçümleriyle.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/tr-renter-evidence-buddy-record.jpg" alt="Kayıt"><p><strong>2. Kayıt</strong><br>Notlu tarihli fotoğraflar ve çiğlenme noktası hesaplanmış ölçümleriniz.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/tr-renter-evidence-buddy-dew-point.jpg" alt="Ölçümler"><p><strong>3. Ölçümler</strong><br>Kendi ölçerinizin sayılarını yazın; uygulama bir duvarda veya pencerede yoğuşma olup olmadığını gösterir.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/tr-renter-evidence-buddy-contacts.jpg" alt="Görüşmeler"><p><strong>4. Görüşmeler</strong><br>Her bildirim ve yanıt: ne zaman, nasıl, kim, ne söylendi ve referans numarası.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/tr-renter-evidence-buddy-report.jpg" alt="Rapor"><p><strong>5. Rapor</strong><br>Ayrıntılarınız ve her şeyin olduğu tek bir PDF, tüm sorunlar veya yalnızca açık olanlar için.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/tr-renter-evidence-buddy-move-in-check.jpg" alt="Giriş kontrolü (Pro)"><p><strong>6. Giriş kontrolü (Pro)</strong><br>Oda oda, fotoğraflar, sayaç ölçümleri, anahtarlar ve iki imzayla.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/renter-evidence-buddy/tr-renter-evidence-buddy-pdf.jpg" alt="Kanıt PDF'si"><p><strong>7. Kanıt PDF'si</strong><br>Tarihleriyle fotoğraflar, ölçümler ve her sorun hakkındaki bildirimler.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Ekran görüntüleri: Samsung Galaxy S20'de Renter Evidence Buddy 1.8, örnek ayrıntılar ve çizilmiş örnek bir resimle.</p>
     <div class="section-box" style="margin-top: 20px;">
