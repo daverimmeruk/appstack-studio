@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Is Bluetooth Advertising? How Devices Announce Themselves — AppStack Studio</title>
+    <meta name="description" content="In Bluetooth, advertising means a device sending short packets so others can find it. What those packets contain, when devices stop sending them, and why it matters.">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/articles/what-is-bluetooth-advertising.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="What Is Bluetooth Advertising? How Devices Announce Themselves">
+    <meta property="og:description" content="In Bluetooth, advertising means a device sending short packets so others can find it. What those packets contain, when devices stop sending them, and why it matters.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/what-is-bluetooth-advertising.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Is Bluetooth Advertising? How Devices Announce Themselves",
+  "description": "In Bluetooth, advertising means a device sending short packets so others can find it. What those packets contain, when devices stop sending them, and why it matters.",
+  "datePublished": "2026-12-31",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/what-is-bluetooth-advertising.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Bluetooth Finder Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.bluetoothfinderbuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>What Is Bluetooth Advertising? How Devices Announce Themselves</h1>
+        <p>In Bluetooth, advertising means a device sending short packets so others can find it. What those packets contain, when devices stop sending them, and why it matters.</p>
+    </header>
+    <nav>
+        <a href="../index.html">🏠 Studio Home</a>
+        <a href="../bluetooth-finder-buddy/index.html">Bluetooth Finder Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.bluetoothfinderbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>Not that kind of advertising</h2>
+<p>In Bluetooth, <strong>advertising</strong> has nothing to do with adverts. It is the name for how a Bluetooth Low Energy device announces that it exists. The device sends short radio messages, called advertising packets, over and over, so that phones and other devices nearby can notice it.</p>
+<p>When your phone "scans" for Bluetooth devices, it is listening for these packets.</p>
+<h2>What is in an advertising packet</h2>
+<p>Advertising packets are very short. Depending on the device, they can contain:</p>
+<ul>
+<li><strong>An address:</strong> a number that identifies the device for now. Many devices change it from time to time for privacy.</li>
+<li><strong>A name:</strong> many devices send a readable name, such as the model of earbuds. Many do not, to save space or for privacy.</li>
+<li><strong>The maker's code:</strong> a number that identifies the company that made the device.</li>
+<li><strong>What it offers:</strong> for example that it is a heart-rate monitor or a hearing device.</li>
+<li><strong>Other short data:</strong> some devices include extra information for their own apps.</li>
+</ul>
+<p>When the phone receives a packet, it also measures how strong the signal was. That is the number many scanner apps show, in dBm.</p>
+<h2>How often devices advertise</h2>
+<p>It varies a lot:</p>
+<ul>
+<li>Some devices send several packets a second.</li>
+<li>Others send one every second or two, or even less often, to save battery.</li>
+<li>Some send quickly for a while after they are switched on, then slow down.</li>
+</ul>
+<p>A device that advertises rarely can take a few seconds to show up in a scan, and its readings update less often.</p>
+<h2>When devices stop advertising</h2>
+<p>Many devices go quiet in certain situations:</p>
+<ul>
+<li><strong>When connected:</strong> a device connected to a phone often stops advertising, or advertises much less, because it has already been found.</li>
+<li><strong>In their case:</strong> many earbuds stop sending a signal when the case is closed.</li>
+<li><strong>When asleep:</strong> remotes, keyboards and controllers often sleep when not used.</li>
+<li><strong>When switched off or flat:</strong> no power, no signal.</li>
+</ul>
+<p>This is the main reason a phone sometimes cannot see a device that is right next to it.</p>
+<h2>Why devices without names show as "unnamed"</h2>
+<p>Since a name is optional, many devices do not send one. A scanner app can still show them, but only as an unnamed device. If the device includes its maker's code, the app may be able to say which company made it, without knowing what the device is.</p>
+<h2>Why your own phone may not show in a scan</h2>
+<p>Phones usually do not advertise all the time. An Android phone often only becomes visible to others while its Bluetooth settings screen is open or while it is pairing. So a second phone or tablet may not appear in a scan, even when it is on the table next to you.</p>
+<h2>How Bluetooth Finder Buddy uses advertising</h2>
+<ul>
+<li>On 📡 Nearby, tap ▶️ Start and the app lists the advertising devices your phone hears, strongest first, each with its name, its signal in dBm, its level and when it was last heard.</li>
+<li>Devices that send no name show as Unnamed device, or Unnamed Apple device (or Samsung, Google and others) when they send their maker's Bluetooth code. <strong>Hide unnamed devices</strong> hides them.</li>
+<li><strong>Paired with this phone</strong> lists the devices paired in Android's Bluetooth settings. A connected device often stops advertising, so it may not appear in the scan until you disconnect it.</li>
+<li>A device that has not been heard for 10 seconds is shown greyed out, with how long ago it was heard.</li>
+</ul>
+<h2>Good to know</h2>
+<ul>
+<li>The app only hears Bluetooth Low Energy advertising. It cannot hear a device that is silent.</li>
+<li>It does not connect to other people's devices; it only listens.</li>
+<li>No account and no ads in the app. Everything stays on your phone.</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.bluetoothfinderbuddy">Get Bluetooth Finder Buddy on Google Play</a></p>
+        <div class="cta">
+            <p><strong>Bluetooth Finder Buddy</strong> is on Google Play.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.bluetoothfinderbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Get it on Google Play</a>
+        </div>
+        <p><a href="../bluetooth-finder-buddy/index.html">Read the full Bluetooth Finder Buddy field guide</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="../index.html">Studio Home</a> · <a href="../bluetooth-finder-buddy/index.html">Bluetooth Finder Buddy</a>
+    </footer>
+</body>
+</html>
