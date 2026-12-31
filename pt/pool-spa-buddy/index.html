@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manual do usuário e capturas de tela — Pool &amp; Spa Buddy</title>
-    <meta name="description" content="O Pool &amp; Spa Buddy mantém um registro dos testes da água da sua piscina ou banheira de hidromassagem (cloro livre e total, pH, alcalinidade, dureza cálcica, estabilizador), marca valores baixos e altos em relação a faixas de fontes citadas e calcula quanto de um produto adicionar com a fórmula mostrada. Litros ou galões americanos. Sem conta, sem anúncios; tudo fica no seu celular. Um único pagamento pelo Pro, sem assinatura.">
+    <meta name="description" content="O Pool &amp; Spa Buddy mantém um registro dos testes da água da sua piscina ou banheira de hidromassagem (cloro livre e total, pH, alcalinidade, dureza cálcica, estabilizante), marca valores baixos e altos em relação a faixas de fontes citadas e calcula quanto de um produto adicionar com a fórmula mostrada. Litros ou galões americanos. Sem conta, sem anúncios; tudo fica no seu celular. Um único pagamento pelo Pro, sem assinatura.">
     <style>
         body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
         h1 { color: #A8BCD0; }
@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #D3DEE9; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #A8BCD0; border: 1px solid #A8BCD0; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #A8BCD0; color: #0A192F; }
@@ -106,7 +107,7 @@
     <h1>💧 Pool &amp; Spa Buddy — Manual do usuário</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versão internacional</p>
     <p class="app-lang-note">Este app está em português: coloque o celular, ou só este app, em português (Configurações › Apps › Pool & Spa Buddy › Idioma). Os nomes dos botões e das telas aparecem aqui como você os vê no app.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/pool-spa-buddy-feature-banner.png" alt="Pool &amp; Spa Buddy: testes de água e doses, com a fórmula à vista" class="banner-img">
+    <img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/pt-pool-spa-buddy-feature-banner.png" alt="Pool &amp; Spa Buddy: testes de água e doses, com a fórmula à vista" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/pt/index.html">&larr; Voltar para o AppStack Studio</a></p>
     <div>
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.poolspabuddy&amp;hl=pt-BR" class="btn">▶️ Disponível no Google Play</a>
@@ -160,12 +161,12 @@
         <p>A fórmula: quantidade = aumento × água × fator ÷ (concentração × 10). O aumento é em ppm (mg/L), a água em litros, a concentração em %, e a quantidade sai em gramas para um sólido e em mililitros para um líquido. O fator converte o produto químico no que o teste mede:</p>
         <ul>
             <li>Produtos de cloro: 1. A % de "cloro disponível" do rótulo é a parte que conta como cloro.</li>
-            <li>Bicarbonato de sódio (bicarbonato de cozinha): 1,6787, porque a alcalinidade total é contada como carbonato de cálcio (84,007 ÷ 50,043).</li>
+            <li>Bicarbonato de sódio (bicarbonato de cozinha): 1,6787, porque a alcalinidade total é contada como carbonato de cálcio (84.007 ÷ 50.043).</li>
             <li>Cloreto de cálcio: 1,1088, porque a dureza cálcica é contada como carbonato de cálcio (110,98 ÷ 100,09).</li>
             <li>Ácido cianúrico: 1.</li>
         </ul>
         <p>Exemplo: para aumentar o cloro livre em 3 ppm em 40.000 litros com cloro líquido a 12,5%: 3 × 40.000 × 1 ÷ (12,5 × 10) = 960 ml.</p>
-        <p>Em unidades americanas, o app calcula em litros e gramas e também mostra onças, libras, onças fluidas e galões americanos: 1 galão americano = 3,785 litros, 1 oz = 28,35 g, 1 fl oz = 29,57 ml.</p>
+        <p>Em unidades americanas, o app calcula em litros e gramas e também mostra onças, libras, onças fluidas e galões americanos: 1 galão americano = 3.785 litros, 1 oz = 28,35 g, 1 fl oz = 29,57 ml.</p>
 
         <h3>🧴 Concentração do produto</h3>
         <p>Digite a concentração impressa no rótulo do produto: você só digita uma vez para cada produto, e ela fica guardada.</p>
@@ -184,7 +185,7 @@
         <p>⏰ Lembrete de teste, na aba 💧 Água: escolha a cada 1, 2, 3, 7 ou 14 dias, ou nenhum. Quando o último teste da piscina tiver esse número de dias, chega uma notificação por volta das 9 da manhã, uma vez só; um teste novo recomeça a contagem. O Android pergunta se o app pode enviar notificações. 🔔 Lembretes, no fim da aba 💧 Água, desativa ou ativa as notificações.</p>
 
         <h3>📏 Litros ou galões americanos</h3>
-        <p>A primeira escolha vem do país do seu celular: galões americanos, onças e onças fluidas nos EUA, na Libéria e em Mianmar; litros, gramas e mililitros nos demais. 📏 Unidades, no fim da aba 💧 Água, altera isso, e sua escolha fica guardada. O app guarda tudo em litros, então nada muda quando você troca. Os números podem ser digitados com ponto ou vírgula decimal. Se exatamente três algarismos vierem depois (como em 1,500), use o sinal decimal do seu celular: o outro é lido como separador de milhar.</p>
+        <p>A primeira escolha vem do país do seu celular: galões americanos, onças e onças fluidas nos EUA, na Libéria e em Mianmar; litros, gramas e mililitros nos demais. 📏 Unidades, no fim da aba 💧 Água, altera isso, e sua escolha fica guardada. O app guarda tudo em litros, então nada muda quando você troca. Os números podem ser digitados com ponto ou vírgula decimal. Se exatamente três algarismos vierem depois (como em 1.500), use o sinal decimal do seu celular: o outro é lido como separador de milhar.</p>
 
         <h3>📄 PDF e planilha</h3>
         <p>Com o Pro, 📄 Registro PDF, na aba 🗂 Registro, cria um PDF da piscina mostrada: o volume, as faixas e todos os testes com os valores baixos e altos marcados. Útil para um serviço de manutenção de piscinas ou para seus próprios arquivos. 📊 Planilha (CSV) salva todos os testes de todas as piscinas em uma planilha.</p>

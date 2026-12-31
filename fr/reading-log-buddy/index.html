@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manuel d'utilisation et captures d'écran — Reading Log Buddy</title>
-    <meta name="description" content="Reading Log Buddy range vos livres sur quatre étagères, chronomètre votre lecture et montre votre année. Ajoutez un livre en le saisissant ou en scannant son ISBN, lancez le minuteur quand vous lisez, voyez les pages par jour pour finir à une date donnée, fixez un objectif annuel, notez les livres et gardez des notes et des citations. Pas de compte, pas de publicité ; tout reste sur votre téléphone. Un seul paiement pour Pro, sans abonnement.">
+    <meta name="description" content="Reading Log Buddy range vos livres sur quatre étagères, chronomètre votre lecture et montre votre année. Ajoutez un livre en le saisissant ou en scannant son ISBN, lancez le chronomètre quand vous lisez, voyez les pages par jour pour finir à une date donnée, fixez un objectif annuel, notez les livres et gardez des notes et des citations. Pas de compte, pas de publicité ; tout reste sur votre téléphone. Un seul paiement pour Pro, sans abonnement.">
     <style>
         body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
         h1 { color: #9FBFB0; }
@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #D5E6DE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #9FBFB0; border: 1px solid #9FBFB0; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #9FBFB0; color: #0A192F; }
@@ -106,7 +107,7 @@
     <h1>📚 Reading Log Buddy — Manuel d'utilisation</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Version internationale</p>
     <p class="app-lang-note">Cette application est en français : réglez votre téléphone, ou seulement cette application, en français (Paramètres › Applications › Reading Log Buddy › Langue). Les noms des boutons et des écrans sont indiqués ici tels que vous les voyez dans l'application.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/reading-log-buddy/reading-log-buddy-feature-banner.png" alt="Reading Log Buddy : livres, pages, temps, votre année" class="banner-img">
+    <img src="https://daverimmeruk.github.io/appstack-studio/reading-log-buddy/fr-reading-log-buddy-feature-banner.png" alt="Reading Log Buddy : livres, pages, temps, votre année" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">&larr; Retour à AppStack Studio</a></p>
     <div>
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.readinglogbuddy&amp;hl=fr" class="btn">▶️ Disponible sur Google Play</a>
@@ -181,12 +182,12 @@
         <h3>📚 POURQUOI READING LOG BUDDY</h3>
         <table class="rival-table">
             <tr><th>Question</th><th>Beaucoup d'applications de lecture</th><th>Reading Log Buddy</th></tr>
-            <tr><td>Combien ça coûte ?</td><td>Un abonnement mensuel ou annuel</td><td><strong>La version gratuite comprend les étagères, le minuteur et l'objectif ; Pro est un seul paiement à vie (sans abonnement)</strong></td></tr>
-            <tr><td>Plus de livres</td><td>Regarder des publicités ou payer pour ajouter un autre livre</td><td><strong>La version gratuite garde 10 livres ; Pro en garde jusqu'à 5,000</strong></td></tr>
+            <tr><td>Combien ça coûte ?</td><td>Un abonnement mensuel ou annuel</td><td><strong>La version gratuite comprend les étagères, le chronomètre et l'objectif ; Pro est un seul paiement à vie (sans abonnement)</strong></td></tr>
+            <tr><td>Plus de livres</td><td>Regarder des publicités ou payer pour ajouter un autre livre</td><td><strong>La version gratuite garde 10 livres ; Pro en garde jusqu'à 5 000</strong></td></tr>
             <tr><td>Compte</td><td>Inscription, souvent avec un compte de réseau social</td><td><strong>Pas de compte, pas d'inscription</strong></td></tr>
             <tr><td>Vos données</td><td>Gardées sur leurs serveurs</td><td><strong>Conservé sur votre téléphone ; partagé seulement quand vous envoyez le PDF ou le tableur</strong></td></tr>
-            <tr><td>Votre année</td><td>Des statistiques derrière un abonnement</td><td><strong>L'objectif et les chiffres de l'année gratuits ; mois par mois et le PDF avec Pro</strong></td></tr>
-            <tr><td>Emménager</td><td>Recommencer de zéro</td><td><strong>Avec Pro, ajoutez vos livres depuis un export Goodreads (CSV)</strong></td></tr>
+            <tr><td>Votre année</td><td>Des statistiques réservées aux abonnés</td><td><strong>L'objectif et les chiffres de l'année gratuits ; mois par mois et le PDF avec Pro</strong></td></tr>
+            <tr><td>Venir d'une autre application</td><td>Recommencer de zéro</td><td><strong>Avec Pro, ajoutez vos livres depuis un export Goodreads (CSV)</strong></td></tr>
         </table>
 
         <h3>⚠️ BON À SAVOIR</h3>
@@ -194,7 +195,7 @@
             <li>L'application ne cherche pas les livres sur Internet, donc il n'y a ni couvertures ni descriptions : vous saisissez le titre et l'auteur, et l'ISBN peut être saisi ou scanné.</li>
             <li>Le scan d'ISBN utilise l'écran du lecteur de codes de Google, qui fait partie des services Google Play ; la première fois, le téléphone peut avoir besoin d'être en ligne pour le préparer.</li>
             <li>Il n'y a pas de synchronisation entre téléphones et pas de copie dans le cloud. Avec Pro, le tableur contient chaque livre et peut être ajouté sur un nouveau téléphone.</li>
-            <li>La version gratuite garde jusqu'à 10 livres, avec le minuteur, les lectures enregistrées, l'objectif, les notes, les remarques et les citations.</li>
+            <li>La version gratuite garde jusqu'à 10 livres, avec le chronomètre, les lectures enregistrées, l'objectif, les évaluations, les notes et les citations.</li>
         </ul>
     </div>
 
@@ -203,8 +204,8 @@
 
     <h2>Galerie de captures d'écran de l'app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/reading-log-buddy/fr-reading-log-buddy-books.jpg" alt="Livres"><p><strong>1. Livres</strong><br>Vos étagères, le minuteur et chaque livre avec l'endroit où vous en êtes.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/reading-log-buddy/fr-reading-log-buddy-reading.jpg" alt="Lecture"><p><strong>2. Lecture</strong><br>Le minuteur, aujourd'hui et les 7 derniers jours, et les pages par jour pour finir à une date donnée.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/reading-log-buddy/fr-reading-log-buddy-books.jpg" alt="Livres"><p><strong>1. Livres</strong><br>Vos étagères, le chronomètre et chaque livre avec l'endroit où vous en êtes.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/reading-log-buddy/fr-reading-log-buddy-reading.jpg" alt="Lecture"><p><strong>2. Lecture</strong><br>Le chronomètre, aujourd'hui et les 7 derniers jours, et les pages par jour pour finir à une date donnée.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/reading-log-buddy/fr-reading-log-buddy-year.jpg" alt="Année"><p><strong>3. Année</strong><br>Votre objectif et votre année en chiffres.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/reading-log-buddy/fr-reading-log-buddy-manual.jpg" alt="Le manuel"><p><strong>4. Le manuel</strong><br>Tout est expliqué, dans l'application et en PDF.</p></div>
     </div>

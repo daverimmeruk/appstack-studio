@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kullanım Kılavuzu &amp; Ekran Görüntüleri — Gym Log Buddy</title>
-    <meta name="description" content="Gym Log Buddy yalnızca telefonunuzda tutulan bir antrenman günlüğüdür: setler, tekrarlar ve ağırlıklar, rutinler, bir dinlenme zamanlayıcısı, kişisel rekorlar ve ilerleme grafikleri, kg veya lb. Hesap yok, reklam yok, eşitleme yok. Pro için tek ödeme, abonelik yok.">
+    <meta name="description" content="Gym Log Buddy yalnızca telefonunuzda tutulan bir antrenman günlüğüdür: setler, tekrarlar ve ağırlıklar, rutinler, bir dinlenme sayacı, kişisel rekorlar ve ilerleme grafikleri, kg veya lb. Hesap yok, reklam yok, eşitleme yok. Pro için tek ödeme, abonelik yok.">
     <style>
         body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
         h1 { color: #B08968; }
@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #DDC7B3; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 2px; font-size: 12px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #B08968; border: 1px solid #B08968; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #B08968; color: #0A192F; }
@@ -106,7 +107,7 @@
     <h1>🏋️ Gym Log Buddy — Kullanım Kılavuzu</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Uluslararası sürüm</p>
     <p class="app-lang-note">Bu uygulama Türkçedir: telefonunuzu veya yalnızca bu uygulamayı Türkçeye ayarlayın (Ayarlar › Uygulamalar › Gym Log Buddy › Dil). Düğme ve ekran adları burada uygulamada gördüğünüz gibi gösterilir.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/gym-log-buddy/gym-log-buddy-feature-banner.png" alt="Gym Log Buddy: setler, tekrarlar, dinlenme zamanlayıcısı, ilerleme" class="banner-img">
+    <img src="https://daverimmeruk.github.io/appstack-studio/gym-log-buddy/tr-gym-log-buddy-feature-banner.png" alt="Gym Log Buddy: setler, tekrarlar, dinlenme sayacı, ilerleme" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/tr/index.html">&larr; AppStack Studio'ya geri dön</a></p>
     <div>
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.gymlogbuddy&amp;hl=tr" class="btn">▶️ Google Play'den indirin</a>
@@ -128,7 +129,7 @@
         <p>Biten antrenmanlar aynı sekmede 📜 Antrenmanlar altında, en yenisi en üstte listelenir; listede en yeni 300 antrenman görünür, ⬇️ Daha eskileri göster ise 300 tane daha ekler. Görmek için birine dokunun. 🔁 Bu antrenmanı tekrar yap, aynı egzersizlerle yeni bir antrenman başlatır. ✏️ Antrenmanı değiştir; gününü, başlangıç saatini, süresini, adını ve notunu değiştirir. 🗑 Sil antrenmanı siler.</p>
 
         <h3>✍️ Set kaydetme</h3>
-        <p>Bir egzersizin altındaki ✓ Seti kaydet, ağırlığı ve tekrarı sorar. Alanlar, bu antrenmanda o egzersizin son setiyle, yoksa geçen seferin ilk setiyle doldurulur; böylece aynı ağırlık tek dokunuştur. Barfiks gibi vücut ağırlığıyla yapılan bir egzersiz için ağırlığı boş bırakın (veya 0). Ağırlık nokta veya virgülle en fazla 2 ondalık basamak alır ve en fazla 2,000 olur; tekrar ise en fazla 1,000 olan bir tam sayıdır.</p>
+        <p>Bir egzersizin altındaki ✓ Seti kaydet, ağırlığı ve tekrarı sorar. Alanlar, bu antrenmanda o egzersizin son setiyle, yoksa geçen seferin ilk setiyle doldurulur; böylece aynı ağırlık tek dokunuştur. Barfiks gibi vücut ağırlığıyla yapılan bir egzersiz için ağırlığı boş bırakın (veya 0). Ağırlık nokta veya virgülle en fazla 2 ondalık basamak alır ve en fazla 2.000 olur; tekrar ise en fazla 1.000 olan bir tam sayıdır.</p>
         <p>Geçen sefer, o egzersizi içeren son antrenmanınızdaki setleri gösterir. Değiştirmek veya silmek için bir sete dokunun; bitmiş bir antrenmanda da olur. Hacim, tekrar çarpı ağırlığın toplamıdır.</p>
 
         <h3>⏱ Dinlenme sayacı</h3>
@@ -171,7 +172,7 @@
             <li>📊 Her set bir tabloda (CSV)</li>
             <li>🧮 Plaka hesaplayıcı</li>
         </ul>
-        <p>Ücretsiz sürüm her zaman şunları içerir: tüm antrenmanlar ve tüm geçmiş (en fazla 20,000 antrenman), kendi egzersizleriniz, dinlenme sayacı, kişisel rekorlar, bir antrenmanı metin olarak paylaşma ve yedek. Üstteki PRO'YA GEÇ'e dokunun. Satın alımı geri yükle, aynı Google hesabıyla yeni bir telefonda Pro'yu geri getirir.</p>
+        <p>Ücretsiz sürüm her zaman şunları içerir: tüm antrenmanlar ve tüm geçmiş (en fazla 20.000 antrenman), kendi egzersizleriniz, dinlenme sayacı, kişisel rekorlar, bir antrenmanı metin olarak paylaşma ve yedek. Üstteki PRO'YA GEÇ'e dokunun. Satın alımı geri yükle, aynı Google hesabıyla yeni bir telefonda Pro'yu geri getirir.</p>
 
         <h3>🔒 Gizlilik</h3>
         <p>Hesap yok, reklam yok. Uygulama bilgilerinizi okumak için hiçbir izin istemez: kamera, kişiler, konum, depolama veya sağlık verisi yok, kendi internet kullanımı da yok (Pro için kullanılan Google Play faturalandırmanın kendi kullanımı vardır). Dinlenme bitince telefonu titretebilir. Yedekler Android'in dosya seçicisiyle kaydedilir ve açılır.</p>
@@ -184,19 +185,19 @@
         <h3>🏋️ NEDEN GYM LOG BUDDY</h3>
         <table class="rival-table">
             <tr><th>Soru</th><th>Birçok spor salonu günlüğü uygulaması</th><th>Gym Log Buddy</th></tr>
-            <tr><td>Maliyeti nedir?</td><td>Aylık veya yıllık abonelik ya da yüksek bir ömür boyu fiyatı</td><td><strong>Ücretsiz sürüm her antrenmanı kaydeder ve tüm geçmişi tutar; Pro ömür boyu tek ödemedir (abonelik yok)</strong></td></tr>
-            <tr><td>Hesap</td><td>İlk setinizden önce kaydolun</td><td><strong>Hesap yok, kayıt yok: açın ve kaydedin</strong></td></tr>
+            <tr><td>Maliyeti nedir?</td><td>Aylık veya yıllık abonelik ya da yüksek bir ömür boyu fiyat</td><td><strong>Ücretsiz sürüm her antrenmanı kaydeder ve tüm geçmişi tutar; Pro ömür boyu tek ödemedir (abonelik yok)</strong></td></tr>
+            <tr><td>Hesap</td><td>İlk setinizden önce kayıt gerekir</td><td><strong>Hesap yok, kayıt yok: açın ve kaydedin</strong></td></tr>
             <tr><td>Antrenmanlarınız</td><td>Onların sunucularında tutulur ve eşitlenir</td><td><strong>Yalnızca telefonunuzda tutulur; yalnızca bir antrenmanı, PDF'i, CSV'yi veya bir yedeği gönderdiğinizde paylaşılır</strong></td></tr>
-            <tr><td>Yedeğiniz</td><td>Dışa aktarma ücretli planın arkasında</td><td><strong>Her şeyin bir yedek dosyası, ücretsiz, seçtiğiniz yerde</strong></td></tr>
-            <tr><td>kg veya lb</td><td>Elle ayarlanır</td><td><strong>Telefonunuzun ülkesinden seçilir, Settings'te değiştirilebilir; yazarken nokta veya virgül kabul edilir</strong></td></tr>
+            <tr><td>Yedeğiniz</td><td>Dışa aktarma yalnızca ücretli planda</td><td><strong>Her şeyin bir yedek dosyası, ücretsiz, seçtiğiniz yerde</strong></td></tr>
+            <tr><td>kg veya lb</td><td>Elle ayarlanır</td><td><strong>Telefonunuzun ülkesinden seçilir, Ayarlar'da değiştirilebilir; yazarken nokta veya virgül kabul edilir</strong></td></tr>
         </table>
 
         <h3>⚠️ BİLMEKTE FAYDA VAR</h3>
         <ul>
             <li>Telefonlar arasında eşitleme ve bulut kopyası yoktur. Her şeyi bir dosyaya yedekleyin ve yeni telefonda geri yükleyin.</li>
             <li>Bir günlüktür, bir koç değil: plan, tek tekrar maksimum tahmini veya sağlık tavsiyesi vermez.</li>
-            <li>Dinlenme zamanlayıcısı uygulama ekrandayken sayar ve dinlenirken ekranı açık tutar; uygulamadan çıkarsanız, geri döndüğünüzde dinlenmenin bittiğini söyler.</li>
-            <li>Ücretsiz sürüm 3 rutin tutar; her antrenman, tüm geçmiş, kişisel rekorlar, dinlenme zamanlayıcısı, bir antrenmanı metin olarak paylaşma ve yedekleme ücretsizdir.</li>
+            <li>Dinlenme sayacı uygulama ekrandayken sayar ve dinlenirken ekranı açık tutar; uygulamadan çıkarsanız, geri döndüğünüzde dinlenmenin bittiğini söyler.</li>
+            <li>Ücretsiz sürüm 3 rutin tutar; her antrenman, tüm geçmiş, kişisel rekorlar, dinlenme sayacı, bir antrenmanı metin olarak paylaşma ve yedekleme ücretsizdir.</li>
         </ul>
     </div>
 
@@ -205,8 +206,8 @@
 
     <h2>Uygulama Ekran Görüntüleri Galerisi</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/gym-log-buddy/tr-gym-log-buddy-workout.jpg" alt="Bir antrenman"><p><strong>1. Bir antrenman</strong><br>Her seti kaydedin; dinlenme zamanlayıcısı kendiliğinden başlar.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/gym-log-buddy/tr-gym-log-buddy-progress.jpg" alt="İlerleme"><p><strong>2. Gelişim</strong><br>Bu hafta, bu ay, tüm antrenmanlar ve her egzersizin kişisel rekorları.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/gym-log-buddy/tr-gym-log-buddy-workout.jpg" alt="Bir antrenman"><p><strong>1. Bir antrenman</strong><br>Her seti kaydedin; dinlenme sayacı kendiliğinden başlar.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/gym-log-buddy/tr-gym-log-buddy-progress.jpg" alt="Gelişim"><p><strong>2. Gelişim</strong><br>Bu hafta, bu ay, tüm antrenmanlar ve her egzersizin kişisel rekorları.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/gym-log-buddy/tr-gym-log-buddy-workouts.jpg" alt="Antrenmanlar"><p><strong>3. Antrenmanlar</strong><br>Her antrenman, en yenisi başta, setleri, süresi ve hacmiyle.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/gym-log-buddy/tr-gym-log-buddy-routines.jpg" alt="Rutinler"><p><strong>4. Rutinler</strong><br>Push, Pull ve Legs veya kendi rutinleriniz; ve kendi egzersizleriniz.</p></div>
     </div>

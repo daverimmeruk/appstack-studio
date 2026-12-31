@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manual de usuario y capturas de pantalla — Pool &amp; Spa Buddy</title>
-    <meta name="description" content="Pool &amp; Spa Buddy lleva un registro de las pruebas del agua de tu piscina o jacuzzi (cloro libre y total, pH, alcalinidad, dureza del calcio, estabilizador), marca los valores bajos y altos según rangos de fuentes con nombre y calcula cuánto producto añadir con la fórmula a la vista. Litros o galones estadounidenses. Sin cuenta, sin anuncios; todo se queda en tu teléfono. Un solo pago por Pro, sin suscripción.">
+    <meta name="description" content="Pool &amp; Spa Buddy lleva un registro de los análisis del agua de tu piscina o jacuzzi (cloro libre y total, pH, alcalinidad, dureza cálcica, estabilizador), marca los valores bajos y altos según rangos de fuentes citadas y calcula cuánto producto añadir con la fórmula a la vista. Litros o galones estadounidenses. Sin cuenta, sin anuncios; todo se queda en tu teléfono. Un solo pago por Pro, sin suscripción.">
     <style>
         body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
         h1 { color: #A8BCD0; }
@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #D3DEE9; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #A8BCD0; border: 1px solid #A8BCD0; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #A8BCD0; color: #0A192F; }
@@ -106,7 +107,7 @@
     <h1>💧 Pool &amp; Spa Buddy — Manual de usuario</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versión internacional</p>
     <p class="app-lang-note">Esta app está en español: pon tu teléfono, o solo esta app, en español (Ajustes › Aplicaciones › Pool & Spa Buddy › Idioma). Los nombres de los botones y de las pantallas aparecen aquí tal como los ves en la app.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/pool-spa-buddy-feature-banner.png" alt="Pool &amp; Spa Buddy: pruebas del agua y dosis, con la fórmula a la vista" class="banner-img">
+    <img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/es-pool-spa-buddy-feature-banner.png" alt="Pool &amp; Spa Buddy: análisis del agua y dosis, con la fórmula a la vista" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/es/index.html">&larr; Volver a AppStack Studio</a></p>
     <div>
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.poolspabuddy&amp;hl=es" class="btn">▶️ Disponible en Google Play</a>
@@ -160,12 +161,12 @@
         <p>La fórmula: cantidad = subida × agua × factor ÷ (concentración × 10). La subida está en ppm (mg/L), el agua en litros, la concentración en %, y la cantidad sale en gramos para un sólido y en mililitros para un líquido. El factor convierte el producto químico en lo que mide el análisis:</p>
         <ul>
             <li>Productos de cloro: 1. El % de «cloro disponible» de la etiqueta es la parte que cuenta como cloro.</li>
-            <li>Bicarbonato de sodio (bicarbonato de cocina): 1,6787, porque la alcalinidad total se cuenta como carbonato de calcio (84,007 ÷ 50,043).</li>
+            <li>Bicarbonato de sodio (bicarbonato de cocina): 1,6787, porque la alcalinidad total se cuenta como carbonato de calcio (84.007 ÷ 50.043).</li>
             <li>Cloruro de calcio: 1,1088, porque la dureza cálcica se cuenta como carbonato de calcio (110,98 ÷ 100,09).</li>
             <li>Ácido cianúrico: 1.</li>
         </ul>
         <p>Ejemplo: para subir el cloro libre 3 ppm en 40.000 litros con cloro líquido al 12,5 %: 3 × 40.000 × 1 ÷ (12,5 × 10) = 960 ml.</p>
-        <p>En unidades de EE. UU., la app calcula en litros y gramos y también muestra onzas, libras, onzas líquidas y galones EE. UU.: 1 galón EE. UU. = 3,785 litros, 1 oz = 28,35 g, 1 fl oz = 29,57 ml.</p>
+        <p>En unidades de EE. UU., la app calcula en litros y gramos y también muestra onzas, libras, onzas líquidas y galones EE. UU.: 1 galón EE. UU. = 3.785 litros, 1 oz = 28,35 g, 1 fl oz = 29,57 ml.</p>
 
         <h3>🧴 Concentración del producto</h3>
         <p>Escribe la concentración impresa en la etiqueta del producto: solo la escribes una vez para cada producto, y se guarda.</p>
@@ -184,7 +185,7 @@
         <p>⏰ Recordatorio de análisis, en la pestaña 💧 Agua: elige cada 1, 2, 3, 7 o 14 días, o ninguno. Cuando el último análisis de la piscina tiene esa cantidad de días, llega una notificación hacia las 9 de la mañana, una sola vez; un análisis nuevo vuelve a empezar la cuenta. Android pregunta si la app puede enviar notificaciones. 🔔 Recordatorios, al final de la pestaña 💧 Agua, desactiva o activa las notificaciones.</p>
 
         <h3>📏 Litros o galones EE. UU.</h3>
-        <p>La primera elección viene del país de tu teléfono: galones EE. UU., onzas y onzas líquidas en Estados Unidos, Liberia y Myanmar; litros, gramos y mililitros en el resto. 📏 Unidades, al final de la pestaña 💧 Agua, la cambia, y tu elección se guarda. La app guarda todo en litros, así que nada cambia al cambiar de unidades. Los números se pueden escribir con punto o con coma decimal. Si le siguen exactamente tres cifras (como en 1,500), usa el signo decimal de tu teléfono: el otro se lee como separador de miles.</p>
+        <p>La primera elección viene del país de tu teléfono: galones EE. UU., onzas y onzas líquidas en Estados Unidos, Liberia y Myanmar; litros, gramos y mililitros en el resto. 📏 Unidades, al final de la pestaña 💧 Agua, la cambia, y tu elección se guarda. La app guarda todo en litros, así que nada cambia al cambiar de unidades. Los números se pueden escribir con punto o con coma decimal. Si le siguen exactamente tres cifras (como en 1.500), usa el signo decimal de tu teléfono: el otro se lee como separador de miles.</p>
 
         <h3>📄 PDF y hoja de cálculo</h3>
         <p>Con Pro, 📄 Registro PDF, en la pestaña 🗂 Registro, crea un PDF de la piscina en pantalla: su volumen, sus rangos y todos los análisis con los valores bajos y altos marcados. Útil para un servicio de mantenimiento de piscinas o para tus propios archivos. 📊 Tabla (CSV) guarda todos los análisis de todas las piscinas en una hoja de cálculo.</p>
@@ -209,7 +210,7 @@
         <h3>💧 POR QUÉ POOL &amp; SPA BUDDY</h3>
         <table class="rival-table">
             <tr><th>Pregunta</th><th>Muchas apps de piscinas</th><th>Pool &amp; Spa Buddy</th></tr>
-            <tr><td>¿Cuánto cuesta?</td><td>Una suscripción para la app completa</td><td><strong>El registro de pruebas, los rangos y la calculadora de dosis gratis; Pro es un solo pago de por vida (sin suscripción)</strong></td></tr>
+            <tr><td>¿Cuánto cuesta?</td><td>Una suscripción para la app completa</td><td><strong>El registro de análisis, los rangos y la calculadora de dosis gratis; Pro es un solo pago de por vida (sin suscripción)</strong></td></tr>
             <tr><td>Cómo se calcula una dosis</td><td>Un número sin explicación</td><td><strong>La fórmula con tus cifras, y de dónde viene cada factor</strong></td></tr>
             <tr><td>Concentración del producto</td><td>Se supone una concentración para todos los productos</td><td><strong>Tú escribes la concentración de la etiqueta de tu producto</strong></td></tr>
             <tr><td>Rangos</td><td>No dicen de dónde vienen</td><td><strong>Cada rango inicial indica su fuente (CDC, Trouble Free Pool), y puedes cambiarlo</strong></td></tr>
@@ -219,7 +220,7 @@
 
         <h3>⚠️ CONVIENE SABER</h3>
         <ul>
-            <li>La app hace aritmética con las cifras que le das: el volumen de agua, tus lecturas de las pruebas y la concentración del producto. Una cifra errónea da una dosis errónea, así que compruébalas.</li>
+            <li>La app hace aritmética con las cifras que le das: el volumen de agua, las lecturas de tus análisis y la concentración del producto. Una cifra errónea da una dosis errónea, así que compruébalas.</li>
             <li>Los productos químicos de piscina son peligrosos. Lee la etiqueta del producto y síguela: donde la etiqueta y la app difieran, manda la etiqueta. Nunca mezcles productos químicos.</li>
             <li>La app no da cantidad para el pH: cuánto ácido o carbonato de sodio mueve el pH depende de la alcalinidad total y más cosas. No lee las tiras reactivas con la cámara.</li>
         </ul>
@@ -230,12 +231,12 @@
 
     <h2>Galería de capturas de la app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/es-pool-spa-buddy-water.jpg" alt="Agua"><p><strong>1. Agua</strong><br>La última prueba, con cada valor marcado como OK, bajo o alto.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/es-pool-spa-buddy-water.jpg" alt="Agua"><p><strong>1. Agua</strong><br>El último análisis, con cada valor marcado como OK, bajo o alto.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/es-pool-spa-buddy-dose.jpg" alt="Dosis"><p><strong>2. Dosis</strong><br>Cuánto añadir, con la fórmula y tus cifras.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/es-pool-spa-buddy-log.jpg" alt="Registro"><p><strong>3. Registro</strong><br>Todas las pruebas, las más recientes primero, con bajos y altos marcados.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/es-pool-spa-buddy-log.jpg" alt="Registro"><p><strong>3. Registro</strong><br>Todos los análisis, los más recientes primero, con bajos y altos marcados.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/es-pool-spa-buddy-manual.jpg" alt="El manual"><p><strong>4. Manual</strong><br>Todo explicado, en la app y como PDF.</p></div>
     </div>
-    <p style="font-size: 13px; color: #94A3B8;">Capturas de pantalla: Pool &amp; Spa Buddy 1.0 en un teléfono Samsung Galaxy; la piscina y las pruebas que se muestran son datos de ejemplo.</p>
+    <p style="font-size: 13px; color: #94A3B8;">Capturas de pantalla: Pool &amp; Spa Buddy 1.0 en un teléfono Samsung Galaxy; la piscina y los análisis que se muestran son datos de ejemplo.</p>
 
     <div class="footer">
         &copy; 2026 AppStack Studio. Todos los derechos reservados. | Soporte: <a href="mailto:appstack1966@gmail.com">appstack1966@gmail.com</a>

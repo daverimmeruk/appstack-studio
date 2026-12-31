@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manuel d'utilisation et captures d'écran — Vibration Meter Buddy</title>
-    <meta name="description" content="Vibration Meter Buddy mesure à quel point quelque chose vibre avec le capteur de mouvement de votre téléphone : une machine à laver, un plancher, une voiture ou une machine. RMS et crête en direct, un graphique sur 30 secondes, la fréquence la plus forte en Hz et en tr/min, et un guide de confort. Pas de publicité, pas de compte. Un seul paiement pour Pro, sans abonnement.">
+    <meta name="description" content="Vibration Meter Buddy mesure à quel point quelque chose vibre avec le capteur de mouvement de votre téléphone : une machine à laver, un plancher, une voiture ou une machine. RMS et pic en direct, un graphique sur 30 secondes, la fréquence dominante en Hz et en tr/min, et un guide de confort. Pas de publicité, pas de compte. Un seul paiement pour Pro, sans abonnement.">
     <style>
         body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
         h1 { color: #DDD6FE; }
@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #EDE9FE; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #DDD6FE; border: 1px solid #DDD6FE; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #DDD6FE; color: #0A192F; }
@@ -106,7 +107,7 @@
     <h1>📳 Vibration Meter Buddy — Manuel d'utilisation</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Version internationale</p>
     <p class="app-lang-note">Cette application est en français : réglez votre téléphone, ou seulement cette application, en français (Paramètres › Applications › Vibration Meter Buddy › Langue). Les noms des boutons et des écrans sont indiqués ici tels que vous les voyez dans l'application.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/vibration-meter-buddy-feature-banner.png" alt="Vibration Meter Buddy : machines, planchers et machines à laver" class="banner-img">
+    <img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/fr-vibration-meter-buddy-feature-banner.png" alt="Vibration Meter Buddy : machines, planchers et machines à laver" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">&larr; Retour à AppStack Studio</a></p>
     <div>
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.vibrationmeterbuddy&amp;hl=fr" class="btn">▶️ Disponible sur Google Play</a>
@@ -136,7 +137,7 @@
         <p>Après ⏹ Arrêter, vous voyez la durée de la mesure, la moyenne, le RMS maximal sur une seconde, le pic de secousse et la fréquence dominante. 💾 Enregistrer le garde avec un nom ; 🗑 Abandonner l'efface.</p>
 
         <h3>🎵 Fréquence</h3>
-        <p>Les barres montrent la force de chaque fréquence (plus haute = plus forte) ; la ligne rouge marque la dominante. Un moteur, un ventilateur ou un tambour d'essorage produit une fréquence nette : Hz × 60 = rpm, donc 25 Hz font 1,500 rpm. Les pas, la circulation et le vent se répartissent sur de nombreuses fréquences.</p>
+        <p>Les barres montrent la force de chaque fréquence (plus haute = plus forte) ; la ligne rouge marque la dominante. Un moteur, un ventilateur ou un tambour d'essorage produit une fréquence nette : Hz × 60 = rpm, donc 25 Hz font 1 500 rpm. Les pas, la circulation et le vent se répartissent sur de nombreuses fréquences.</p>
         <p>Le téléphone indique combien de fois par seconde il mesure (souvent 200 ou plus). Il ne voit que les fréquences jusqu'à la moitié de ce nombre : un téléphone à 200 mesures par seconde voit donc jusqu'à 100 Hz.</p>
 
         <h3>🙂 Guide de confort</h3>
@@ -180,8 +181,8 @@
         <table class="rival-table">
             <tr><th>Question</th><th>Beaucoup d'applications de vibrations</th><th>Vibration Meter Buddy</th></tr>
             <tr><td>Que signifie le nombre ?</td><td>Un nombre sans explication</td><td><strong>RMS et pic expliqués, avec un guide de confort tiré de l'ISO 2631-1 (clairement présenté comme une indication)</strong></td></tr>
-            <tr><td>Fréquence</td><td>Souvent absente</td><td><strong>La fréquence la plus forte en Hz et en tr/min, et un spectre en direct</strong></td></tr>
-            <tr><td>Mesures accidentelles</td><td>Votre toucher compte</td><td><strong>La première seconde après Start est ignorée</strong></td></tr>
+            <tr><td>Fréquence</td><td>Souvent absente</td><td><strong>La fréquence dominante en Hz et en tr/min, et un spectre en direct</strong></td></tr>
+            <tr><td>Mesures accidentelles</td><td>Votre toucher compte</td><td><strong>La première seconde après Démarrer est ignorée</strong></td></tr>
             <tr><td>Unités</td><td>Une seule unité</td><td><strong>m/s² ou g, les deux affichés, au format de nombres de votre téléphone</strong></td></tr>
             <tr><td>Prix</td><td>Publicités ou abonnements</td><td><strong>Pas de publicités ; Pro est un paiement unique, à vie (sans abonnement)</strong></td></tr>
         </table>
@@ -200,8 +201,8 @@
     <h2>Galerie de captures d'écran de l'app</h2>
     <div class="screenshot-grid">
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/fr-vibration-meter-buddy-measure.jpg" alt="Mesurer"><p><strong>1. Mesurer</strong><br>RMS, pic et un graphique sur 30 secondes.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/fr-vibration-meter-buddy-frequency.jpg" alt="Fréquence"><p><strong>2. Fréquence</strong><br>La fréquence la plus forte en Hz et en tr/min.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/fr-vibration-meter-buddy-saved.jpg" alt="Mesures enregistrées"><p><strong>3. Enregistrés</strong><br>Comparez avant et après.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/fr-vibration-meter-buddy-frequency.jpg" alt="Fréquence"><p><strong>2. Fréquence</strong><br>La fréquence dominante en Hz et en tr/min.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/fr-vibration-meter-buddy-saved.jpg" alt="Relevés enregistrés"><p><strong>3. Enregistrés</strong><br>Comparez avant et après.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/vibration-meter-buddy/fr-vibration-meter-buddy-manual.jpg" alt="Le manuel"><p><strong>4. Le manuel</strong><br>Tout est expliqué, dans l'application et en PDF.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Captures d'écran : Vibration Meter Buddy 1.0 sur des téléphones Samsung Galaxy, avec de vraies mesures du capteur de mouvement de chaque téléphone.</p>

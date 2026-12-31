@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #D3DEE9; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #A8BCD0; border: 1px solid #A8BCD0; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #A8BCD0; color: #0A192F; }
@@ -106,7 +107,7 @@
     <h1>💧 Pool &amp; Spa Buddy — Manuel d'utilisation</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Version internationale</p>
     <p class="app-lang-note">Cette application est en français : réglez votre téléphone, ou seulement cette application, en français (Paramètres › Applications › Pool & Spa Buddy › Langue). Les noms des boutons et des écrans sont indiqués ici tels que vous les voyez dans l'application.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/pool-spa-buddy-feature-banner.png" alt="Pool &amp; Spa Buddy : analyses d'eau et doses, formule affichée" class="banner-img">
+    <img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/fr-pool-spa-buddy-feature-banner.png" alt="Pool &amp; Spa Buddy : analyses d'eau et doses, formule affichée" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/fr/index.html">&larr; Retour à AppStack Studio</a></p>
     <div>
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.poolspabuddy&amp;hl=fr" class="btn">▶️ Disponible sur Google Play</a>
@@ -160,12 +161,12 @@
         <p>La formule : quantité = hausse × eau × facteur ÷ (concentration × 10). La hausse est en ppm (mg/L), l'eau en litres, la concentration en %, et la quantité est donnée en grammes pour un solide et en millilitres pour un liquide. Le facteur convertit le produit chimique en ce que mesure le test :</p>
         <ul>
             <li>Produits chlorés : 1. Le % de « chlore disponible » indiqué sur l'étiquette est la part qui compte comme chlore.</li>
-            <li>Bicarbonate de sodium (bicarbonate de soude) : 1,6787, car l'alcalinité totale est comptée en carbonate de calcium (84,007 ÷ 50,043).</li>
+            <li>Bicarbonate de sodium (bicarbonate de soude) : 1,6787, car l'alcalinité totale est comptée en carbonate de calcium (84 007 ÷ 50 043).</li>
             <li>Chlorure de calcium : 1,1088, car la dureté calcique est comptée en carbonate de calcium (110,98 ÷ 100,09).</li>
             <li>Acide cyanurique : 1.</li>
         </ul>
         <p>Exemple : pour augmenter le chlore libre de 3 ppm dans 40 000 litres avec un chlore liquide à 12,5 % : 3 × 40 000 × 1 ÷ (12,5 × 10) = 960 ml.</p>
-        <p>En unités US, l'app calcule en litres et en grammes et affiche aussi les onces, livres, onces liquides et gallons US : 1 gallon US = 3,785 litres, 1 oz = 28,35 g, 1 fl oz = 29,57 ml.</p>
+        <p>En unités US, l'app calcule en litres et en grammes et affiche aussi les onces, livres, onces liquides et gallons US : 1 gallon US = 3 785 litres, 1 oz = 28,35 g, 1 fl oz = 29,57 ml.</p>
 
         <h3>🧴 Concentration du produit</h3>
         <p>Saisissez la concentration imprimée sur l'étiquette du produit : vous ne la saisissez qu'une fois par produit, et elle est conservée.</p>
@@ -184,7 +185,7 @@
         <p>⏰ Rappel de test, dans l'onglet 💧 Eau : choisissez 1, 2, 3, 7 ou 14 jours, ou Aucun. Quand le dernier test de la piscine date d'autant de jours, une notification arrive vers 9 heures du matin, une seule fois ; un nouveau test relance le décompte. Android demande si l'app peut envoyer des notifications. 🔔 Rappels, en bas de l'onglet 💧 Eau, désactive ou active les notifications.</p>
 
         <h3>📏 Litres ou gallons US</h3>
-        <p>Le premier choix vient du pays de votre téléphone : gallons US, onces et onces liquides aux États-Unis, au Liberia et au Myanmar ; litres, grammes et millilitres ailleurs. 📏 Unités, en bas de l'onglet 💧 Eau, le modifie, et votre choix est conservé. L'app enregistre tout en litres, donc rien ne change quand vous changez d'unités. Les nombres peuvent être saisis avec un point ou une virgule décimale. Si exactement trois chiffres suivent (comme dans 1,500), utilisez le signe décimal de votre téléphone : l'autre est lu comme séparateur de milliers.</p>
+        <p>Le premier choix vient du pays de votre téléphone : gallons US, onces et onces liquides aux États-Unis, au Liberia et au Myanmar ; litres, grammes et millilitres ailleurs. 📏 Unités, en bas de l'onglet 💧 Eau, le modifie, et votre choix est conservé. L'app enregistre tout en litres, donc rien ne change quand vous changez d'unités. Les nombres peuvent être saisis avec un point ou une virgule décimale. Si exactement trois chiffres suivent (comme dans 1 500), utilisez le signe décimal de votre téléphone : l'autre est lu comme séparateur de milliers.</p>
 
         <h3>📄 PDF et tableur</h3>
         <p>Avec Pro, 📄 Journal PDF, dans l'onglet 🗂 Journal, crée un PDF de la piscine affichée : son volume, ses plages et tous les tests avec les valeurs basses et hautes signalées. Pratique pour un pisciniste ou pour vos propres archives. 📊 Tableur (CSV) enregistre tous les tests de toutes les piscines dans un tableur.</p>
@@ -230,7 +231,7 @@
 
     <h2>Galerie de captures d'écran de l'app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/fr-pool-spa-buddy-water.jpg" alt="Eau"><p><strong>1. Eau</strong><br>La dernière analyse, chaque valeur marquée OK, low ou high.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/fr-pool-spa-buddy-water.jpg" alt="Eau"><p><strong>1. Eau</strong><br>La dernière analyse, chaque valeur marquée OK, basse ou haute.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/fr-pool-spa-buddy-dose.jpg" alt="Dose"><p><strong>2. Dose</strong><br>Combien ajouter, avec la formule et vos chiffres.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/fr-pool-spa-buddy-log.jpg" alt="Journal"><p><strong>3. Journal</strong><br>Chaque analyse, de la plus récente à la plus ancienne, avec les valeurs basses et hautes signalées.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/pool-spa-buddy/fr-pool-spa-buddy-manual.jpg" alt="Le manuel"><p><strong>4. Le manuel</strong><br>Tout est expliqué, dans l'application et en PDF.</p></div>

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manual do usuário e capturas de tela — Mileage Log Buddy</title>
-    <meta name="description" content="O Mileage Log Buddy mantém um registro de quilometragem para trabalho e impostos: grave uma viagem com o GPS enquanto o app está aberto, ou adicione à mão com a distância ou as leituras do hodômetro. Viagens de negócios, deslocamento, pessoais e outras, sua própria taxa por milha ou km (uma ou duas taxas), totais do ano fiscal por veículo e mês. Milhas ou km, qualquer moeda. Sem anúncios, sem conta, sem rastreamento em segundo plano. Um único pagamento pelo Pro, sem assinatura.">
+    <meta name="description" content="O Mileage Log Buddy mantém um registro de quilometragem para trabalho e impostos: grave uma viagem com o GPS enquanto o app está aberto, ou adicione à mão com a distância ou as leituras do hodômetro. Viagens profissionais, trajetos ao trabalho, viagens pessoais e outras, sua própria tarifa por milha ou km (uma ou duas tarifas), totais do ano fiscal por veículo e mês. Milhas ou km, qualquer moeda. Sem anúncios, sem conta, sem rastreamento em segundo plano. Um único pagamento pelo Pro, sem assinatura.">
     <style>
         body { font-family: Arial, sans-serif; line-height: 1.6; background: #0A192F; color: #E2E8F0; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
         h1 { color: #99F6E4; }
@@ -20,6 +20,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #475569; padding: 10px; text-align: left; }
         .rival-table th { background: #0A192F; color: #CCFBF1; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #233554; }
         .btn { display: inline-block; background-color: #112240; color: #99F6E4; border: 1px solid #99F6E4; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #99F6E4; color: #0A192F; }
@@ -106,7 +107,7 @@
     <h1>🚗 Mileage Log Buddy — Manual do usuário</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versão internacional</p>
     <p class="app-lang-note">Este app está em português: coloque o celular, ou só este app, em português (Configurações › Apps › Mileage Log Buddy › Idioma). Os nomes dos botões e das telas aparecem aqui como você os vê no app.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/mileage-log-buddy/mileage-log-buddy-feature-banner.png" alt="Mileage Log Buddy: milhas de negócios, ano fiscal e um registro em PDF" class="banner-img">
+    <img src="https://daverimmeruk.github.io/appstack-studio/mileage-log-buddy/pt-mileage-log-buddy-feature-banner.png" alt="Mileage Log Buddy: milhas profissionais, ano fiscal e um registro em PDF" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/pt/index.html">&larr; Voltar para o AppStack Studio</a></p>
     <div>
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.mileagelogbuddy&amp;hl=pt-BR" class="btn">▶️ Disponível no Google Play</a>
@@ -191,7 +192,7 @@
             <tr><td>Quanto custa?</td><td>Uma assinatura anual ou mensal</td><td><strong>Sem anúncios; o Pro é um pagamento único, para sempre (sem assinatura)</strong></td></tr>
             <tr><td>Rastreamento</td><td>Rastreia você em segundo plano o dia todo</td><td><strong>GPS só enquanto você grava uma viagem com o app aberto; nada em segundo plano</strong></td></tr>
             <tr><td>Distâncias exatas</td><td>Só GPS</td><td><strong>GPS, ou as leituras do seu hodômetro, ou uma distância digitada; cada viagem diz como foi medida</strong></td></tr>
-            <tr><td>Taxas</td><td>A taxa de um país já embutida</td><td><strong>Sua própria taxa por milha ou km, uma ou duas taxas por veículo, qualquer moeda</strong></td></tr>
+            <tr><td>Tarifas</td><td>A tarifa de um país já embutida</td><td><strong>Sua própria tarifa por milha ou km, uma ou duas tarifas por veículo, qualquer moeda</strong></td></tr>
             <tr><td>Ano fiscal</td><td>Só ano civil</td><td><strong>O ano fiscal do seu país, alterável para qualquer início</strong></td></tr>
             <tr><td>Seus dados</td><td>Guardados nos servidores deles</td><td><strong>Guardado no seu celular; compartilhado só quando você gera um PDF ou uma planilha</strong></td></tr>
         </table>
@@ -200,7 +201,7 @@
         <ul>
             <li>A distância do GPS é medida, não exata: túneis, prédios altos e um celular no fundo de uma bolsa a deixam menor. As leituras do hodômetro são as mais exatas.</li>
             <li>O app grava só enquanto está aberto na tela. Sair dele pausa a viagem, e a viagem mostra quantas vezes foi pausada.</li>
-            <li>As taxas e regras diferem entre países e mudam: use sempre os valores da sua própria receita ou do seu empregador.</li>
+            <li>As tarifas e regras diferem entre países e mudam: use sempre os valores da sua própria autoridade fiscal ou do seu empregador.</li>
         </ul>
     </div>
 
@@ -211,7 +212,7 @@
     <div class="screenshot-grid">
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/mileage-log-buddy/pt-mileage-log-buddy-trip.jpg" alt="Viagem"><p><strong>1. Viagem</strong><br>Grave uma viagem com GPS ou adicione uma à mão.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/mileage-log-buddy/pt-mileage-log-buddy-log.jpg" alt="Registro"><p><strong>2. Registro</strong><br>Todas as viagens do ano fiscal e como foram medidas.</p></div>
-        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/mileage-log-buddy/pt-mileage-log-buddy-totals.jpg" alt="Totais"><p><strong>3. Totais</strong><br>Distância de negócios e o valor de cada veículo.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/mileage-log-buddy/pt-mileage-log-buddy-totals.jpg" alt="Totais"><p><strong>3. Totais</strong><br>Distância profissional e o valor de cada veículo.</p></div>
         <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/mileage-log-buddy/pt-mileage-log-buddy-manual.jpg" alt="O manual"><p><strong>4. O manual</strong><br>Tudo explicado, no app e em PDF.</p></div>
     </div>
     <p style="font-size: 13px; color: #94A3B8;">Capturas de tela: Mileage Log Buddy 1.0 em celulares Samsung Galaxy, com viagens de teste digitadas para as imagens.</p>
