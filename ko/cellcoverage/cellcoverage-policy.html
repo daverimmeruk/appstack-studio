@@ -136,7 +136,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/cellcoverage/cellcoverage-policy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/cellcoverage/cellcoverage-policy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/cellcoverage/cellcoverage-policy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -226,15 +226,15 @@
 
             <h3>2. 휴대폰에만 저장되는 정보</h3>
             <ul>
-                <li><strong>신호 측정값:</strong> 통신사 이름과 네트워크 코드, 네트워크 유형(4G/5G), 대역과 주파수, 신호 수준(RSRP, RSRQ, RSSI, SINR), 셀 식별자(셀 ID, PCI, TAC), 휴대폰이 보고하는 경우 네트워크의 거리 측정값, 그리고 각 측정값의 GPS 위치와 시간. 이 정보로 Map과 5G Heatmap을 그립니다.</li>
-                <li><strong>방별 측정값 (📶 Coverage 및 📐 Blueprint):</strong> 각 방에서 기록한 신호 수준과 직접 입력한 방 이름.</li>
+                <li><strong>신호 측정값:</strong> 통신사 이름과 네트워크 코드, 네트워크 유형(4G/5G), 대역과 주파수, 신호 수준(RSRP, RSRQ, RSSI, SINR), 셀 식별자(셀 ID, PCI, TAC), 휴대폰이 보고하는 경우 네트워크의 거리 측정값, 그리고 각 측정값의 GPS 위치와 시간. 이 정보로 Map과 5G 히트맵을 그립니다.</li>
+                <li><strong>방별 측정값 (📶 커버리지 및 📐 도면):</strong> 각 방에서 기록한 신호 수준과 직접 입력한 방 이름.</li>
                 <li><strong>앱 설정:</strong> 예를 들어 Pro가 잠금 해제되었는지 여부.</li>
             </ul>
 
             <h3>3. 사용하는 권한</h3>
             <ul>
-                <li><strong>위치 (<code>ACCESS_FINE_LOCATION</code> & <code>ACCESS_COARSE_LOCATION</code>):</strong> Android는 앱이 셀 정보를 읽으려면 위치 권한을 요구합니다. 앱은 또한 내 위치를 이용해 측정값을 지도에 표시하고 Blueprint의 "그 방으로 걸어가세요" 경고에 사용합니다. 위치는 앱이 열려 있는 동안에만 사용되며, 백그라운드에서는 사용되지 않습니다.</li>
-                <li><strong>Wi-Fi 상태 (<code>ACCESS_WIFI_STATE</code>):</strong> 📶 Coverage와 📐 Blueprint를 위해 Wi-Fi 신호 수준을 읽습니다.</li>
+                <li><strong>위치 (<code>ACCESS_FINE_LOCATION</code> & <code>ACCESS_COARSE_LOCATION</code>):</strong> Android는 앱이 셀 정보를 읽으려면 위치 권한을 요구합니다. 앱은 또한 내 위치를 이용해 측정값을 지도에 표시하고 도면의 "그 방으로 걸어가세요" 경고에 사용합니다. 위치는 앱이 열려 있는 동안에만 사용되며, 백그라운드에서는 사용되지 않습니다.</li>
+                <li><strong>Wi-Fi 상태 (<code>ACCESS_WIFI_STATE</code>):</strong> 📶 커버리지와 📐 도면을 위해 Wi-Fi 신호 수준을 읽습니다.</li>
                 <li><strong>인터넷 및 네트워크 상태:</strong> 지도 이미지를 내려받고 Google Play로 구매를 확인하기 위한 것입니다.</li>
             </ul>
             <p>앱은 전화 권한, 연락처, 카메라, 마이크를 사용하지 않습니다.</p>
@@ -247,11 +247,11 @@
             </ul>
 
             <h3>5. PDF 보고서 (Pro)</h3>
-            <p>PDF 보고서는 Export를 누를 때만 휴대폰에서 만들어집니다. Android 공유 화면에서 선택한 앱이나 사람에게만 공유됩니다.</p>
+            <p>PDF 보고서는 내보내기를 누를 때만 휴대폰에서 만들어집니다. Android 공유 화면에서 선택한 앱이나 사람에게만 공유됩니다.</p>
 
             <h3>6. 데이터 보관 및 삭제</h3>
             <ul>
-                <li>측정값은 삭제하기 전까지 휴대폰에 남아 있습니다. 📐 Blueprint에서 방 탭을 길게 누르면 그 방의 측정값을 지우거나 방을 삭제할 수 있습니다. 지도 측정값은 앱 저장공간을 지워서 삭제합니다(아래 참조).</li>
+                <li>측정값은 삭제하기 전까지 휴대폰에 남아 있습니다. 📐 도면에서 방 탭을 길게 누르면 그 방의 측정값을 지우거나 방을 삭제할 수 있습니다. 지도 측정값은 앱 저장공간을 지워서 삭제합니다(아래 참조).</li>
                 <li>앱을 삭제하거나 Android 설정 › 앱 › CellCoverage 5g › 저장공간 › 저장공간 지우기를 하면 앱이 저장한 모든 데이터가 삭제됩니다.</li>
                 <li>Google 계정으로 Android 백업을 켜 두었다면, Android가 앱 데이터를 사용자의 백업에 포함할 수 있습니다. 이는 휴대폰 설정에 따라 결정됩니다.</li>
                 <li>당사는 여러분의 데이터를 전혀 받지 않으므로 삭제할 여러분에 관한 정보를 보유하지 않습니다.</li>

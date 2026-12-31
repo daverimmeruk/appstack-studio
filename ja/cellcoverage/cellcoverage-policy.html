@@ -136,7 +136,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/cellcoverage/cellcoverage-policy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/cellcoverage/cellcoverage-policy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ja/cellcoverage/cellcoverage-policy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -226,15 +226,15 @@
 
             <h3>2. スマホ内にのみ保存される情報</h3>
             <ul>
-                <li><strong>電波の測定値：</strong> 通信事業者名とネットワークコード、ネットワークの種類 (4G/5G)、バンドと周波数、信号レベル (RSRP, RSRQ, RSSI, SINR)、セルの識別子 (cell ID, PCI, TAC)、スマートフォンが報告する場合のネットワークからの距離の測定値、そして各測定値の GPS 位置と時刻。これらは Map と 5G Heatmap の描画に使われます。</li>
-                <li><strong>部屋ごとの測定値（📶 Coverage と 📐 Blueprint）：</strong> 各部屋で記録した信号レベルと、お客様が入力した部屋の名前。</li>
+                <li><strong>電波の測定値：</strong> 通信事業者名とネットワークコード、ネットワークの種類 (4G/5G)、バンドと周波数、信号レベル (RSRP, RSRQ, RSSI, SINR)、セルの識別子 (cell ID, PCI, TAC)、スマートフォンが報告する場合のネットワークからの距離の測定値、そして各測定値の GPS 位置と時刻。これらは Map と 5Gヒートマップ の描画に使われます。</li>
+                <li><strong>部屋ごとの測定値（📶 カバレッジ と 📐 間取り図）：</strong> 各部屋で記録した信号レベルと、お客様が入力した部屋の名前。</li>
                 <li><strong>アプリの設定：</strong> たとえば Pro のロックが解除されているかどうか。</li>
             </ul>
 
             <h3>3. 使用する権限</h3>
             <ul>
-                <li><strong>位置情報 (<code>ACCESS_FINE_LOCATION</code> & <code>ACCESS_COARSE_LOCATION</code>)：</strong> Android では、アプリがセルの詳細を読み取る前に位置情報の許可が必要です。アプリは、測定値を地図上に配置するため、また Blueprint の「その部屋まで歩いてください」という警告のためにも、現在地を使います。位置情報はアプリを開いている間だけ使われ、バックグラウンドでは使われません。</li>
-                <li><strong>Wi-Fi の状態 (<code>ACCESS_WIFI_STATE</code>)：</strong> 📶 Coverage と 📐 Blueprint のために Wi-Fi の信号レベルを読み取ります。</li>
+                <li><strong>位置情報 (<code>ACCESS_FINE_LOCATION</code> & <code>ACCESS_COARSE_LOCATION</code>)：</strong> Android では、アプリがセルの詳細を読み取る前に位置情報の許可が必要です。アプリは、測定値を地図上に配置するため、また 間取り図 の「その部屋まで歩いてください」という警告のためにも、現在地を使います。位置情報はアプリを開いている間だけ使われ、バックグラウンドでは使われません。</li>
+                <li><strong>Wi-Fi の状態 (<code>ACCESS_WIFI_STATE</code>)：</strong> 📶 カバレッジ と 📐 間取り図 のために Wi-Fi の信号レベルを読み取ります。</li>
                 <li><strong>インターネットとネットワーク状態:</strong> 地図画像のダウンロードと、Google Play での購入の確認のために使います。</li>
             </ul>
             <p>アプリは、電話の許可、連絡先、カメラ、マイクを使いません。</p>
@@ -247,12 +247,12 @@
             </ul>
 
             <h3>5. PDF レポート (Pro)</h3>
-            <p>PDF レポートは、Export をタップしたときにだけ、スマートフォン上で作成されます。Android の共有画面でお客様が選んだアプリまたは相手にのみ共有されます。</p>
+            <p>PDF レポートは、エクスポート をタップしたときにだけ、スマートフォン上で作成されます。Android の共有画面でお客様が選んだアプリまたは相手にのみ共有されます。</p>
 
             <h3>6. データの保持と削除</h3>
             <ul>
-                <li>測定値は、削除するまでスマートフォンに残ります。📐 Blueprint では、部屋のタブを長押しすると、その部屋の測定値を消去するか、部屋を削除できます。Map の測定値は、アプリのストレージを消去すること（下記）で削除されます。</li>
-                <li>アプリをアンインストールするか、Android の設定 › アプリ › CellCoverage 5g › ストレージ › Clear storage を実行すると、アプリが保存したものがすべて削除されます。</li>
+                <li>測定値は、削除するまでスマートフォンに残ります。📐 間取り図 では、部屋のタブを長押しすると、その部屋の測定値を消去するか、部屋を削除できます。地図の測定値は、アプリのストレージを消去すること（下記）で削除されます。</li>
+                <li>アプリをアンインストールするか、Android の設定 › アプリ › CellCoverage 5g › ストレージ › ストレージを消去 を実行すると、アプリが保存したものがすべて削除されます。</li>
                 <li>Google アカウントへの Android バックアップがオンの場合、Android がアプリのデータをあなた自身のバックアップに含めることがあります。これはスマートフォンの設定で管理されます。</li>
                 <li>当社がお客様のデータを受け取ることは決してないため、削除すべきお客様の情報は当社にはありません。</li>
             </ul>

@@ -136,7 +136,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/cellcoverage/cellcoverage-policy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/cellcoverage/cellcoverage-policy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/zh/cellcoverage/cellcoverage-policy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -226,15 +226,15 @@
 
             <h3>2. 仅存储在您手机上的信息</h3>
             <ul>
-                <li><strong>信号读数：</strong>您的运营商名称和网络代码、网络类型 (4G/5G)、频段和频率、信号电平 (RSRP, RSRQ, RSSI, SINR)、小区标识 (cell ID, PCI, TAC)、您的手机报告的网络距离测量值，以及每次读数的 GPS 位置和时间。这些数据用于绘制您的 Map 和 5G Heatmap。</li>
-                <li><strong>房间读数（📶 Coverage 和 📐 Blueprint）：</strong>您在每个房间记录的信号电平以及您输入的房间名称。</li>
+                <li><strong>信号读数：</strong>您的运营商名称和网络代码、网络类型 (4G/5G)、频段和频率、信号电平 (RSRP, RSRQ, RSSI, SINR)、小区标识 (cell ID, PCI, TAC)、您的手机报告的网络距离测量值，以及每次读数的 GPS 位置和时间。这些数据用于绘制您的 Map 和 5G 热图。</li>
+                <li><strong>房间读数（📶 覆盖 和 📐 平面图）：</strong>您在每个房间记录的信号电平以及您输入的房间名称。</li>
                 <li><strong>应用设置：</strong>例如 Pro 是否已解锁。</li>
             </ul>
 
             <h3>3. 使用的权限</h3>
             <ul>
-                <li><strong>位置 (<code>ACCESS_FINE_LOCATION</code> & <code>ACCESS_COARSE_LOCATION</code>)：</strong>Android 要求应用先获得位置权限，才能读取小区详细信息。应用还会使用您的位置，把您的读数放到地图上，并用于 Blueprint 的“walk to that room”警告。位置仅在应用打开时使用，绝不会在后台使用。</li>
-                <li><strong>Wi-Fi 状态 (<code>ACCESS_WIFI_STATE</code>)：</strong>用于为 📶 Coverage 和 📐 Blueprint 读取您的 Wi-Fi 信号电平。</li>
+                <li><strong>位置 (<code>ACCESS_FINE_LOCATION</code> & <code>ACCESS_COARSE_LOCATION</code>)：</strong>Android 要求应用先获得位置权限，才能读取小区详细信息。应用还会使用您的位置，把您的读数放到地图上，并用于 平面图 的“请走到那个房间”警告。位置仅在应用打开时使用，绝不会在后台使用。</li>
+                <li><strong>Wi-Fi 状态 (<code>ACCESS_WIFI_STATE</code>)：</strong>用于为 📶 覆盖 和 📐 平面图 读取您的 Wi-Fi 信号电平。</li>
                 <li><strong>互联网和网络状态：</strong>用于下载地图图片，以及与 Google Play 核对购买。</li>
             </ul>
             <p>应用不使用电话权限，也不使用您的联系人、摄像头或麦克风。</p>
@@ -247,11 +247,11 @@
             </ul>
 
             <h3>5. PDF 报告 (Pro)</h3>
-            <p>只有当您点按 Export 时，才会在您的手机上生成 PDF 报告。它只会通过 Android 的分享界面分享给您选择的应用或人员。</p>
+            <p>只有当您点按 导出 时，才会在您的手机上生成 PDF 报告。它只会通过 Android 的分享界面分享给您选择的应用或人员。</p>
 
             <h3>6. 保留和删除您的数据</h3>
             <ul>
-                <li>您的读数会一直留在手机上，直到您删除它们。在 📐 Blueprint 中，长按某个房间标签页即可清除该房间的读数或删除该房间。地图读数需要通过清除应用的存储空间（见下文）来删除。</li>
+                <li>您的读数会一直留在手机上，直到您删除它们。在 📐 平面图 中，长按某个房间标签页即可清除该房间的读数或删除该房间。地图读数需要通过清除应用的存储空间（见下文）来删除。</li>
                 <li>卸载应用，或在 Android 设置 › 应用 › CellCoverage 5g › 存储 › 清除存储空间 中操作，会删除应用保存的所有内容。</li>
                 <li>如果您的 Google 账号已开启 Android 备份，Android 可能会把应用的数据包含在您自己的备份中。这由您手机的设置控制。</li>
                 <li>我们从不接收您的数据，所以我们没有关于您的任何内容可供删除。</li>
