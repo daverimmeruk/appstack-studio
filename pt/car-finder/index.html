@@ -19,6 +19,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #444; padding: 10px; text-align: left; }
         .rival-table th { background: #262626; color: #00FF99; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #333; }
         .btn { display: inline-block; background-color: #2A2A2A; color: #00FF99; border: 1px solid #00FF99; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #00FF99; color: #000; }
@@ -104,8 +105,8 @@
     </script>
     <h1>🚗 Car Finder — Guia de campo completo</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versão internacional</p>
-    <p class="app-lang-note">O app está em inglês. Os nomes de botões e abas aparecem aqui em inglês, como você vai vê-los no app.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/car-finder/car-finder-feature-banner.png" alt="Banner de recursos do Car Finder" class="banner-img">
+    <p class="app-lang-note">Este app está em português: coloque o celular, ou só este app, em português (Configurações › Apps › Car Finder › Idioma). Os nomes dos botões e das telas aparecem aqui como você os vê no app.</p>
+    <img src="https://daverimmeruk.github.io/appstack-studio/car-finder/pt-car-finder-feature-banner.png" alt="Banner de recursos do Car Finder" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/pt/index.html">&larr; Voltar para o AppStack Studio</a></p>
     <div class="btn-group">
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.carfinder&amp;hl=pt-BR" class="btn">▶️ Disponível no Google Play</a>
@@ -121,7 +122,7 @@
         <ul>
             <li><strong>Verificação subterrânea por Wi-Fi e barômetro:</strong> Onde o GPS comum falha no subsolo, o Car Finder compara as redes Wi-Fi e a pressão do ar na sua vaga com leituras novas, dizendo se você está mais alto ou mais baixo que o seu carro e o quanto o Wi-Fi corresponde à sua vaga.</li>
             <li><strong>Bússola AR que se corrige sozinha:</strong> Uma mira verde brilhante, um aviso de perturbação magnética e a correção automática de curso por GPS mantêm a seta no caminho certo.</li>
-            <li><strong>Outside Map &amp; AR incluído:</strong> O Outside Map &amp; AR e o guia de campo no app funcionam sem o Pro.</li>
+            <li><strong>Mapa externo e AR incluído:</strong> O Mapa externo e AR e o guia de campo no app funcionam sem o Pro.</li>
         </ul>
 
         <table class="rival-table">
@@ -141,7 +142,7 @@
                 <td><strong>Radar de varredura tático e mira</strong></td>
             </tr>
             <tr>
-                <td>Núcleo Outside Map &amp; AR</td>
+                <td>Mapa externo e AR</td>
                 <td>De uso geral, não feitos para encontrar o seu carro</td>
                 <td><strong>Limpo, rápido e dedicado</strong></td>
             </tr>
@@ -151,82 +152,82 @@
     <div class="section-box" style="margin-top: 20px;">
         <h2>📖 Car Finder — Guia de campo completo</h2>
         <p>🌍 Versão internacional</p>
-        <p>Instruções completas, passo a passo, e explicações técnicas da telemetria do Car Finder.</p>
+        <p>Instruções completas passo a passo e explicações técnicas das medições do Car Finder.</p>
 
-        <h3>🗺️ PARTE 1: Estacionamento ao ar livre e bússola AR no mapa (GRÁTIS)</h3>
-        <p>Marque a localização do seu carro ao estacionar ao ar livre e volte até ele com facilidade:</p>
+        <h3>🗺️ PARTE 1: Estacionamento externo e mapa com bússola AR (GRÁTIS)</h3>
+        <p>Marque o local do seu carro ao estacionar ao ar livre e volte até ele com facilidade:</p>
         <ul>
-            <li><strong>1. Estado inicial:</strong> A agulha da bússola fica parada, apontando para a frente em 0° com '📍 Ready to Mark Location' até você marcar o local.</li>
-            <li><strong>2. Marcar a localização:</strong> Toque em '📍 Mark Parked Car Here' e segure o celular firme durante a contagem regressiva de 5 segundos do satélite para travar o local. Toques extras durante a contagem são ignorados. Se já houver um carro salvo e você estiver bem longe dele, o app pergunta antes de substituí-lo, para que um toque acidental não faça você perder o carro.</li>
-            <li><strong>3. A regra de caminhar 10 m (cerca de 33 pés):</strong> Enquanto você estiver a menos de 10 m (cerca de 33 pés) do veículo, a agulha fica parada e mostra '🚶 Walk away to begin live tracking' (sem instruções de curva). Isso mantém a tela calma até você se afastar.</li>
-            <li><strong>4. Rastreamento ao vivo:</strong> Depois que você passa de 10 m (cerca de 33 pés), a agulha da bússola AR de 360° acorda e guia você ativamente com a distância ao vivo (por exemplo 🚗 35 m; nos EUA, na Libéria e em Mianmar mostra pés e milhas, por exemplo 🚗 115 ft) e as direções de curva. Segure o celular reto ou inclinado em sua direção, com o topo apontando para onde você anda.</li>
-            <li><strong>5. Bússola que se corrige sozinha:</strong> Carros, torres de eletricidade e outros metais podem desviar a bússola de um celular. Se isso acontecer, você verá uma mensagem âmbar '⚠️ Compass disturbed by metal' - continue andando em ritmo normal e a seta se corrige em poucos segundos usando a direção do seu deslocamento pelo GPS.</li>
-            <li><strong>6. Linha de visão AR e local encontrado:</strong> Gire o celular até a linha de status ficar verde ('🟢 Pointing at your car' e '🎯 Car is straight ahead: walk forward'). Ao voltar para a 3 m (cerca de 10 pés), ele mostra '😊 Car's location found!'.</li>
-            <li><strong>7. Concluído / Reiniciar:</strong> Toque em '🔄 Reset Car's Location' para limpar os estados do Map e do Underground Radar e voltar ao modo de espera limpo. O app pergunta antes, para que um toque acidental não faça você perder o carro.</li>
+            <li><strong>1. Estado inicial:</strong> a agulha da bússola fica parada, apontando para a frente em 0°, com '📍 Pronto para marcar o local' até você marcar o lugar.</li>
+            <li><strong>2. Marcar o local:</strong> toque em '📍 Marcar carro estacionado aqui' e segure o celular firme durante a contagem regressiva de satélite de 5 segundos para fixar o lugar. Toques extras durante a contagem são ignorados. Se já houver um carro salvo e você estiver bem longe dele, o app pergunta antes de substituí-lo, para que um toque acidental não faça você perder o carro.</li>
+            <li><strong>3. A regra de se afastar 10 m (cerca de 33 pés):</strong> enquanto você estiver a menos de 10 m (cerca de 33 pés) do veículo, a agulha fica parada e mostra '🚶 Afaste-se para iniciar o rastreamento ao vivo' (sem instruções de curva). Isso mantém a tela calma até você sair.</li>
+            <li><strong>4. Rastreamento ao vivo:</strong> depois que você passa de 10 m (cerca de 33 pés), a agulha da bússola AR de 360° é ativada e guia você com a distância ao vivo (por exemplo, 🚗 35 m; nos EUA, na Libéria e em Mianmar mostra pés e milhas, por exemplo, 🚗 115 ft) e as direções de curva. Segure o celular reto ou inclinado em sua direção, com o topo apontando para onde você anda.</li>
+            <li><strong>5. Bússola que se corrige sozinha:</strong> carros, torres de eletricidade e outros metais podem desviar a bússola de um celular. Se isso acontecer, você verá uma mensagem âmbar '⚠️ Metal afeta a bússola': continue andando em ritmo normal e a seta se corrige em poucos segundos usando a direção do seu deslocamento pelo GPS.</li>
+            <li><strong>6. Linha de visada AR e local encontrado:</strong> gire o celular até a linha de status ficar verde ('🟢 Apontando para o seu carro' e '🎯 O carro está bem à frente: siga em frente'). Ao voltar a menos de 3 m (cerca de 10 pés), aparece '😊 Local do carro encontrado!'.</li>
+            <li><strong>7. Concluído / Redefinir:</strong> toque em '🔄 Redefinir local do carro' para limpar os dados do mapa e do radar subterrâneo e voltar ao modo de espera. O app pergunta antes, para que um toque acidental não faça você perder o carro.</li>
         </ul>
 
-        <h3>⚙️ Como funciona o recurso de mapa e AR ao ar livre</h3>
+        <h3>⚙️ Como funciona Mapa externo e AR</h3>
         <ul>
-            <li><strong>Motor OpenStreetMap (OSM):</strong> Mostra mapas de ruas nítidos em todo o mundo sem depender de APIs de mapas proprietárias.</li>
-            <li><strong>Travamento de coordenadas GPS:</strong> Captura latitude e longitude pelo GPS do aparelho e pela triangulação da rede.</li>
-            <li><strong>Cálculo de direção e vetor:</strong> Calcula continuamente a distância geodésica e a direção entre a sua posição GPS ao vivo e as coordenadas onde você estacionou.</li>
-            <li><strong>Fusão de sensores e rastreamento de azimute:</strong> Usa vetores de rotação do aparelho e filtragem passa-baixa para calcular a orientação exata do seu celular em relação ao Norte verdadeiro, garantindo uma rotação suave e sem tremores da seta da bússola e o alinhamento da linha de visão AR.</li>
-            <li><strong>Correção de curso por GPS:</strong> Enquanto você anda, a direção do seu deslocamento pelo GPS é comparada com a bússola do celular. Qualquer erro causado por metal por perto é medido e removido da seta automaticamente.</li>
-            <li><strong>Detecção de perturbação magnética:</strong> O app compara o campo magnético que o seu celular mede com o campo esperado para a sua localização e avisa quando metal por perto está afetando a bússola.</li>
+            <li><strong>Mecanismo OpenStreetMap (OSM):</strong> mostra mapas de ruas nítidos do mundo todo sem depender de APIs de mapas proprietárias.</li>
+            <li><strong>Fixação de coordenadas GPS:</strong> obtém a latitude e a longitude pelo GPS do aparelho e pela triangulação de redes.</li>
+            <li><strong>Cálculo de rumo e vetor:</strong> calcula continuamente a distância geodésica e o rumo entre a sua posição de GPS ao vivo e as coordenadas do carro estacionado.</li>
+            <li><strong>Fusão de sensores e rastreamento de azimute:</strong> usa os vetores de rotação do aparelho e um filtro passa-baixa para calcular o rumo exato do celular em relação ao norte verdadeiro, para que a seta da bússola gire de forma suave, sem tremer, e a linha de visada AR fique alinhada.</li>
+            <li><strong>Correção pelo rumo do GPS:</strong> enquanto você anda, a direção do seu deslocamento pelo GPS é comparada com a bússola do celular. Qualquer erro causado por metal próximo é medido e removido da seta automaticamente.</li>
+            <li><strong>Detecção de interferência magnética:</strong> o app compara o campo magnético medido pelo celular com o esperado para o seu local e avisa quando um metal próximo está afetando a bússola.</li>
         </ul>
 
         <h3>📡 PARTE 2: 🅿️ Radar de estacionamento SUBTERRÂNEO (PRO)</h3>
         <p>Encontre o caminho de volta em estacionamentos de vários andares ou subterrâneos, onde o GPS muitas vezes falha:</p>
         <ul>
-            <li><strong>1. Marcar a vaga:</strong> Ao estacionar, abra esta aba e toque em '📍 Mark Parked Car Here'. Digite o andar e o número da vaga se quiser (por exemplo Level B2, bay 47).</li>
-            <li><strong>2. O que é salvo:</strong> as redes Wi-Fi que o seu celular vê na vaga, a pressão do ar (se o seu celular tiver barômetro) e a sua nota, mais uma posição de GPS se houver uma disponível.</li>
-            <li><strong>3. Ao voltar:</strong> Toque em 'Start Radar Scan'. O app compara leituras novas com as salvas e diz se você está mais alto ou mais baixo que o seu carro (em metros, ou em pés nos EUA, na Libéria e em Mianmar, mais andares aproximados) e o quanto o Wi-Fi corresponde à sua vaga.</li>
-            <li>4. A seta da bússola e a distância usam GPS, que é pouco confiável no subsolo: confie mais no andar e na correspondência de Wi-Fi quando estiver em ambientes fechados.</li>
-            <li><strong>5. Concluído:</strong> toque em '🔄 Reset Car's Location' quando voltar ao seu carro.</li>
+            <li><strong>1. Marcar a vaga:</strong> ao estacionar, abra esta aba e toque em '📍 Marcar carro estacionado aqui'. Digite o andar e o número da vaga se quiser (por exemplo, andar B2, vaga 47).</li>
+            <li><strong>2. O que é salvo:</strong> as redes Wi-Fi que o seu celular vê na vaga, a pressão do ar (se o seu celular tiver barômetro) e a sua nota, mais uma posição de GPS, se houver uma disponível.</li>
+            <li><strong>3. Ao voltar:</strong> toque em 'Iniciar varredura'. O app compara leituras novas com as salvas e diz se você está mais alto ou mais baixo que o seu carro (em metros, ou em pés nos EUA, na Libéria e em Mianmar, mais os andares aproximados) e o quanto o Wi-Fi corresponde à sua vaga.</li>
+            <li>4. A seta da bússola e a distância usam o GPS, que é pouco confiável no subsolo: em locais fechados, confie mais no andar e na correspondência do Wi-Fi.</li>
+            <li><strong>5. Concluído:</strong> toque em '🔄 Redefinir local do carro' quando voltar ao seu carro.</li>
         </ul>
 
         <h3>⚙️ Como funciona o recurso subterrâneo / de vários andares</h3>
         <ul>
-            <li><strong>Impressão digital de Wi-Fi:</strong> na sua vaga o app registra os pontos de acesso Wi-Fi por perto (BSSIDs) e os níveis de sinal deles (dBm). Na volta ele conta quantos ainda são ouvidos e como os níveis mudaram. Uma boa correspondência significa que você provavelmente está perto da sua vaga; nenhuma correspondência geralmente significa outro andar ou outra área.</li>
-            <li><strong>Altura pelo barômetro:</strong> a pressão do ar cai cerca de 0.12 hPa por metro (cerca de 0.04 hPa por pé) de altura. Comparar a pressão agora com a pressão na sua vaga dá a diferença de altura, mostrada em metros (pés nos EUA, na Libéria e em Mianmar) e em andares aproximados (cerca de 3 m ou 10 pés cada). O tempo muda a pressão do ar devagar, então leituras feitas com muitas horas de diferença são aproximadas.</li>
-            <li><strong>Sua nota:</strong> o andar e a vaga que você digitou são mostrados de volta para você.</li>
+            <li><strong>Impressão digital do Wi-Fi:</strong> na sua vaga, o app registra os pontos de acesso Wi-Fi próximos (BSSIDs) e seus níveis de sinal (dBm). Na volta, ele conta quantos ainda são detectados e como os níveis mudaram. Uma boa correspondência significa que você provavelmente está perto da vaga; nenhuma correspondência costuma indicar outro andar ou outra área.</li>
+            <li><strong>Altura pelo barômetro:</strong> a pressão do ar cai cerca de 0,12 hPa por metro de altura (cerca de 0,04 hPa por pé). Comparar a pressão atual com a da sua vaga dá a diferença de altura, mostrada em metros (em pés nos EUA, na Libéria e em Mianmar) e em andares aproximados (cerca de 3 m ou 10 pés cada). O clima muda a pressão do ar aos poucos, então leituras feitas com muitas horas de diferença são aproximadas.</li>
+            <li><strong>Sua nota:</strong> o andar e a vaga que você digitou são mostrados a você.</li>
             <li>Se o estacionamento não tiver Wi-Fi ou o seu celular não tiver barômetro, o app avisa em vez de adivinhar.</li>
         </ul>
 
 
         <h3>👑 PARTE 3: PRO (pelo Google Play)</h3>
-        <p>O Outside Map &amp; AR é grátis. O Underground Parking Radar faz parte do Pro:</p>
+        <p>"Mapa externo e AR" é grátis. O radar de estacionamento subterrâneo faz parte do Pro:</p>
         <ul>
-            <li>O Pro é um pagamento único, para sempre, pelo Google Play, sem assinatura. O preço é mostrado pelo Google Play na hora do pagamento.</li>
-            <li>As compras são restauradas automaticamente ao reinstalar (ou toque em Restore na tela do Pro).</li>
-            <li>Se você assinou antes, pode gerenciar ou cancelar no Google Play › Payments &amp; subscriptions.</li>
+            <li>O Pro é um pagamento único e vitalício pelo Google Play, sem assinatura. O preço é mostrado pelo Google Play na hora de pagar.</li>
+            <li>As compras são restauradas automaticamente ao reinstalar (ou toque em Restaurar na tela do Pro).</li>
+            <li>Se você já assinou antes, pode gerenciar ou cancelar a assinatura em Google Play › Pagamentos e assinaturas.</li>
         </ul>
 
-        <h3>ℹ️ PARTE 4: SOBRE E INFORMAÇÕES DO APP (VERSÃO 2.15)</h3>
+        <h3>ℹ️ PARTE 4: SOBRE O APP (VERSÃO 2.16)</h3>
         <ul>
             <li><strong>Nome do app:</strong> Car Finder</li>
-            <li><strong>Versão:</strong> 2.15 (Build 27)</li>
-            <li><strong>Target SDK:</strong> Android 16, API 36 (otimizado para tela inteira)</li>
-            <li><strong>Módulos principais:</strong> Outside Map &amp; AR Compass, Underground Parking Radar (impressão digital de Wi-Fi + verificação do andar por barômetro), rastreamento de azimute por fusão de sensores, bússola com correção de curso por GPS, aviso de perturbação magnética, travamento por centroide de GPS ponderado de 5 s, regra de caminhar 10 m (33 pés) com tela calma e guia de campo no app.</li>
-            <li><strong>Publicado por:</strong> AppStack Studio</li>
+            <li><strong>Versão:</strong> 2.16 (compilação 28)</li>
+            <li><strong>SDK de destino:</strong> Android 16, API 36 (otimizado para tela de ponta a ponta)</li>
+            <li><strong>Módulos principais:</strong> mapa externo e bússola AR, radar de estacionamento subterrâneo (impressão digital do Wi-Fi + verificação do andar pelo barômetro), rastreamento de azimute por fusão de sensores, bússola corrigida pelo rumo do GPS, aviso de interferência magnética, fixação por centroide de GPS ponderado de 5 s, regra de se afastar 10 m (33 pés) e guia de campo no app.</li>
+            <li><strong>Desenvolvedor:</strong> AppStack Studio</li>
             <li><strong>Suporte:</strong> appstack1966@gmail.com</li>
         </ul>
 
         <h3>⚠️ PARTE 5: AVISO IMPORTANTE — PERGUNTAS FREQUENTES SOBRE DIFERENÇAS DE SINAL</h3>
-        <p>Os celulares não são todos iguais, então o Car Finder pode se comportar um pouco diferente de um celular para outro:</p>
+        <p>Os celulares não são todos iguais, então o Car Finder pode se comportar de forma um pouco diferente de um celular para outro:</p>
         <p><strong>1. Precisão do GPS (o fator hardware)</strong></p>
         <ul>
-            <li>Celulares premium geralmente têm chips e antenas de GPS melhores, e alguns usam duas frequências de GPS. Celulares básicos podem ser vários metros menos precisos, especialmente entre prédios altos ou sob árvores.</li>
-            <li>Em ambientes fechados e no subsolo, o GPS é fraco ou inexistente. É por isso que o Underground Radar usa Wi-Fi e pressão do ar.</li>
-            <li>O valor '±' mostrado ao marcar o seu carro (metros, ou pés nos EUA, na Libéria e em Mianmar) é a precisão que o seu celular informou para aquele local.</li>
+            <li>Celulares premium costumam ter chips de GPS e antenas melhores, e alguns usam duas frequências de GPS. Celulares básicos podem ser vários metros menos precisos, principalmente entre prédios altos ou embaixo de árvores.</li>
+            <li>Em locais fechados e no subsolo, o GPS é fraco ou inexistente. Por isso o radar subterrâneo usa o Wi-Fi e a pressão do ar.</li>
+            <li>O valor '±' mostrado ao marcar o carro (em metros, ou em pés nos EUA, na Libéria e em Mianmar) é a precisão que o seu celular informou para aquele lugar.</li>
         </ul>
         <p><strong>2. Bússola e direção (o fator sensor)</strong></p>
         <ul>
-            <li>A seta usa a bússola (magnetômetro) e os sensores de movimento do seu celular. Celulares topo de linha calibram a bússola continuamente; os outros podem desviar.</li>
-            <li>Metais como carros, torres de eletricidade e estruturas de aço podem desviar a bússola. O Car Finder avisa você e corrige a seta pela direção do seu deslocamento pelo GPS enquanto você anda.</li>
+            <li>A seta usa a bússola (magnetômetro) e os sensores de movimento do seu celular. Celulares avançados calibram a bússola continuamente; em outros ela pode se desviar.</li>
+            <li>Metais como carros, torres de eletricidade e estruturas de aço podem desviar a bússola. O Car Finder avisa e corrige a seta com a direção do seu deslocamento pelo GPS enquanto você anda.</li>
             <li>Se a seta ainda parecer errada, mova o celular em forma de 8, longe de metais, para recalibrar a bússola.</li>
         </ul>
-        <p>Use os recursos e as várias medidas deste app apenas como um guia geral.</p>
+        <p>Use os recursos e as várias medições deste app apenas como um guia geral.</p>
 
         <h3>📚 ARTIGOS E GUIAS</h3>
         <ul style="list-style: none; padding: 0;">
@@ -237,20 +238,14 @@
         </ul>
     </div>
 
+    <h2>Vídeo de apresentação</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/car-finder/pt-car-finder-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/car-finder/pt-car-finder-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galeria de capturas de tela do app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/car-finder/pt-map-ar.jpg" alt="Outside Map &amp; AR">
-            <p><strong>1. Outside Map &amp; AR</strong><br>Marque o seu carro estacionado; a bússola e a distância guiam você de volta.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/car-finder/pt-radar.jpg" alt="Underground Radar">
-            <p><strong>2. Underground Radar</strong><br>Verificação do estacionamento: sua nota de andar, altura e correspondência de Wi-Fi.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/car-finder/pt-manual.jpg" alt="Manual do usuário">
-            <p><strong>3. User Manual</strong><br>Guia de campo completo no app.</p>
-        </div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-finder/pt-map-ar.jpg" alt="Mapa externo e AR"><p><strong>1. Mapa externo e AR</strong><br>Marque o seu carro estacionado; a bússola e a distância guiam você de volta.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-finder/pt-radar.jpg" alt="Radar de estacionamento subterrâneo"><p><strong>2. Radar subterrâneo</strong><br>Verificação do estacionamento: sua nota de andar, altura e correspondência de Wi-Fi.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-finder/pt-manual.jpg" alt="Manual do usuário"><p><strong>3. Manual</strong><br>Guia de campo completo no app.</p></div>
     </div>
 
     <div class="footer">

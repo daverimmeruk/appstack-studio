@@ -19,6 +19,7 @@
         .rival-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         .rival-table th, .rival-table td { border: 1px solid #444; padding: 10px; text-align: left; }
         .rival-table th { background: #262626; color: #00FF99; }
+        @media (max-width: 480px) { .rival-table th, .rival-table td { padding: 6px 3px; font-size: 13px; } }
         .banner-img { width: 100%; height: auto; border-radius: 8px; margin: 20px 0; border: 1px solid #333; }
         .btn { display: inline-block; background-color: #2A2A2A; color: #00FF99; border: 1px solid #00FF99; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin: 4px; }
         .btn:hover { background-color: #00FF99; color: #000; }
@@ -104,8 +105,8 @@
     </script>
     <h1>🚗 Car Finder — Guía de campo completa</h1>
     <p class="intl" style="font-weight:bold; margin:6px 0 10px;">🌍 Versión internacional</p>
-    <p class="app-lang-note">La app está en inglés. Los nombres de botones y pestañas se muestran aquí en inglés, tal como los verás en la app.</p>
-    <img src="https://daverimmeruk.github.io/appstack-studio/car-finder/car-finder-feature-banner.png" alt="Banner de Car Finder" class="banner-img">
+    <p class="app-lang-note">Esta app está en español: pon tu teléfono, o solo esta app, en español (Ajustes › Aplicaciones › Car Finder › Idioma). Los nombres de los botones y de las pantallas aparecen aquí tal como los ves en la app.</p>
+    <img src="https://daverimmeruk.github.io/appstack-studio/car-finder/es-car-finder-feature-banner.png" alt="Banner de Car Finder" class="banner-img">
     <p><a href="https://daverimmeruk.github.io/appstack-studio/es/index.html">&larr; Volver a AppStack Studio</a></p>
     <div class="btn-group">
         <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.carfinder&amp;hl=es" class="btn">▶️ Disponible en Google Play</a>
@@ -121,7 +122,7 @@
         <ul>
             <li><strong>Comprobación subterránea con Wi-Fi y barómetro:</strong> Donde el GPS normal falla bajo tierra, Car Finder compara las redes Wi-Fi y la presión del aire en tu plaza con lecturas nuevas, y te dice si estás más arriba o más abajo que tu coche y cuánto coincide el Wi-Fi con tu plaza.</li>
             <li><strong>Brújula AR que se autocorrige:</strong> La mira verde brillante, el aviso de perturbación magnética y la corrección automática de rumbo por GPS mantienen la flecha en el camino.</li>
-            <li><strong>Mapa y AR al aire libre incluidos:</strong> El mapa y AR al aire libre y la guía de campo dentro de la app funcionan sin Pro.</li>
+            <li><strong>Mapa exterior y AR incluidos:</strong> Mapa exterior y AR y la guía de campo dentro de la app funcionan sin Pro.</li>
         </ul>
 
         <table class="rival-table">
@@ -141,7 +142,7 @@
                 <td><strong>Radar de barrido táctico y mira</strong></td>
             </tr>
             <tr>
-                <td>Mapa y AR al aire libre (básico)</td>
+                <td>Mapa exterior y AR</td>
                 <td>De uso general, no hechas para encontrar tu coche</td>
                 <td><strong>Limpio, rápido y dedicado</strong></td>
             </tr>
@@ -151,82 +152,82 @@
     <div class="section-box" style="margin-top: 20px;">
         <h2>📖 Car Finder — Guía de campo completa</h2>
         <p>🌍 Versión internacional</p>
-        <p>Instrucciones completas paso a paso y explicaciones técnicas de la telemetría de Car Finder.</p>
+        <p>Instrucciones completas paso a paso y explicaciones técnicas de las mediciones de Car Finder.</p>
 
-        <h3>🗺️ PARTE 1: Aparcamiento al aire libre y brújula AR del mapa (GRATIS)</h3>
+        <h3>🗺️ PARTE 1: Aparcamiento exterior y mapa con brújula AR (GRATIS)</h3>
         <p>Marca la ubicación de tu coche cuando aparques al aire libre y vuelve a él fácilmente:</p>
         <ul>
-            <li><strong>1. Estado inicial:</strong> La aguja de la brújula se queda fija mirando al frente, a 0°, con '📍 Ready to Mark Location' hasta que marcas tu lugar.</li>
-            <li><strong>2. Marcar la ubicación:</strong> Toca '📍 Mark Parked Car Here' y sostén el teléfono quieto durante la cuenta atrás de 5 segundos del satélite para fijar tu lugar. Los toques extra durante la cuenta atrás se ignoran. Si ya hay un coche guardado y estás bien lejos de él, la app pregunta antes de reemplazarlo, así que un toque accidental no puede hacerte perder tu coche.</li>
-            <li><strong>3. La regla de alejarse 10 m (unos 33 pies):</strong> Mientras estés a menos de 10 m (unos 33 pies) de tu vehículo, la aguja se queda fija y muestra '🚶 Walk away to begin live tracking' (sin instrucciones de giro). Así la pantalla se mantiene tranquila hasta que te alejas.</li>
-            <li><strong>4. Seguimiento en vivo:</strong> Cuando te alejas más de 10 m (unos 33 pies), la aguja de la brújula AR de 360° se activa y te guía con la distancia en vivo (p. ej. 🚗 35 m; en EE. UU., Liberia y Myanmar muestra pies y millas, p. ej. 🚗 115 ft) e indicaciones de giro. Sostén el teléfono plano o inclinado hacia ti, con la parte superior apuntando hacia donde caminas.</li>
-            <li><strong>5. Brújula que se autocorrige:</strong> Los coches, las torres eléctricas y otros metales pueden desorientar la brújula de un teléfono. Si ocurre, verás un mensaje ámbar '⚠️ Compass disturbed by metal': sigue caminando a un paso normal y la flecha se corrige sola en unos segundos con la dirección de tu desplazamiento según el GPS.</li>
-            <li><strong>6. Línea de visión AR y ubicación encontrada:</strong> Gira el teléfono hasta que la línea de estado se ponga verde ('🟢 Pointing at your car' y '🎯 Car is straight ahead: walk forward'). Cuando vuelves a menos de 3 m (unos 10 pies), muestra '😊 Car's location found!'.</li>
-            <li><strong>7. Terminado / Reiniciar:</strong> Toca '🔄 Reset Car's Location' para borrar los estados del mapa y del radar subterráneo y volver a la espera limpia. La app pregunta primero, así que un toque accidental no puede hacerte perder tu coche.</li>
+            <li><strong>1. Estado inicial:</strong> la aguja de la brújula se queda fija mirando al frente, a 0°, con '📍 Listo para marcar la ubicación' hasta que marques tu lugar.</li>
+            <li><strong>2. Marcar la ubicación:</strong> toca '📍 Marcar coche aparcado aquí' y sostén el teléfono quieto durante la cuenta atrás de satélite de 5 segundos para fijar tu lugar. Los toques extra durante la cuenta atrás se ignoran. Si ya hay un coche guardado y estás bastante lejos de él, la app pregunta antes de reemplazarlo, así que un toque accidental no puede hacerte perder el coche.</li>
+            <li><strong>3. La regla de alejarse 10 m (unos 33 pies):</strong> mientras estés a menos de 10 m (unos 33 pies) de tu vehículo, la aguja se queda fija y muestra '🚶 Aléjate para iniciar el seguimiento en vivo' (sin indicaciones de giro). Así la pantalla se mantiene tranquila hasta que te vas.</li>
+            <li><strong>4. Seguimiento en vivo:</strong> cuando te alejas más de 10 m (unos 33 pies), la aguja de la brújula AR de 360° se activa y te guía con la distancia en vivo (p. ej. 🚗 35 m; en EE. UU., Liberia y Myanmar muestra pies y millas, p. ej. 🚗 115 ft) e indicaciones de giro. Sostén el teléfono plano o inclinado hacia ti, con la parte superior apuntando hacia donde caminas.</li>
+            <li><strong>5. Brújula que se autocorrige:</strong> los coches, las torres eléctricas y otros metales pueden desorientar la brújula de un teléfono. Si ocurre, verás un mensaje ámbar '⚠️ Metal altera la brújula': sigue caminando a paso normal y la flecha se corrige sola en unos segundos con tu dirección de avance según el GPS.</li>
+            <li><strong>6. Línea de visión AR y ubicación encontrada:</strong> gira el teléfono hasta que la línea de estado se ponga en verde ('🟢 Apuntando a tu coche' y '🎯 El coche está justo enfrente: avanza'). Al volver a menos de 3 m (unos 10 pies), muestra '😊 ¡Ubicación del coche encontrada!'.</li>
+            <li><strong>7. Terminado / Restablecer:</strong> toca '🔄 Restablecer ubicación del coche' para borrar los datos del mapa y del radar subterráneo y volver al modo de espera. La app pregunta primero, así que un toque accidental no puede hacerte perder el coche.</li>
         </ul>
 
-        <h3>⚙️ Cómo funciona la función de mapa y AR al aire libre</h3>
+        <h3>⚙️ Cómo funciona Mapa exterior y AR</h3>
         <ul>
-            <li><strong>Motor de OpenStreetMap (OSM):</strong> Dibuja mapas de calles nítidos en todo el mundo sin depender de APIs de mapas propietarias.</li>
-            <li><strong>Fijación de coordenadas GPS:</strong> Captura la latitud y la longitud con el GPS del dispositivo y la triangulación de red.</li>
-            <li><strong>Cálculo de rumbo y vector:</strong> Calcula continuamente la distancia geodésica y el rumbo entre tu posición GPS en vivo y las coordenadas donde aparcaste.</li>
-            <li><strong>Fusión de sensores y seguimiento del acimut:</strong> Usa los vectores de rotación del dispositivo y un filtro de paso bajo para calcular el rumbo exacto de tu teléfono respecto al norte verdadero, lo que da un giro suave y sin saltos de la flecha de la brújula y una alineación AR de línea de visión estable.</li>
-            <li><strong>Corrección de rumbo por GPS:</strong> Mientras caminas, la dirección de tu desplazamiento según el GPS se compara con la brújula del teléfono. Cualquier error causado por metal cercano se mide y se quita de la flecha automáticamente.</li>
-            <li><strong>Detección de perturbaciones magnéticas:</strong> La app compara el campo magnético que mide tu teléfono con el campo esperado para tu ubicación, y te avisa cuando hay metal cerca afectando a la brújula.</li>
+            <li><strong>Motor OpenStreetMap (OSM):</strong> muestra mapas de calles nítidos de todo el mundo sin depender de API de mapas propietarias.</li>
+            <li><strong>Fijación de coordenadas GPS:</strong> obtiene la latitud y la longitud con el GPS del teléfono y la triangulación de redes.</li>
+            <li><strong>Cálculo de rumbo y vector:</strong> calcula de forma continua la distancia geodésica y el rumbo entre tu posición GPS en vivo y las coordenadas del coche aparcado.</li>
+            <li><strong>Fusión de sensores y seguimiento de azimut:</strong> usa los vectores de rotación del dispositivo y un filtro de paso bajo para calcular el rumbo exacto de tu teléfono respecto al norte verdadero, para que la flecha de la brújula gire con suavidad y sin temblores y la línea de visión AR quede alineada.</li>
+            <li><strong>Corrección con el rumbo GPS:</strong> mientras caminas, tu dirección de avance según el GPS se compara con la brújula del teléfono. Cualquier error causado por metales cercanos se mide y se elimina de la flecha automáticamente.</li>
+            <li><strong>Detección de perturbaciones magnéticas:</strong> la app compara el campo magnético que mide tu teléfono con el esperado en tu ubicación y te avisa cuando un metal cercano afecta a la brújula.</li>
         </ul>
 
         <h3>📡 PARTE 2: 🅿️ Radar de aparcamiento SUBTERRÁNEO (PRO)</h3>
         <p>Encuentra el camino de vuelta en aparcamientos de varias plantas o subterráneos, donde el GPS suele fallar:</p>
         <ul>
-            <li><strong>1. Marcar la plaza:</strong> Cuando aparques, abre esta pestaña y toca '📍 Mark Parked Car Here'. Escribe tu planta y el número de plaza si quieres (p. ej. Level B2, bay 47).</li>
+            <li><strong>1. Marcar la plaza:</strong> cuando aparques, abre esta pestaña y toca '📍 Marcar coche aparcado aquí'. Escribe tu planta y el número de plaza si quieres (p. ej. planta B2, plaza 47).</li>
             <li><strong>2. Qué se guarda:</strong> las redes Wi-Fi que ve tu teléfono en la plaza, la presión del aire (si tu teléfono tiene barómetro) y tu nota, más una posición GPS si hay una disponible.</li>
-            <li><strong>3. Al volver:</strong> Toca 'Start Radar Scan'. La app compara lecturas nuevas con las guardadas y te dice si estás más arriba o más abajo que tu coche (en metros, o en pies en EE. UU., Liberia y Myanmar, más plantas aproximadas) y cuánto coincide el Wi-Fi con tu plaza.</li>
+            <li><strong>3. Al volver:</strong> toca 'Iniciar escaneo de radar'. La app compara lecturas nuevas con las guardadas y te dice si estás más arriba o más abajo que tu coche (en metros, o en pies en EE. UU., Liberia y Myanmar, más las plantas aproximadas) y cuánto coincide el Wi-Fi con tu plaza.</li>
             <li>4. La flecha de la brújula y la distancia usan el GPS, que no es fiable bajo tierra: en interiores, confía más en la planta y en la coincidencia del Wi-Fi.</li>
-            <li><strong>5. Terminado:</strong> toca '🔄 Reset Car's Location' cuando estés de vuelta en tu coche.</li>
+            <li><strong>5. Terminado:</strong> toca '🔄 Restablecer ubicación del coche' cuando estés de vuelta en tu coche.</li>
         </ul>
 
         <h3>⚙️ Cómo funciona la función subterránea / de varias plantas</h3>
         <ul>
-            <li><strong>Huella Wi-Fi:</strong> en tu plaza la app registra los puntos de acceso Wi-Fi cercanos (BSSID) y sus niveles de señal (dBm). Al volver cuenta cuántos se siguen oyendo y cómo cambiaron sus niveles. Una coincidencia cercana significa que probablemente estás cerca de tu plaza; si no hay coincidencia, normalmente es otra planta u otra zona.</li>
-            <li><strong>Altura por barómetro:</strong> la presión del aire baja unos 0.12 hPa por metro (unos 0.04 hPa por pie) de altura. Comparar la presión de ahora con la de tu plaza da la diferencia de altura, que se muestra en metros (pies en EE. UU., Liberia y Myanmar) y plantas aproximadas (unos 3 m o 10 pies cada una). El tiempo cambia poco a poco la presión del aire, así que las lecturas tomadas con muchas horas de diferencia son aproximadas.</li>
-            <li><strong>Tu nota:</strong> la planta y la plaza que escribiste se te muestran de nuevo.</li>
-            <li>Si el aparcamiento no tiene Wi-Fi o tu teléfono no tiene barómetro, la app lo dice en lugar de adivinar.</li>
+            <li><strong>Huella Wi-Fi:</strong> en tu plaza, la app registra los puntos de acceso Wi-Fi cercanos (BSSID) y sus niveles de señal (dBm). Al volver, cuenta cuántos se siguen detectando y cómo han cambiado sus niveles. Si coinciden mucho, probablemente estás cerca de tu plaza; si no coinciden, suele ser otra planta u otra zona.</li>
+            <li><strong>Altura con barómetro:</strong> la presión del aire baja unos 0,12 hPa por metro de altura (unos 0,04 hPa por pie). Al comparar la presión actual con la de tu plaza se obtiene la diferencia de altura, en metros (en pies en EE. UU., Liberia y Myanmar) y en plantas aproximadas (de unos 3 m o 10 pies cada una). El tiempo cambia lentamente la presión del aire, así que las lecturas tomadas con muchas horas de diferencia son aproximadas.</li>
+            <li><strong>Tu nota:</strong> se te muestran la planta y la plaza que escribiste.</li>
+            <li>Si el aparcamiento no tiene Wi-Fi o tu teléfono no tiene barómetro, la app lo dice en vez de adivinar.</li>
         </ul>
 
 
         <h3>👑 PARTE 3: PRO (mediante Google Play)</h3>
-        <p>El mapa y AR al aire libre es gratis. El radar de aparcamiento subterráneo es parte de Pro:</p>
+        <p>«Mapa exterior y AR» es gratis. El radar de aparcamiento subterráneo es parte de Pro:</p>
         <ul>
-            <li>Pro es un solo pago para siempre a través de Google Play, sin suscripción. Google Play muestra el precio al pagar.</li>
-            <li>Las compras se restauran automáticamente al reinstalar (o toca Restore en la pantalla de Pro).</li>
-            <li>Si te suscribiste antes, puedes gestionarlo o cancelarlo en Google Play › Payments &amp; subscriptions.</li>
+            <li>Pro es un solo pago de por vida a través de Google Play, sin suscripción. Google Play muestra el precio al pagar.</li>
+            <li>Las compras se restauran automáticamente al reinstalar (o toca Restaurar en la pantalla Pro).</li>
+            <li>Si te suscribiste antes, puedes gestionar o cancelar la suscripción en Google Play › Pagos y suscripciones.</li>
         </ul>
 
-        <h3>ℹ️ PARTE 4: ACERCA DE Y DATOS DE LA APP (VERSIÓN 2.15)</h3>
+        <h3>ℹ️ PARTE 4: ACERCA DE LA APP (VERSIÓN 2.16)</h3>
         <ul>
             <li><strong>Nombre de la app:</strong> Car Finder</li>
-            <li><strong>Versión:</strong> 2.15 (Build 27)</li>
-            <li><strong>Target SDK:</strong> Android 16, API 36 (optimizado para pantalla completa)</li>
-            <li><strong>Módulos principales:</strong> Mapa y brújula AR al aire libre, radar de aparcamiento subterráneo (huella Wi-Fi + comprobación de planta por barómetro), seguimiento de acimut con fusión de sensores, brújula con corrección de rumbo por GPS, aviso de perturbación magnética, fijación de centroide GPS ponderado de 5 s, regla tranquila de alejarse 10 m (33 ft) y guía de campo dentro de la app.</li>
+            <li><strong>Versión:</strong> 2.16 (compilación 28)</li>
+            <li><strong>SDK de destino:</strong> Android 16, API 36 (optimizado para pantalla de borde a borde)</li>
+            <li><strong>Módulos principales:</strong> mapa exterior y brújula AR, radar de aparcamiento subterráneo (huella Wi-Fi + comprobación de planta con barómetro), seguimiento de azimut por fusión de sensores, brújula corregida con el rumbo GPS, aviso de perturbación magnética, fijación por centroide GPS ponderado de 5 s, regla de alejarse 10 m (33 pies) y guía de campo en la app.</li>
             <li><strong>Editor:</strong> AppStack Studio</li>
-            <li><strong>Soporte:</strong> appstack1966@gmail.com</li>
+            <li><strong>Asistencia:</strong> appstack1966@gmail.com</li>
         </ul>
 
-        <h3>⚠️ PARTE 5: AVISO IMPORTANTE — PREGUNTAS FRECUENTES SOBRE DISCREPANCIAS DE SEÑAL</h3>
+        <h3>⚠️ PARTE 5: AVISO IMPORTANTE — PREGUNTAS FRECUENTES SOBRE DIFERENCIAS DE SEÑAL</h3>
         <p>Los teléfonos no son todos iguales, así que Car Finder puede comportarse de forma algo distinta de un teléfono a otro:</p>
-        <p><strong>1. Precisión del GPS (el factor del hardware)</strong></p>
+        <p><strong>1. Precisión del GPS (el factor hardware)</strong></p>
         <ul>
-            <li>Los teléfonos de gama alta suelen tener mejores chips y antenas GPS, y algunos usan dos frecuencias GPS. Los teléfonos económicos pueden ser varios metros menos precisos, sobre todo entre edificios altos o bajo los árboles.</li>
-            <li>En interiores y bajo tierra, el GPS es débil o no hay. Por eso el radar subterráneo usa Wi-Fi y presión del aire en su lugar.</li>
-            <li>La cifra '±' que se muestra al marcar tu coche (metros, o pies en EE. UU., Liberia y Myanmar) es la precisión que informó tu teléfono para ese lugar.</li>
+            <li>Los teléfonos de gama alta suelen tener mejores chips GPS y antenas, y algunos usan dos frecuencias GPS. Los económicos pueden ser varios metros menos precisos, sobre todo entre edificios altos o bajo los árboles.</li>
+            <li>En interiores y bajo tierra, el GPS es débil o no hay. Por eso el radar subterráneo usa el Wi-Fi y la presión del aire.</li>
+            <li>La cifra '±' que aparece al marcar tu coche (en metros, o en pies en EE. UU., Liberia y Myanmar) es la precisión que indicó tu teléfono para ese lugar.</li>
         </ul>
-        <p><strong>2. Brújula y dirección (el factor de los sensores)</strong></p>
+        <p><strong>2. Brújula y dirección (el factor sensor)</strong></p>
         <ul>
-            <li>La flecha usa la brújula (magnetómetro) y los sensores de movimiento de tu teléfono. Los teléfonos de gama alta calibran su brújula continuamente; otros pueden desviarse.</li>
-            <li>El metal, como los coches, las torres eléctricas y las estructuras de acero, puede desviar la brújula. Car Finder te avisa y corrige la flecha con la dirección de tu desplazamiento según el GPS mientras caminas.</li>
-            <li>Si la flecha sigue pareciendo incorrecta, mueve el teléfono en forma de 8 lejos de objetos metálicos para recalibrar la brújula.</li>
+            <li>La flecha usa la brújula (magnetómetro) y los sensores de movimiento de tu teléfono. Los teléfonos de gama alta calibran la brújula continuamente; en otros puede desviarse.</li>
+            <li>Los metales, como coches, torres eléctricas y estructuras de acero, pueden desviar la brújula. Car Finder te avisa y corrige la flecha con tu dirección de avance según el GPS mientras caminas.</li>
+            <li>Si la flecha sigue pareciendo incorrecta, mueve el teléfono en forma de 8 lejos de metales para recalibrar la brújula.</li>
         </ul>
-        <p>Usa las funciones y las distintas métricas de esta app solo como una guía en conjunto.</p>
+        <p>Usa las funciones y las distintas mediciones de esta app solo como una guía de conjunto.</p>
 
         <h3>📚 ARTÍCULOS Y GUÍAS</h3>
         <ul style="list-style: none; padding: 0;">
@@ -237,20 +238,14 @@
         </ul>
     </div>
 
+    <h2>Vídeo de presentación</h2>
+    <video controls preload="none" playsinline poster="https://daverimmeruk.github.io/appstack-studio/car-finder/es-car-finder-presentation.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid #233554; background: #0A192F;"><source src="https://daverimmeruk.github.io/appstack-studio/car-finder/es-car-finder-presentation.mp4" type="video/mp4"></video>
+
     <h2>Galería de capturas de la app</h2>
     <div class="screenshot-grid">
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/car-finder/es-map-ar.jpg" alt="Outside Map &amp; AR">
-            <p><strong>1. Outside Map &amp; AR</strong><br>Marca tu coche aparcado; la brújula y la distancia te guían de vuelta.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/car-finder/es-radar.jpg" alt="Underground Radar">
-            <p><strong>2. Underground Radar</strong><br>Comprobación del aparcamiento: tu nota de planta, la altura y la coincidencia del Wi-Fi.</p>
-        </div>
-        <div class="screenshot-card">
-            <img src="https://daverimmeruk.github.io/appstack-studio/car-finder/es-manual.jpg" alt="Manual de usuario">
-            <p><strong>3. User Manual</strong><br>Guía de campo completa dentro de la app.</p>
-        </div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-finder/es-map-ar.jpg" alt="Mapa exterior y AR"><p><strong>1. Mapa exterior y AR</strong><br>Marca tu coche aparcado; la brújula y la distancia te guían de vuelta.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-finder/es-radar.jpg" alt="Radar de aparcamiento subterráneo"><p><strong>2. Radar subterráneo</strong><br>Comprobación del aparcamiento: tu nota de planta, la altura y la coincidencia del Wi-Fi.</p></div>
+        <div class="screenshot-card"><img src="https://daverimmeruk.github.io/appstack-studio/car-finder/es-manual.jpg" alt="Manual de usuario"><p><strong>3. Manual</strong><br>Guía de campo completa dentro de la app.</p></div>
     </div>
 
     <div class="footer">
