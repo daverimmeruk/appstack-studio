@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perché un'app occupa molto più del suo download? — AppStack Studio</title>
+    <meta name="description" content="Un&#x27;app da 50 MB può occupare 500 MB sul telefono. La differenza tra dimensione del download, dimensione installata, dati e cache, e che cosa puoi cancellare senza rischi.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Why Is an App So Much Bigger Than Its Download Size?">
+    <meta property="og:description" content="An app listed at 50 MB can take 500 MB on your phone. Learn the difference between download size, installed size, data and cache, and what you can safely clear.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Why Is an App So Much Bigger Than Its Download Size?",
+  "description": "An app listed at 50 MB can take 500 MB on your phone. Learn the difference between download size, installed size, data and cache, and what you can safely clear.",
+  "datePublished": "2026-12-28",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/why-is-an-app-bigger-than-its-download-size.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "App-Cleaner Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.appcleanerbuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/why-is-an-app-bigger-than-its-download-size.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/it/articles/why-is-an-app-bigger-than-its-download-size.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 Italiano ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/why-is-an-app-bigger-than-its-download-size.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/why-is-an-app-bigger-than-its-download-size.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/why-is-an-app-bigger-than-its-download-size.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/why-is-an-app-bigger-than-its-download-size.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/why-is-an-app-bigger-than-its-download-size.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/why-is-an-app-bigger-than-its-download-size.html" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/why-is-an-app-bigger-than-its-download-size.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/why-is-an-app-bigger-than-its-download-size.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/why-is-an-app-bigger-than-its-download-size.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/why-is-an-app-bigger-than-its-download-size.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/why-is-an-app-bigger-than-its-download-size.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/why-is-an-app-bigger-than-its-download-size.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/why-is-an-app-bigger-than-its-download-size.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "it";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/why-is-an-app-bigger-than-its-download-size.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/why-is-an-app-bigger-than-its-download-size.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/why-is-an-app-bigger-than-its-download-size.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/why-is-an-app-bigger-than-its-download-size.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/why-is-an-app-bigger-than-its-download-size.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/why-is-an-app-bigger-than-its-download-size.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/why-is-an-app-bigger-than-its-download-size.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/why-is-an-app-bigger-than-its-download-size.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/why-is-an-app-bigger-than-its-download-size.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/why-is-an-app-bigger-than-its-download-size.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/why-is-an-app-bigger-than-its-download-size.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/why-is-an-app-bigger-than-its-download-size.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/why-is-an-app-bigger-than-its-download-size.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+
+    <header>
+        <h1>Perché un'app occupa molto più del suo download?</h1>
+        <p>Un'app da 50 MB può occupare 500 MB sul telefono. La differenza tra dimensione del download, dimensione installata, dati e cache, e che cosa puoi cancellare senza rischi.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/it/index.html">🏠 Home dello studio</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/it/app-cleaner-buddy/index.html">App-Cleaner Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.appcleanerbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>La dimensione del download è solo l'inizio</h2>
+<p>Google Play mostra una dimensione del download per ogni app. Dopo averla installata e usata per un po', la stessa app può occupare molte volte tanto sul telefono. È normale e dipende da come le app vengono compresse, installate e usate.</p>
+<h2>Le quattro parti della dimensione di un'app</h2>
+<ul>
+<li><strong>Dimensione del download.</strong> Le app si scaricano compresse e Google Play invia solo le parti che servono al tuo telefono. È il valore più piccolo.</li>
+<li><strong>App installata.</strong> Una volta installata, l'app viene decompressa e Android può prepararne alcune parti per farla partire più in fretta. L'app in sé è di solito più grande del download.</li>
+<li><strong>Dati.</strong> Tutto ciò che l'app salva mentre la usi: account, impostazioni, messaggi, download offline, livelli dei giochi, mappe e altro. Spesso diventa la parte più grande.</li>
+<li><strong>Cache.</strong> Copie temporanee di immagini, video e pagine, conservate perché l'app si apra più in fretta. In molte schermate Android la conta tra i dati dell'app.</li>
+</ul>
+<p>La schermata Info app di Android, in Spazio di archiviazione, mostra queste parti per ogni app (i nomi esatti cambiano da telefono a telefono).</p>
+<h2>Perché alcune app crescono così tanto</h2>
+<ul>
+<li><strong>Le app di messaggistica</strong> conservano foto, video e messaggi vocali delle tue conversazioni.</li>
+<li><strong>I social e le app video</strong> accumulano grandi cache di immagini e clip.</li>
+<li><strong>Le app di streaming</strong> conservano i download offline.</li>
+<li><strong>I giochi</strong> spesso scaricano altri contenuti dopo la prima installazione.</li>
+<li><strong>Le app di navigazione</strong> possono conservare mappe offline.</li>
+<li><strong>Gli aggiornamenti</strong> aggiungono funzioni, quindi l'app stessa cresce nel tempo.</li>
+</ul>
+<h2>Che cosa puoi cancellare senza rischi</h2>
+<ul>
+<li><strong>Cache:</strong> in Info app, in Spazio di archiviazione, tocca Svuota cache. Account e impostazioni restano. L'app ricrea la cache mentre la usi, quindi una parte tornerà.</li>
+<li><strong>Contenuti offline:</strong> rimuovili dentro l'app (per esempio dal suo elenco dei download), così scegli tu che cosa togliere.</li>
+<li><strong>Cancella spazio di archiviazione / Cancella dati:</strong> elimina tutto ciò che l'app ha salvato, compresi accessi e file offline. Usalo solo se ti va bene configurare di nuovo l'app.</li>
+<li><strong>Archivia</strong> (versioni recenti di Android) rimuove l'app e la sua cache ma conserva dati e accessi.</li>
+</ul>
+<h2>Confronta le app in base a quanto ti servono</h2>
+<p>Un'app grande non è un problema se la usi ogni giorno. Un'app di navigazione con mappe offline, o un'app di messaggistica con anni di foto di famiglia, merita il suo spazio. Quelle da guardare sono le app grandi che apri di rado: occupano lo stesso spazio ma ti danno poco. Confrontare la dimensione con l'uso reale di ogni app è un modo rapido per decidere.</p>
+<h2>Come aiuta App-Cleaner Buddy</h2>
+<p>App-Cleaner Buddy mostra la dimensione di ogni app con i dati di Android:</p>
+<ul>
+<li><strong>La scheda App</strong> elenca tutte le app del cassetto delle app. Ordina per Totale, Poco usate, Dati o Cache. App = l'app in sé. Dati = tutto ciò che ha salvato, compresa la cache. Cache = file che può scaricare o creare di nuovo.</li>
+<li><strong>Poco usate</strong> mette per prime le app che occupano più spazio con meno uso negli ultimi 30 giorni.</li>
+<li>Per svuotare la cache di un'app, tocca ℹ️ Info app, poi Spazio di archiviazione, poi Svuota cache. La <strong>🧭 Pulizia cache guidata (Pro)</strong> ti accompagna una alla volta tra le cache più grandi (oltre 20 MB) e misura quanto è stato liberato.</li>
+<li><strong>📈 La scheda Crescita (Pro)</strong> mostra quali app sono cresciute di più da circa 30 giorni fa, con una lettura al giorno.</li>
+</ul>
+<p>Il valore App nella scheda Sintesi è più grande della somma della scheda App: conta anche le app e i servizi propri di Android, che non sono nel cassetto delle app.</p>
+<h2>Da sapere</h2>
+<ul>
+<li>App-Cleaner Buddy non può svuotare da solo la cache delle altre app: Android lo lascia fare solo a te, app per app, in Info app.</li>
+<li>Per leggere le dimensioni delle app serve l'accesso ai dati di utilizzo.</li>
+<li>Le dimensioni usano 1 GB = 1.000 MB; App-Cleaner Buddy lo dice sotto lo spazio libero quando il tuo telefono conta in modo diverso.</li>
+<li>Le dimensioni delle app e le letture restano su questo telefono e non vengono mai inviate da nessuna parte.</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.appcleanerbuddy&amp;hl=it">Scarica App-Cleaner Buddy da Google Play</a></p>
+        <div class="cta">
+            <p><strong>App-Cleaner Buddy</strong> è su Google Play.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.appcleanerbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Scaricalo da Google Play</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/it/app-cleaner-buddy/index.html">Leggi la guida completa ad App-Cleaner Buddy</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/it/index.html">Home dello studio</a> · <a href="https://daverimmeruk.github.io/appstack-studio/it/app-cleaner-buddy/index.html">App-Cleaner Buddy</a>
+    </footer>
+
+</body>
+</html>
