@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>휴대폰의 Android 버전을 확인하는 방법 — AppStack Studio</title>
+    <meta name="description" content="휴대폰의 Android 버전과 빌드 번호를 찾는 곳, 버전이 앱과 보안에 중요한 이유, 중고 휴대폰에서 확인할 것.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to Check Which Android Version a Phone Is Running">
+    <meta property="og:description" content="Where to find a phone&#x27;s Android version and build number, why the version matters for apps and security, and what to check on a used phone.">
+    <meta property="og:url" content="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Check Which Android Version a Phone Is Running",
+  "description": "Where to find a phone's Android version and build number, why the version matters for apps and security, and what to check on a used phone.",
+  "datePublished": "2026-12-29",
+  "author": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AppStack Studio"
+  },
+  "mainEntityOfPage": "https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-which-android-version-a-phone-is-running.html",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Phone Check Buddy",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.appstackstudio.phonecheckbuddy"
+  }
+}
+    </script>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1F1F1F;
+            --accent-green: #00FF99;
+            --accent-blue: #00A8FF;
+            --text-color: #FFFFFF;
+            --subtext-color: #CCCCCC;
+            --border-color: #333333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #181818;
+            border-bottom: 2px solid var(--accent-green);
+            padding: 36px 16px;
+            text-align: center;
+        }
+        header h1 { color: var(--accent-green); margin: 0 0 10px 0; font-size: 2rem; }
+        header p { color: var(--subtext-color); margin: 0; font-size: 1.05rem; }
+        nav {
+            background-color: #1A1A1A;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a { color: var(--accent-green); text-decoration: none; margin: 0 14px; font-weight: bold; font-size: 0.95rem; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 32px 16px; }
+        h2 { color: var(--accent-green); margin-top: 36px; }
+        h3 { color: var(--accent-blue); }
+        p, li { color: var(--subtext-color); font-size: 1.05rem; }
+        strong { color: var(--text-color); }
+        a { color: var(--accent-blue); }
+        .cta {
+            background-color: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 36px 0;
+            text-align: center;
+        }
+        .cta p { margin: 0 0 16px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 0.85rem;
+            padding: 24px 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        footer a { color: var(--accent-green); }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="alternate" hreflang="es" href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="alternate" hreflang="pt" href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="alternate" hreflang="fr" href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="alternate" hreflang="de" href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="alternate" hreflang="it" href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="alternate" hreflang="tr" href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="alternate" hreflang="id" href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="alternate" hreflang="ar" href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="alternate" hreflang="hi" href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="alternate" hreflang="ja" href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="alternate" hreflang="ko" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-which-android-version-a-phone-is-running.html">
+    <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-check-which-android-version-a-phone-is-running.html">
+</head>
+<body>
+    <style>
+        .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
+        .lang-menu { position: relative; }
+        .lang-btn { background: #112240; color: #E2E8F0; border: 1px solid #475569; border-radius: 20px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+        .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: #818CF8; }
+        .lang-list { display: none; position: absolute; inset-inline-end: 0; top: 110%; background: #112240; border: 1px solid #475569; border-radius: 10px; padding: 6px 0; margin: 0; list-style: none; min-width: 210px; z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+        .lang-list.open { display: block; }
+        .lang-list a { display: block; padding: 7px 16px; color: #CBD5E1; }
+        .lang-list a:hover { background: #0A192F; color: #818CF8; }
+        .lang-list a[aria-current="true"] { color: #818CF8; font-weight: bold; }
+        .lang-hint { display: none; background: #1E3A5F; border: 1px solid #818CF8; border-radius: 8px; padding: 8px 14px; margin-bottom: 14px; font-size: 0.95rem; }
+        .lang-hint button { background: none; border: none; color: #94A3B8; font-size: 1.1rem; cursor: pointer; float: inline-end; }
+        .app-lang-note { background: #112240; border-inline-start: 4px solid #FDE68A; padding: 8px 14px; border-radius: 6px; }
+    </style>
+    <div class="lang-hint" id="langHint"><button type="button" aria-label="Close" id="langHintClose">✕</button><span id="langHintText"></span></div>
+    <div class="lang-bar">
+        <div class="lang-menu">
+            <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 한국어 ▾</button>
+            <ul class="lang-list" id="langList">
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-which-android-version-a-phone-is-running.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-check-which-android-version-a-phone-is-running.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-check-which-android-version-a-phone-is-running.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-check-which-android-version-a-phone-is-running.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-check-which-android-version-a-phone-is-running.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-check-which-android-version-a-phone-is-running.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-check-which-android-version-a-phone-is-running.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-check-which-android-version-a-phone-is-running.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-check-which-android-version-a-phone-is-running.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-check-which-android-version-a-phone-is-running.html" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-check-which-android-version-a-phone-is-running.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-check-which-android-version-a-phone-is-running.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li>
+                <li><a href="https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-check-which-android-version-a-phone-is-running.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文（简体）</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var here = "ko";
+        var pages = {"en": "https://daverimmeruk.github.io/appstack-studio/articles/how-to-check-which-android-version-a-phone-is-running.html", "es": "https://daverimmeruk.github.io/appstack-studio/es/articles/how-to-check-which-android-version-a-phone-is-running.html", "pt": "https://daverimmeruk.github.io/appstack-studio/pt/articles/how-to-check-which-android-version-a-phone-is-running.html", "fr": "https://daverimmeruk.github.io/appstack-studio/fr/articles/how-to-check-which-android-version-a-phone-is-running.html", "de": "https://daverimmeruk.github.io/appstack-studio/de/articles/how-to-check-which-android-version-a-phone-is-running.html", "it": "https://daverimmeruk.github.io/appstack-studio/it/articles/how-to-check-which-android-version-a-phone-is-running.html", "tr": "https://daverimmeruk.github.io/appstack-studio/tr/articles/how-to-check-which-android-version-a-phone-is-running.html", "id": "https://daverimmeruk.github.io/appstack-studio/id/articles/how-to-check-which-android-version-a-phone-is-running.html", "ar": "https://daverimmeruk.github.io/appstack-studio/ar/articles/how-to-check-which-android-version-a-phone-is-running.html", "hi": "https://daverimmeruk.github.io/appstack-studio/hi/articles/how-to-check-which-android-version-a-phone-is-running.html", "ja": "https://daverimmeruk.github.io/appstack-studio/ja/articles/how-to-check-which-android-version-a-phone-is-running.html", "ko": "https://daverimmeruk.github.io/appstack-studio/ko/articles/how-to-check-which-android-version-a-phone-is-running.html", "zh": "https://daverimmeruk.github.io/appstack-studio/zh/articles/how-to-check-which-android-version-a-phone-is-running.html"};
+        var hints = {"en": "This page is available in English", "es": "Esta página está disponible en español", "pt": "Esta página está disponível em português", "fr": "Cette page est disponible en français", "de": "Diese Seite gibt es auch auf Deutsch", "it": "Questa pagina è disponibile in italiano", "tr": "Bu sayfa Türkçe olarak da mevcut", "id": "Halaman ini tersedia dalam Bahasa Indonesia", "ar": "هذه الصفحة متاحة باللغة العربية", "hi": "यह पेज हिन्दी में उपलब्ध है", "ja": "このページは日本語でもご覧いただけます", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "zh": "本页面提供简体中文版本"};
+        var btn = document.getElementById("langBtn"), list = document.getElementById("langList");
+        btn.addEventListener("click", function (e) { e.stopPropagation(); var o = list.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+        document.addEventListener("click", function () { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") { list.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
+        list.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) { try { localStorage.setItem("appstackLang", a.getAttribute("data-lang")); } catch (x) {} } });
+        // No automatic redirect (Google must see every language). Only a one-line offer, once.
+        try {
+            if (localStorage.getItem("appstackLang") || localStorage.getItem("appstackHintClosed")) return;
+            var want = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0]; });
+            for (var i = 0; i < want.length; i++) {
+                if (want[i] === here) return;
+                if (pages[want[i]] && hints[want[i]]) {
+                    document.getElementById("langHintText").innerHTML = '<a href="' + pages[want[i]] + '" data-lang="' + want[i] + '">' + hints[want[i]] + '</a>';
+                    document.getElementById("langHint").style.display = "block";
+                    document.getElementById("langHintClose").onclick = function () { document.getElementById("langHint").style.display = "none"; localStorage.setItem("appstackHintClosed", "1"); };
+                    document.getElementById("langHintText").onclick = function (e) { var a = e.target.closest("a"); if (a) localStorage.setItem("appstackLang", a.getAttribute("data-lang")); };
+                    return;
+                }
+            }
+        } catch (x) {}
+    })();
+    </script>
+
+
+    <header>
+        <h1>휴대폰의 Android 버전을 확인하는 방법</h1>
+        <p>휴대폰의 Android 버전과 빌드 번호를 찾는 곳, 버전이 앱과 보안에 중요한 이유, 중고 휴대폰에서 확인할 것.</p>
+    </header>
+    <nav>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">🏠 스튜디오 홈</a>
+        <a href="https://daverimmeruk.github.io/appstack-studio/ko/phone-check-buddy/index.html">Phone Check Buddy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.appstackstudio.phonecheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">▶ Google Play</a>
+    </nav>
+    <div class="container">
+<h2>Android 버전이 중요한 이유</h2>
+<p>Android는 매년 새 버전 번호로 업데이트됩니다. 휴대폰의 버전에 따라 설치할 수 있는 앱과 쓸 수 있는 기능이 정해지고, 보안 업데이트와 함께 휴대폰이 얼마나 잘 보호되는지도 정해집니다. 많은 앱이 몇 년이 지나면 아주 오래된 버전을 더 이상 지원하지 않으므로, 옛 버전에 머문 휴대폰은 꼭 필요한 앱을 쓰지 못하게 될 수 있습니다.</p>
+<p>중고 휴대폰에서는 버전으로 관리 상태도 짐작할 수 있습니다. 꾸준히 업데이트된 휴대폰이 한 번도 업데이트되지 않은 휴대폰보다 대개 더 좋은 신호입니다.</p>
+<h2>Android 버전 찾는 방법</h2>
+<p>메뉴 이름은 제조사마다 조금 다르지만 순서는 비슷합니다.</p>
+<ol>
+<li><strong>설정</strong>을 엽니다.</li>
+<li><strong>휴대전화 정보</strong>(일부 휴대폰은 <strong>디바이스 정보</strong> 또는 <strong>시스템</strong>)까지 내려갑니다.</li>
+<li>버전이 바로 보이지 않으면 <strong>소프트웨어 정보</strong> 또는 <strong>Android 버전</strong>을 누릅니다.</li>
+</ol>
+<p>보통 유용한 항목 세 가지가 보입니다.</p>
+<ul>
+<li><strong>Android 버전:</strong> 14나 15 같은 주 번호.</li>
+<li><strong>보안 업데이트</strong>(또는 보안 패치 수준): 휴대폰의 보안 수정이 얼마나 최신인지 보여 주는 날짜.</li>
+<li><strong>빌드 번호:</strong> 제조사 소프트웨어의 정확한 버전. 지원팀에 문의하거나 휴대폰 두 대를 비교할 때 유용합니다.</li>
+</ul>
+<p>많은 제조사가 자체 인터페이스의 이름과 번호도 표시합니다. 이는 Android 버전과는 별개입니다.</p>
+<h2>업데이트 확인하기</h2>
+<p>설정에서 <strong>소프트웨어 업데이트</strong> 또는 <strong>시스템 업데이트</strong>를 찾아 눌러 확인하세요. 업데이트 용량이 클 수 있으니 먼저 Wi-Fi에 연결하고 충전하세요. 최신 상태라고 나오는데 버전이 몇 년 전 것이라면 제조사가 그 모델의 업데이트를 중단했을 수 있습니다. 모델별 업데이트 기간은 대개 제조사의 지원 페이지에 나와 있습니다.</p>
+<h2>중고 휴대폰에서 살펴볼 것</h2>
+<ul>
+<li><strong>제조사가 그 모델용으로 내놓은 버전이어야 합니다.</strong> 예상 밖의 버전은 소프트웨어가 변경되었다는 뜻일 수 있습니다.</li>
+<li><strong>보안 업데이트 날짜를 확인하세요.</strong> 최근 날짜는 좋은 신호이고, 몇 년 전 날짜라면 물어볼 만합니다.</li>
+<li><strong>업데이트 확인을 실행하세요.</strong> 휴대폰을 직접 들고 있을 때 해야 대기 중인 업데이트가 있는지 알 수 있습니다.</li>
+</ul>
+<h2>Phone Check Buddy가 돕는 방법</h2>
+<p>Phone Check Buddy는 사양표와 상태 테스트에서 Android 버전을 휴대폰에서 직접 읽습니다.</p>
+<ul>
+<li><strong>사양표:</strong> 모델(기기 코드 포함), Android 버전, 보안 업데이트 날짜, 빌드 번호와 함께 프로세서, 메모리, 저장공간, 화면, 카메라, 연결, SIM을 보여 줍니다.</li>
+<li><strong>상태 테스트:</strong> Android 버전과 보안 업데이트 날짜가 배터리, 보안, 부품, 센서 결과와 함께 나옵니다.</li>
+<li><strong>검증된 보고서:</strong> 휴대폰이 제조사의 손대지 않은 소프트웨어로 시작했는지, 부트로더가 잠겨 있는지 알려 줍니다. 소프트웨어가 변경된 휴대폰도 보고서를 받으며, 맨 위에 ⚠️ 또는 ❌ 경고가 표시됩니다.</li>
+</ul>
+<p>직접 들고 있지 않은 휴대폰을 확인하려면 🛒 휴대폰 검사하기를 누르고, 휴대폰을 가진 사람에게 검사 코드를 보내세요. 그 휴대폰이 약 2분 동안 스스로 테스트하고 보고서를 보내 줍니다. 📄 PDF를 누르면 저장하거나 공유할 수 있습니다.</p>
+<h2>알아 두면 좋은 점</h2>
+<ul>
+<li>Phone Check Buddy는 휴대폰에서 실행 중인 버전을 보여 줍니다. 대기 중인 업데이트가 있는지는 확인하지 않으므로 휴대폰의 업데이트 화면을 이용하세요.</li>
+<li>받은 코드를 입력하는 것은 항상 무료입니다. 검사 코드를 만들 때는 크레딧 1개가 쓰이고, Pro는 검사 코드가 무제한입니다. Pro는 한 번 결제이며 구독이 아닙니다.</li>
+<li>테스트는 하드웨어와 설정만 읽습니다. 사진, 메시지, 연락처, 계정, 파일은 절대 읽지 않습니다. 계정도, 광고도, 추적도 없습니다.</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.appstackstudio.phonecheckbuddy&amp;hl=ko">Google Play에서 Phone Check Buddy 받기</a></p>
+        <div class="cta">
+            <p><strong>Phone Check Buddy</strong>는 Google Play에 있습니다.</p>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.appstackstudio.phonecheckbuddy&referrer=utm_source%3Dappstack_website%26utm_medium%3Darticle">Google Play에서 받기</a>
+        </div>
+        <p><a href="https://daverimmeruk.github.io/appstack-studio/ko/phone-check-buddy/index.html">Phone Check Buddy 전체 사용 가이드 읽기</a></p>
+    </div>
+    <footer>
+        AppStack Studio · <a href="https://daverimmeruk.github.io/appstack-studio/ko/index.html">스튜디오 홈</a> · <a href="https://daverimmeruk.github.io/appstack-studio/ko/phone-check-buddy/index.html">Phone Check Buddy</a>
+    </footer>
+
+</body>
+</html>

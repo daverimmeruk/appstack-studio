@@ -136,7 +136,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/phone-check-buddy/privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/tr/phone-check-buddy/privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -228,7 +228,7 @@
             <ul>
                 <li><strong>Telefonun donanımı ve ayarları:</strong> marka ve model, Android sürümü, derleme ve güvenlik güncellemesi, işlemci, bellek (RAM), depolama boyutu ve boş alan, ekran, kameralar, Wi-Fi ve Bluetooth özellikleri, NFC, SIM yuvaları, pil durumu ve şarjı, geliştirici seçeneklerinin açık olup olmadığı, parmak izi veya yüz kilidinin kurulu olup olmadığı ve root işaretleri.</li>
                 <li><strong>Test ölçümleri:</strong> bir test sesinin her mikrofonda ne kadar yüksek olduğu, telefonun titreşirken ne kadar sallandığı, her kameranın görüntüsünün parlaklığı ve ayrıntısı, sensör okumaları, Wi-Fi sinyal gücü, SIM'in çalışıp çalışmadığı ve mobil ağın adı, GPS doğruluğu ve kullanılan uydu sayısı ve kaç Bluetooth cihazının duyulduğu ve en güçlü sinyal.</li>
-                <li><strong>Ses ve görüntüler asla kaydedilmez veya gönderilmez.</strong> Mikrofon yalnızca ton testi sırasında dinler ve her kamera yalnızca kendi testi sırasında açılır; yalnızca sonuç (örneğin "Tone 90 dB above room noise" veya "brightness 117/255") saklanır.</li>
+                <li><strong>Ses ve görüntüler asla kaydedilmez veya gönderilmez.</strong> Mikrofon yalnızca ton testi sırasında dinler ve her kamera yalnızca kendi testi sırasında açılır; yalnızca sonuç (örneğin "Ton oda gürültüsünün 90 dB üstünde" veya "parlaklık 117/255") saklanır.</li>
                 <li><strong>Konum asla kaydedilmez veya gönderilmez.</strong> GPS testi yalnızca telefonun konumunu bulabildiğini denetler; yalnızca doğruluk ve uydu sayısı saklanır, telefonun nerede olduğu değil.</li>
                 <li>Uygulama fotoğrafları, mesajları, kişileri, arama kayıtlarını, hesapları, dosyaları, IMEI'yi, Wi-Fi ağ adlarını veya Bluetooth cihazlarının adlarını ya da adreslerini asla okumaz.</li>
             </ul>
@@ -239,15 +239,15 @@
                 <li>Telefondan çıkmadan önce rapor, <strong>kontrol kodundan üretilen bir anahtarla kilitlenir (AES-256 şifreleme)</strong>. Kontrol hizmeti yalnızca kilitli raporu, kodun bir parmak izi altında saklanmış olarak tutar; bu yüzden ne biz ne de hizmet sağlayıcımız kod olmadan onu okuyabilir.</li>
                 <li>Raporu yalnızca koda sahip biri açabilir. Kodunuzu yalnızca kontrolü görmesi veya yanıtlaması gereken kişiye verin.</li>
                 <li>Bir rapor, onu açmak için <strong>kod kullanılır kullanılmaz kontrol hizmetinden silinir</strong>. Hiç açılmayan bir rapor <strong>7 gün sonra açılamaz</strong> ve ardından uygulamanın otomatik temizliğiyle kaldırılır.</li>
-                <li>Henüz raporu olmayan bir 🛒 Check a phone ile oluşturulan kod, kimse hakkında bilgi içermez: yalnızca kodun var olduğunu ve ne zaman sona ereceğini.</li>
+                <li>Henüz raporu olmayan bir 🛒 Telefon kontrol et ile oluşturulan kod, kimse hakkında bilgi içermez: yalnızca kodun var olduğunu ve ne zaman sona ereceğini.</li>
                 <li>Kontrol hizmeti, Londra'da (europe-west2) saklanan Google Cloud Firestore'dur (Google Firebase'in bir parçası). Her internet hizmetinde olduğu gibi Google, hizmeti sağlamak için bağlantının IP adresini alır.</li>
             </ul>
 
             <h3>4. Yalnızca Telefonunuzda Saklanan Bilgiler</h3>
             <ul>
-                <li><strong>Son tam testiniz:</strong> ▶ Start full test sonuçları ve girdiyseniz özgün pil kapasitesi.</li>
+                <li><strong>Son tam testiniz:</strong> ▶ Tam testi başlat sonuçları ve girdiyseniz özgün pil kapasitesi.</li>
                 <li><strong>Kontrol kodlarınız:</strong> oluşturduğunuz veya yanıtladığınız kodlar ve onlarla birlikte aldığınız raporlar.</li>
-                <li><strong>📜 History:</strong> satın alınan kredilerin ve Pro'nun, onlarla oluşturulan kodların, gönderilen ve alınan raporların ve süresi dolan kodların bir listesi.</li>
+                <li><strong>📜 Geçmiş:</strong> satın alınan kredilerin ve Pro'nun, onlarla oluşturulan kodların, gönderilen ve alınan raporların ve süresi dolan kodların bir listesi.</li>
                 <li><strong>Satın alımlar ve ayarlar:</strong> mevcut kredileriniz, Pro'nun açık olup olmadığı ve karşılama rehberinin gösterilip gösterilmediği.</li>
             </ul>
             <p>Phone Check Buddy'nin verileri Android yedeklerine dahil edilmez ve yeni bir telefona kopyalanmaz.</p>
@@ -258,13 +258,13 @@
                 <li><strong>Mikrofon (<code>RECORD_AUDIO</code>, <code>MODIFY_AUDIO_SETTINGS</code>):</strong> hoparlörden ve arama kulaklığından gelen test tonunu ölçmek için. Ses testi başladığında istenir.</li>
                 <li><strong>Kamera (<code>CAMERA</code>):</strong> her kameranın bir görüntü üretip üretmediğini denetlemek ve tam testte el fenerini açmak için. Kamera testi başladığında istenir.</li>
                 <li><strong>Konum (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> GPS'in bir konum bulup bulamadığını denetlemek için. GPS testi başladığında istenir. Eski Android sürümlerinde Bluetooth testi için de gereklidir.</li>
-                <li><strong>Yakındaki cihazlar (<code>BLUETOOTH_SCAN</code>, "never for location" olarak bildirilmiştir):</strong> Bluetooth'un yakındaki cihazları duyup duymadığını denetlemek için. Bluetooth testi başladığında istenir.</li>
+                <li><strong>Yakındaki cihazlar (<code>BLUETOOTH_SCAN</code>, "asla konum için değil" olarak bildirilmiştir):</strong> Bluetooth'un yakındaki cihazları duyup duymadığını denetlemek için. Bluetooth testi başladığında istenir.</li>
                 <li><strong>Wi-Fi ve ağ durumu (<code>ACCESS_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Wi-Fi özelliklerini ve sinyal gücünü okumak için.</li>
                 <li><strong>Titreşim (<code>VIBRATE</code>):</strong> titreşim testi için.</li>
                 <li><strong>Biyometri (<code>USE_BIOMETRIC</code>):</strong> yalnızca bir parmak izi veya yüz kilidinin kurulu olup olmadığını görmek için. Uygulama sizden parmak izinizi veya yüzünüzü taramanızı asla istemez.</li>
                 <li><strong>Google Play Billing:</strong> kredileri ve Pro'yu yönetmek için.</li>
             </ul>
-            <p>Bir izni reddederseniz o test not tested olarak gösterilir ve testin geri kalanı sürer.</p>
+            <p>Bir izni reddederseniz o test test edilmedi olarak gösterilir ve testin geri kalanı sürer.</p>
 
             <h3>6. Üçüncü Taraf Hizmetler</h3>
             <ul>
@@ -279,7 +279,7 @@
 
             <h3>8. Verilerinizi Saklama ve Silme</h3>
             <ul>
-                <li>Uygulamayı kaldırmak veya Android Settings › Apps › Phone Check Buddy › Storage › Clear storage yolunu izlemek, uygulamanın telefonda sakladığı her şeyi siler; kodlarınız, alınan raporlarınız ve 📜 History dahil. 📜 History içindeki 🗑 o satırı History'den siler.</li>
+                <li>Uygulamayı kaldırmak veya Android Ayarları › Uygulamalar › Phone Check Buddy › Depolama › Depolamayı temizle yolunu izlemek, uygulamanın telefonda sakladığı her şeyi siler; kodlarınız, alınan raporlarınız ve 📜 Geçmiş dahil. 📜 Geçmiş içindeki 🗑 o satırı Geçmiş'ten siler.</li>
                 <li>Kontrol hizmetindeki raporlar, kodları kullanılır kullanılmaz silinir ve 7 gün sonra açılamaz.</li>
                 <li>Kilitli raporları okuyamaz veya kimliklerini belirleyemeyiz; bu yüzden sizin hakkınızda hiçbir şey tutmayız. Verilerinizle ilgili bir sorunuz varsa bize e-posta gönderin.</li>
             </ul>

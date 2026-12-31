@@ -136,7 +136,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/phone-check-buddy/privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/es/phone-check-buddy/privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -222,43 +222,43 @@
                 <strong>Desarrollador:</strong> AppStack Studio</p>
 
             <h3>1. Resumen</h3>
-            <p><strong>Phone Check Buddy</strong> lee las especificaciones de un teléfono, prueba sus componentes y genera un informe firmado por el propio chip de seguridad del teléfono, para que cualquiera que revise un teléfono usado pueda confiar en él. La app no necesita cuenta y no tiene anuncios ni analíticas. <strong>Un informe solo sale del teléfono cuando creas o respondes un código de comprobación</strong>, y se bloquea con ese código antes de enviarse, así que no podemos leerlo.</p>
+            <p><strong>Phone Check Buddy</strong> lee las especificaciones de un teléfono, prueba sus componentes y genera un informe firmado por el propio chip de seguridad del teléfono, para que cualquiera que revise un teléfono usado pueda confiar en él. La app no necesita cuenta y no tiene anuncios ni analíticas. <strong>Un informe solo sale del teléfono cuando creas o respondes un código de revisión</strong>, y se bloquea con ese código antes de enviarse, así que no podemos leerlo.</p>
 
             <h3>2. Qué lee la prueba</h3>
             <ul>
                 <li><strong>El hardware y los ajustes del teléfono:</strong> marca y modelo, versión de Android, compilación y actualización de seguridad, procesador, memoria (RAM), tamaño de almacenamiento y espacio libre, pantalla, cámaras, funciones de Wi-Fi y Bluetooth, NFC, ranuras SIM, estado y carga de la batería, si las opciones de desarrollador están activadas, si la huella o el desbloqueo facial están configurados y señales de rooteo.</li>
                 <li><strong>Mediciones de las pruebas:</strong> qué volumen tiene un tono de prueba en cada micrófono, cuánto se sacude el teléfono al vibrar, el brillo y el detalle de la imagen de cada cámara, lecturas de sensores, la intensidad de la señal Wi-Fi, si la SIM funciona y el nombre de la red móvil, la precisión del GPS y el número de satélites usados, y cuántos dispositivos Bluetooth se oyeron y la señal más fuerte.</li>
-                <li><strong>El sonido y las imágenes nunca se guardan ni se envían.</strong> El micrófono solo escucha durante la prueba de tono y cada cámara solo se abre durante su prueba; solo se conserva el resultado (por ejemplo "Tone 90 dB above room noise" o "brightness 117/255").</li>
+                <li><strong>El sonido y las imágenes nunca se guardan ni se envían.</strong> El micrófono solo escucha durante la prueba de tono y cada cámara solo se abre durante su prueba; solo se conserva el resultado (por ejemplo "Tono 90 dB por encima del ruido ambiente" o "brillo 117/255").</li>
                 <li><strong>La ubicación nunca se guarda ni se envía.</strong> La prueba de GPS solo comprueba que el teléfono puede encontrar su posición; solo se conservan la precisión y el número de satélites, no dónde está el teléfono.</li>
                 <li>La app nunca lee fotos, mensajes, contactos, registros de llamadas, cuentas, archivos, el IMEI, nombres de redes Wi-Fi, ni los nombres o direcciones de dispositivos Bluetooth.</li>
             </ul>
 
-            <h3>3. Códigos de comprobación y el servicio de comprobación</h3>
+            <h3>3. Códigos de revisión y el servicio de comprobación</h3>
             <ul>
-                <li>Cuando <strong>creas o respondes un código de comprobación</strong>, el teléfono envía un informe a nuestro servicio de comprobación: la ficha de especificaciones y los resultados de las pruebas descritos arriba, además de certificados de seguridad del chip de seguridad del teléfono que demuestran que el informe procede de ese teléfono y no se ha modificado.</li>
-                <li>Antes de salir del teléfono, el informe se <strong>bloquea (cifrado AES-256) con una clave creada a partir del código de comprobación</strong>. El servicio de comprobación solo guarda el informe bloqueado, almacenado bajo una huella del código, así que ni nosotros ni nuestro proveedor de servicios podemos leerlo sin el código.</li>
+                <li>Cuando <strong>creas o respondes un código de revisión</strong>, el teléfono envía un informe a nuestro servicio de comprobación: la ficha de especificaciones y los resultados de las pruebas descritos arriba, además de certificados de seguridad del chip de seguridad del teléfono que demuestran que el informe procede de ese teléfono y no se ha modificado.</li>
+                <li>Antes de salir del teléfono, el informe se <strong>bloquea (cifrado AES-256) con una clave creada a partir del código de revisión</strong>. El servicio de comprobación solo guarda el informe bloqueado, almacenado bajo una huella del código, así que ni nosotros ni nuestro proveedor de servicios podemos leerlo sin el código.</li>
                 <li>Solo quien tenga el código puede abrir el informe. Pasa tu código únicamente a la persona que deba ver o responder la comprobación.</li>
                 <li>Un informe se <strong>elimina del servicio de comprobación en cuanto se usa el código</strong> para abrirlo. Un informe que nunca se abre <strong>no se puede abrir pasados 7 días</strong> y luego la limpieza automática de la app lo elimina.</li>
-                <li>Un código creado con 🛒 Check a phone que aún no tiene informe no contiene información sobre nadie: solo que el código existe y cuándo caduca.</li>
+                <li>Un código creado con 🛒 Revisar un teléfono que aún no tiene informe no contiene información sobre nadie: solo que el código existe y cuándo caduca.</li>
                 <li>El servicio de comprobación es Google Cloud Firestore (parte de Google Firebase), almacenado en Londres (europe-west2). Como cualquier servicio de internet, Google recibe la dirección IP de la conexión para poder prestarlo.</li>
             </ul>
 
             <h3>4. Información almacenada solo en tu teléfono</h3>
             <ul>
-                <li><strong>Tu última prueba completa:</strong> los resultados de ▶ Start full test y la capacidad original de la batería si la introdujiste.</li>
-                <li><strong>Tus códigos de comprobación:</strong> los códigos que creaste o respondiste y los informes que recibiste con ellos.</li>
-                <li><strong>📜 History:</strong> una lista de créditos y de Pro comprados, los códigos creados con ellos, los informes enviados y recibidos y los códigos caducados.</li>
+                <li><strong>Tu última prueba completa:</strong> los resultados de ▶ Iniciar prueba completa y la capacidad original de la batería si la introdujiste.</li>
+                <li><strong>Tus códigos de revisión:</strong> los códigos que creaste o respondiste y los informes que recibiste con ellos.</li>
+                <li><strong>📜 Historial:</strong> una lista de créditos y de Pro comprados, los códigos creados con ellos, los informes enviados y recibidos y los códigos caducados.</li>
                 <li><strong>Compras y ajustes:</strong> tus créditos disponibles, si Pro está desbloqueado y si se mostró la guía de bienvenida.</li>
             </ul>
             <p>Los datos de Phone Check Buddy no se incluyen en las copias de seguridad de Android ni se copian a un teléfono nuevo.</p>
 
             <h3>5. Permisos y accesos usados</h3>
             <ul>
-                <li><strong>Internet (<code>INTERNET</code>):</strong> para los códigos de comprobación, la lista de Google de claves de seguridad retiradas y Google Play Billing.</li>
+                <li><strong>Internet (<code>INTERNET</code>):</strong> para los códigos de revisión, la lista de Google de claves de seguridad retiradas y Google Play Billing.</li>
                 <li><strong>Micrófono (<code>RECORD_AUDIO</code>, <code>MODIFY_AUDIO_SETTINGS</code>):</strong> para medir el tono de prueba del altavoz y del auricular de llamadas. Se pide cuando empieza la prueba de sonido.</li>
                 <li><strong>Cámara (<code>CAMERA</code>):</strong> para comprobar que cada cámara produce una imagen y para encender la linterna en la prueba completa. Se pide cuando empieza la prueba de cámara.</li>
                 <li><strong>Ubicación (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> para comprobar que el GPS puede encontrar una posición. Se pide cuando empieza la prueba de GPS. En versiones antiguas de Android también se necesita para la prueba de Bluetooth.</li>
-                <li><strong>Dispositivos cercanos (<code>BLUETOOTH_SCAN</code>, declarado "never for location"):</strong> para comprobar que el Bluetooth puede detectar dispositivos cercanos. Se pide cuando empieza la prueba de Bluetooth.</li>
+                <li><strong>Dispositivos cercanos (<code>BLUETOOTH_SCAN</code>, declarado "nunca para la ubicación"):</strong> para comprobar que el Bluetooth puede detectar dispositivos cercanos. Se pide cuando empieza la prueba de Bluetooth.</li>
                 <li><strong>Wi-Fi y estado de la red (<code>ACCESS_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> para leer las funciones del Wi-Fi y la intensidad de la señal.</li>
                 <li><strong>Vibración (<code>VIBRATE</code>):</strong> para la prueba de vibración.</li>
                 <li><strong>Biometría (<code>USE_BIOMETRIC</code>):</strong> solo para ver si hay una huella o un desbloqueo facial configurados. La app nunca te pide que escanees tu huella ni tu rostro.</li>
@@ -279,7 +279,7 @@
 
             <h3>8. Conservación y eliminación de tus datos</h3>
             <ul>
-                <li>Desinstalar la app, o ir a Ajustes de Android › Apps › Phone Check Buddy › Almacenamiento › Borrar almacenamiento, elimina todo lo que la app ha guardado en el teléfono, incluidos tus códigos, los informes recibidos y 📜 History. 🗑 en 📜 History elimina esa línea de History.</li>
+                <li>Desinstalar la app, o ir a Ajustes de Android › Apps › Phone Check Buddy › Almacenamiento › Borrar almacenamiento, elimina todo lo que la app ha guardado en el teléfono, incluidos tus códigos, los informes recibidos y 📜 Historial. 🗑 en 📜 Historial elimina esa línea del Historial.</li>
                 <li>Los informes del servicio de comprobación se eliminan en cuanto se usa su código y no se pueden abrir pasados 7 días.</li>
                 <li>No podemos leer ni identificar los informes bloqueados, así que no guardamos nada sobre ti. Si tienes una pregunta sobre tus datos, escríbenos.</li>
             </ul>

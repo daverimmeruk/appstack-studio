@@ -136,7 +136,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/phone-check-buddy/privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/id/phone-check-buddy/privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -222,43 +222,43 @@
                 <strong>Pengembang:</strong> AppStack Studio</p>
 
             <h3>1. Gambaran umum</h3>
-            <p><strong>Phone Check Buddy</strong> membaca spesifikasi ponsel, menguji komponennya, dan menghasilkan laporan yang ditandatangani oleh chip keamanan ponsel itu sendiri, sehingga siapa pun yang memeriksa ponsel bekas dapat memercayainya. Aplikasi tidak memerlukan akun, dan tidak ada iklan maupun analitik. <strong>Laporan hanya meninggalkan ponsel saat Anda membuat atau menjawab kode pemeriksaan</strong>, dan laporan dikunci dengan kode itu sebelum dikirim, sehingga kami tidak dapat membacanya.</p>
+            <p><strong>Phone Check Buddy</strong> membaca spesifikasi ponsel, menguji komponennya, dan menghasilkan laporan yang ditandatangani oleh chip keamanan ponsel itu sendiri, sehingga siapa pun yang memeriksa ponsel bekas dapat memercayainya. Aplikasi tidak memerlukan akun, dan tidak ada iklan maupun analitik. <strong>Laporan hanya meninggalkan ponsel saat Anda membuat atau menjawab kode periksa</strong>, dan laporan dikunci dengan kode itu sebelum dikirim, sehingga kami tidak dapat membacanya.</p>
 
             <h3>2. Apa yang Dibaca Pengujian</h3>
             <ul>
                 <li><strong>Perangkat keras dan pengaturan ponsel:</strong> merek dan model, versi Android, build dan pembaruan keamanan, prosesor, memori (RAM), ukuran penyimpanan dan ruang kosong, layar, kamera, fitur Wi-Fi dan Bluetooth, NFC, slot SIM, status dan muatan baterai, apakah opsi pengembang aktif, apakah buka kunci sidik jari atau wajah sudah diatur, dan tanda-tanda rooting.</li>
                 <li><strong>Pengukuran pengujian:</strong> seberapa keras nada uji di setiap mikrofon, seberapa besar ponsel bergetar saat bergetar, kecerahan dan detail gambar setiap kamera, pembacaan sensor, kekuatan sinyal Wi-Fi, apakah SIM berfungsi dan nama jaringan seluler, akurasi GPS dan jumlah satelit yang digunakan, serta berapa banyak perangkat Bluetooth yang terdengar dan sinyal terkuatnya.</li>
-                <li><strong>Suara dan gambar tidak pernah disimpan atau dikirim.</strong> Mikrofon hanya mendengarkan selama uji nada dan setiap kamera hanya terbuka selama pengujiannya; hanya hasilnya (misalnya "Tone 90 dB above room noise" atau "brightness 117/255") yang disimpan.</li>
+                <li><strong>Suara dan gambar tidak pernah disimpan atau dikirim.</strong> Mikrofon hanya mendengarkan selama uji nada dan setiap kamera hanya terbuka selama pengujiannya; hanya hasilnya (misalnya "Nada 90 dB di atas kebisingan ruangan" atau "kecerahan 117/255") yang disimpan.</li>
                 <li><strong>Lokasi tidak pernah disimpan atau dikirim.</strong> Uji GPS hanya memeriksa bahwa ponsel dapat menemukan posisinya; hanya akurasi dan jumlah satelit yang disimpan, bukan di mana ponsel berada.</li>
                 <li>Aplikasi tidak pernah membaca foto, pesan, kontak, log panggilan, akun, berkas, IMEI, nama jaringan Wi-Fi, atau nama maupun alamat perangkat Bluetooth.</li>
             </ul>
 
             <h3>3. Kode Pemeriksaan dan Layanan Pemeriksaan</h3>
             <ul>
-                <li>Saat Anda <strong>membuat atau menjawab kode pemeriksaan</strong>, ponsel mengirim laporan ke layanan pemeriksaan kami: lembar spesifikasi dan hasil pengujian yang dijelaskan di atas, ditambah sertifikat keamanan dari chip keamanan ponsel yang membuktikan bahwa laporan berasal dari ponsel itu dan belum diubah.</li>
-                <li>Sebelum meninggalkan ponsel, laporan <strong>dikunci (enkripsi AES-256) dengan kunci yang dibuat dari kode pemeriksaan</strong>. Layanan pemeriksaan hanya menyimpan laporan yang terkunci, disimpan di bawah sidik jari dari kode itu, sehingga kami maupun penyedia layanan kami tidak dapat membacanya tanpa kode.</li>
+                <li>Saat Anda <strong>membuat atau menjawab kode periksa</strong>, ponsel mengirim laporan ke layanan pemeriksaan kami: lembar spesifikasi dan hasil pengujian yang dijelaskan di atas, ditambah sertifikat keamanan dari chip keamanan ponsel yang membuktikan bahwa laporan berasal dari ponsel itu dan belum diubah.</li>
+                <li>Sebelum meninggalkan ponsel, laporan <strong>dikunci (enkripsi AES-256) dengan kunci yang dibuat dari kode periksa</strong>. Layanan pemeriksaan hanya menyimpan laporan yang terkunci, disimpan di bawah sidik jari dari kode itu, sehingga kami maupun penyedia layanan kami tidak dapat membacanya tanpa kode.</li>
                 <li>Hanya orang yang memiliki kode yang dapat membuka laporan. Berikan kode Anda hanya kepada orang yang seharusnya melihat atau menjawab pemeriksaan.</li>
                 <li>Laporan <strong>dihapus dari layanan pemeriksaan segera setelah kode digunakan</strong> untuk membukanya. Laporan yang tidak pernah dibuka <strong>tidak dapat dibuka setelah 7 hari</strong> dan kemudian dihapus oleh pembersihan otomatis aplikasi.</li>
-                <li>Kode yang dibuat dengan 🛒 Check a phone yang belum memiliki laporan tidak memuat informasi tentang siapa pun: hanya bahwa kode itu ada dan kapan kedaluwarsanya.</li>
+                <li>Kode yang dibuat dengan 🛒 Periksa ponsel yang belum memiliki laporan tidak memuat informasi tentang siapa pun: hanya bahwa kode itu ada dan kapan kedaluwarsanya.</li>
                 <li>Layanan pemeriksaan adalah Google Cloud Firestore (bagian dari Google Firebase), disimpan di London (europe-west2). Seperti layanan internet mana pun, Google menerima alamat IP koneksi untuk menyediakannya.</li>
             </ul>
 
             <h3>4. Informasi yang Hanya Disimpan di Ponsel Anda</h3>
             <ul>
-                <li><strong>Uji lengkap terakhir Anda:</strong> hasil ▶ Start full test, dan kapasitas baterai asli jika Anda memasukkannya.</li>
-                <li><strong>Kode pemeriksaan Anda:</strong> kode yang Anda buat atau jawab, dan laporan yang Anda terima bersamanya.</li>
-                <li><strong>📜 History:</strong> daftar kredit dan Pro yang dibeli, kode yang dibuat dengannya, laporan yang dikirim dan diterima, serta kode yang kedaluwarsa.</li>
+                <li><strong>Uji lengkap terakhir Anda:</strong> hasil ▶ Mulai uji lengkap, dan kapasitas baterai asli jika Anda memasukkannya.</li>
+                <li><strong>Kode periksa Anda:</strong> kode yang Anda buat atau jawab, dan laporan yang Anda terima bersamanya.</li>
+                <li><strong>📜 Riwayat:</strong> daftar kredit dan Pro yang dibeli, kode yang dibuat dengannya, laporan yang dikirim dan diterima, serta kode yang kedaluwarsa.</li>
                 <li><strong>Pembelian dan pengaturan:</strong> kredit Anda yang tersedia, apakah Pro sudah dibuka, dan apakah panduan selamat datang sudah ditampilkan.</li>
             </ul>
             <p>Data Phone Check Buddy tidak disertakan dalam pencadangan Android dan tidak disalin ke ponsel baru.</p>
 
             <h3>5. Izin dan Akses yang Digunakan</h3>
             <ul>
-                <li><strong>Internet (<code>INTERNET</code>):</strong> untuk kode pemeriksaan, daftar kunci keamanan yang dicabut dari Google, dan Google Play Billing.</li>
+                <li><strong>Internet (<code>INTERNET</code>):</strong> untuk kode periksa, daftar kunci keamanan yang dicabut dari Google, dan Google Play Billing.</li>
                 <li><strong>Mikrofon (<code>RECORD_AUDIO</code>, <code>MODIFY_AUDIO_SETTINGS</code>):</strong> untuk mengukur nada uji dari pengeras suara dan earpiece panggilan. Diminta saat uji suara dimulai.</li>
                 <li><strong>Kamera (<code>CAMERA</code>):</strong> untuk memeriksa bahwa setiap kamera menghasilkan gambar, dan untuk menyalakan senter dalam uji lengkap. Diminta saat uji kamera dimulai.</li>
                 <li><strong>Lokasi (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> untuk memeriksa bahwa GPS dapat menemukan posisi. Diminta saat uji GPS dimulai. Pada versi Android yang lebih lama, izin ini juga diperlukan untuk uji Bluetooth.</li>
-                <li><strong>Perangkat di sekitar (<code>BLUETOOTH_SCAN</code>, dinyatakan "never for location"):</strong> untuk memeriksa bahwa Bluetooth dapat mendengar perangkat di sekitar. Diminta saat uji Bluetooth dimulai.</li>
+                <li><strong>Perangkat di sekitar (<code>BLUETOOTH_SCAN</code>, dinyatakan "tidak pernah untuk lokasi"):</strong> untuk memeriksa bahwa Bluetooth dapat mendengar perangkat di sekitar. Diminta saat uji Bluetooth dimulai.</li>
                 <li><strong>Status Wi-Fi dan jaringan (<code>ACCESS_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> untuk membaca fitur dan kekuatan sinyal Wi-Fi.</li>
                 <li><strong>Getar (<code>VIBRATE</code>):</strong> untuk uji getar.</li>
                 <li><strong>Biometrik (<code>USE_BIOMETRIC</code>):</strong> hanya untuk melihat apakah buka kunci sidik jari atau wajah sudah diatur. Aplikasi tidak pernah meminta Anda memindai sidik jari atau wajah.</li>
@@ -279,7 +279,7 @@
 
             <h3>8. Menyimpan dan Menghapus Data Anda</h3>
             <ul>
-                <li>Mencopot aplikasi, atau Android Settings › Apps › Phone Check Buddy › Storage › Clear storage, akan menghapus semua yang disimpan aplikasi di ponsel, termasuk kode, laporan yang diterima, dan 📜 History Anda. 🗑 di 📜 History menghapus baris itu dari History.</li>
+                <li>Mencopot aplikasi, atau Setelan Android › Aplikasi › Phone Check Buddy › Penyimpanan › Hapus penyimpanan, akan menghapus semua yang disimpan aplikasi di ponsel, termasuk kode, laporan yang diterima, dan 📜 Riwayat Anda. 🗑 di 📜 Riwayat menghapus baris itu dari Riwayat.</li>
                 <li>Laporan di layanan pemeriksaan dihapus segera setelah kodenya digunakan, dan tidak dapat dibuka setelah 7 hari.</li>
                 <li>Kami tidak dapat membaca atau mengidentifikasi laporan yang terkunci, jadi kami tidak menyimpan apa pun tentang Anda. Jika Anda punya pertanyaan tentang data Anda, kirimi kami email.</li>
             </ul>

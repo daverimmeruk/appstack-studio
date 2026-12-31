@@ -136,7 +136,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/phone-check-buddy/privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/pt/phone-check-buddy/privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -228,7 +228,7 @@
             <ul>
                 <li><strong>O hardware e as configurações do celular:</strong> marca e modelo, versão do Android, build e atualização de segurança, processador, memória (RAM), tamanho do armazenamento e espaço livre, tela, câmeras, recursos de Wi-Fi e Bluetooth, NFC, slots de SIM, estado e carga da bateria, se as opções do desenvolvedor estão ativadas, se o desbloqueio por impressão digital ou rosto está configurado e sinais de root.</li>
                 <li><strong>Medições do teste:</strong> quão alto é um tom de teste em cada microfone, quanto o celular treme quando vibra, o brilho e o detalhe da imagem de cada câmera, leituras de sensores, a intensidade do sinal de Wi-Fi, se o SIM funciona e o nome da rede móvel, a precisão do GPS e o número de satélites usados, e quantos dispositivos Bluetooth foram ouvidos e o sinal mais forte.</li>
-                <li><strong>Sons e imagens nunca são salvos nem enviados.</strong> O microfone só escuta durante o teste de tom e cada câmera só abre durante o seu teste; somente o resultado (por exemplo "Tone 90 dB above room noise" ou "brightness 117/255") é guardado.</li>
+                <li><strong>Sons e imagens nunca são salvos nem enviados.</strong> O microfone só escuta durante o teste de tom e cada câmera só abre durante o seu teste; somente o resultado (por exemplo "Tom 90 dB acima do ruído ambiente" ou "brilho 117/255") é guardado.</li>
                 <li><strong>A localização nunca é salva nem enviada.</strong> O teste de GPS apenas verifica se o celular consegue encontrar sua posição; somente a precisão e o número de satélites são guardados, não onde o celular está.</li>
                 <li>O app nunca lê fotos, mensagens, contatos, registros de chamadas, contas, arquivos, o IMEI, nomes de redes Wi-Fi, nem os nomes ou endereços de dispositivos Bluetooth.</li>
             </ul>
@@ -239,15 +239,15 @@
                 <li>Antes de sair do celular, o relatório é <strong>bloqueado (criptografia AES-256) com uma chave criada a partir do código de verificação</strong>. O serviço de verificação guarda apenas o relatório bloqueado, armazenado sob uma impressão digital do código, então nem nós nem nosso provedor de serviço conseguimos lê-lo sem o código.</li>
                 <li>Somente quem tem o código pode abrir o relatório. Passe seu código apenas para a pessoa que deve ver ou responder à verificação.</li>
                 <li>Um relatório é <strong>excluído do serviço de verificação assim que o código é usado</strong> para abri-lo. Um relatório que nunca é aberto <strong>não pode ser aberto após 7 dias</strong> e depois é removido pela limpeza automática do app.</li>
-                <li>Um código criado com 🛒 Check a phone que ainda não tem relatório não contém informações sobre ninguém: apenas que o código existe e quando expira.</li>
+                <li>Um código criado com 🛒 Verificar um celular que ainda não tem relatório não contém informações sobre ninguém: apenas que o código existe e quando expira.</li>
                 <li>O serviço de verificação é o Google Cloud Firestore (parte do Google Firebase), armazenado em Londres (europe-west2). Como qualquer serviço de internet, o Google recebe o endereço IP da conexão para poder fornecê-lo.</li>
             </ul>
 
             <h3>4. Informações armazenadas somente no seu celular</h3>
             <ul>
-                <li><strong>Seu último teste completo:</strong> os resultados de ▶ Start full test e a capacidade original da bateria, se você a informou.</li>
+                <li><strong>Seu último teste completo:</strong> os resultados de ▶ Iniciar teste completo e a capacidade original da bateria, se você a informou.</li>
                 <li><strong>Seus códigos de verificação:</strong> os códigos que você criou ou respondeu e os relatórios que você recebeu com eles.</li>
-                <li><strong>📜 History:</strong> uma lista de créditos e do Pro comprados, dos códigos criados com eles, dos relatórios enviados e recebidos e dos códigos que expiraram.</li>
+                <li><strong>📜 Histórico:</strong> uma lista de créditos e do Pro comprados, dos códigos criados com eles, dos relatórios enviados e recebidos e dos códigos que expiraram.</li>
                 <li><strong>Compras e configurações:</strong> seus créditos disponíveis, se o Pro está desbloqueado e se o guia de boas-vindas foi mostrado.</li>
             </ul>
             <p>Os dados do Phone Check Buddy não são incluídos nos backups do Android nem copiados para um celular novo.</p>
@@ -258,7 +258,7 @@
                 <li><strong>Microfone (<code>RECORD_AUDIO</code>, <code>MODIFY_AUDIO_SETTINGS</code>):</strong> para medir o tom de teste do alto-falante e do fone de chamada. Solicitado quando o teste de som começa.</li>
                 <li><strong>Câmera (<code>CAMERA</code>):</strong> para verificar se cada câmera produz uma imagem e para ligar a lanterna no teste completo. Solicitado quando o teste da câmera começa.</li>
                 <li><strong>Localização (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> para verificar se o GPS consegue encontrar uma posição. Solicitado quando o teste de GPS começa. Em versões mais antigas do Android, ela também é necessária para o teste de Bluetooth.</li>
-                <li><strong>Dispositivos próximos (<code>BLUETOOTH_SCAN</code>, declarado "never for location"):</strong> para verificar se o Bluetooth consegue ouvir dispositivos próximos. Solicitado quando o teste de Bluetooth começa.</li>
+                <li><strong>Dispositivos próximos (<code>BLUETOOTH_SCAN</code>, declarado "nunca para localização"):</strong> para verificar se o Bluetooth consegue ouvir dispositivos próximos. Solicitado quando o teste de Bluetooth começa.</li>
                 <li><strong>Estado do Wi-Fi e da rede (<code>ACCESS_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> para ler os recursos e a intensidade do sinal de Wi-Fi.</li>
                 <li><strong>Vibração (<code>VIBRATE</code>):</strong> para o teste de vibração.</li>
                 <li><strong>Biometria (<code>USE_BIOMETRIC</code>):</strong> somente para ver se um desbloqueio por impressão digital ou rosto está configurado. O app nunca pede que você escaneie sua impressão digital ou seu rosto.</li>
@@ -279,7 +279,7 @@
 
             <h3>8. Manutenção e exclusão dos seus dados</h3>
             <ul>
-                <li>Desinstalar o app, ou ir em Configurações do Android › Apps › Phone Check Buddy › Armazenamento › Limpar armazenamento, apaga tudo o que o app guardou no celular, incluindo seus códigos, relatórios recebidos e 📜 History. 🗑 em 📜 History exclui essa linha do History.</li>
+                <li>Desinstalar o app, ou ir em Configurações do Android › Apps › Phone Check Buddy › Armazenamento › Limpar armazenamento, apaga tudo o que o app guardou no celular, incluindo seus códigos, relatórios recebidos e 📜 Histórico. 🗑 em 📜 Histórico exclui essa linha do Histórico.</li>
                 <li>Os relatórios no serviço de verificação são excluídos assim que o código deles é usado e não podem ser abertos após 7 dias.</li>
                 <li>Não conseguimos ler nem identificar os relatórios bloqueados, então não guardamos nada sobre você. Se tiver uma dúvida sobre seus dados, envie um e-mail para nós.</li>
             </ul>

@@ -136,7 +136,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/phone-check-buddy/privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/fr/phone-check-buddy/privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -228,7 +228,7 @@
             <ul>
                 <li><strong>Le matériel et les réglages du téléphone :</strong> marque et modèle, version d'Android, build et mise à jour de sécurité, processeur, mémoire (RAM), taille et espace libre du stockage, écran, caméras, fonctions Wi-Fi et Bluetooth, NFC, emplacements SIM, état et charge de la batterie, si les options pour les développeurs sont activées, si le déverrouillage par empreinte digitale ou par visage est configuré, et les signes de rootage.</li>
                 <li><strong>Mesures du test :</strong> le volume d'une tonalité de test à chaque microphone, l'intensité des secousses du téléphone quand il vibre, la luminosité et le niveau de détail de l'image de chaque caméra, les mesures des capteurs, la puissance du signal Wi-Fi, si la carte SIM fonctionne et le nom du réseau mobile, la précision du GPS et le nombre de satellites utilisés, ainsi que le nombre d'appareils Bluetooth détectés et le signal le plus fort.</li>
-                <li><strong>Le son et les images ne sont jamais enregistrés ni envoyés.</strong> Le microphone n'écoute que pendant le test de tonalité et chaque caméra ne s'ouvre que pendant son test ; seul le résultat (par exemple « Tone 90 dB above room noise » ou « brightness 117/255 ») est conservé.</li>
+                <li><strong>Le son et les images ne sont jamais enregistrés ni envoyés.</strong> Le microphone n'écoute que pendant le test de tonalité et chaque caméra ne s'ouvre que pendant son test ; seul le résultat (par exemple « Son 90 dB au-dessus du bruit ambiant » ou « luminosité 117/255 ») est conservé.</li>
                 <li><strong>La localisation n'est jamais enregistrée ni envoyée.</strong> Le test GPS vérifie seulement que le téléphone peut trouver sa position ; seules la précision et le nombre de satellites sont conservés, pas l'endroit où se trouve le téléphone.</li>
                 <li>L'application ne lit jamais les photos, les messages, les contacts, les journaux d'appels, les comptes, les fichiers, l'IMEI, les noms des réseaux Wi-Fi, ni les noms ou adresses des appareils Bluetooth.</li>
             </ul>
@@ -239,15 +239,15 @@
                 <li>Avant de quitter le téléphone, le rapport est <strong>verrouillé (chiffrement AES-256) avec une clé créée à partir du code de vérification</strong>. Le service de vérification ne détient jamais que le rapport verrouillé, stocké sous une empreinte du code : ni nous ni notre prestataire ne pouvons donc le lire sans le code.</li>
                 <li>Seule une personne qui a le code peut ouvrir le rapport. Ne transmettez votre code qu'à la personne qui doit voir la vérification ou y répondre.</li>
                 <li>Un rapport est <strong>supprimé du service de vérification dès que le code est utilisé</strong> pour l'ouvrir. Un rapport qui n'est jamais ouvert <strong>ne peut plus être ouvert après 7 jours</strong> et est ensuite supprimé par le nettoyage automatique de l'application.</li>
-                <li>Un code créé avec 🛒 Check a phone qui n'a pas encore de rapport ne contient aucune information sur personne : seulement que le code existe et quand il expire.</li>
+                <li>Un code créé avec 🛒 Vérifier un téléphone qui n'a pas encore de rapport ne contient aucune information sur personne : seulement que le code existe et quand il expire.</li>
                 <li>Le service de vérification est Google Cloud Firestore (qui fait partie de Google Firebase), hébergé à Londres (europe-west2). Comme tout service Internet, Google reçoit l'adresse IP de la connexion afin de fournir le service.</li>
             </ul>
 
             <h3>4. Informations stockées uniquement sur votre téléphone</h3>
             <ul>
-                <li><strong>Votre dernier test complet :</strong> les résultats de ▶ Start full test, et la capacité d'origine de la batterie si vous l'avez saisie.</li>
+                <li><strong>Votre dernier test complet :</strong> les résultats de ▶ Lancer le test complet, et la capacité d'origine de la batterie si vous l'avez saisie.</li>
                 <li><strong>Vos codes de vérification :</strong> les codes que vous avez créés ou auxquels vous avez répondu, et les rapports reçus avec eux.</li>
-                <li><strong>📜 History :</strong> une liste des crédits et du Pro achetés, des codes créés avec eux, des rapports envoyés et reçus, et des codes expirés.</li>
+                <li><strong>📜 Historique :</strong> une liste des crédits et du Pro achetés, des codes créés avec eux, des rapports envoyés et reçus, et des codes expirés.</li>
                 <li><strong>Achats et réglages :</strong> vos crédits disponibles, si Pro est débloqué et si le guide de bienvenue a été affiché.</li>
             </ul>
             <p>Les données de Phone Check Buddy ne sont pas incluses dans les sauvegardes Android et ne sont pas copiées sur un nouveau téléphone.</p>
@@ -258,7 +258,7 @@
                 <li><strong>Microphone (<code>RECORD_AUDIO</code>, <code>MODIFY_AUDIO_SETTINGS</code>) :</strong> pour mesurer la tonalité de test du haut-parleur et de l'écouteur d'appel. Demandée au démarrage du test sonore.</li>
                 <li><strong>Caméra (<code>CAMERA</code>) :</strong> pour vérifier que chaque caméra produit une image, et pour allumer la lampe torche lors du test complet. Demandée au démarrage du test de la caméra.</li>
                 <li><strong>Localisation (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>) :</strong> pour vérifier que le GPS peut trouver une position. Demandée au démarrage du test GPS. Sur les anciennes versions d'Android, elle est aussi nécessaire pour le test Bluetooth.</li>
-                <li><strong>Appareils à proximité (<code>BLUETOOTH_SCAN</code>, déclarée « never for location ») :</strong> pour vérifier que le Bluetooth détecte les appareils à proximité. Demandée au démarrage du test Bluetooth.</li>
+                <li><strong>Appareils à proximité (<code>BLUETOOTH_SCAN</code>, déclarée « jamais pour la localisation ») :</strong> pour vérifier que le Bluetooth détecte les appareils à proximité. Demandée au démarrage du test Bluetooth.</li>
                 <li><strong>État du Wi-Fi et du réseau (<code>ACCESS_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>) :</strong> pour lire les fonctions Wi-Fi et la puissance du signal.</li>
                 <li><strong>Vibration (<code>VIBRATE</code>) :</strong> pour le test de vibration.</li>
                 <li><strong>Biométrie (<code>USE_BIOMETRIC</code>) :</strong> uniquement pour voir si un déverrouillage par empreinte digitale ou par visage est configuré. L'application ne vous demande jamais de scanner votre empreinte ni votre visage.</li>
@@ -279,7 +279,7 @@
 
             <h3>8. Conservation et suppression de vos données</h3>
             <ul>
-                <li>Désinstaller l'application, ou aller dans Paramètres Android › Applications › Phone Check Buddy › Stockage › Clear storage, supprime tout ce que l'application a enregistré sur le téléphone, y compris vos codes, les rapports reçus et 📜 History. 🗑 dans 📜 History supprime cette ligne de History.</li>
+                <li>Désinstaller l'application, ou aller dans Paramètres Android › Applications › Phone Check Buddy › Stockage › Vider l'espace de stockage, supprime tout ce que l'application a enregistré sur le téléphone, y compris vos codes, les rapports reçus et 📜 Historique. 🗑 dans 📜 Historique supprime cette ligne de l'Historique.</li>
                 <li>Les rapports du service de vérification sont supprimés dès que leur code est utilisé, et ne peuvent plus être ouverts après 7 jours.</li>
                 <li>Nous ne pouvons ni lire ni identifier les rapports verrouillés : nous ne détenons donc rien sur vous. Si vous avez une question sur vos données, écrivez-nous.</li>
             </ul>

@@ -136,7 +136,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/phone-check-buddy/privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/phone-check-buddy/privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/it/phone-check-buddy/privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -222,43 +222,43 @@
                 <strong>Sviluppatore:</strong> AppStack Studio</p>
 
             <h3>1. Panoramica</h3>
-            <p><strong>Phone Check Buddy</strong> legge le specifiche di un telefono, ne testa le parti e produce un report firmato dal chip di sicurezza del telefono stesso, in modo che chiunque controlli un telefono usato possa fidarsene. L'app non richiede un account e non ha pubblicità né strumenti di analisi. <strong>Un report lascia il telefono solo quando crei o rispondi a un codice di controllo</strong>, ed è bloccato con quel codice prima di essere inviato, quindi non possiamo leggerlo.</p>
+            <p><strong>Phone Check Buddy</strong> legge le specifiche di un telefono, ne testa le parti e produce un rapporto firmato dal chip di sicurezza del telefono stesso, in modo che chiunque controlli un telefono usato possa fidarsene. L'app non richiede un account e non ha pubblicità né strumenti di analisi. <strong>Un rapporto lascia il telefono solo quando crei o rispondi a un codice di verifica</strong>, ed è bloccato con quel codice prima di essere inviato, quindi non possiamo leggerlo.</p>
 
             <h3>2. Cosa legge il test</h3>
             <ul>
                 <li><strong>L'hardware e le impostazioni del telefono:</strong> marca e modello, versione di Android, build e aggiornamento di sicurezza, processore, memoria (RAM), dimensione e spazio libero dell'archiviazione, schermo, fotocamere, funzioni Wi-Fi e Bluetooth, NFC, slot SIM, stato e carica della batteria, se le opzioni sviluppatore sono attive, se lo sblocco con impronta digitale o volto è impostato e segni di root.</li>
                 <li><strong>Misurazioni dei test:</strong> quanto è forte un tono di prova a ogni microfono, quanto trema il telefono quando vibra, la luminosità e il dettaglio dell'immagine di ogni fotocamera, le letture dei sensori, la potenza del segnale Wi-Fi, se la SIM funziona e il nome della rete mobile, la precisione del GPS e il numero di satelliti usati, e quanti dispositivi Bluetooth sono stati rilevati e il segnale più forte.</li>
-                <li><strong>Suoni e immagini non vengono mai salvati né inviati.</strong> Il microfono ascolta solo durante il test del tono e ogni fotocamera si apre solo durante il suo test; viene conservato solo il risultato (ad esempio "Tone 90 dB above room noise" o "brightness 117/255").</li>
+                <li><strong>Suoni e immagini non vengono mai salvati né inviati.</strong> Il microfono ascolta solo durante il test del tono e ogni fotocamera si apre solo durante il suo test; viene conservato solo il risultato (ad esempio "Tono 90 dB sopra il rumore ambientale" o "luminosità 117/255").</li>
                 <li><strong>La posizione non viene mai salvata né inviata.</strong> Il test GPS controlla solo che il telefono riesca a trovare la propria posizione; vengono conservati solo la precisione e il numero di satelliti, non dove si trova il telefono.</li>
                 <li>L'app non legge mai foto, messaggi, contatti, registri chiamate, account, file, l'IMEI, i nomi delle reti Wi-Fi né i nomi o gli indirizzi dei dispositivi Bluetooth.</li>
             </ul>
 
-            <h3>3. Codici di controllo e servizio di controllo</h3>
+            <h3>3. Codici di verifica e servizio di controllo</h3>
             <ul>
-                <li>Quando <strong>crei o rispondi a un codice di controllo</strong>, il telefono invia un report al nostro servizio di controllo: la scheda tecnica e i risultati dei test descritti sopra, più i certificati di sicurezza del chip di sicurezza del telefono che dimostrano che il report proviene da quel telefono e non è stato modificato.</li>
-                <li>Prima di lasciare il telefono, il report viene <strong>bloccato (cifratura AES-256) con una chiave creata dal codice di controllo</strong>. Il servizio di controllo conserva sempre e solo il report bloccato, archiviato sotto un'impronta del codice, quindi né noi né il nostro fornitore del servizio possiamo leggerlo senza il codice.</li>
-                <li>Solo chi ha il codice può aprire il report. Passa il tuo codice solo alla persona che deve vedere il controllo o rispondervi.</li>
-                <li>Un report viene <strong>eliminato dal servizio di controllo non appena il codice viene usato</strong> per aprirlo. Un report che non viene mai aperto <strong>non può più essere aperto dopo 7 giorni</strong> e viene poi rimosso dalla pulizia automatica dell'app.</li>
-                <li>Un codice creato con 🛒 Check a phone che non ha ancora un report non contiene alcuna informazione su nessuno: solo che il codice esiste e quando scade.</li>
+                <li>Quando <strong>crei o rispondi a un codice di verifica</strong>, il telefono invia un rapporto al nostro servizio di controllo: la scheda tecnica e i risultati dei test descritti sopra, più i certificati di sicurezza del chip di sicurezza del telefono che dimostrano che il rapporto proviene da quel telefono e non è stato modificato.</li>
+                <li>Prima di lasciare il telefono, il rapporto viene <strong>bloccato (cifratura AES-256) con una chiave creata dal codice di verifica</strong>. Il servizio di controllo conserva sempre e solo il rapporto bloccato, archiviato sotto un'impronta del codice, quindi né noi né il nostro fornitore del servizio possiamo leggerlo senza il codice.</li>
+                <li>Solo chi ha il codice può aprire il rapporto. Passa il tuo codice solo alla persona che deve vedere il controllo o rispondervi.</li>
+                <li>Un rapporto viene <strong>eliminato dal servizio di controllo non appena il codice viene usato</strong> per aprirlo. Un rapporto che non viene mai aperto <strong>non può più essere aperto dopo 7 giorni</strong> e viene poi rimosso dalla pulizia automatica dell'app.</li>
+                <li>Un codice creato con 🛒 Verifica un telefono che non ha ancora un rapporto non contiene alcuna informazione su nessuno: solo che il codice esiste e quando scade.</li>
                 <li>Il servizio di controllo è Google Cloud Firestore (parte di Google Firebase), con dati archiviati a Londra (europe-west2). Come qualsiasi servizio internet, Google riceve l'indirizzo IP della connessione per fornirlo.</li>
             </ul>
 
             <h3>4. Informazioni conservate solo sul tuo telefono</h3>
             <ul>
-                <li><strong>Il tuo ultimo test completo:</strong> i risultati di ▶ Start full test e la capacità originale della batteria se l'hai inserita.</li>
-                <li><strong>I tuoi codici di controllo:</strong> i codici che hai creato o a cui hai risposto e i report che hai ricevuto con essi.</li>
-                <li><strong>📜 History:</strong> un elenco dei crediti e di Pro acquistati, dei codici creati con essi, dei report inviati e ricevuti e dei codici scaduti.</li>
+                <li><strong>Il tuo ultimo test completo:</strong> i risultati di ▶ Avvia test completo e la capacità originale della batteria se l'hai inserita.</li>
+                <li><strong>I tuoi codici di verifica:</strong> i codici che hai creato o a cui hai risposto e i rapporti che hai ricevuto con essi.</li>
+                <li><strong>📜 Cronologia:</strong> un elenco dei crediti e di Pro acquistati, dei codici creati con essi, dei rapporti inviati e ricevuti e dei codici scaduti.</li>
                 <li><strong>Acquisti e impostazioni:</strong> i tuoi crediti disponibili, se Pro è sbloccato e se la guida di benvenuto è stata mostrata.</li>
             </ul>
             <p>I dati di Phone Check Buddy non sono inclusi nei backup di Android e non vengono copiati su un nuovo telefono.</p>
 
             <h3>5. Permessi e accessi usati</h3>
             <ul>
-                <li><strong>Internet (<code>INTERNET</code>):</strong> per i codici di controllo, l'elenco di Google delle chiavi di sicurezza revocate e Google Play Billing.</li>
+                <li><strong>Internet (<code>INTERNET</code>):</strong> per i codici di verifica, l'elenco di Google delle chiavi di sicurezza revocate e Google Play Billing.</li>
                 <li><strong>Microfono (<code>RECORD_AUDIO</code>, <code>MODIFY_AUDIO_SETTINGS</code>):</strong> per misurare il tono di prova dell'altoparlante e dell'auricolare delle chiamate. Richiesto quando parte il test del suono.</li>
                 <li><strong>Fotocamera (<code>CAMERA</code>):</strong> per verificare che ogni fotocamera produca un'immagine e per accendere la torcia nel test completo. Richiesta quando parte il test della fotocamera.</li>
                 <li><strong>Posizione (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> per verificare che il GPS riesca a trovare una posizione. Richiesta quando parte il test del GPS. Nelle versioni più vecchie di Android serve anche per il test Bluetooth.</li>
-                <li><strong>Dispositivi nelle vicinanze (<code>BLUETOOTH_SCAN</code>, dichiarato "never for location"):</strong> per verificare che il Bluetooth riesca a rilevare i dispositivi vicini. Richiesto quando parte il test Bluetooth.</li>
+                <li><strong>Dispositivi nelle vicinanze (<code>BLUETOOTH_SCAN</code>, dichiarato "mai per la posizione"):</strong> per verificare che il Bluetooth riesca a rilevare i dispositivi vicini. Richiesto quando parte il test Bluetooth.</li>
                 <li><strong>Stato del Wi-Fi e della rete (<code>ACCESS_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> per leggere le funzioni Wi-Fi e la potenza del segnale.</li>
                 <li><strong>Vibrazione (<code>VIBRATE</code>):</strong> per il test della vibrazione.</li>
                 <li><strong>Dati biometrici (<code>USE_BIOMETRIC</code>):</strong> solo per vedere se è impostato uno sblocco con impronta digitale o volto. L'app non ti chiede mai di scansionare la tua impronta digitale o il tuo volto.</li>
@@ -269,19 +269,19 @@
             <h3>6. Servizi di terze parti</h3>
             <ul>
                 <li><strong>Google Play Billing:</strong> se acquisti 1 credito (un acquisto singolo) o Pro (un acquisto unico per sempre), il pagamento è gestito da Google Play. Non riceviamo né conserviamo i tuoi dati di pagamento. Il prezzo viene mostrato da Google Play al momento del pagamento. La libreria di fatturazione di Google Play invia inoltre a Google i propri registri diagnostici su come viene usata la connessione per l'acquisto (ad esempio se una richiesta è riuscita o non è riuscita) e sui problemi di connessione, che Google usa per migliorare la libreria e aiutare a risolvere gli errori. Leggi l'<a href="https://policies.google.com/privacy">Informativa sulla privacy di Google</a>.</li>
-                <li><strong>Google Firebase (Cloud Firestore):</strong> il servizio di controllo descritto nella sezione 3. Conserva solo report bloccati.</li>
-                <li><strong>Servizio di attestazione delle chiavi di Google:</strong> quando un report viene verificato, l'app scarica l'elenco pubblico di Google delle chiavi di sicurezza revocate (android.googleapis.com). Non viene inviato nulla su di te né sul report.</li>
+                <li><strong>Google Firebase (Cloud Firestore):</strong> il servizio di controllo descritto nella sezione 3. Conserva solo rapporti bloccati.</li>
+                <li><strong>Servizio di attestazione delle chiavi di Google:</strong> quando un rapporto viene verificato, l'app scarica l'elenco pubblico di Google delle chiavi di sicurezza revocate (android.googleapis.com). Non viene inviato nulla su di te né sul rapporto.</li>
             </ul>
             <p>Leggi l'<a href="https://policies.google.com/privacy">Informativa sulla privacy di Google</a>.</p>
 
-            <h3>7. Report PDF</h3>
-            <p>Un report PDF viene creato solo quando tocchi 📄 PDF, e viene condiviso solo con l'app o la persona che scegli nella schermata di condivisione di Android.</p>
+            <h3>7. Rapporti PDF</h3>
+            <p>Un rapporto PDF viene creato solo quando tocchi 📄 PDF, e viene condiviso solo con l'app o la persona che scegli nella schermata di condivisione di Android.</p>
 
             <h3>8. Conservazione ed eliminazione dei tuoi dati</h3>
             <ul>
-                <li>Disinstallando l'app, oppure da Impostazioni di Android › App › Phone Check Buddy › Spazio di archiviazione › Cancella spazio, viene eliminato tutto ciò che l'app ha salvato sul telefono, compresi i tuoi codici, i report ricevuti e 📜 History. 🗑 in 📜 History elimina quella riga da History.</li>
-                <li>I report sul servizio di controllo vengono eliminati non appena il loro codice viene usato e non possono essere aperti dopo 7 giorni.</li>
-                <li>Non possiamo leggere né identificare i report bloccati, quindi non conserviamo nulla su di te. Se hai una domanda sui tuoi dati, scrivici un'email.</li>
+                <li>Disinstallando l'app, oppure da Impostazioni di Android › App › Phone Check Buddy › Spazio di archiviazione › Cancella spazio, viene eliminato tutto ciò che l'app ha salvato sul telefono, compresi i tuoi codici, i rapporti ricevuti e 📜 Cronologia. 🗑 in 📜 Cronologia elimina quella riga dalla Cronologia.</li>
+                <li>I rapporti sul servizio di controllo vengono eliminati non appena il loro codice viene usato e non possono essere aperti dopo 7 giorni.</li>
+                <li>Non possiamo leggere né identificare i rapporti bloccati, quindi non conserviamo nulla su di te. Se hai una domanda sui tuoi dati, scrivici un'email.</li>
             </ul>
 
             <h3>9. Modifiche a questa informativa</h3>
