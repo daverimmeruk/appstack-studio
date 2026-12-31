@@ -107,7 +107,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/cell-tower-finder/privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ko/cell-tower-finder/privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -203,16 +203,16 @@
         <p>휴대폰에서 지도에 내 위치를 표시하고, 휴대폰이 사용 중인 셀의 정보를 읽고(Android는 이를 위해 위치 권한을 요구합니다), 기지국까지의 거리와 방향을 계산하는 데 사용됩니다. 직접 입력한 기지국 위치와 내 측정값(각 측정값은 측정한 위치의 GPS 좌표와 함께)으로 찾아낸 기지국은 지도와 AR 화면에 표시할 수 있도록 휴대폰에 저장됩니다. 이 정보는 업로드되지 않습니다.</p>
 
         <h3>• Wi-Fi 및 네트워크 상태 (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>)</h3>
-        <p>연결된 Wi-Fi 네트워크의 신호 세기와 연결 속도를 읽고(Coverage와 Blueprint용), 온라인 상태인지 확인하는 데 사용됩니다. Wi-Fi 정보는 업로드되지 않습니다.</p>
+        <p>연결된 Wi-Fi 네트워크의 신호 세기와 연결 속도를 읽고(커버리지와 평면도용), 온라인 상태인지 확인하는 데 사용됩니다. Wi-Fi 정보는 업로드되지 않습니다.</p>
 
         <h3>• 카메라 접근 (<code>CAMERA</code>)</h3>
-        <p>📷 Camera AR 화면에서만 기기 내에서 사용됩니다. 실시간 카메라 영상이 Wi-Fi 조준선과 공유기 앵커 상자 뒤에 표시됩니다. 영상은 기기 메모리에서 프레임 단위로 처리되며 <strong>녹화, 저장, 전송되지 않습니다</strong>.</p>
+        <p>📷 카메라 AR 화면에서만 기기 내에서 사용됩니다. 실시간 카메라 영상이 Wi-Fi 조준선과 공유기 앵커 상자 뒤에 표시됩니다. 영상은 기기 메모리에서 프레임 단위로 처리되며 <strong>녹화, 저장, 전송되지 않습니다</strong>.</p>
 
         <h3>• 마이크 / 오디오 접근 (<code>RECORD_AUDIO</code>)</h3>
         <p>정재파 반향 공간을 찾기 위해 실시간 32밴드 FFT 음향 주파수 공명(20 Hz - 20 kHz)을 계산하는 데에만 기기 내에서 사용됩니다. 오디오 신호는 즉시 주파수 대역의 수치 데이터로 변환되어 로컬 RAM에서 처리된 뒤 바로 폐기됩니다. 음성 녹음이나 원본 오디오 파일은 저장되거나 전송되지 않습니다.</p>
 
         <h2>3. 로컬 저장소 및 파일 내보내기</h2>
-        <p>기지국 위치, 측정값, Blueprint 방, 설정은 휴대폰의 앱 전용 저장소에 보관됩니다. Android 자체 백업을 켜 두었다면, 다른 앱의 데이터와 마찬가지로 이 앱의 데이터도 Google 계정 백업에 포함될 수 있습니다.</p>
+        <p>기지국 위치, 측정값, 평면도 방, 설정은 휴대폰의 앱 전용 저장소에 보관됩니다. Android 자체 백업을 켜 두었다면, 다른 앱의 데이터와 마찬가지로 이 앱의 데이터도 Google 계정 백업에 포함될 수 있습니다.</p>
         <p>보고서(PDF 또는 JSON)를 내보내면 파일은 앱 전용 저장소에서 만들어지며, Android의 보안 <code>FileProvider</code> API를 통해 Android 공유 화면에서 선택한 앱이나 사람에게만 공유됩니다.</p>
         <p>앱을 삭제하거나 Android 설정 › 앱 › Cell Tower Finder › 저장공간 › 저장공간 지우기를 하면 앱이 휴대폰에 저장한 모든 데이터가 삭제됩니다.</p>
 

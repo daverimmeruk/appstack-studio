@@ -107,7 +107,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/cell-tower-finder/privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/it/cell-tower-finder/privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -203,16 +203,16 @@
         <p>Usato sul tuo telefono per mostrare la tua posizione sulla mappa, per leggere i dettagli della cella che il telefono sta usando (Android richiede la posizione per questo) e per calcolare la distanza e la direzione di una torre. Le posizioni delle torri che inserisci e le torri individuate dalle tue misurazioni (ogni misurazione con la posizione GPS in cui è stata fatta) vengono salvate sul tuo telefono, così la mappa e la vista AR possono mostrarle. Non vengono mai caricate.</p>
 
         <h3>• Wi-Fi e stato della rete (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>)</h3>
-        <p>Usato per leggere la potenza del segnale e la velocità di collegamento della rete Wi-Fi a cui sei connesso (per Coverage e Blueprint) e per verificare se sei online. I dettagli del Wi-Fi non vengono caricati.</p>
+        <p>Usato per leggere la potenza del segnale e la velocità di collegamento della rete Wi-Fi a cui sei connesso (per Copertura e Planimetria) e per verificare se sei online. I dettagli del Wi-Fi non vengono caricati.</p>
 
         <h3>• Accesso alla fotocamera (<code>CAMERA</code>)</h3>
-        <p>Usato esclusivamente sul dispositivo per la vista 📷 Camera AR: l'immagine in tempo reale della fotocamera viene mostrata dietro i mirini Wi-Fi e il riquadro di ancoraggio del router. I flussi video vengono elaborati fotogramma per fotogramma nella memoria del dispositivo e <strong>non vengono mai registrati, salvati o trasmessi</strong>.</p>
+        <p>Usato esclusivamente sul dispositivo per la vista 📷 Fotocamera AR: l'immagine in tempo reale della fotocamera viene mostrata dietro i mirini Wi-Fi e il riquadro di ancoraggio del router. I flussi video vengono elaborati fotogramma per fotogramma nella memoria del dispositivo e <strong>non vengono mai registrati, salvati o trasmessi</strong>.</p>
 
         <h3>• Accesso al microfono / audio (<code>RECORD_AUDIO</code>)</h3>
         <p>Usato esclusivamente sul dispositivo per calcolare in tempo reale la risonanza in frequenza acustica a 32 bande FFT (20 Hz - 20 kHz) e individuare gli ambienti con onde stazionarie ed eco. I segnali audio vengono convertiti subito in dati numerici di bande di frequenza nella RAM locale e scartati immediatamente. Nessuna registrazione vocale né file audio grezzo viene mai salvato o trasmesso.</p>
 
         <h2>3. Archiviazione locale ed esportazione di file</h2>
-        <p>Le posizioni delle torri, le tue misurazioni, le stanze di Blueprint e le impostazioni sono conservate nell'archivio privato dell'app sul tuo telefono. Il backup di Android (se lo hai attivato) può includere i dati di questa app nel backup del tuo account Google, come i dati delle altre app.</p>
+        <p>Le posizioni delle torri, le tue misurazioni, le stanze della planimetria e le impostazioni sono conservate nell'archivio privato dell'app sul tuo telefono. Il backup di Android (se lo hai attivato) può includere i dati di questa app nel backup del tuo account Google, come i dati delle altre app.</p>
         <p>Quando esporti un report (PDF o JSON), il file viene creato nell'archivio privato dell'app e condiviso solo con l'app o la persona che scegli nella schermata di condivisione di Android, usando l'API sicura <code>FileProvider</code> di Android.</p>
         <p>Disinstallando l'app, oppure da Impostazioni di Android › App › Cell Tower Finder › Spazio di archiviazione › Cancella spazio, viene eliminato tutto ciò che l'app ha salvato sul tuo telefono.</p>
 

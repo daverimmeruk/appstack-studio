@@ -107,7 +107,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/cell-tower-finder/privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/pt/cell-tower-finder/privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -203,16 +203,16 @@
         <p>Usado no seu celular para mostrar sua posição no mapa, para ler os detalhes da célula que o celular está usando (o Android exige localização para isso) e para calcular a distância e a direção até uma torre. As posições de torres que você informa, e as torres localizadas a partir das suas próprias leituras (cada leitura com a posição de GPS onde foi feita), são salvas no seu celular para que o mapa e a visualização em AR possam mostrá-las. Elas nunca são enviadas.</p>
 
         <h3>• Estado do Wi-Fi e da rede (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>)</h3>
-        <p>Usado para ler a intensidade do sinal e a velocidade do link da rede Wi-Fi à qual você está conectado (para Coverage e Blueprint) e para verificar se você está online. Os detalhes do Wi-Fi não são enviados.</p>
+        <p>Usado para ler a intensidade do sinal e a velocidade do link da rede Wi-Fi à qual você está conectado (para Cobertura e Planta) e para verificar se você está online. Os detalhes do Wi-Fi não são enviados.</p>
 
         <h3>• Acesso à câmera (<code>CAMERA</code>)</h3>
-        <p>Usado estritamente no dispositivo para a visualização 📷 Camera AR: a imagem ao vivo da câmera é exibida atrás das miras de Wi-Fi e da caixa de âncora do roteador. O vídeo é processado quadro a quadro na memória do dispositivo e <strong>nunca é gravado, armazenado ou transmitido</strong>.</p>
+        <p>Usado estritamente no dispositivo para a visualização 📷 Câmera RA: a imagem ao vivo da câmera é exibida atrás das miras de Wi-Fi e da caixa de âncora do roteador. O vídeo é processado quadro a quadro na memória do dispositivo e <strong>nunca é gravado, armazenado ou transmitido</strong>.</p>
 
         <h3>• Acesso ao microfone / áudio (<code>RECORD_AUDIO</code>)</h3>
         <p>Usado estritamente no dispositivo para calcular em tempo real a ressonância de frequência acústica por FFT de 32 bandas (20 Hz - 20 kHz) e identificar câmaras de eco de ondas estacionárias. Os sinais de áudio são convertidos imediatamente em dados numéricos de bandas de frequência na RAM local e descartados na hora. Nenhuma gravação de voz ou arquivo de áudio bruto é salvo ou transmitido.</p>
 
         <h2>3. Armazenamento local e exportação de arquivos</h2>
-        <p>As posições de torres, suas leituras, os cômodos do Blueprint e as configurações ficam no armazenamento privado do app no seu celular. O backup do próprio Android (se estiver ativado) pode incluir esses dados do app no backup da sua conta Google, como os dados de outros apps.</p>
+        <p>As posições de torres, suas leituras, os cômodos da planta e as configurações ficam no armazenamento privado do app no seu celular. O backup do próprio Android (se estiver ativado) pode incluir esses dados do app no backup da sua conta Google, como os dados de outros apps.</p>
         <p>Quando você exporta um relatório (PDF ou JSON), o arquivo é criado no armazenamento privado do app e só é compartilhado com o app ou a pessoa que você escolher na tela de compartilhamento do Android, usando a API segura <code>FileProvider</code> do Android.</p>
         <p>Desinstalar o app, ou ir em Configurações do Android › Apps › Cell Tower Finder › Armazenamento › Limpar armazenamento, apaga tudo o que o app guardou no seu celular.</p>
 

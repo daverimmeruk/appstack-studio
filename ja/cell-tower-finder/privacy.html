@@ -107,7 +107,7 @@
     <link rel="alternate" hreflang="zh-CN" href="https://daverimmeruk.github.io/appstack-studio/zh/cell-tower-finder/privacy.html">
     <link rel="alternate" hreflang="x-default" href="https://daverimmeruk.github.io/appstack-studio/cell-tower-finder/privacy.html">
     <link rel="canonical" href="https://daverimmeruk.github.io/appstack-studio/ja/cell-tower-finder/privacy.html">
-</head>
+<style>p,li,h2{overflow-wrap:anywhere}</style></head>
 <body>
     <style>
         .lang-bar { display: flex; justify-content: flex-end; margin: 8px 8px 10px; }
@@ -203,18 +203,18 @@
         <p>地図上に現在地を表示し、スマートフォンが使っているセルの詳細を読み取り（Android ではこれに位置情報が必要です）、基地局までの距離と方向を計算するために、スマートフォン上で使われます。お客様が入力した基地局の位置と、お客様自身の測定値から割り出した基地局（各測定値は、測定した場所の GPS 位置とともに）は、地図と AR ビューに表示できるようスマートフォンに保存されます。これらがアップロードされることはありません。</p>
 
         <h3>• Wi-Fi とネットワーク状態 (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>)</h3>
-        <p>接続中の Wi-Fi ネットワークの電波強度とリンク速度を読み取り（Coverage と Blueprint 用）、オンラインかどうかを確認するために使われます。Wi-Fi の詳細がアップロードされることはありません。</p>
+        <p>接続中の Wi-Fi ネットワークの電波強度とリンク速度を読み取り（カバレッジと間取り図用）、オンラインかどうかを確認するために使われます。Wi-Fi の詳細がアップロードされることはありません。</p>
 
         <h3>• カメラへのアクセス (<code>CAMERA</code>)</h3>
-        <p>📷 Camera AR ビューのために、完全に端末内でのみ使われます。ライブのカメラ映像は、Wi-Fi の十字線とルーターのアンカーボックスの背後に表示されます。映像はフレームごとに端末のメモリ内で処理され、<strong>録画、保存、送信は一切されません</strong>。</p>
+        <p>📷 カメラAR ビューのために、完全に端末内でのみ使われます。ライブのカメラ映像は、Wi-Fi の十字線とルーターのアンカーボックスの背後に表示されます。映像はフレームごとに端末のメモリ内で処理され、<strong>録画、保存、送信は一切されません</strong>。</p>
 
         <h3>• マイク / 音声へのアクセス (<code>RECORD_AUDIO</code>)</h3>
         <p>定在波による反響室を見つけるため、リアルタイムの 32 バンド FFT による音響周波数共鳴 (20 Hz - 20 kHz) の計算にのみ、完全に端末内で使われます。音声信号はすぐに周波数帯の数値データに変換されてローカルの RAM に置かれ、直ちに破棄されます。音声の録音や生の音声ファイルが保存・送信されることは一切ありません。</p>
 
         <h2>3. ローカルストレージとファイルのエクスポート</h2>
-        <p>基地局の位置、測定値、Blueprint の部屋、設定は、スマートフォン上のアプリ専用ストレージに保管されます。Android 自体のバックアップ（オンにしている場合）では、他のアプリのデータと同様に、このアプリのデータが Google アカウントのバックアップに含まれることがあります。</p>
+        <p>基地局の位置、測定値、間取り図の部屋、設定は、スマートフォン上のアプリ専用ストレージに保管されます。Android 自体のバックアップ（オンにしている場合）では、他のアプリのデータと同様に、このアプリのデータが Google アカウントのバックアップに含まれることがあります。</p>
         <p>レポート（PDF または JSON）をエクスポートすると、ファイルはアプリ専用ストレージ内に作成され、Android の共有画面でお客様が選んだアプリまたは相手にのみ、Android の安全な <code>FileProvider</code> API を使って共有されます。</p>
-        <p>アプリをアンインストールするか、Android の設定 › アプリ › Cell Tower Finder › ストレージ › Clear storage を実行すると、アプリがスマートフォンに保存したものがすべて削除されます。</p>
+        <p>アプリをアンインストールするか、Android の設定 › アプリ › Cell Tower Finder › ストレージ › ストレージを消去 を実行すると、アプリがスマートフォンに保存したものがすべて削除されます。</p>
 
         <h2>4. インターネットとサードパーティのサービス</h2>
         <ul>
